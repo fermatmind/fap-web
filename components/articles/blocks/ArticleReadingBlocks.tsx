@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { sanitizeCmsUrl } from "@/lib/cms/sanitizeCmsRichText";
 import { stripMarkdownEmphasisMarkers } from "@/lib/content/markdownInline";
+import { YEAR_END_BONUS_ARTICLE_SLUG } from "@/lib/content/articleEditorial";
 import type { ArticleDirective } from "@/lib/content/articleDirectives";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { articleEditorialCopy } from "../articleEditorialCopy";
@@ -34,6 +35,13 @@ export function resolveCalloutAction(lines: string[]): { label: string; href: st
   return null;
 }
 
+// The published year-end bonus articles still store this link inside a sentence.
+const LEGACY_BONUS_CAREER_LINK = /\[[^\]]+\]\(((?:https:\/\/fermatmind\.com)?\/(?:zh|en|zh-TW)\/tests\/career-planning-and-work-style-test)\)/u;
+const LEGACY_BONUS_CAREER_LABEL: Record<DisplayLocale, string> = {
+  zh: "开始 94 题费马职业测试",
+  en: "Start the 94-question career test",
+  "zh-TW": "開始費馬 94 題職涯測驗",
+};
 
 export function ArticleReadingBlock({ block, inline, text, locale, slug, index }: {
   block: ArticleDirective;
@@ -65,13 +73,23 @@ export function ArticleReadingBlock({ block, inline, text, locale, slug, index }
       return <ArticleTakeaways title={block.title ?? copy.takeaways} items={block.lines.map((line, i) => inline(line, String(i)))} />;
     case "callout": {
       const action = resolveCalloutAction(block.lines);
-      if (!action) {
-        return <ArticleCallout title={block.title ?? copy.callout} paragraphs={block.lines.map((line, i) => inline(line, String(i)))} />;
-      }
-      const paragraphs = block.lines.filter((_, i) => i !== action.index);
+      const legacyLink = !action && slug === YEAR_END_BONUS_ARTICLE_SLUG
+        ? LEGACY_BONUS_CAREER_LINK.exec(block.lines[0] ?? "")
+        : null;
+      const paragraphs = action
+        ? block.lines.filter((_, i) => i !== action.index)
+        : legacyLink
+          ? [
+              block.lines[0].replace(legacyLink[0], "")
+                .replace(/^[。.,，]$|([。.!?])\s*[。.,，]+$/u, "$1")
+                .replace(/。\s*，/gu, "。").trim(),
+              ...block.lines.slice(1),
+            ].filter(Boolean)
+          : block.lines;
+      const link = action ?? (legacyLink ? { label: LEGACY_BONUS_CAREER_LABEL[locale], href: legacyLink[1] } : null);
       return <ArticleCallout title={block.title ?? copy.callout}
         paragraphs={paragraphs.map((line, i) => inline(line, String(i)))}
-        action={inline(`[${action.label} →](${action.href})`, "action")} />;
+        action={link ? inline(`[${link.label} →](${link.href})`, "action") : undefined} />;
     }
     case "references":
     case "methodology": {

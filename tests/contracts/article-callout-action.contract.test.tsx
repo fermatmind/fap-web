@@ -3,10 +3,10 @@ import { describe, expect, it } from "vitest";
 import { resolveCalloutAction } from "@/components/articles/blocks/ArticleReadingBlocks";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 
-function renderCallout(body: string, slug = "any-article-slug") {
+function renderCallout(body: string, slug = "any-article-slug", locale: "zh" | "en" | "zh-TW" = "zh") {
   const markdown = [":::callout title=\"先看清基线\"", ...body.split("\n"), ":::"].join("\n");
   return renderToStaticMarkup(
-    renderSimpleMarkdown(markdown, { locale: "zh", editorial: { locale: "zh", slug, part: "body" } }),
+    renderSimpleMarkdown(markdown, { locale: locale === "en" ? "en" : "zh", editorial: { locale, slug, part: "body" } }),
   );
 }
 
@@ -37,6 +37,17 @@ describe("article callout action is generic across articles", () => {
     expect(html).toContain('class="fm-article-callout-action"');
     expect(html).toContain("开始 94 题费马职业测试 →");
     expect(html).not.toContain("→ →");
+  });
+
+  it.each([
+    ["zh", "先把下一份工作不能妥协的条件列下来。[做 94 题费马职业测试](https://fermatmind.com/zh/tests/career-planning-and-work-style-test)，梳理你看重的工作方式和环境。", "开始 94 题费马职业测试"],
+    ["en", "Clarify which conditions the next job must meet before deciding whether to leave. [Take the 94-question career test](https://fermatmind.com/en/tests/career-planning-and-work-style-test).", "Start the 94-question career test"],
+    ["zh-TW", "先釐清下一份工作需要哪些條件，再判斷能否接受這份錄取通知。[做費馬 94 題職涯測驗](https://fermatmind.com/zh-TW/tests/career-planning-and-work-style-test)。", "開始費馬 94 題職涯測驗"],
+  ] as const)("keeps the published inline career-test action for %s", (locale, body, label) => {
+    const html = renderCallout(body, "year-end-bonus-vs-job-hopping", locale);
+    expect(html).toContain('class="fm-article-callout-action"');
+    expect(html).toContain(`${label} →`);
+    expect(html.match(/href=/g)).toHaveLength(1);
   });
 
   it("accepts a relative internal path as the action target", () => {
