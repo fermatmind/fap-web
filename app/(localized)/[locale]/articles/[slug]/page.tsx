@@ -28,6 +28,7 @@ import { prepareArticleHtml } from "@/lib/cms/sanitizeCmsRichText";
 import { RIC_INTEREST_ARTICLE, RIC_INTEREST_PATH } from "@/lib/career/interestDirectoryRoutes";
 import { withoutEditorialBoilerplate } from "@/lib/content/articleEditorial";
 import { articleCategoryCompareBlocks, articleCategoryLabel } from "@/lib/content/articleCategoryLabel";
+import { loadArticleRelated } from "@/lib/content/articleRelated";
 import { loadBlogArchive } from "@/lib/content/blogArchive";
 import { excludeFaqCopiesInMarkdown, getArticleEditorialFeatures, getSimpleMarkdownHeadings, getSimpleMarkdownIntroJumps, renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import { getDict, resolveLocale } from "@/lib/i18n/getDict";
@@ -310,10 +311,10 @@ export default async function ArticleDetailPage({
     return notFound();
   }
 
-  const [seoResult, blogState, relatedState] = await Promise.all([
+  const [seoResult, blogState, related] = await Promise.all([
     getCmsArticleSeoWithLastKnownGood(slug, locale),
     loadBlogArchive(locale, 1),
-    article.category?.slug ? loadBlogArchive(locale, 1, article.category.slug) : undefined,
+    loadArticleRelated(article, locale),
   ]);
   const seo = seoResult.value;
 
@@ -400,7 +401,7 @@ export default async function ArticleDetailPage({
     : [];
 
   return (
-    <ArticleEditorialLayout locale={locale} article={article} categoryLabel={categoryLabel} relatedState={relatedState} headings={headings}
+    <ArticleEditorialLayout locale={locale} article={article} categoryLabel={categoryLabel} related={related} headings={headings}
       editorial={editorial.enabled} sourceChecked={editorial.sources && article.publicReview?.reviewState === "approved"}
       schema={<>
       {articleJsonLd ? <JsonLd id={`article-jsonld-${slug}`} data={articleJsonLd} /> : null}

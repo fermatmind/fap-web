@@ -12,7 +12,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { prepareArticleHtml } from "@/lib/cms/sanitizeCmsRichText";
 import { buildArticleFrontendUrl, getCmsArticle, getCmsArticleSeo, normalizeArticleSlug } from "@/lib/cms/articles";
 import { excludeFaqCopiesInMarkdown, getArticleEditorialFeatures, getSimpleMarkdownHeadings, renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
-import { loadBlogArchive } from "@/lib/content/blogArchive";
+import { loadArticleRelated } from "@/lib/content/articleRelated";
 import { buildFAQPageJsonLd } from "@/lib/seo/generateSchema";
 import { canonicalUrl, isConfiguredStagingSiteUrl } from "@/lib/site";
 import { resolveArticleHreflangGate, resolveArticleSchemaGate } from "@/lib/seo/articlePersonalityAuthority";
@@ -83,7 +83,7 @@ const markdownOptions = {
 export default async function TraditionalArticlePage({ params }: RouteProps) {
   const { slug } = await params;
   const { article, seo, canonical, index, languages } = await loadSeo(slug);
-  const relatedState = article.category?.slug ? await loadBlogArchive(locale, 1, article.category.slug) : undefined;
+  const related = await loadArticleRelated(article, locale);
   const authority = seo?.authority ?? null;
   const schemaGate = resolveArticleSchemaGate({
     noindex: !index,
@@ -106,7 +106,7 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
   );
 
   return (
-    <ArticleEditorialLayout locale={locale} article={article} relatedState={relatedState} headings={headings}
+    <ArticleEditorialLayout locale={locale} article={article} related={related} headings={headings}
       editorial={editorial.enabled} sourceChecked={editorial.sources && article.publicReview?.reviewState === "approved"}
       schema={<>
       {schemaGate.canRenderArticleJsonLd && fragments?.article

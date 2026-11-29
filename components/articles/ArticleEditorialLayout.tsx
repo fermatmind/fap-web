@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import type { CmsArticle } from "@/lib/cms/articles";
-import { editorialDeck, editorialReadingMinutes, editorialRelated, editorialScope, YEAR_END_BONUS_ARTICLE_SLUG } from "@/lib/content/articleEditorial";
-import type { BlogArchiveState } from "@/lib/content/blogArchive";
+import { editorialDeck, editorialReadingMinutes, editorialScope, YEAR_END_BONUS_ARTICLE_SLUG } from "@/lib/content/articleEditorial";
 import { renderCjkPunctuationText } from "@/lib/content/textPunctuation";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { ArticleResponsiveImage } from "@/components/content/ArticleResponsiveImage";
@@ -20,7 +19,7 @@ type Props = {
   locale: DisplayLocale;
   article: CmsArticle;
   categoryLabel?: string | null;
-  relatedState?: BlogArchiveState;
+  related?: CmsArticle[];
   headings: ArticleHeading[];
   sourceChecked: boolean;
   editorial: boolean;
@@ -37,12 +36,10 @@ function ArticleImage({ article, mode }: { article: CmsArticle; mode: "card" | "
     className={mode === "hero" ? "fm-article-hero" : "fm-article-related-image"} />;
 }
 
-export function ArticleEditorialLayout({ locale, article, categoryLabel = article.category?.name, relatedState, headings, sourceChecked, editorial, schema, navigation, children }: Props) {
+export function ArticleEditorialLayout({ locale, article, categoryLabel = article.category?.name, related = [], headings, sourceChecked, editorial, schema, navigation, children }: Props) {
   const t = copy[locale];
   const compactIntro = article.slug === YEAR_END_BONUS_ARTICLE_SLUG;
   const titleParts = compactIntro && locale === "zh" ? article.title.split(/(奖金)/u) : [article.title];
-  const related = relatedState && !relatedState.stale && !relatedState.failed
-    ? editorialRelated(article, relatedState.data?.items ?? [], locale) : [];
   const date = article.updatedAt ?? article.publishedAt;
   const updated = date && /^\d{4}-\d{2}-\d{2}/.test(date) ? date.slice(0, 10) : null;
   const minutes = t.minutes(editorialReadingMinutes(article.contentHtml.trim() || article.contentMd, locale));

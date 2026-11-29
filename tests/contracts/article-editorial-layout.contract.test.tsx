@@ -50,15 +50,38 @@ describe("shared article editorial layout", () => {
     expect(html).toContain("短篇文章");
     expect(html).not.toMatch(/article-toc|fm-article-hero|<dt>適用|fm-article-related/);
   });
-  it("allows at most three unique and publicly published peers in the active locale and category", () => {
+  it("prefers same-topic and same-assessment peers across categories, then shared tags", () => {
+    const tag = { id: 2, slug: "quiet-characters", name: "話少的角色" };
+    const otherCategory = { ...fixture.category!, slug: "other" };
+    const article = { ...fixture, relatedTestSlug: "dere", tags: [tag],
+      contentMd: "[延伸閱讀](/zh-TW/articles/same-topic) [其他語言](/zh/articles/wrong-language)" };
+    const sameTest = { ...fixture, slug: "same-test", relatedTestSlug: "dere", category: otherCategory };
     const items = [
-      fixture, { ...fixture, slug: "draft", status: "draft" }, { ...fixture, slug: "hidden", isPublic: false },
-      { ...fixture, slug: "other-locale", locale: "en" },
-      { ...fixture, slug: "other-category", category: { ...fixture.category!, slug: "other" } },
-      { ...fixture, slug: "next", scheduledAt: "2028-01-01" },
-      { ...fixture, slug: "first" }, { ...fixture, slug: "first" }, { ...fixture, slug: "second" }, { ...fixture, slug: "third" },
-      { ...fixture, slug: "fourth" }, { ...fixture, slug: "fifth" }, { ...fixture, slug: "sixth" },
+      { ...fixture, slug: "gta-6", relatedTestSlug: "gta" },
+      { ...fixture, slug: "wrong-language" },
+      { ...fixture, slug: "tag-outside", tags: [tag], category: otherCategory },
+      { ...fixture, slug: "tag-inside", tags: [tag] },
+      sameTest,
+      { ...fixture, slug: "same-topic", category: otherCategory },
     ];
-    expect(editorialRelated(fixture, items, "zh-TW", Date.parse("2026-11-26")).map(({ slug }) => slug)).toEqual(["first", "second", "third"]);
+    expect(editorialRelated(article, items, "zh-TW").map(({ slug }) => slug)).toEqual([
+      "same-topic", "same-test", "tag-inside",
+    ]);
+    expect(editorialRelated(article, items.slice(0, 3), "zh-TW").map(({ slug }) => slug)).toEqual(["tag-outside"]);
+  });
+
+  it("keeps at most three unique public peers and leaves spare slots empty", () => {
+    const article = { ...fixture, relatedTestSlug: "dere" };
+    const items = [
+      article, { ...article, slug: "draft", status: "draft" }, { ...article, slug: "hidden", isPublic: false },
+      { ...article, slug: "other-locale", locale: "en" },
+      { ...article, slug: "no-revision", publishedRevisionId: null },
+      { ...article, slug: "next", scheduledAt: "2028-01-01" },
+      { ...article, slug: "first" }, { ...article, slug: "first" },
+      { ...article, slug: "second" }, { ...article, slug: "third" }, { ...article, slug: "fourth" },
+    ];
+    const now = Date.parse("2026-11-26");
+    expect(editorialRelated(article, items, "zh-TW", now).map(({ slug }) => slug)).toEqual(["first", "second", "third"]);
+    expect(editorialRelated(article, items.slice(0, 7), "zh-TW", now).map(({ slug }) => slug)).toEqual(["first"]);
   });
 });
