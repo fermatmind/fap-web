@@ -63,8 +63,9 @@ async function route(page: RawPage) {
   expect(surface, `${page.locale}:${page.subject.canonical_slug}`).not.toBeNull();
   return surface;
 }
-const slugs = ['accountants-and-auditors', 'actors', 'actuaries', 'registered-nurses', 'electrical-and-electronics-engineering-technicians', 'medical-equipment-repairers', 'passenger-attendants', 'receptionists'];
+const slugs = ['accountants-and-auditors', 'actuaries', 'registered-nurses', 'electrical-and-electronics-engineering-technicians', 'medical-equipment-repairers', 'passenger-attendants', 'receptionists'];
 const samples = await Promise.all(slugs.flatMap(slug => (['zh', 'en'] as const).map(locale => publishedCareerPage(locale, slug))));
+const actorSamples = await Promise.all((['zh', 'en'] as const).map(locale => publishedCareerPage(locale, 'actors')));
 const optionalProfileSamples = await Promise.all(['coroners', 'judges-magistrate-judges-and-magistrates'].flatMap(slug =>
   (['zh', 'en'] as const).map(locale => publishedCareerPage(locale, slug))));
 
@@ -162,6 +163,26 @@ describe('Current shared UI through the actual detail route', () => {
     for (const item of c.faq_block.items) {
       expect(root.textContent).toContain(item.question);
       expect(root.textContent).toContain(item.answer);
+    }
+  });
+
+  it.each(actorSamples)('keeps published profile content visible for $locale/$subject.canonical_slug', async raw => {
+    const root = readerRoot(await route(raw));
+    const profile = root.querySelector('[data-career-v3-block-copy-key="career.block.profile"], [data-career-visual-group="profile"]');
+    expect(profile).not.toBeNull();
+
+    const components = raw.display.components;
+    expect(profile!.textContent).toContain(components.definition_block);
+    for (const responsibility of components.responsibilities_block) {
+      for (const part of responsibility.split(/｜| \| /u).map((value: string) => value.trim()).filter(Boolean)) {
+        expect(profile!.textContent).toContain(part);
+      }
+    }
+    for (const answer of components.career_quick_answers_block.items) {
+      expect(profile!.textContent).toContain(answer.question);
+      for (const row of answer.table.rows) {
+        expect(profile!.textContent).toContain(row.value);
+      }
     }
   });
 
