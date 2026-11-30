@@ -1,3 +1,5 @@
+import { EncyclopediaPage } from "@/components/encyclopedia/EncyclopediaPage";
+import { encyclopediaEntry } from "@/lib/encyclopedia/registry";
 import { Container } from "@/components/layout/Container";
 import { withTraditionalPersonalityLanguageAlternates } from "@/lib/seo/personalityLanguageAlternates";
 import type { Metadata } from "next";
@@ -57,13 +59,16 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       index: !isConfiguredStagingSiteUrl() && asset.robots === "index,follow" && asset.indexEligible,
       follow: !isConfiguredStagingSiteUrl() && asset.robots !== "noindex,nofollow",
     },
-  }, asset.traditionalLanguageAlternates);
+  }, asset.traditionalLanguageAlternates, { defaultToEnglish: !!encyclopediaEntry("zh-TW", asset.canonicalPath) });
 }
 
 export default async function TraditionalPersonalityAssetPage(props: Props) {
   const content = await loadPage(props);
   const canonical = content.kind === "mbti" ? content.reader.canonical : content.asset.canonicalPath;
   const suffix = canonical.slice("/zh-TW".length);
+  if (content.kind === "asset" && content.asset.framework === "enneagram" && encyclopediaEntry("zh-TW", canonical)) {
+    return <EncyclopediaPage locale="zh-TW" suffix={suffix} asset={content.asset} />;
+  }
   const policies = canonical === "/zh-TW/personality/big-five"
     ? (await Promise.allSettled(["methodology", "source-review-policy"].map(async slug => {
         const { value } = await getContentPageWithLastKnownGood(slug, "zh-TW");

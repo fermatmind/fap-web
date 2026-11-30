@@ -14,7 +14,7 @@ export function encyclopediaEntry(locale: string, path: string) {
 export function encyclopediaAlternates(entry: (typeof manifest.entries)[number]) {
   return {
     "zh-CN": entry.canonicalPaths.zh,
-    "zh-Hant-TW": entry.canonicalPaths["zh-TW"],
+    "zh-TW": entry.canonicalPaths["zh-TW"],
     en: entry.canonicalPaths.en,
     "x-default": entry.canonicalPaths.en,
   };

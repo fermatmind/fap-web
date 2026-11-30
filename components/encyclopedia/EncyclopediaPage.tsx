@@ -1,3 +1,6 @@
+import type { ReactNode } from "react";
+import type { PersonalityPublicContentAsset } from "@/lib/cms/personality-public-content-assets";
+import { PublicContentAssetRenderer } from "@/components/personality/PublicContentAssetRenderer";
 import { notFound } from "next/navigation";
 import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -88,12 +91,17 @@ function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
   return [
     link("/tests/enneagram-personality-test-nine-types", labels.enneaTest),
     link(seed.id === "wing" ? "/personality/enneagram/type-4" : "/personality/enneagram/wings/4w5", seed.id === "wing" ? "Type 4" : "4w5"),
-    link("/personality/enneagram/type-5", "Type 5"),
+    link("/personality/enneagram/type-5", locale === "en" ? "Type 5" : locale === "zh-TW" ? "九型人格 5 號" : "九型人格 5 号"),
     link("/personality/enneagram/wings/4w3", "4w3"),
   ];
 }
 
-export function EncyclopediaPage({ locale: language, suffix }: { locale: string; suffix: string }) {
+export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }: {
+  locale: string;
+  suffix: string;
+  beforeFaq?: ReactNode;
+  asset?: PersonalityPublicContentAsset;
+}) {
   const { data, locale } = loadSeed(language, suffix);
   const { seed, page } = data;
   const labels = text[locale];
@@ -106,23 +114,26 @@ export function EncyclopediaPage({ locale: language, suffix }: { locale: string;
   } else if (seed.family === "enneagram") {
     crumbs.push({ text: labels.ennea, path: prefix + "/personality/enneagram" });
   }
-  crumbs.push({ text: page.title, path: prefix + suffix });
+  crumbs.push({ text: asset?.title ?? page.title, path: prefix + suffix });
   const jobs = careerEvidence(locale, seed.jobs);
   const evidenceProps = { locale, family: seed.family, slug: seed.slug, jobs, comparison: seed.comparison };
   const sources = seed.citations.map(id => sourceList[id]);
+  const faq = [...(asset?.faq.filter(item => item.question && item.answer) ?? []), ...page.faq]
+    .filter((item, index, items) => items.findIndex(candidate =>
+      candidate.question.trim().toLowerCase() === item.question.trim().toLowerCase()) === index);
 
   return (
     <>
-      <JsonLd id="core-encyclopedia-graph" data={seedGraph(data, locale, crumbs)} />
+      <JsonLd id="core-encyclopedia-graph" data={seedGraph(data, locale, crumbs, faq, asset)} />
       <main className="mx-auto max-w-3xl px-4 pb-16 text-slate-800 sm:px-7" data-encyclopedia={seed.id}
         data-evidence-bytes={jobs.length ? Buffer.byteLength(JSON.stringify(evidenceProps)) : 0}>
-        <header className="relative flex min-h-[512px] flex-col gap-4 pb-5 pt-5 sm:min-h-0 sm:gap-5 sm:pb-8 sm:pt-10">
+        <header className="flex flex-col gap-4 pb-5 pt-5 sm:gap-5 sm:pb-8 sm:pt-10">
           <nav aria-label={locale === "en" ? "Breadcrumb" : locale === "zh-TW" ? "麵包屑導覽" : "面包屑导航"} className="flex flex-wrap gap-x-2 text-xs text-slate-600">
             {crumbs.map((crumb, index) => index === crumbs.length - 1
               ? <span key={crumb.path} aria-current="page" className="min-w-0 truncate">{crumb.text}</span>
               : <span key={crumb.path} className="flex gap-2"><a className="underline underline-offset-2" href={crumb.path}>{crumb.text}</a><span aria-hidden="true">/</span></span>)}
           </nav>
-          <h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{page.title}</h1>
+          <h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{asset?.title ?? page.title}</h1>
           <div data-direct-answer className="rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 sm:p-5">
             <p className="text-xs font-bold text-sky-800">{labels.direct}</p>
             <p className="mt-1 text-[15px] leading-[1.53] text-slate-900 sm:text-base">{page.intro}</p>
@@ -130,7 +141,7 @@ export function EncyclopediaPage({ locale: language, suffix }: { locale: string;
           <ul className="flex flex-wrap gap-2 text-sm font-medium text-slate-700">
             {page.cues.map(cue => <li className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1" key={cue}>{cue}</li>)}
           </ul>
-          <a data-first-cta href="#evidence" className="mt-auto flex min-h-11 items-center gap-2 self-start rounded-xl border border-sky-700 px-4 py-2 text-sm font-semibold text-sky-900 hover:bg-sky-50 sm:mt-1">
+          <a data-first-cta href="#evidence" className="flex min-h-11 items-center gap-2 self-start rounded-xl border border-sky-700 px-4 py-2 text-sm font-semibold text-sky-900 hover:bg-sky-50 sm:mt-1">
             <span aria-hidden="true">↓</span>{labels.table}
           </a>
         </header>
@@ -157,10 +168,12 @@ export function EncyclopediaPage({ locale: language, suffix }: { locale: string;
               {referenceLinks(seed, locale).map(link => <li key={link.href}><a className="inline-flex min-h-11 items-center underline" href={link.href}>{link.label}</a></li>)}
             </ul>
           </section>
+          {beforeFaq}
+          {asset && <PublicContentAssetRenderer asset={asset} locale={locale} embedded />}
           <section aria-labelledby="seed-faq-title">
             <h2 id="seed-faq-title" className="text-2xl font-bold">{labels.faq}</h2>
             <div className="mt-3 divide-y divide-slate-200">
-              {page.faq.map(qa => <div data-seed-faq key={qa.question} className="py-4">
+              {faq.map(qa => <div data-seed-faq key={qa.question} className="py-4">
                 <h3 className="font-semibold">{qa.question}</h3><p className="mt-2 leading-7">{qa.answer}</p>
               </div>)}
             </div>
@@ -173,7 +186,7 @@ export function EncyclopediaPage({ locale: language, suffix }: { locale: string;
           </section>
           <nav aria-label={labels.sibling} className="flex flex-wrap gap-x-6 text-sm">
             <a className="inline-flex min-h-11 items-center underline" href={data.alternates["zh-CN"]} hrefLang="zh-CN">简体中文</a>
-            <a className="inline-flex min-h-11 items-center underline" href={data.alternates["zh-Hant-TW"]} hrefLang="zh-Hant-TW">繁體中文</a>
+            <a className="inline-flex min-h-11 items-center underline" href={data.alternates["zh-TW"]} hrefLang="zh-TW">繁體中文</a>
             <a className="inline-flex min-h-11 items-center underline" href={data.alternates.en} hrefLang="en">English</a>
           </nav>
         </div>

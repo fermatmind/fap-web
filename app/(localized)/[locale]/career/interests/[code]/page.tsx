@@ -1,3 +1,5 @@
+import traditionalInterest from "@/lib/career/interestRelease.zh-TW.json";
+import { siaPermutationSlugs } from "@/lib/encyclopedia/content";
 import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
 import type { Metadata } from "next";
@@ -10,7 +12,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { CAREER_INTEREST_SOURCE } from "@/lib/career/explorationPilot";
 import { getInterestDirectory } from "@/lib/career/interestDirectory";
 import { hasInterestDirectory, isBilingualInterestDirectoryPath, RIC_INTEREST_ARTICLE } from "@/lib/career/interestDirectoryRoutes";
-import { getReleasedCareerInterest, releasedInterestReaderParams } from "@/lib/career/interestRelease";
+import { getReleasedCareerInterest, getReleasedCareerInterestEvidence, releasedInterestReaderParams } from "@/lib/career/interestRelease";
 import { hasReleasedCareerInterestCode } from "@/lib/career/interestReleaseCodes";
 import { encyclopediaEntry } from "@/lib/encyclopedia/registry";
 import { EncyclopediaPage, encyclopediaMetadata } from "@/components/encyclopedia/EncyclopediaPage";
@@ -61,10 +63,71 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
+type Topic = NonNullable<ReturnType<typeof getReleasedCareerInterest>>;
+type Job = Topic["exact"][number];
+
+function occupationSections(
+  groups: { id: string; name: string; jobs: Job[] }[],
+  displayLocale: "zh" | "zh-TW" | "en",
+  translate: (value: string) => string,
+  enhanced = false,
+) {
+  const locale = displayLocale === "zh-TW" ? "zh" : displayLocale;
+  const localizedCopy = (slug: string, copy: Job["copy"]["zh"]) => {
+    if (displayLocale !== "zh-TW") return copy;
+    return (enhanced ? (traditionalInterest as Partial<Record<string, typeof copy>>)[slug] : undefined) ??
+      { name: translate(copy.name), summary: translate(copy.summary) };
+  };
+  return groups.filter(({ jobs }) => jobs.length > 0).map(({ id, name, jobs }) => (
+    <section key={id} data-interest-group={enhanced ? id : undefined} aria-labelledby={`interest-${id}`} className="space-y-3">
+      <h2 id={`interest-${id}`} className="text-xl font-semibold">{translate(name)}</h2>
+      <ul className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2">
+        {jobs.map(({ slug, onet, interest, copy }) => {
+          const job = localizedCopy(slug, copy[locale]);
+          return (
+            <li key={slug} data-interest-job={enhanced ? slug : undefined} className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4">
+              <h3 className="font-semibold">
+                <Link className="underline underline-offset-4" prefetch={enhanced ? false : undefined} href={`/${displayLocale}/career/jobs/${slug}`}>{job.name}</Link>
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-700">{job.summary}</p>
+              <p className="mt-2 text-sm text-slate-700">
+                {interest} · <a className="underline underline-offset-4" href={`https://www.onetonline.org/link/summary/${onet}`}>{onet}</a>
+              </p>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  ));
+}
+
 export default async function CareerInterestPage({ params }: Props) {
   const { locale: language, code: slug } = await params;
   const suffix = "/career/interests/" + slug;
-  if (encyclopediaEntry(language, "/" + language + suffix)) return <EncyclopediaPage locale={language} suffix={suffix} />;
+  if (encyclopediaEntry(language, "/" + language + suffix) &&
+    (language === "zh" || language === "zh-TW" || language === "en")) {
+    const locale = language === "en" ? "en" : "zh";
+    const translate = language === "zh-TW" ? await loadTraditionalAssessmentText() : (value: string) => value;
+    const topic = getReleasedCareerInterest(slug, locale);
+    const directory = topic ? occupationSections([
+      { id: "exact", name: locale === "zh" ? `以 ${topic.code} 为首位的职业` : `Occupations with ${topic.code} first`, jobs: topic.exact },
+      { id: "related", name: locale === "zh" ? "包含相同兴趣的其他职业" : "Other occupations with shared interests", jobs: topic.related },
+    ], language, translate, true) : (
+      <details data-interest-permutations className="rounded-2xl border border-slate-200 bg-white p-4">
+        <summary className="cursor-pointer font-semibold">{language === "en" ? "Occupations with the same letters in a different order" :
+          language === "zh-TW" ? "同字母異序的職業檔案" : "同字母异序的职业档案"}</summary>
+        <div className="mt-4 space-y-4">
+          {occupationSections(Object.entries(siaPermutationSlugs).map(([code, slugs]) => ({
+            id: code, name: code, jobs: slugs.flatMap(slug => {
+              const evidence = getReleasedCareerInterestEvidence(slug);
+              return evidence ? [{ slug, ...evidence }] : [];
+            }),
+          })), language, translate, true)}
+        </div>
+      </details>
+    );
+    return <EncyclopediaPage locale={language} suffix={suffix} beforeFaq={directory} />;
+  }
   const { locale, displayLocale, code, topic, translate, path } = await readInterest(params);
   const zh = locale === "zh";
   const directory = displayLocale !== "zh-TW" && hasInterestDirectory(`/career/interests/${code}`)
@@ -104,24 +167,6 @@ export default async function CareerInterestPage({ params }: Props) {
       jobs: topic.related,
     },
   ];
-  const occupationSections = (directory ? [] : groups).filter(({ jobs }) => jobs.length > 0).map(({ id, name, jobs }) => (
-    <section key={id} aria-labelledby={`interest-${id}`} className="space-y-3">
-      <h2 id={`interest-${id}`} className="text-xl font-semibold">{translate(name)}</h2>
-      <ul className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2">
-        {jobs.map(({ slug, onet, interest, copy }) => (
-          <li key={slug} className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4">
-            <h3 className="font-semibold">
-              <Link className="underline underline-offset-4" href={`/${displayLocale}/career/jobs/${slug}`}>{translate(copy[locale].name)}</Link>
-            </h3>
-            <p className="mt-2 text-sm leading-6 text-slate-700">{translate(copy[locale].summary)}</p>
-            <p className="mt-2 text-sm text-slate-700">
-              {interest} · <a className="underline underline-offset-4" href={`https://www.onetonline.org/link/summary/${onet}`}>{onet}</a>
-            </p>
-          </li>
-        ))}
-      </ul>
-    </section>
-  ));
 
   return (
     <main className="min-h-screen bg-slate-50">
@@ -168,7 +213,7 @@ export default async function CareerInterestPage({ params }: Props) {
         )}
         {directory ? (
           <CareerInterestDirectory code={topic.code} locale={locale} exact={directory.exact} relatedGroups={directory.relatedGroups} />
-        ) : occupationSections}
+        ) : occupationSections(groups, displayLocale, translate)}
         {directory && directory.other.length > 0 ? (
           <details className="space-y-4 rounded-2xl border border-slate-200 bg-white p-4">
             <summary className="cursor-pointer font-semibold">

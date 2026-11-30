@@ -1,3 +1,4 @@
+import { withEnneagramVisibleAuthorityJsonLd, type PersonalityPublicContentAsset } from "@/lib/cms/personality-public-content-assets";
 import type { Metadata } from "next";
 import { CANONICAL_SITE_URL, isConfiguredStagingSiteUrl } from "@/lib/site";
 import { readEncyclopedia, sourceList, editorialDate, archetypeTerms } from "./content";
@@ -5,7 +6,7 @@ import type { EncyclopediaLocale } from "./registry";
 
 export type EncyclopediaPageData = NonNullable<ReturnType<typeof readEncyclopedia>>;
 export type Crumb = { text: string; path: string };
-const lang = { zh: "zh-CN", "zh-TW": "zh-Hant-TW", en: "en" } as const;
+const lang = { zh: "zh-CN", "zh-TW": "zh-TW", en: "en" } as const;
 const origin = CANONICAL_SITE_URL;
 
 export function seedMetadata(data: EncyclopediaPageData, locale: EncyclopediaLocale): Metadata {
@@ -21,8 +22,14 @@ export function seedMetadata(data: EncyclopediaPageData, locale: EncyclopediaLoc
   };
 }
 
-export function seedGraph(data: EncyclopediaPageData, locale: EncyclopediaLocale, crumbs: Crumb[]) {
+export function seedGraph(data: EncyclopediaPageData, locale: EncyclopediaLocale, crumbs: Crumb[], faq = data.page.faq, asset?: PersonalityPublicContentAsset) {
   const { seed, page } = data;
+  const title = asset?.title ?? page.title;
+  const authority = asset ? withEnneagramVisibleAuthorityJsonLd({}, asset) as {
+    citation?: string[];
+    datePublished?: string;
+    dateModified?: string;
+  } : undefined;
   const canonical = origin + "/" + locale + seed.path;
   const org = origin + "/#organization";
   const website = origin + "/#website";
@@ -35,7 +42,7 @@ export function seedGraph(data: EncyclopediaPageData, locale: EncyclopediaLocale
     { "@type": "Organization", "@id": org, name: "FermatMind", url: origin, logo: origin + "/brand/mark-20261013.png" },
     { "@type": "WebSite", "@id": website, name: "FermatMind", url: origin, publisher: { "@id": org } },
     {
-      "@type": "WebPage", "@id": pageId, url: canonical, name: page.title, description: page.intro,
+      "@type": "WebPage", "@id": pageId, url: canonical, name: title, description: asset?.seo.description || page.intro,
       inLanguage: lang[locale], isPartOf: { "@id": website }, breadcrumb: { "@id": crumbId },
       mainEntity: { "@id": termId }, hasPart: [{ "@id": articleId }, { "@id": faqId }],
     },
@@ -46,14 +53,16 @@ export function seedGraph(data: EncyclopediaPageData, locale: EncyclopediaLocale
       })),
     },
     {
-      "@type": "Article", "@id": articleId, headline: page.title, mainEntityOfPage: { "@id": pageId },
-      dateModified: editorialDate, ...(seed.path.startsWith("/learn/") ? { datePublished: editorialDate } : {}),
+      "@type": "Article", "@id": articleId, headline: title, mainEntityOfPage: { "@id": pageId },
+      dateModified: authority?.dateModified ?? editorialDate,
+      ...(authority?.datePublished ? { datePublished: authority.datePublished } :
+        seed.path.startsWith("/learn/") ? { datePublished: editorialDate } : {}),
       publisher: { "@id": org }, author: { "@type": "Organization", name: locale === "zh" ? "费马测试编辑部" : locale === "zh-TW" ? "費馬測試編輯部" : "FermatMind Editorial" },
-      citation: seed.citations.map(id => sourceList[id].url), inLanguage: lang[locale],
+      citation: [...new Set([...seed.citations.map(id => sourceList[id].url), ...(authority?.citation ?? [])])], inLanguage: lang[locale],
     },
     {
       "@type": "FAQPage", "@id": faqId, isPartOf: { "@id": pageId },
-      mainEntity: page.faq.map(({ question, answer }) => ({
+      mainEntity: faq.map(({ question, answer }) => ({
         "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer },
       })),
     },

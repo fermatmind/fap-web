@@ -52,6 +52,7 @@ export const projectionSchema = z.object({
     valueText: z.string().min(1),
     statPeriod: z.string().min(1),
     source: z.string().min(1),
+    scope: z.string().min(1).optional(),
   }),
   verificationAction: z.string().min(1),
 });

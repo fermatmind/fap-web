@@ -358,11 +358,11 @@ describe("ENNEAGRAM-PUBLIC-AUTHORITY-V2-FRONTEND-CONSUMER-21", () => {
     });
   });
 
-  it("renders normalized authority and text while ignoring all legacy personality media", async () => {
+  it.each([false, true])("renders normalized authority with embedded=%s and ignores legacy media", async (embedded) => {
     const asset = await fetchCore();
     expect(asset).not.toBeNull();
 
-    render(PublicContentAssetRenderer({ asset: asset!, locale: "en" }));
+    render(PublicContentAssetRenderer({ asset: asset!, locale: "en", embedded }));
 
     expect(screen.getByTestId("visible-authority-evidence")).toHaveTextContent(
       "Backend reviewed Enneagram source"

@@ -1,3 +1,5 @@
+import { EncyclopediaPage } from "@/components/encyclopedia/EncyclopediaPage";
+import { encyclopediaEntry } from "@/lib/encyclopedia/registry";
 import { withTraditionalPersonalityLanguageAlternates } from "@/lib/seo/personalityLanguageAlternates";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -87,7 +89,7 @@ export async function generateMetadata({
       zh: asset.hreflang["zh-CN"]!,
       xDefault: asset.hreflang.en!,
     },
-  }), asset.traditionalLanguageAlternates);
+  }), asset.traditionalLanguageAlternates, { defaultToEnglish: !!encyclopediaEntry(locale, pathname) });
 }
 
 export default async function EnneagramSubPage({
@@ -108,6 +110,9 @@ export default async function EnneagramSubPage({
   }
 
   const pathname = buildEnneagramPublicContentPath(locale, entry);
+  if (encyclopediaEntry(locale, pathname)) {
+    return <EncyclopediaPage locale={locale} suffix={pathname.slice(locale.length + 1)} asset={asset} />;
+  }
   const personalityHref = `/${locale}/personality`;
   const hubEntry = { entityType: "hub" as const, code: "enneagram", routeSlug: "", pathSuffix: "" };
   const hubHref = buildEnneagramPublicContentPath(locale, hubEntry);

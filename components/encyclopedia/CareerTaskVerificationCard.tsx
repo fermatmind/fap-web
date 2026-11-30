@@ -11,8 +11,8 @@ import { shouldAllowBrowserAnalyticsRuntime } from "@/lib/tracking/internalTraff
 
 const defaults: Record<EncyclopediaLocale, Market> = { zh: "cn", "zh-TW": "tw", en: "us" };
 const labels = {
-  zh: ["真实工作任务核对", "市场", "职责编码", "准备度", "美国 BLS OEWS · 年薪 P25 / P50 / P75（USD）", "台湾劳动部门 PSDN · 经常性月薪（TWD）", "大陆人社公开职责及资格参照", "记录口径", "对比工作任务", "核对两种职业", "记录核对结果"],
-  "zh-TW": ["真實工作任務查核", "市場", "興趣碼", "職業準備分級", "美國 BLS OEWS · 年薪 P25／P50／P75（USD）", "臺灣勞動部 PSDN · 經常性月薪（TWD）", "中國大陸人社公開職務及資格參照", "查核口徑", "比較職務任務", "比較兩個職務", "記下查核結果"],
+  zh: ["真实工作任务核对", "市场", "O*NET 兴趣代码", "准备度", "美国 BLS OEWS · 年薪 P25 / P50 / P75（USD）", "台湾劳动部门 PSDN · 经常性月薪（TWD）", "大陆人社公开职责及资格参照", "记录口径", "对比工作任务", "核对两种职业", "记录核对结果"],
+  "zh-TW": ["真實工作任務查核", "市場", "O*NET 興趣碼", "職業準備分級", "美國 BLS OEWS · 年薪 P25／P50／P75（USD）", "臺灣勞動部 PSDN · 經常性月薪（TWD）", "中國大陸人社公開職務及資格參照", "查核口徑", "比較職務任務", "比較兩個職務", "記下查核結果"],
   en: ["Check real work tasks", "Market", "O*NET interest code", "Job Zone", "U.S. BLS OEWS · annual P25 / P50 / P75 (USD)", "Taiwan PSDN · regular monthly pay (TWD)", "Mainland China · public duties and entry references", "Read the methodology", "Compare related roles", "Compare two occupations", "Record what you verify"],
 } as const;
 const markets = ["us", "tw", "cn"] as const;
@@ -72,6 +72,7 @@ export function CareerTaskVerificationCard({ locale, family, slug, jobs, compari
             </ul>
             <p className="mt-3 font-medium">{text[market === "us" ? 4 : market === "tw" ? 5 : 6]}</p>
             <p>{job.facts[market][0]}{job.facts[market][1] !== "Unknown" ? " · " + job.facts[market][1] : ""}</p>
+            {job.facts[market][2] && <p className="text-slate-600">{job.facts[market][2]}</p>}
             <p className="mt-2">{job.verificationAction}</p>
           </article>
         ))}

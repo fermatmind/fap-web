@@ -1,7 +1,8 @@
+import provenance from "@/core-encyclopedia-kb/evidence-shards/seed-provenance.json";
 import manifest from "@/core-encyclopedia-kb/manifest.json";
 import citations from "@/core-encyclopedia-kb/citations/authoritative-sources.v1.json";
 import glossary from "@/core-encyclopedia-kb/terminology/trilingual-glossary.v1.json";
-import { markets, pageSchema, projectionSchema, seedSchema, type Market } from "@/core-encyclopedia-kb/schemas/entities";
+import { pageSchema, projectionSchema, seedSchema, type Market } from "@/core-encyclopedia-kb/schemas/entities";
 import { encyclopediaAlternates, encyclopediaEntry, type EncyclopediaLocale } from "./registry";
 import { localizedSeedFiles, staticEvidenceShards } from "./staticAssets";
 
@@ -20,16 +21,16 @@ export function readEncyclopedia(locale: EncyclopediaLocale, path: string) {
 
 export function careerEvidence(locale: EncyclopediaLocale, slugs: string[]) {
   return slugs.map((slug) => {
-    const projections = markets.map((market) => projectionSchema.parse(
+    const project = (market: Market) => projectionSchema.parse(
       (staticEvidenceShards[locale][market] as Record<string, unknown>)[slug],
-    ));
+    );
+    const { marketFact: us, ...common } = project("us");
+    const fact = ({ valueText, statPeriod, scope }: typeof us) => [valueText, statPeriod, scope] as const;
     // Send the common occupation fields once. Market-specific facts stay isolated on disk.
-    const { marketFact: _, ...common } = projections[0];
-    void _;
-    const facts = Object.fromEntries(projections.map(({ marketFact }) => [
-      marketFact.market, [marketFact.valueText, marketFact.statPeriod],
-    ])) as Record<Market, [value: string, period: string]>;
+    const facts = { us: fact(us), tw: fact(project("tw").marketFact), cn: fact(project("cn").marketFact) };
     return { ...common, facts };
   });
 }
 export type EvidenceCardItem = ReturnType<typeof careerEvidence>[number];
+
+export const siaPermutationSlugs = provenance.siaPermutationSlugs;

@@ -22,10 +22,11 @@ describe("Core encyclopedia phase 0", () => {
         expect(path).toBe("/" + locale + entry.path);
         expect(paths.has(path)).toBe(false);
         paths.add(path);
-        expect(Object.keys(data.alternates).sort()).toEqual(["en", "x-default", "zh-CN", "zh-Hant-TW"]);
+        expect(Object.keys(data.alternates).sort()).toEqual(["en", "x-default", "zh-CN", "zh-TW"]);
         expect(data.alternates["x-default"]).toBe(entry.canonicalPaths.en);
         expect(data.page.faq).toHaveLength(4);
         const copy = JSON.stringify(data.page);
+        expect(copy).not.toMatch(/一九九一年|二〇〇一年|四十八[题題]|一百零五[题題]/u);
         for (const forbidden of glossary.forbidden) expect(copy).not.toMatch(new RegExp(forbidden, "iu"));
         if (locale === "zh-TW") {
           for (const forbidden of glossary.forbiddenTraditional) {
@@ -35,9 +36,16 @@ describe("Core encyclopedia phase 0", () => {
         for (const item of data.page.blocks) {
           const count = locale === "en"
             ? (item.text.match(/[A-Za-z0-9]+(?:[’'-][A-Za-z0-9]+)*/g) ?? []).length
-            : (item.text.match(/\p{Script=Han}/gu) ?? []).length;
+            : (item.text.match(/\p{Script=Han}|[0-9]+/gu) ?? []).length;
           expect(count).toBeGreaterThanOrEqual(locale === "en" ? 48 : 95);
           expect(count).toBeLessThanOrEqual(locale === "en" ? 75 : 145);
+          for (const question of data.page.faq) {
+            expect(question.question.trim()).not.toBe(item.question.trim());
+            const answer = [...question.answer];
+            for (let start = 0; start + 26 <= answer.length; start++) {
+              expect(item.text, question.question).not.toContain(answer.slice(start, start + 26).join(""));
+            }
+          }
           expect(data.seed.citations).toContain(item.source);
           expect(sourceList[item.source].url).toMatch(/^https:\/\//);
         }
@@ -73,7 +81,15 @@ describe("Core encyclopedia phase 0", () => {
             expect(item.canonicalJobPath).toBe("/" + locale + "/career/jobs/" + slug);
             expect(Buffer.byteLength(JSON.stringify(item))).toBeLessThanOrEqual(650);
             expect(item.marketFact.market).toBe(market);
-            if (market !== "us") expect(item.marketFact.valueText).toBe("Unknown");
+            expect(item.jobZone).not.toBeNull();
+            if (market === "cn") expect(item.marketFact.valueText).toBe("Unknown");
+            if (market === "us") expect(item.marketFact.valueText).toMatch(/^\$[\d,]+ \/ \$[\d,]+ \/ \$[\d,]+$/u);
+            if (market === "tw") {
+              expect(item.marketFact.scope).toBeTruthy();
+              if (slug !== "educational-guidance-and-career-counselors-and-advisors") {
+                expect(item.marketFact.valueText).toMatch(/^NT\$[\d,]+$/u);
+              }
+            }
           }
         }
       }
@@ -91,6 +107,15 @@ describe("Core encyclopedia phase 0", () => {
     expect(Object.keys(legacyInterest.topics).sort()).toEqual([...traditionalInterestReleaseCodes].sort());
     for (const candidate of ["sai", "xyz", "ias", "ais", "ase"]) expect(hasReleasedCareerInterestCode("zh-TW", candidate)).toBe(false);
     expect(hasReleasedCareerInterestCode("zh-TW", "sia")).toBe(true);
+    expect(legacyInterest.topics.s.exact).toHaveLength(90);
+    expect(legacyInterest.topics.s.related).toHaveLength(115);
+    expect(provenance.siaPermutationSlugs.ISA).toEqual(["sociologists"]);
+    for (const locale of encyclopediaLocales) {
+      const evidence = careerEvidence(locale, provenance.jobs);
+      expect(new Set(evidence.map(item => item.verificationAction)).size).toBe(7);
+      expect(evidence.find(item => item.jobSlug === "tutors")?.jobZone).toBe(3);
+      expect(evidence.find(item => item.jobSlug === "educational-guidance-and-career-counselors-and-advisors")?.jobZone).toBe(5);
+    }
     expect(glossary.jung.everyperson.en).toBe("Everyperson");
     expect(glossary.riasec.R["zh-TW"]).toBe("現實型（又稱實作型）");
     expect(glossary.riasec.S["zh-TW"]).toContain("社交型");

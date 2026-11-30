@@ -33,8 +33,8 @@ function entityLabel(asset: PersonalityPublicContentAsset, locale: AssetDisplayL
 function frameworkCta(asset: PersonalityPublicContentAsset, locale: AssetDisplayLocale): { href: string; label: string } {
   if (asset.framework === "enneagram") {
     return {
-      href: localizedPath("/tests/enneagram-personality-test-nine-types", locale === "zh-TW" ? "zh" : locale),
-      label: locale === "zh-TW" ? "開始九型人格免費測驗（簡體中文）" : locale === "zh" ? "开始九型人格免费测试" : "Start the free Enneagram test",
+      href: locale === "zh-TW" ? "/zh-TW/tests/enneagram-personality-test-nine-types" : localizedPath("/tests/enneagram-personality-test-nine-types", locale),
+      label: locale === "zh-TW" ? "開始九型人格免費測驗" : locale === "zh" ? "开始九型人格免费测试" : "Start the free Enneagram test",
     };
   }
 
@@ -76,11 +76,14 @@ function sourceTypeLabel(value: string): string {
 export function PublicContentAssetRenderer({
   asset,
   locale,
+  embedded = false,
 }: {
   asset: PersonalityPublicContentAsset;
   locale: AssetDisplayLocale;
+  embedded?: boolean;
 }) {
-  const Root = locale === "zh-TW" ? "div" : "main";
+  const Root = embedded || locale === "zh-TW" ? "div" : "main";
+  const Title = embedded ? "h2" : "h1";
   const testCta = frameworkCta(asset, locale);
   const visibleSections = asset.sections.filter(hasRenderableSectionBody);
   const visibleFaq = asset.faq.filter((item) => item.question && item.answer);
@@ -111,9 +114,9 @@ export function PublicContentAssetRenderer({
               {entityLabel(asset, locale)}
             </div>
             <div className="space-y-4">
-              <h1 className="m-0 max-w-4xl break-words text-4xl font-semibold leading-tight tracking-normal text-[var(--fm-text)] md:text-6xl">
+              <Title className="m-0 max-w-4xl break-words text-4xl font-semibold leading-tight tracking-normal text-[var(--fm-text)] md:text-6xl">
                 {asset.title}
-              </h1>
+              </Title>
               {asset.summary ? (
                 <p className="m-0 max-w-3xl text-lg leading-8 text-[var(--fm-text-muted)] md:text-xl">
                   {asset.summary}
@@ -233,7 +236,7 @@ export function PublicContentAssetRenderer({
             </section>
           ) : null}
 
-          {visibleFaq.length > 0 ? (
+          {!embedded && visibleFaq.length > 0 ? (
             <section id="faq" className="scroll-mt-24 rounded-2xl border border-[var(--fm-border)] bg-white p-6 shadow-[var(--fm-shadow-sm)] md:p-8">
               <h2 className="m-0 text-2xl font-semibold tracking-normal text-[var(--fm-text)]">
                 {locale === "zh-TW" ? "常見問題" : locale === "zh" ? "常见问题" : "FAQ"}
@@ -327,7 +330,9 @@ export function PublicContentAssetRenderer({
                     prefetch={false}
                     className="group flex items-center justify-between rounded-xl border border-[var(--fm-border)] px-4 py-3 text-sm font-medium text-[var(--fm-text)] transition hover:border-[var(--fm-trust-blue)] hover:text-[var(--fm-trust-blue)]"
                   >
-                    <span>{item.label}</span>
+                    <span>{asset.framework === "enneagram" && item.label === "Type 5" && locale !== "en"
+                      ? locale === "zh-TW" ? "九型人格 5 號" : "九型人格 5 号"
+                      : item.label}</span>
                     <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden="true" />
                   </Link>
                 ))}
