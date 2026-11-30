@@ -1,6 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import type { CmsArticle } from "@/lib/cms/articles";
+import type { CmsArticle, GetCmsArticlesResult } from "@/lib/cms/articles";
 
 vi.hoisted(() => { process.env.NEXT_PUBLIC_SITE_URL = "https://fermatmind.com"; });
 
@@ -15,6 +15,10 @@ describe("article body image alternative text", () => {
     const coverAlt = { en: "Five colleagues at a meeting table", zh: "五位同事围坐会议桌", "zh-TW": "五位同事圍坐會議桌" }[locale];
     const coverUrl = "https://assets.fermatmind.com/articles/cover.jpg";
     const bodyUrl = "https://assets.fermatmind.com/articles/worksheet.jpg";
+    const articleList: GetCmsArticlesResult = {
+      items: [],
+      pagination: { currentPage: 1, perPage: 100, total: 0, lastPage: 1 },
+    };
     const article: CmsArticle = {
       id: 69, slug: "enneagram-workplace-friction-core-motivations", locale,
       title, excerpt: "Summary", contentMd: "Body", contentHtml: "", authorName: null, readingMinutes: null,
@@ -29,10 +33,11 @@ describe("article body image alternative text", () => {
     vi.doMock("@/lib/cms/articles", async (original) => ({
       ...await original<typeof import("@/lib/cms/articles")>(),
       getCmsArticle: vi.fn(async () => article),
+      getCmsArticles: vi.fn(async () => articleList),
       getCmsArticleSeo: vi.fn(async () => null),
       getCmsArticleWithLastKnownGood: vi.fn(async () => ({ value: article, source: "fresh" })),
       getCmsArticleSeoWithLastKnownGood: vi.fn(async () => ({ value: null, source: "fresh" })),
-      getCmsArticlesWithLastKnownGood: vi.fn(async () => ({ value: { items: [], blog: null }, source: "fresh", stale: false })),
+      getCmsArticlesWithLastKnownGood: vi.fn(async () => ({ value: { ...articleList, blog: null }, source: "fresh", stale: false })),
     }));
     const { default: Page } = locale === "zh-TW"
       ? await import("@/app/(traditional)/zh-TW/articles/[slug]/page")
