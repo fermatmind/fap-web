@@ -45,7 +45,7 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
     purchase={result.order_no && !result.unlocked && result.payment_state !== "canceled" ? (
       <p role="status">{result.payment_state === "refunded" ? (zh ? "此订单已退款。" : "This order was refunded.")
         : (zh ? "此报告已有订单。" : "There is an existing order for this report.")}{" "}
-        <Link className="underline" href={`/${locale}/pay/wait?order_no=${encodeURIComponent(result.order_no)}`}>{["created", "pending"].includes(result.payment_state ?? "") ? (zh ? "继续当前订单支付" : "Continue payment") : (zh ? "查看订单" : "View order")}</Link>
+        <Link className="underline" href={`/${locale}/pay/${["created", "pending"].includes(result.payment_state ?? "") ? "resume" : "wait"}?order_no=${encodeURIComponent(result.order_no)}`}>{["created", "pending"].includes(result.payment_state ?? "") ? (zh ? "继续当前订单支付" : "Continue payment") : (zh ? "查看订单" : "View order")}</Link>
       </p>
     ) : result.offers.length > 0 && <Career94Checkout locale={locale} attemptId={attemptId} offers={result.offers} />}
   />;

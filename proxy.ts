@@ -463,7 +463,7 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextR
   if (pathname.replace(/^\/(?:en|zh|zh-TW)(?=\/)/, "").startsWith(AD_PLACEMENT_SEGMENT)) return createPublicAbsenceResponse(404);
   // These Traditional readers share the original anonymous/private policy.
   const isTraditionalCoreRoute = /^\/zh-TW\/(?:tests\/[^/]+(?:\/take)?|result\/[^/]+)\/?$/u.test(pathname) && traditionalPath(pathname);
-  const isTraditionalOrderRoute = /^\/zh-TW\/(?:orders\/[^/]+|pay\/(?:wait|return\/alipay))\/?$/u.test(pathname) && traditionalPath(pathname);
+  const isTraditionalOrderRoute = /^\/zh-TW\/(?:orders\/[^/]+|pay\/(?:wait|resume|return\/alipay))\/?$/u.test(pathname) && traditionalPath(pathname);
   const isTraditionalShare = pathname.startsWith("/zh-TW/") && isCoreSharePath(pathname.slice("/zh-TW".length));
   const strippedPath = pathname === "/zh-TW/account" || isTraditionalCoreRoute || isTraditionalShare || isTraditionalOrderRoute
     ? pathname.slice("/zh-TW".length)
@@ -622,7 +622,8 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextR
     search: request.nextUrl.search,
   });
   const suppressAnalyticsBootstrap = analyticsSuppression.suppressed;
-  const hardenPrivateResponse = Boolean(isTraditionalOrderRoute) || (pathname.startsWith("/zh-TW/") && pathname.endsWith("/take")) || Boolean(parseQuestionnaireTakePath(pathname)) || isPrivateAnalyticsSuppressedPath(pathname) || shouldNoindex(strippedPath, null);
+  const isCheckoutResume = /^\/(?:zh|zh-TW|en)\/pay\/resume\/?$/.test(pathname);
+  const hardenPrivateResponse = isCheckoutResume || Boolean(isTraditionalOrderRoute) || (pathname.startsWith("/zh-TW/") && pathname.endsWith("/take")) || Boolean(parseQuestionnaireTakePath(pathname)) || isPrivateAnalyticsSuppressedPath(pathname) || shouldNoindex(strippedPath, null);
 
   if (suppressAnalyticsBootstrap) {
     requestHeaders.set(PRIVATE_ANALYTICS_SUPPRESSION_HEADER, "true");
@@ -686,7 +687,7 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextR
       "X-Robots-Tag",
       followArchivedLinks ? "noindex, follow, noarchive, nocache" : PRIVATE_NOINDEX_VALUE,
     );
-    response.headers.set("Cache-Control", PRIVATE_CACHE_CONTROL_VALUE);
+    response.headers.set("Cache-Control", isCheckoutResume ? "no-store, private" : PRIVATE_CACHE_CONTROL_VALUE);
     response.headers.set("Referrer-Policy", placement?.take ? "strict-origin" : "no-referrer");
     if (strippedPath === "/account") {
       const localPreview = ["localhost", "127.0.0.1"].includes(request.nextUrl.hostname);

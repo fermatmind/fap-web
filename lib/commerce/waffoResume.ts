@@ -6,15 +6,27 @@ const RESUME_KEY = "checkout_resume";
 export const isWeChat = (agent: string) => /MicroMessenger(?:\/|$)/i.test(agent);
 export const isMobileCheckout = (agent: string) => /Android|iPhone|iPad|iPod|Mobile|MicroMessenger/i.test(agent);
 
-export function buildWaffoResumePath(locale: string, orderNo: string, token?: string | null): string {
+export function buildCheckoutResumePath(locale: string, orderNo: string, token?: string | null, share = false): string {
   const query = new URLSearchParams({ order_no: orderNo });
-  const fragment = token ? "#"+new URLSearchParams({ [RESUME_KEY]: token }).toString() : "";
-  return "/" + locale + "/pay/wait?" + query.toString() + fragment;
+  if (token && share) query.set("resume_token", token);
+  const fragment = token && !share ? "#"+new URLSearchParams({ [RESUME_KEY]: token }).toString() : "";
+  return "/" + locale + "/pay/resume?" + query.toString() + fragment;
 }
 
 export function readWaffoResumeToken(hash: string): string | null {
-  const token = new URLSearchParams(hash.replace(/^#/, "")).get(RESUME_KEY);
+  return validateResumeToken(new URLSearchParams(hash.replace(/^#/, "")).get(RESUME_KEY));
+}
+
+export function validateResumeToken(token: string | null): string | null {
   return token && /^[A-Za-z0-9_-]{1,1600}\.[A-Za-z0-9_-]{43}$/.test(token) ? token : null;
+}
+
+export function storeCheckoutResume(orderNo: string, token: string): void {
+  try { window.sessionStorage.setItem("fm.checkout_access." + orderNo, token); } catch {}
+}
+
+export function storedCheckoutResume(orderNo: string): string | null {
+  try { return validateResumeToken(window.sessionStorage.getItem("fm.checkout_access." + orderNo)); } catch { return null; }
 }
 
 function resumeStorageKey(orderNo: string): string {
@@ -42,7 +54,7 @@ export function takeWaffoReturn(orderNo: string): string | null {
 
 type Stage = "attempt_open" | "return" | "resume";
 
-export function observeWaffoCheckout(token: string | null, stage: Stage): void {
+export function observeCheckoutResume(token: string | null, stage: Stage): void {
   if (!token || !hasAnalyticsConsent() || process.env.NEXT_PUBLIC_ANALYTICS_ENABLED !== "true") return;
   void fetch(buildApiUrl("/v0.3/orders/payment-observation"), {
     method: "POST",

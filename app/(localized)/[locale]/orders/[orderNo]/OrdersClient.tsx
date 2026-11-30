@@ -25,6 +25,7 @@ import {
   type PublicFormSummaryV1Raw,
   type OrderStatusResponse,
 } from "@/lib/api/v0_3";
+import { buildApiUrl } from "@/lib/api-base";
 import { ApiError } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
 import {
@@ -39,7 +40,7 @@ import { getLocaleFromPathname, localizedPath } from "@/lib/i18n/locales";
 import { extractMbtiAccessHubAttemptId, normalizeMbtiAccessHub } from "@/lib/mbti/accessHub";
 import { buildPublicFormDisplayLabel, normalizePublicFormSummary } from "@/lib/mbti/formSummary";
 import { WaffoResumeGuide } from "@/components/commerce/WaffoResumeGuide";
-import { buildWaffoResumePath, isWeChat, observeWaffoCheckout, readWaffoResumeToken, rememberWaffoReturn, takeWaffoReturn } from "@/lib/commerce/waffoResume";
+import { buildCheckoutResumePath, isWeChat, observeCheckoutResume, readWaffoResumeToken, rememberWaffoReturn, storeCheckoutResume, storedCheckoutResume, takeWaffoReturn, validateResumeToken } from "@/lib/commerce/waffoResume";
 import { stashResultAccessTokenForAttempt } from "@/lib/result/resultAccessTokenHandoff";
 import { clearPendingOrder, readPendingOrder } from "@/lib/commerce/pendingOrder";
 
@@ -147,6 +148,7 @@ export default function OrdersClient({
   const router = useRouter();
   const pathname = usePathname() ?? "/";
   const searchParams = useSearchParams();
+  const resumeRoute = /\/pay\/resume\/?$/.test(pathname);
   const refundMode = searchParams.get("refund") === "1";
   const locale = getLocaleFromPathname(pathname);
   const [traditionalCheckout, setTraditionalCheckout] = useState(false);
@@ -185,24 +187,35 @@ export default function OrdersClient({
     () => normalizeQueryValue(searchParams.get("payment_recovery_token") ?? searchParams.get("paymentRecoveryToken")),
     [searchParams]
   );
-  const [resume, setResume] = useState<{ token: string | null; wechat: boolean } | null>(null);
+  const [resume, setResume] = useState<{ token: string | null; wechat: boolean; handoff: boolean } | null>(null);
+  const initializedResume = useRef<string | null>(null);
   useEffect(() => {
-    const tokenInUrl = readWaffoResumeToken(window.location.hash);
+    const key = orderNo + ":" + resumeRoute;
+    if (initializedResume.current === key) return;
+    initializedResume.current = key;
+    const url = new URL(window.location.href);
+    const inWeChat = isWeChat(navigator.userAgent);
+    const tokenInFragment = readWaffoResumeToken(url.hash);
+    const tokenInQuery = resumeRoute ? validateResumeToken(url.searchParams.get("resume_token")) : null;
     const returnedToken = takeWaffoReturn(orderNo);
-    if (returnedToken && (!tokenInUrl || tokenInUrl === returnedToken)) {
-      observeWaffoCheckout(returnedToken, "return");
-      // The gateway return URL is intentionally token-free.
-      if (!tokenInUrl) {
-        window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search
-          + "#checkout_resume=" + returnedToken);
-      }
+    const token = tokenInQuery ?? tokenInFragment ?? returnedToken ?? (resumeRoute ? storedCheckoutResume(orderNo) : null);
+    if (token) storeCheckoutResume(orderNo, token);
+    if (!inWeChat && (url.searchParams.has("resume_token") || tokenInFragment)) {
+      url.searchParams.delete("resume_token");
+      if (tokenInFragment) url.hash = "";
+      window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
     }
-    setResume({ token: tokenInUrl ?? returnedToken, wechat: isWeChat(navigator.userAgent) });
-  }, [orderNo]);
+    if (returnedToken && returnedToken === token) observeCheckoutResume(token, "return");
+    setResume({ token, wechat: inWeChat, handoff: resumeRoute || Boolean(tokenInFragment) });
+  }, [orderNo, resumeRoute]);
   const resumeToken = resume?.token ?? null;
   const effectivePaymentRecoveryToken = normalizeQueryValue(resumeToken ?? paymentRecoveryToken ?? queryPaymentRecoveryToken);
   const readyForPolling = resume !== null;
   const openedCheckout = useRef(false);
+  const autoLaunched = useRef(false);
+  const openingCheckout = useRef(false);
+  const [checkoutLaunchFailed, setCheckoutLaunchFailed] = useState(false);
+  const [queryProtected, setQueryProtected] = useState(false);
 
   const [status, setStatus] = useState<ViewStatus>("initializing");
   const [attemptId, setAttemptId] = useState<string | null>(null);
@@ -466,10 +479,10 @@ export default function OrdersClient({
         const responsePayProvider =
           normalizeQueryValue(typeof response.provider === "string" ? response.provider : null)
           ?? normalizeQueryValue(typeof responsePayNode?.provider === "string" ? responsePayNode.provider : null);
-        if (nextStatus === "pending" && responsePayProvider === "waffo" && resume && !resumeToken && response.payment_resume_token) {
-          const token = response.payment_resume_token;
-          window.history.replaceState(window.history.state, "", buildWaffoResumePath(isTraditional ? "zh-TW" : locale, orderNo, token));
-          setResume({ token, wechat: resume.wechat });
+        if (nextStatus === "pending" && (responsePayProvider === "waffo" || responsePayProvider === "alipay")
+          && resume?.handoff && !resumeToken && response.payment_resume_token) {
+          storeCheckoutResume(orderNo, response.payment_resume_token);
+          setResume({ ...resume, token: response.payment_resume_token });
         }
         const responsePayValue = normalizeCommercePayValue({
           payType: responsePayType,
@@ -733,35 +746,94 @@ export default function OrdersClient({
     triggerPollRef.current?.({ manual: true });
   }, [isRefreshing]);
 
+  const resumeLocale = isTraditional ? "zh-TW" : locale;
+  const showWechatGuide = Boolean(resume?.wechat && resume.handoff && resumeToken && status === "pending"
+    && (payProvider === "waffo" || payProvider === "alipay") && payType !== "qr");
   useEffect(() => {
-    if (resumeToken && resume?.wechat === false) observeWaffoCheckout(resumeToken, "resume");
+    if (!showWechatGuide) return;
+    const controller = new AbortController();
+    // The runtime may be promoted before the ingress. Probe without a capability.
+    void fetch(buildCheckoutResumePath(resumeLocale, orderNo), {
+      method: "HEAD", cache: "no-store", redirect: "error", signal: controller.signal,
+    }).then(response => {
+      if (response.ok && response.headers.get("X-Checkout-Resume-Protection") === "v1") setQueryProtected(true);
+    }).catch(() => undefined);
+    return () => controller.abort();
+  }, [orderNo, resumeLocale, showWechatGuide]);
+
+  useEffect(() => {
+    if (!showWechatGuide || !resumeToken) return;
+    const path = buildCheckoutResumePath(resumeLocale, orderNo, resumeToken, queryProtected);
+    if (window.location.pathname + window.location.search + window.location.hash !== path) {
+      window.history.replaceState(window.history.state, "", path);
+    }
+  }, [orderNo, queryProtected, resumeLocale, resumeToken, showWechatGuide]);
+
+  useEffect(() => {
+    if (resumeToken && resume?.wechat === false) observeCheckoutResume(resumeToken, "resume");
   }, [resume?.wechat, resumeToken]);
 
   useEffect(() => {
     const onReturn = () => {
       if (document.visibilityState === "visible" && openedCheckout.current) {
         openedCheckout.current = false;
-        observeWaffoCheckout(resumeToken, "return");
+        observeCheckoutResume(resumeToken, "return");
       }
     };
     document.addEventListener("visibilitychange", onReturn);
     return () => document.removeEventListener("visibilitychange", onReturn);
   }, [resumeToken]);
 
-  const handleOpenPaymentPage = useCallback(() => {
-    if (payProvider === "waffo" && resume?.wechat) return;
+  const handleOpenPaymentPage = useCallback(async () => {
+    const supportedProvider = payProvider === "waffo" || payProvider === "alipay";
+    if ((supportedProvider && resume?.wechat) || openingCheckout.current) return;
     if ((payType !== "html" && payType !== "redirect") || !payValue) return;
     const safePayUrl = normalizeCommercePaymentRedirectUrl(payValue, payProvider);
     if (!safePayUrl) return;
-    if (payProvider === "waffo" && resumeToken) {
-      openedCheckout.current = true;
-      rememberWaffoReturn(orderNo, resumeToken);
-      observeWaffoCheckout(resumeToken, "attempt_open");
-      window.location.assign(safePayUrl);
+    if (!supportedProvider || !resumeToken) {
+      window.open(safePayUrl, "_blank", "noopener,noreferrer");
       return;
     }
-    window.open(safePayUrl, "_blank", "noopener,noreferrer");
+    openingCheckout.current = true;
+    setCheckoutLaunchFailed(false);
+    try {
+      let target = safePayUrl;
+      if (payProvider === "alipay") {
+        const launchPath = "/api/v0.3/orders/" + encodeURIComponent(orderNo) + "/pay/alipay?scene=mobile";
+        const response = await fetch(buildApiUrl(launchPath), {
+          credentials: "omit", cache: "no-store", redirect: "error", referrerPolicy: "no-referrer",
+          headers: { Accept: "application/json", "X-Payment-Recovery-Token": resumeToken },
+          signal: AbortSignal.timeout(15000),
+        });
+        const redirect = response.ok ? normalizeCommercePaymentRedirectUrl((await response.json()).redirect_url, "alipay") : null;
+        if (!redirect || !redirect.startsWith("https://")) throw new Error("Checkout unavailable");
+        target = redirect;
+      }
+      openedCheckout.current = true;
+      rememberWaffoReturn(orderNo, resumeToken);
+      observeCheckoutResume(resumeToken, "attempt_open");
+      const checkoutLink = document.createElement("a");
+      checkoutLink.href = target;
+      checkoutLink.rel = "noreferrer";
+      document.body.append(checkoutLink);
+      checkoutLink.click();
+      checkoutLink.remove();
+    } catch {
+      setCheckoutLaunchFailed(true);
+    } finally {
+      openingCheckout.current = false;
+    }
   }, [orderNo, payProvider, payType, payValue, resume?.wechat, resumeToken]);
+
+  useEffect(() => {
+    if (!resume?.handoff || resume.wechat || !resumeToken || autoLaunched.current || status !== "pending"
+      || (payProvider !== "waffo" && payProvider !== "alipay") || !payValue || (payType !== "html" && payType !== "redirect")) return;
+    const timer = window.setTimeout(() => {
+      autoLaunched.current = true;
+      void handleOpenPaymentPage();
+    }, 350);
+    return () => window.clearTimeout(timer);
+  }, [handleOpenPaymentPage, payProvider, payType, payValue, resume, resumeToken, status]);
 
   const handleRetryPayment = useCallback(() => {
     if ((payType === "html" || payType === "redirect") && payValue) {
@@ -911,9 +983,21 @@ export default function OrdersClient({
                   : "Your full report opens automatically after payment is confirmed. No need to purchase again."}
               </Alert>
 
-              {payProvider === "waffo" && resume?.wechat && payType !== "qr" ? (
-                <WaffoResumeGuide traditional={isTraditional} onRefresh={handleManualRefresh}
-                  link={resumeToken ? window.location.origin + buildWaffoResumePath(isTraditional ? "zh-TW" : locale, orderNo, resumeToken) : null} />
+              {resume?.handoff && !resume.wechat && resumeToken && !checkoutLaunchFailed && (payProvider === "waffo" || payProvider === "alipay") && (
+                <p role="status" className="m-0 text-sm text-slate-600">
+                  {isTraditional ? "正在銜接原訂單收銀台…" : locale === "zh" ? "正在衔接原订单收银台…" : "Opening checkout for your existing order…"}
+                </p>
+              )}
+              {resume?.wechat && (payProvider === "waffo" || payProvider === "alipay") && payType !== "qr" ? (
+                resume.handoff && resumeToken ? (
+                  <WaffoResumeGuide traditional={isTraditional} onRefresh={handleManualRefresh}
+                    onClose={() => backToResultHref ? router.replace(backToResultHref) : router.back()}
+                    link={window.location.origin + buildCheckoutResumePath(resumeLocale, orderNo, resumeToken, queryProtected)} />
+                ) : (
+                  <Link href={buildCheckoutResumePath(isTraditional ? "zh-TW" : locale, orderNo)} className="underline">
+                    {locale === "zh" ? "打开原单续付指引" : "Open payment instructions"}
+                  </Link>
+                )
               ) : payType === "qr" || payType === "html" || payType === "redirect" ? (
                 <div className="space-y-3 rounded-lg border border-slate-200 bg-slate-50 p-4">
                   <p className="m-0 text-sm font-semibold text-slate-900">{dict.orders.paymentActionTitle}</p>
@@ -951,10 +1035,11 @@ export default function OrdersClient({
                     <div className="space-y-3">
                       <p className="m-0 text-sm text-slate-600">{dict.orders.openPaymentHint}</p>
                       <Button type="button" onClick={handleOpenPaymentPage}>
-                        {payProvider === "waffo" && locale === "zh"
-                          ? (isTraditional ? "繼續支付原訂單" : "继续当前订单支付")
+                        {resumeToken && locale === "zh"
+                          ? (isTraditional ? "繼續支付原訂單" : "继续支付原订单")
                           : dict.orders.openPaymentPage}
                       </Button>
+                      {checkoutLaunchFailed && <p role="status" className="m-0 text-sm">{locale === "zh" ? "收银台暂时未打开，请点击继续支付原订单。" : "Checkout did not open. Continue payment to try again."}</p>}
                     </div>
                   ) : null}
                 </div>

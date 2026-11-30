@@ -39,6 +39,10 @@ http {
     listen 3000;
     location = /zh { default_type text/html; return 200 "<html>public</html>"; }
     location = /zh/results/private { default_type text/html; return 200 "<html>private</html>"; }
+    location ~ ^/(?:zh|zh-TW|en)/pay/resume$ {
+      add_header X-Fixture-Upstream-URI \$request_uri;
+      return 200 "<html>resume</html>";
+    }
     location = /_next/static/healthy.js { return 200 "/* healthy */"; }
     location = /_next/static/partial.js { return 206 "/* partial */"; }
     location = /_next/static/not-modified.js { return 304; }
@@ -79,6 +83,17 @@ assert_response() {
   tr -d '\r' < "$probe_dir/headers" | grep -Fxi "Cache-Control: $expected_cache" >/dev/null \
     || { printf 'unexpected asset cache policy for %s\n' "$route" >&2; exit 1; }
 }
+resume_canary="checkout-resume-fixture-canary"
+for locale in zh zh-TW en; do
+  assert_response "/$locale/pay/resume?order_no=ord_fixture&resume_token=$resume_canary" 200 "no-store, private"
+  tr -d '\r' < "$probe_dir/headers" | grep -Fxi 'Referrer-Policy: no-referrer' >/dev/null
+  tr -d '\r' < "$probe_dir/headers" | grep -Fxi 'X-Checkout-Resume-Protection: v1' >/dev/null
+  tr -d '\r' < "$probe_dir/headers" | grep -Fxi "X-Fixture-Upstream-URI: /$locale/pay/resume?order_no=ord_fixture" >/dev/null
+done
+[[ "$(probe /zh --referer "https://fermatmind.com/zh/pay/resume?resume_token=$resume_canary")" == 200 ]]
+! grep -Fq "$resume_canary" "$probe_dir/site-access.log"
+! docker logs "$container_id" 2>&1 | grep -Fq "$resume_canary"
+
 immutable='public, max-age=31536000, immutable'
 assert_response /_next/static/healthy.js 200 "$immutable"
 assert_response /_next/static/partial.js 206 "$immutable"

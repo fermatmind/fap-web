@@ -55,6 +55,7 @@ const SENSITIVE_QUERY_KEYS = new Set([
   "orderid",
   "transaction_id",
   "payment_id",
+  "resume_token",
   "resultid",
   "attemptid",
   "reportid",

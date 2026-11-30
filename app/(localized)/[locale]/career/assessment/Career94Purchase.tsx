@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { createCheckoutOrOrder } from "@/lib/api/v0_3";
-import { buildWaffoResumePath, isMobileCheckout } from "@/lib/commerce/waffoResume";
+import { buildCheckoutResumePath, isMobileCheckout, isWeChat } from "@/lib/commerce/waffoResume";
 import { resolveCheckoutAction } from "@/lib/commerce/checkoutAction";
 import { writePendingOrder } from "@/lib/commerce/pendingOrder";
 import { buildApiUrl } from "@/lib/api-base";
@@ -34,7 +34,10 @@ async function launchCheckout(offer: Career94Offer, attemptId: string, locale: D
     displayLocale: locale, orderNo: action.orderNo, attemptId, sku: offer.sku, provider: action.provider,
     waitUrl: action.waitUrl, paymentRecoveryToken: action.paymentRecoveryToken, resultUrl: action.resultUrl,
   });
-  if (offer.provider === "alipay") {
+  const agent = navigator.userAgent;
+  if ((action.provider === "alipay" && isWeChat(agent)) || (action.provider === "waffo" && isMobileCheckout(agent))) {
+    navigate(buildCheckoutResumePath(locale, action.orderNo, order.payment_resume_token));
+  } else if (offer.provider === "alipay") {
     const launchPath = action.kind === "redirect" ? action.url : action.payValue;
     if (!launchPath || !launchPath.startsWith(`/api/v0.3/orders/${encodeURIComponent(action.orderNo)}/pay/alipay?`)) {
       throw new Error("CHECKOUT_UNAVAILABLE");
@@ -48,8 +51,6 @@ async function launchCheckout(offer: Career94Offer, attemptId: string, locale: D
     const redirect = normalizeCommercePaymentRedirectUrl((await response.json()).redirect_url, "alipay");
     if (!redirect) throw new Error("CHECKOUT_UNAVAILABLE");
     window.location.assign(redirect);
-  } else if (action.provider === "waffo" && isMobileCheckout(navigator.userAgent)) {
-    navigate(buildWaffoResumePath(locale, action.orderNo, order.payment_resume_token));
   } else if (action.kind === "redirect") window.location.assign(action.url);
   else if (action.payType === "html" && action.payValue) window.location.assign(action.payValue);
   else navigate(`/${locale}/pay/wait?order_no=${encodeURIComponent(action.orderNo)}`);
