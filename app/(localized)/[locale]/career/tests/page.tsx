@@ -143,19 +143,19 @@ function translateCareerTestsCopy<T>(value: T, translate: (text: string) => stri
 }
 
 const TAIWAN_SELECTION = {
-  title: "職涯測驗怎麼選？何倫 60 題、職涯規劃 94 題、MBTI 與大五比較",
+  title: "職涯測驗怎麼選？霍蘭德 60 題、職涯規劃 94 題、MBTI 與大五比較",
   description: "從想做的工作、轉職條件、溝通習慣與行為傾向，選擇適合當下問題的職涯測驗。掌握四種工具的結果和限制。",
-  h1: "職涯測驗怎麼選？何倫 60 題、職涯規劃 94 題、MBTI 與大五比較",
-  intro: "先想清楚現在要作什麼決定，再用實際工作和職缺條件查核測驗結果。",
+  h1: "職涯測驗怎麼選？霍蘭德 60 題、職涯規劃 94 題、MBTI 與大五比較",
+  intro: "先想清楚現在要作什麼決定，再用實際工作和職缺條件查核測驗結果。何倫碼是霍蘭德職業興趣測驗的結果之一。",
   mapTitle: "依你的問題選測驗",
   assessmentMap: [
-    { goal: "想知道喜歡哪些日常工作", test: "何倫職業興趣測驗（60 題）", path: "/tests/holland-career-interest-test-riasec" },
+    { goal: "想知道喜歡哪些日常工作", test: "霍蘭德職業興趣測驗（60 題）", path: "/tests/holland-career-interest-test-riasec" },
     { goal: "正在轉職，想看工作方式、工時與收入條件", test: "職涯規劃與工作方式測驗（94 題）", path: CAREER_ASSESSMENT_LANDING_PATH },
     { goal: "想回看自己怎麼溝通和合作", test: "MBTI 偏好測驗", path: "/tests/mbti-personality-test-16-personality-types" },
     { goal: "想看五項連續行為特質", test: "大五人格測驗", path: "/tests/big-five-personality-test-ocean-model" },
   ],
   comparisonTitle: "四種測驗的結果、用法與限制",
-  comparisonColumns: ["比較項目", "何倫 60 題", "職涯規劃 94 題", "MBTI 風格偏好", "大五連續特質"],
+  comparisonColumns: ["比較項目", "霍蘭德 60 題", "職涯規劃 94 題", "MBTI 風格偏好", "大五連續特質"],
   comparison: [
     { subject: "主要問題", holland: "我想投入哪些日常工作？", career: "轉職或挑職缺時，怎麼衡量工作方式、工時與收入穩定性？", mbti: "我平常傾向怎麼溝通和合作？", bigFive: "我的行為傾向在五項特質上如何分布？" },
     { subject: "結果形式", holland: "六項興趣分數與依序排列的三碼。", career: "42 題職業興趣、20 題工作方式、24 題工作條件、8 題當前處境。處境題不計入特質分。", mbti: "偏好向度與類型說明。", bigFive: "五項連續特質及各項說明。" },
@@ -198,9 +198,9 @@ export default async function CareerTestsPage({ params }: PageProps) {
   const withLocale = (path: string) => traditional ? displayNavigationPath(path, "zh-TW") : localizedPath(path, locale);
   const canonicalPath = withLocale("/career/tests");
   const breadcrumbs = [
-    { name: locale === "zh" ? "首页" : "Home", path: withLocale("/") },
-    { name: locale === "zh" ? "职业" : "Career", path: withLocale("/career") },
-    { name: locale === "zh" ? "职业测试" : "Career tests", path: canonicalPath },
+    { name: traditional ? "首頁" : locale === "zh" ? "首页" : "Home", path: withLocale("/") },
+    { name: traditional ? "職涯" : locale === "zh" ? "职业" : "Career", path: withLocale("/career") },
+    { name: traditional ? "職涯測驗" : locale === "zh" ? "职业测试" : "Career tests", path: canonicalPath },
   ];
 
   const { "@context": context, ...collection } = buildCollectionPageJsonLd({
@@ -256,9 +256,10 @@ export default async function CareerTestsPage({ params }: PageProps) {
         <div role="region" aria-label={copy.comparisonTitle} tabIndex={0} className="overflow-x-auto focus-visible:outline focus-visible:outline-2">
           <table className="w-full min-w-[640px] border-collapse text-left text-sm" data-testid="career-tests-holland-mbti-comparison">
             <caption className="sr-only">{copy.comparisonTitle}</caption>
-            <thead><tr>{copy.comparisonColumns.map(column => <th key={column} scope="col" className="border-b border-slate-300 p-3 font-semibold">{column}</th>)}</tr></thead>
+            <thead><tr>{copy.comparisonColumns.map((column, index) => <th key={column} scope="col"
+              className={`border-b border-slate-300 p-3 font-semibold ${index === 0 ? "whitespace-nowrap" : "min-w-[140px]"}`}>{column}</th>)}</tr></thead>
             <tbody>{copy.comparison.map(item => <tr key={item.subject}>
-              <th scope="row" className="border-b border-slate-200 p-3 align-top font-medium">{item.subject}</th>
+              <th scope="row" className="whitespace-nowrap border-b border-slate-200 p-3 align-top font-medium">{item.subject}</th>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.holland}</td>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.career}</td>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.mbti}</td>
