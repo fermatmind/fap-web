@@ -1,12 +1,11 @@
-import { isBilingualInterestDirectoryPath } from "@/lib/career/interestDirectoryRoutes";
+import { releasedInterestReaderParams } from "@/lib/career/interestRelease";
 import CareerInterestPage, {
   generateMetadata as interestMetadata,
-  generateStaticParams as bilingualStaticParams,
 } from "@/app/(localized)/[locale]/career/interests/[code]/page";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return bilingualStaticParams().filter(({ code }) => !isBilingualInterestDirectoryPath(`/career/interests/${code}`));
+  return releasedInterestReaderParams("zh-TW");
 }
 
 type Props = { params: Promise<{ code: string }> };

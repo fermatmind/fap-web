@@ -1,0 +1,35 @@
+import manifest from "@/core-encyclopedia-kb/manifest.json";
+import citations from "@/core-encyclopedia-kb/citations/authoritative-sources.v1.json";
+import glossary from "@/core-encyclopedia-kb/terminology/trilingual-glossary.v1.json";
+import { markets, pageSchema, projectionSchema, seedSchema, type Market } from "@/core-encyclopedia-kb/schemas/entities";
+import { encyclopediaAlternates, encyclopediaEntry, type EncyclopediaLocale } from "./registry";
+import { localizedSeedFiles, staticEvidenceShards } from "./staticAssets";
+
+export const editorialDate = manifest.modified;
+export const sourceList: Record<string, { title: string; url: string }> = citations;
+export const archetypeTerms = glossary.jung;
+
+export function readEncyclopedia(locale: EncyclopediaLocale, path: string) {
+  const registered = encyclopediaEntry(locale, path);
+  if (!registered) return;
+  const seed = seedSchema.parse(registered);
+  const lookup = seed.id === "overview" ? seed.id : seed.slug;
+  const page = pageSchema.parse(localizedSeedFiles[[lookup, locale].join(":")]);
+  return { seed, page, alternates: encyclopediaAlternates(registered) };
+}
+
+export function careerEvidence(locale: EncyclopediaLocale, slugs: string[]) {
+  return slugs.map((slug) => {
+    const projections = markets.map((market) => projectionSchema.parse(
+      (staticEvidenceShards[locale][market] as Record<string, unknown>)[slug],
+    ));
+    // Send the common occupation fields once. Market-specific facts stay isolated on disk.
+    const { marketFact: _, ...common } = projections[0];
+    void _;
+    const facts = Object.fromEntries(projections.map(({ marketFact }) => [
+      marketFact.market, [marketFact.valueText, marketFact.statPeriod],
+    ])) as Record<Market, [value: string, period: string]>;
+    return { ...common, facts };
+  });
+}
+export type EvidenceCardItem = ReturnType<typeof careerEvidence>[number];

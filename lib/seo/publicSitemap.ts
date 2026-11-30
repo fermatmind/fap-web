@@ -1,3 +1,4 @@
+import { encyclopediaSitemapEntries, learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
 import { supportDetailPath } from "@/lib/support/publicPaths";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
@@ -26,9 +27,10 @@ export type BackendPublicSitemapPayload = {
 export type PublicSitemapEntry = {
   loc: string;
   lastmod?: string;
+  alternates?: Record<string, string>;
 };
 
-export const PUBLIC_SITEMAP_FAMILIES = ["tests", "articles", "career", "personality", "other"] as const;
+export const PUBLIC_SITEMAP_FAMILIES = ["tests", "articles", "career", "personality", "learn", "other"] as const;
 export type PublicSitemapFamily = (typeof PUBLIC_SITEMAP_FAMILIES)[number];
 
 const BACKEND_SITEMAP_SOURCE_TIMEOUT_MS = 20_000;
@@ -69,6 +71,7 @@ const FAMILY_PATH_PATTERNS: ReadonlyArray<{
   { family: "articles", pattern: /^\/(?:en|zh|zh-TW)\/articles(?:\/|$)/i },
   { family: "career", pattern: /^\/(?:en|zh)\/career(?:\/|$)/i },
   { family: "career", pattern: /^\/(?:en|zh|zh-TW)\/career-compare\//u },
+  { family: "learn", pattern: /^\/(?:en|zh|zh-TW)\/learn(?:\/|$)/i },
   { family: "personality", pattern: /^\/(?:en|zh|zh-TW)\/personality(?:\/|$)/i },
 ];
 
@@ -188,6 +191,9 @@ export function buildPublicSitemapXml(entries: PublicSitemapEntry[]): string {
       if (entry.lastmod) {
         parts.push(`    <lastmod>${xmlEscape(entry.lastmod)}</lastmod>`);
       }
+      for (const [lang, href] of Object.entries(entry.alternates ?? {})) {
+        parts.push(`    <xhtml:link rel="alternate" hreflang="${xmlEscape(lang)}" href="${xmlEscape(href)}" />`);
+      }
       parts.push("  </url>");
       return parts.join("\n");
     })
@@ -195,7 +201,9 @@ export function buildPublicSitemapXml(entries: PublicSitemapEntry[]): string {
 
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    entries.some(entry => entry.alternates)
+      ? '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
+      : '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     urls,
     "</urlset>",
     "",
@@ -222,6 +230,7 @@ export function buildPublicSitemapFamilyMap(
     articles: [],
     career: [],
     personality: [],
+    learn: [],
     other: [],
   };
   const seen = new Set<string>();
@@ -305,11 +314,14 @@ export function appendTraditionalProductSitemapEntries(entries: PublicSitemapEnt
 }
 
 export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[]): PublicSitemapEntry[] {
-  const completed = appendCareerInterestPilotSitemapEntries(
+  const current = appendCareerInterestPilotSitemapEntries(
     appendTraditionalEntertainmentSitemapEntries(
       appendFriendshipSitemapEntries(appendFunSitemapEntries(appendTraditionalProductSitemapEntries(entries))),
     ),
   );
+  const byLocation = new Map(current.map(entry => [entry.loc, entry]));
+  for (const entry of encyclopediaSitemapEntries()) byLocation.set(entry.loc, entry);
+  const completed = [...byLocation.values()].sort((left, right) => left.loc.localeCompare(right.loc));
   if (!isFixedComparisonPreviewEnabled()) return completed;
 
   // The modular registry owns comparison sitemap membership and lastmod.
@@ -321,6 +333,9 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
 }
 
 export async function buildPublicSitemapResponse(family?: PublicSitemapFamily, request?: Request): Promise<Response> {
+  if (family === "learn") return buildPublicSitemapXmlResponse(buildPublicSitemapXml(learnSitemapEntries()), {
+    "Cache-Control": SUCCESS_CACHE_CONTROL,
+  }, request);
   try {
     const payload = await fetchBackendPublicSitemapSource();
     const rootEntries = buildPublicSitemapEntries(payload);

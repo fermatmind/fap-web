@@ -326,7 +326,7 @@ describe("public sitemap route", () => {
     expect(families.other.map((row) => row.loc)).not.toContain(loc);
   });
 
-  it.each(PUBLIC_SITEMAP_FAMILIES)("serves the %s child sitemap from the same backend payload", async (family) => {
+  it.each(PUBLIC_SITEMAP_FAMILIES)("serves the %s child sitemap from its authorized source", async (family) => {
     const fetchMock = vi.fn(
       async () =>
         new Response(JSON.stringify(backendSitemapPayload()), {
@@ -346,7 +346,7 @@ describe("public sitemap route", () => {
 
     expect(response.status).toBe(200);
     expect(response.headers.get("Content-Type")).toContain("application/xml");
-    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(fetchMock).toHaveBeenCalledTimes(family === "learn" ? 0 : 1);
     expect(xml).toBe(buildPublicSitemapXml(expectedEntries));
   });
 

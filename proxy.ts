@@ -1,3 +1,5 @@
+import { encyclopediaEntry, jungLegacyRedirect } from "@/lib/encyclopedia/registry";
+import { hasReleasedCareerInterestCode } from "@/lib/career/interestReleaseCodes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import {
@@ -423,6 +425,24 @@ function isResultPageSnapshotPrintRequest(pathname: string, surface: string | nu
 
 function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextResponse | Promise<NextResponse> {
   const pathname = request.nextUrl.pathname;
+  if (isPublicReadMethod(request.method)) {
+    const legacy = jungLegacyRedirect(pathname);
+    if (legacy) {
+      const locale = pathname.split("/")[1];
+      const ready = legacy.targetReady && (
+        legacy.target === "/zh-TW/tests/jung-test" || encyclopediaEntry(locale, legacy.target)
+      );
+      if (!ready) return createPublicAbsenceResponse(404);
+      const target = request.nextUrl.clone();
+      target.pathname = legacy.target;
+      target.search = "";
+      return NextResponse.redirect(target, 301);
+    }
+    const interest = pathname.match(/^\/(zh|zh-TW|en)\/career\/interests\/([^/]+)\/?$/);
+    if (interest && !hasReleasedCareerInterestCode(interest[1], interest[2])) {
+      return createPublicAbsenceResponse(404);
+    }
+  }
   if (/^\/(?:en|zh|zh-TW)\/tests\/(?:jung-cognitive-functions|(?:explore|play)\/cognitive-functions-test)(?:\/|$)/i.test(pathname)) {
     return createPublicAbsenceResponse(404);
   }
@@ -470,7 +490,8 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextR
     : stripLocalePrefix(pathname);
   if (pathname === "/zh-TW" || pathname.startsWith("/zh-TW/")) {
     if (!previewComparison && pathname !== "/zh-TW/personality" && !traditionalPath(pathname)
-      && !getTraditionalPublicAssetRoute(pathname) && !isTraditionalMbtiDetailPath(pathname)) {
+      && !getTraditionalPublicAssetRoute(pathname) && !isTraditionalMbtiDetailPath(pathname)
+      && !encyclopediaEntry("zh-TW", pathname)) {
       return createPublicAbsenceResponse(404);
     }
   }

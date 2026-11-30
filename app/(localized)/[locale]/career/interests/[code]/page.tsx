@@ -10,14 +10,17 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { CAREER_INTEREST_SOURCE } from "@/lib/career/explorationPilot";
 import { getInterestDirectory } from "@/lib/career/interestDirectory";
 import { hasInterestDirectory, isBilingualInterestDirectoryPath, RIC_INTEREST_ARTICLE } from "@/lib/career/interestDirectoryRoutes";
-import { getReleasedCareerInterest, RELEASED_CAREER_INTEREST_CODES } from "@/lib/career/interestRelease";
+import { getReleasedCareerInterest, releasedInterestReaderParams } from "@/lib/career/interestRelease";
+import { hasReleasedCareerInterestCode } from "@/lib/career/interestReleaseCodes";
+import { encyclopediaEntry } from "@/lib/encyclopedia/registry";
+import { EncyclopediaPage, encyclopediaMetadata } from "@/components/encyclopedia/EncyclopediaPage";
 import { buildWebPageJsonLd } from "@/lib/seo/generateSchema";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return RELEASED_CAREER_INTEREST_CODES.filter((code) => code !== "ari" && code !== "ac").map((code) => ({ code }));
+  return releasedInterestReaderParams();
 }
 
 type Props = { params: Promise<{ locale: string; code: string }> };
@@ -27,6 +30,7 @@ async function readInterest(params: Props["params"]) {
   if (displayLocale === "zh-TW" && isBilingualInterestDirectoryPath(`/career/interests/${code}`)) notFound();
   if (displayLocale !== "zh" && displayLocale !== "en" && displayLocale !== "zh-TW") notFound();
   const locale = displayLocale === "zh-TW" ? "zh" : displayLocale;
+  if (!hasReleasedCareerInterestCode(displayLocale, code)) notFound();
   const topic = getReleasedCareerInterest(code, locale);
   if (!topic) notFound();
   const translate = displayLocale === "zh-TW" ? await loadTraditionalAssessmentText() : (value: string) => value;
@@ -35,6 +39,9 @@ async function readInterest(params: Props["params"]) {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale: language, code: slug } = await params;
+  const suffix = "/career/interests/" + slug;
+  if (encyclopediaEntry(language, "/" + language + suffix)) return encyclopediaMetadata(language, suffix);
   const { locale, displayLocale, code, topic, translate, path } = await readInterest(params);
   if (displayLocale === "zh-TW") return traditionalSearchMetadata(path, {
     title: translate(topic.name),
@@ -55,6 +62,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function CareerInterestPage({ params }: Props) {
+  const { locale: language, code: slug } = await params;
+  const suffix = "/career/interests/" + slug;
+  if (encyclopediaEntry(language, "/" + language + suffix)) return <EncyclopediaPage locale={language} suffix={suffix} />;
   const { locale, displayLocale, code, topic, translate, path } = await readInterest(params);
   const zh = locale === "zh";
   const directory = displayLocale !== "zh-TW" && hasInterestDirectory(`/career/interests/${code}`)

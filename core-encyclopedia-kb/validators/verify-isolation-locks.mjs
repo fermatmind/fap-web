@@ -1,0 +1,20 @@
+import { execFileSync } from "node:child_process";
+import assert from "node:assert/strict";
+
+const base = process.argv[2] || "origin/main";
+const allowed = [
+  /^tests\/contracts\/(?:core-encyclopedia-phase0|public-sitemap-route)\.contract\.test\.ts$/,
+  /^core-encyclopedia-kb\//,
+  /^(?:lib|components)\/encyclopedia\//,
+  /^app\/sitemap-learn\.xml\/route\.ts$/,
+  /^lib\/career\/interestRelease(?:Codes)?\.ts$/,
+  /^lib\/seo\/(?:publicSitemap|stagingDiscoverability)\.ts$/,
+  /^proxy\.ts$/,
+  /^app\/(?:\(localized\)\/\[locale\]|\(traditional\)\/zh-TW)\/career\/interests\/\[code\]\/page\.tsx$/,
+  /^app\/(?:\(localized\)\/\[locale\]|\(traditional\)\/zh-TW)\/learn\/(?:career-planning\/career-change-risk-ladder|jung-archetypes(?:\/(?:caregiver|sage))?)\/page\.tsx$/,
+  /^app\/(?:\(localized\)\/\[locale\]|\(traditional\)\/zh-TW)\/personality\/enneagram\/(?:type-4|wings\/4w5)\/page\.tsx$/,
+];
+const git = (...args) => execFileSync("git", args, { encoding: "utf8" }).trimEnd().split("\n").filter(Boolean);
+const paths = new Set([...git("diff", "--name-only", base), ...git("ls-files", "--others", "--exclude-standard")]);
+for (const path of paths) assert(allowed.some(regex => regex.test(path)), "Frozen or unrelated source: " + path);
+console.log("Isolation scope verified over", paths.size, "changed paths");

@@ -1,3 +1,4 @@
+import { hasReleasedCareerInterestCode } from "./interestReleaseCodes";
 import data from "./interestRelease.json";
 import directory from "./interestDirectory.json";
 import { BILINGUAL_INTEREST_DIRECTORY_CODES } from "./interestDirectoryRoutes";
@@ -35,6 +36,12 @@ const directoryTopics = Object.fromEntries(BILINGUAL_INTEREST_DIRECTORY_CODES.ma
 const topics = { ...data.topics, ...directoryTopics };
 
 export const RELEASED_CAREER_INTEREST_CODES = Object.keys(topics) as (keyof typeof topics)[];
+
+export function releasedInterestReaderParams(locale?: string) {
+  const codes = RELEASED_CAREER_INTEREST_CODES.filter(code => code !== "ari" && code !== "ac");
+  return [...codes, "sia"].filter(code => !locale || hasReleasedCareerInterestCode(locale, code))
+    .map(code => ({ code }));
+}
 
 export function getReleasedCareerInterest(code: string, locale: Locale) {
   if (!Object.hasOwn(topics, code)) return null;
