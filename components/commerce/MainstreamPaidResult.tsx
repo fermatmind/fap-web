@@ -1,5 +1,6 @@
 "use client";
 import { findDiscProfileByCounts } from "@/components/result/disc/discPreviewProfiles";
+import { SavePaidReport } from "@/components/account/SavePaidReport";
 import { discPreviewLocales } from "@/components/result/disc/discPreviewLocale";
 
 import Link from "next/link";
@@ -230,7 +231,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
     : `/${locale}/reports/samples/${sampleKey}${scale === "DISC_BEHAVIOR" && sampleResultId ? `?result=${encodeURIComponent(sampleResultId)}` : ""}`;
   const durationMs = readNonNegativeInteger(summary.duration_ms) ?? undefined;
   return <><div className={paid ? (scale === "JUNG_ARCHETYPES" && locale === "zh" ? "w-full space-y-6" : "mx-auto max-w-6xl px-4 py-8") : lockedLayout} data-result-visible-root data-testid="mainstream-paid-result" ref={root}>
-    {paid ? children : <>
+    {paid ? <>{!preview && <SavePaidReport attemptId={purchase.attempt_id} locale={locale} />}{children}</> : <>
       <div className={styles.shell}>
       {offer && <div className={styles.mobilePurchaseBar}>
         <MobileReportPurchaseEntry offer={offer} locale={locale} onClick={() => observe("entry_clicked")} />

@@ -52,7 +52,7 @@ async function launchCheckout(offer: Career94Offer, attemptId: string, locale: D
     waitUrl: action.waitUrl, paymentRecoveryToken: action.paymentRecoveryToken, resultUrl: action.resultUrl,
   });
   const agent = navigator.userAgent;
-  if ((action.provider === "alipay" && isWeChat(agent)) || (action.provider === "waffo" && isMobileCheckout(agent))) {
+  if ((action.provider === "alipay" && isWeChat(agent)) || action.provider === "waffo") {
     navigate(buildCheckoutResumePath(locale, action.orderNo, order.payment_resume_token));
   } else if (offer.provider === "alipay") {
     const launchPath = action.kind === "redirect" ? action.url : action.payValue;

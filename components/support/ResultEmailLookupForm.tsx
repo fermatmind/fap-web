@@ -6,6 +6,7 @@ import { Alert } from "@/components/ui/alert";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader } from "@/components/ui/card";
 import { ApiError } from "@/lib/api-client";
+import { accountNavigationPath } from "@/lib/account/navigation";
 import { normalizeSupportedScaleCode, SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 import { lookupResultsByEmail, type ResultEmailLookupItem } from "@/lib/api/v0_3";
 import { normalizeCommerceReportPath } from "@/lib/commerce/redirectUrls";
@@ -186,6 +187,13 @@ export function ResultEmailLookupForm({ locale }: { locale: DisplayLocale }) {
           </form>
         </CardContent>
       </Card>
+
+      <p className="text-sm text-[var(--fm-text-muted)]">
+        <Link className="underline" href={accountNavigationPath("/account?section=reports", locale)}>
+          {locale === "zh-TW" ? "登入帳戶，查看已儲存的付費報告"
+            : locale === "zh" ? "登录账户，查看已保存的付费报告" : "Sign in to see saved paid reports"}
+        </Link>
+      </p>
 
       {items ? (
         <section className="space-y-3" data-testid="result-email-lookup-results">

@@ -40,7 +40,7 @@ import { getLocaleFromPathname, localizedPath } from "@/lib/i18n/locales";
 import { extractMbtiAccessHubAttemptId, normalizeMbtiAccessHub } from "@/lib/mbti/accessHub";
 import { buildPublicFormDisplayLabel, normalizePublicFormSummary } from "@/lib/mbti/formSummary";
 import { WaffoResumeGuide } from "@/components/commerce/WaffoResumeGuide";
-import { buildCheckoutResumePath, isWeChat, observeCheckoutResume, readWaffoResumeToken, rememberWaffoReturn, storeCheckoutResume, storedCheckoutResume, takeWaffoReturn, validateResumeToken } from "@/lib/commerce/waffoResume";
+import { authorizeWaffoBrowser, buildCheckoutResumePath, getWaffoBrowserOrder, isWeChat, observeCheckoutResume, readWaffoResumeToken, rememberWaffoReturn, storeCheckoutResume, storedCheckoutResume, takeWaffoReturn, validateResumeToken } from "@/lib/commerce/waffoResume";
 import { stashResultAccessTokenForAttempt } from "@/lib/result/resultAccessTokenHandoff";
 import { clearPendingOrder, readPendingOrder } from "@/lib/commerce/pendingOrder";
 
@@ -149,6 +149,7 @@ export default function OrdersClient({
   const pathname = usePathname() ?? "/";
   const searchParams = useSearchParams();
   const resumeRoute = /\/pay\/resume\/?$/.test(pathname);
+  const waitRoute = /\/pay\/wait\/?$/.test(pathname);
   const refundMode = searchParams.get("refund") === "1";
   const locale = getLocaleFromPathname(pathname);
   const [traditionalCheckout, setTraditionalCheckout] = useState(false);
@@ -460,14 +461,17 @@ export default function OrdersClient({
       const includePaymentAction = !effectiveQueryPayType && (!payTypeRef.current || !payValueRef.current);
 
       try {
-        const response = await getOrderStatus({
+        const browserOrder = waitRoute && resume?.wechat === false && !effectivePaymentRecoveryToken
+          ? await getWaffoBrowserOrder(orderNo, isTraditional ? "zh-TW" : locale)
+          : null;
+        const response = browserOrder ?? await getOrderStatus({
           orderNo,
           includePaymentAction,
           paymentRecoveryToken: effectivePaymentRecoveryToken ?? undefined,
           ...(resumeToken !== null ? { recoveryHeaderOnly: true } : {}),
           locale,
         });
-        if (!active) return;
+        if (!active || (resume?.handoff && !resume.wechat && openedCheckout.current && !manual)) return;
 
         setRecoveryMode(null);
         setTimedOut(false);
@@ -513,7 +517,7 @@ export default function OrdersClient({
           ?? response.exact_result_entry?.mbti_form_v1
           ?? null;
         let nextAccessView = normalizeAttemptReportAccess(response.exact_result_entry ?? null, locale);
-        if (!resumeToken && !nextAccessView && responseAttemptId && !responseIsCareer94) {
+        if (!browserOrder && !resumeToken && !nextAccessView && responseAttemptId && !responseIsCareer94) {
           try {
             const accessResponse = await fetchAttemptReportAccess({ attemptId: responseAttemptId, locale });
             nextAccessView = normalizeAttemptReportAccess(accessResponse, locale);
@@ -595,8 +599,16 @@ export default function OrdersClient({
             setMessage(dict.orders.reportReady);
             stopPolling();
             if (!didAutoRedirectRef.current && !refundMode) {
-              if (resumeToken && responseOrderBoundAttemptId && responseExactResultEntryReady) {
-                stashResultAccessTokenForAttempt(responseOrderBoundAttemptId, resumeToken);
+              if (resumeRoute && resume?.wechat === false && resumeToken && responsePayProvider === "waffo") {
+                await authorizeWaffoBrowser(orderNo, resumeToken);
+                if (!active) return;
+                didAutoRedirectRef.current = true;
+                window.location.replace(withLocale("/pay/wait") + "?" + new URLSearchParams({ order_no: orderNo }));
+                return;
+              }
+              const resultToken = browserOrder ? response.exact_result_entry?.result_access_token : resumeToken;
+              if (resultToken && responseOrderBoundAttemptId && responseExactResultEntryReady) {
+                stashResultAccessTokenForAttempt(responseOrderBoundAttemptId, resultToken);
               }
               didAutoRedirectRef.current = true;
               router.replace(localizeCommerceHref(exactResultHref, withLocale, isTraditional) ?? withLocale("/orders/lookup"));
@@ -657,7 +669,11 @@ export default function OrdersClient({
         if (!active) return;
         stopPolling();
 
-        if (cause instanceof ApiError && cause.status === 404 && cause.errorCode === "NOT_FOUND") {
+        if (cause instanceof ApiError && (
+          (cause.status === 404 && cause.errorCode === "NOT_FOUND")
+          || (resumeRoute && cause.status === 403
+            && ["PAYMENT_RECOVERY_TOKEN_EXPIRED", "PAYMENT_RECOVERY_TOKEN_INVALID"].includes(cause.errorCode))
+        )) {
           setRecoveryMode("not_found");
           setTimedOut(false);
           setStatus("failed");
@@ -709,6 +725,8 @@ export default function OrdersClient({
     };
   }, [
     readyForPolling,
+    resumeRoute,
+    waitRoute,
     resume,
     resumeToken,
     refundMode,
@@ -798,7 +816,13 @@ export default function OrdersClient({
     setCheckoutLaunchFailed(false);
     try {
       let target = safePayUrl;
-      if (payProvider === "alipay") {
+      if (payProvider === "waffo") {
+        const order = await authorizeWaffoBrowser(orderNo, resumeToken);
+        if (order.status !== "pending") {
+          window.location.replace(withLocale("/pay/wait") + "?" + new URLSearchParams({ order_no: orderNo }));
+          return;
+        }
+      } else {
         const launchPath = "/api/v0.3/orders/" + encodeURIComponent(orderNo) + "/pay/alipay?scene=mobile";
         const response = await fetch(buildApiUrl(launchPath), {
           credentials: "omit", cache: "no-store", redirect: "error", referrerPolicy: "no-referrer",
@@ -810,7 +834,7 @@ export default function OrdersClient({
         target = redirect;
       }
       openedCheckout.current = true;
-      rememberWaffoReturn(orderNo, resumeToken);
+      if (payProvider === "alipay") rememberWaffoReturn(orderNo, resumeToken);
       observeCheckoutResume(resumeToken, "attempt_open");
       const checkoutLink = document.createElement("a");
       checkoutLink.href = target;
@@ -823,7 +847,7 @@ export default function OrdersClient({
     } finally {
       openingCheckout.current = false;
     }
-  }, [orderNo, payProvider, payType, payValue, resume?.wechat, resumeToken]);
+  }, [orderNo, payProvider, payType, payValue, resume?.wechat, resumeToken, withLocale]);
 
   useEffect(() => {
     if (!resume?.handoff || resume.wechat || !resumeToken || autoLaunched.current || status !== "pending"
@@ -1071,12 +1095,23 @@ export default function OrdersClient({
                 {recoveryMode === "identity_mismatch" ? identityMismatchTitle : dict.orders.recoveryRequired}
               </Alert>
               <p className="m-0 text-sm text-slate-600">
-                {recoveryMode === "identity_mismatch" ? identityMismatchHint : dict.orders.recoveryHint}
+                {recoveryMode === "identity_mismatch" ? identityMismatchHint : waitRoute
+                  ? isTraditional
+                    ? "若在微信發起付款，請回到原結果頁重新開啟付款連結。也可使用已驗證並儲存這份報告的電郵找回。無需再次付款。"
+                    : locale === "zh"
+                      ? "如果在微信发起付款，请回到原结果页重新打开付款链接。也可以用已验证并保存这份报告的邮箱找回。无需再次付款。"
+                      : "If you started in WeChat, reopen the payment link from your original result. You can also recover the report with the verified email used to save it. You do not need to pay again."
+                  : dict.orders.recoveryHint}
               </p>
               <div className="flex flex-wrap gap-2">
                 <Link href={orderLookupHref} data-testid="order-recovery-lookup-link">
                   <Button type="button">{dict.orders.openOrderLookup}</Button>
                 </Link>
+                {waitRoute && recoveryMode === "not_found" && (
+                  <Link className="inline-flex items-center px-3 text-sm underline" href={withLocale("/results/lookup")}>
+                    {isTraditional ? "用電郵找回報告" : locale === "zh" ? "用邮箱找回报告" : "Recover report by email"}
+                  </Link>
+                )}
                 <Link href={withLocale("/support")}>
                   <Button type="button" variant="secondary">
                     {dict.orders.contactSupport}

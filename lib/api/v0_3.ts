@@ -1243,6 +1243,7 @@ export type InviteUnlockDiagnosticRaw = {
 
 export type AttemptReportAccessResponse = {
   ok: boolean;
+  result_access_token?: string | null;
   attempt_id: string;
   access_state: string;
   report_state: string;

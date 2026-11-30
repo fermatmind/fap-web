@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SavePaidReport } from "@/components/account/SavePaidReport";
 import { useEffect, useState } from "react";
 import { assembleRiasecResultViewModel } from "@/lib/riasec/resultAssembler";
 import { CareerAssessmentResult } from "./CareerAssessmentResult";
@@ -38,7 +39,9 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
 
   if (reading) return <Career94ReportView model={assembleRiasecResultViewModel(result.result, locale)} locale={locale} backHref={`/${locale}/career/assessment/result/${attemptId}`} />;
 
-  return <CareerAssessmentResult
+  return <>
+    {result.unlocked && <SavePaidReport attemptId={attemptId} locale={locale} />}
+    <CareerAssessmentResult
     model={assembleRiasecResultViewModel(result.result, locale)}
     locale={locale}
     premium={result.unlocked ? result.premium : undefined}
@@ -48,5 +51,6 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
         <Link className="underline" href={`/${locale}/pay/${["created", "pending"].includes(result.payment_state ?? "") ? "resume" : "wait"}?order_no=${encodeURIComponent(result.order_no)}`}>{["created", "pending"].includes(result.payment_state ?? "") ? (zh ? "继续当前订单支付" : "Continue payment") : (zh ? "查看订单" : "View order")}</Link>
       </p>
     ) : result.offers.length > 0 && <Career94Checkout locale={locale} attemptId={attemptId} offers={result.offers} />}
-  />;
+  />
+  </>;
 }

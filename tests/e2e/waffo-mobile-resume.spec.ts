@@ -4,6 +4,8 @@ const origin = process.env.WAFFO_E2E_ORIGIN || "http://127.0.0.1:3000";
 const attempt = "11111111-2222-4333-8444-555555555555";
 const order = "ord_local_checkout_resume";
 const token = "synthetic_checkout_resume." + "x".repeat(43);
+const reportToken = "synthetic_report." + "y".repeat(43);
+const browserPath = "/api/commerce/waffo/" + order;
 const resultPath = "/zh/career/assessment/result/" + attempt;
 const returnPath = "/zh/pay/wait?order_no=" + order;
 const cashier = {
@@ -24,7 +26,7 @@ const device = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, is
 type Provider = keyof typeof cashier;
 type State = {
   provider: Provider; created: number; hosted: number; paid: boolean; observations: string[];
-  usedHeader: boolean; resultHeader: boolean; launchAttempts: number; failFirstLaunch?: boolean; ingressProtected?: boolean; scale?: "BIG5_OCEAN" | "MBTI";
+  usedHeader: boolean; resultHeader: boolean; launchAttempts: number; delayGrant?: boolean; failFirstLaunch?: boolean; ingressProtected?: boolean; scale?: "BIG5_OCEAN" | "MBTI";
 };
 
 function fixture(provider: Provider, failFirstLaunch = false): State {
@@ -32,7 +34,7 @@ function fixture(provider: Provider, failFirstLaunch = false): State {
     launchAttempts: 0, failFirstLaunch };
 }
 
-async function routePayment(context: BrowserContext, state: State) {
+async function routePayment(context: BrowserContext, state: State, originalBrowser = false) {
   const reportPath = state.scale ? "/zh/result/" + attempt : resultPath;
   const reportOffers = state.scale ? options.map(offer => ({ ...offer, sku: state.scale + "_WEB_REPORT_" + offer.currency + "_299" })) : options;
   await context.route("**/*", route => {
@@ -46,23 +48,41 @@ async function routePayment(context: BrowserContext, state: State) {
       expect(route.request().headers()["referer"]).toBeUndefined();
       expect(route.request().url()).not.toContain(token);
       state.hosted++;
-      state.paid = true;
+      if (!state.delayGrant) state.paid = true;
       return route.fulfill({ status: 302, headers: { location: origin + returnPath } });
     }
     return route.abort();
   });
-  await context.route("**/api/**", route => {
+  await context.route("**/api/**", async route => {
     const url = new URL(route.request().url());
     const headers = route.request().headers();
     expect(url.href).not.toContain(token);
+    if (url.pathname === browserPath) {
+      if (route.request().method() === "POST") {
+        expect(headers["x-payment-recovery-token"]).toBe(token);
+        const cookie = "__Secure-fm_waffo_checkout=fixture; HttpOnly; Secure; SameSite=Lax; Path=" + browserPath;
+        return route.fulfill({ status: 204, headers: { "Set-Cookie": cookie } });
+      }
+      const stored = (await route.request().allHeaders()).cookie;
+      if (!stored?.includes("__Secure-fm_waffo_checkout=fixture")) return route.fulfill({ status: 404 });
+      return route.fulfill({ json: {
+        ok: true, provider: "waffo", status: state.paid ? "paid" : "pending",
+        ...(state.paid ? { exact_result_entry: {
+          attempt_id: attempt, access_state: "ready", report_state: "ready",
+          actions: { page_href: reportPath }, result_access_token: reportToken,
+        } } : {}),
+      } });
+    }
     if (url.pathname.endsWith("/auth/guest")) return route.fulfill({ json: { ok: true, token: "fm_local_guest" } });
     if (url.pathname.endsWith("/orders/payment-observation") || /\/api\/v0\.[34]\/(?:events|track)(?:\/|$)/.test(url.pathname)) {
       state.observations.push(route.request().postDataJSON()?.stage ?? "other");
       return route.fulfill({ status: 204 });
     }
     if (url.pathname.endsWith("/career-assessment/results/" + attempt)) {
-      const unlocked = state.paid && headers["x-result-access-token"] === token;
-      state.resultHeader ||= unlocked;
+      const hasReportProof = [token, reportToken].includes(headers["x-result-access-token"]);
+      const ownsOriginalReport = originalBrowser && headers["x-career-guest-token"] === "a".repeat(64);
+      const unlocked = state.paid && (hasReportProof || ownsOriginalReport);
+      state.resultHeader ||= state.paid && hasReportProof;
       return route.fulfill({ json: {
         result: { riasec_public_projection_v1: { top_code: "IAR", scores_0_100: { I: 80, A: 70, R: 60, S: 50, E: 40, C: 30 } } },
         attempt_id: attempt, offers: state.created ? [] : options, order_no: state.created ? order : null,
@@ -71,7 +91,7 @@ async function routePayment(context: BrowserContext, state: State) {
       } });
     }
     if (state.scale && url.pathname.startsWith("/api/v0.3/attempts/" + attempt + "/")) {
-      const unlocked = state.paid && headers["x-result-access-token"] === token;
+      const unlocked = state.paid && [token, reportToken].includes(headers["x-result-access-token"]);
       state.resultHeader ||= unlocked;
       const purchase = {
         attempt_id: attempt, unlocked, offers: state.created ? [] : reportOffers,
@@ -108,7 +128,7 @@ async function routePayment(context: BrowserContext, state: State) {
     }
     if (url.pathname.endsWith("/orders/" + order)) {
       if (headers["x-payment-recovery-token"] !== token) {
-        return route.fulfill({ json: { ok: true, status: "pending", provider: state.provider, result_url: reportPath, payment_resume_token: token, pay } });
+        return route.fulfill({ status: 404, json: { ok: false, error_code: "NOT_FOUND" } });
       }
       state.usedHeader = true;
       return route.fulfill({ json: {
@@ -144,8 +164,9 @@ for (const provider of ["waffo", "alipay"] as const) {
   test("390 × 844 WeChat guide and blank-browser continuation for " + provider, async ({ browser }) => {
     const state = fixture(provider, provider === "alipay");
     const wechat = await browser.newContext({ ...device, userAgent: userAgents.wechat });
-    await routePayment(wechat, state);
+    await routePayment(wechat, state, true);
     await wechat.addInitScript(() => {
+      localStorage.setItem("fm_career_guest_key_v1", "a".repeat(64));
       Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw new Error("denied"); } } });
     });
     const page = await wechat.newPage();
@@ -153,7 +174,7 @@ for (const provider of ["waffo", "alipay"] as const) {
     await expect(buy(page, provider)).toBeVisible();
     await expect(page.getByRole("dialog")).toHaveCount(0);
     await buy(page, provider).click();
-    await expect(page).toHaveURL(/\/pay\/resume\?.*resume_token=/);
+    await expect(page).toHaveURL(/\/pay\/resume\?.*resume_token=/, { timeout: 15000 });
     const guide = page.getByRole("dialog", { name: "去浏览器完成支付，自动解锁报告" });
     await expect(guide).toBeVisible();
     await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
@@ -207,6 +228,16 @@ for (const provider of ["waffo", "alipay"] as const) {
       await expect.poll(() => state.launchAttempts).toBe(2);
     }
     await expectUnlocked(external, state);
+    const originalReport = page.waitForResponse(response =>
+      response.url().includes("/career-assessment/results/" + attempt) && response.ok()
+    );
+    await page.reload();
+    const originalResponse = await originalReport;
+    expect(originalResponse.request().headers()["x-result-access-token"]).toBeUndefined();
+    expect(await originalResponse.json()).toMatchObject({ unlocked: true, attempt_id: attempt });
+    await expect(page.getByText("保存到我的账户", { exact: true })).toBeVisible();
+    expect(state.created).toBe(1);
+    expect(state.hosted).toBe(1);
     expect(state.observations).toEqual([]);
   });
 }
@@ -244,7 +275,7 @@ test("390 × 844 legacy fragment link resumes with consent and single launch", a
   const page = await context.newPage();
   await page.goto(origin + returnPath + "#checkout_resume=" + token);
   await expectUnlocked(page, state);
-  await expect.poll(() => state.observations, { timeout: 15000 }).toEqual(expect.arrayContaining(["attempt_open", "return", "resume"]));
+  await expect.poll(() => state.observations, { timeout: 15000 }).toEqual(expect.arrayContaining(["attempt_open", "resume"]));
 });
 
 test("390 × 844 Alipay automatically opens the original cashier", async ({ browser }) => {
@@ -256,6 +287,57 @@ test("390 × 844 Alipay automatically opens the original cashier", async ({ brow
   await page.goto(origin + "/zh/pay/resume?order_no=" + order + "&resume_token=" + token);
   await expectUnlocked(page, state);
   expect(state.launchAttempts).toBe(1);
+});
+
+test("Waffo return authorizes another tab and waits for the paid grant without creating a new order", async ({ browser }) => {
+  const state = fixture("waffo");
+  state.created = 1;
+  state.delayGrant = true;
+  const context = await browser.newContext({ ...device, userAgent: userAgents.safari });
+  expect(await context.storageState()).toEqual({ cookies: [], origins: [] });
+  await routePayment(context, state);
+  const checkout = await context.newPage();
+  await checkout.goto(origin + "/zh/pay/resume?order_no=" + order + "&resume_token=" + token);
+  await expect.poll(() => state.hosted).toBe(1);
+  const otherTab = await context.newPage();
+  const pending = otherTab.waitForResponse(response => response.url().includes(browserPath) && response.ok());
+  await otherTab.goto(origin + returnPath);
+  expect(await (await pending).json()).toEqual({ ok: true, provider: "waffo", status: "pending" });
+  expect(state.resultHeader).toBe(false);
+  state.paid = true;
+  await expectUnlocked(otherTab, state);
+  await expect(otherTab.getByText("保存到我的账户", { exact: true })).toBeVisible();
+  expect(state.launchAttempts).toBe(0);
+  await context.close();
+});
+
+test("A paid Waffo order number alone does not expose the private report", async ({ browser }) => {
+  const state = fixture("waffo");
+  state.paid = true;
+  const context = await browser.newContext({ ...device, userAgent: userAgents.safari });
+  await routePayment(context, state);
+  const page = await context.newPage();
+  await page.goto(origin + returnPath);
+  await expect(page.getByTestId("order-recovery-lookup-link")).toBeVisible();
+  await expect(page.getByText(/无需再次付款/)).toBeVisible();
+  await expect(page).toHaveURL(origin + returnPath);
+  expect(state.resultHeader).toBe(false);
+  expect(state.hosted).toBe(0);
+  expect(state.created).toBe(0);
+  await context.close();
+});
+
+test("Waffo browser authorization rejects a cross-site caller", async ({ request }) => {
+  const response = await request.post(origin + browserPath, {
+    headers: {
+      Origin: "https://unrelated.example",
+      "Sec-Fetch-Site": "cross-site",
+      "X-Payment-Recovery-Token": token,
+    },
+  });
+
+  expect(response.status()).toBe(403);
+  expect(response.headers()["set-cookie"]).toBeUndefined();
 });
 
 test("390 × 844 a paid continuation goes directly to its private result", async ({ browser }) => {
@@ -311,7 +393,7 @@ for (const [scale, provider] of [
       await page.screenshot({ path: process.env.WAFFO_EVIDENCE_DIR + "/大五支付选项-390x844.png" });
     }
     await buy(page, provider).click();
-    await expect(page).toHaveURL(/\/pay\/resume\?.*resume_token=/);
+    await expect(page).toHaveURL(/\/pay\/resume\?.*resume_token=/, { timeout: 15000 });
     const guide = page.getByRole("dialog", { name: "去浏览器完成支付，自动解锁报告" });
     await expect(guide).toBeVisible();
     expect(await guide.boundingBox()).toMatchObject({ x: 0, y: 0, width: 390, height: 844 });

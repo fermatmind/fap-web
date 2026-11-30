@@ -134,10 +134,13 @@ function hasSavedResult(item: MeAttemptItem) {
   );
 }
 function resultHref(item: MeAttemptItem, locale: DisplayLocale) {
-  return item.access_summary?.actions?.page_href ===
-    `/result/${item.attempt_id}`
-    ? accountNavigationPath(`/result/${encodeURIComponent(item.attempt_id)}`, locale)
-    : null;
+  const rawPath = item.access_summary?.actions?.page_href;
+  const id = encodeURIComponent(item.attempt_id);
+  if (rawPath === `/result/${item.attempt_id}`) return accountNavigationPath(`/result/${id}`, locale);
+  if (item.scale_code === "CAREER94" && rawPath === `/career/assessment/result/${item.attempt_id}`) {
+    return accountNavigationPath(`/career/assessment/result/${id}`, locale);
+  }
+  return null;
 }
 function reportLabel(item: MeAttemptItem, locale: DisplayLocale) {
   const zh = locale !== "en";
@@ -585,9 +588,9 @@ export default function AccountCenter({ locale }: { locale: DisplayLocale }) {
       } while (page <= last);
       setItems(
         history.filter((item) =>
-          ACCOUNT_TESTS.some(
-            (test) => test.code === accountScale(item.scale_code),
-          ),
+          ACCOUNT_TESTS.some((test) => test.code === accountScale(item.scale_code))
+            || (["CAREER94", "DISC_BEHAVIOR", "JUNG_ARCHETYPES", "JUNG_COGNITIVE_FUNCTIONS"].includes(item.scale_code ?? "")
+              && Boolean(resultHref(item, locale))),
         ),
       );
     } catch (e) {
@@ -1131,6 +1134,7 @@ export default function AccountCenter({ locale }: { locale: DisplayLocale }) {
           )}
           {section === "reports" && (
             <section className={styles.reports}>
+              {!loading && !account && !verification && <GoogleLogin locale={locale} onSession={onSession} />}
               <div className={styles.reportToolbar}>
                 <p>
                   {zh
@@ -1496,7 +1500,9 @@ export default function AccountCenter({ locale }: { locale: DisplayLocale }) {
                   {test ? (zh ? accountText(locale, test.zh) : test.en)
                     : item.scale_code === "JUNG_ARCHETYPES" ? (zh ? accountText(locale, "荣格十二原型测评") : "Jungian Archetypes")
                       : item.scale_code === "JUNG_COGNITIVE_FUNCTIONS" ? (zh ? accountText(locale, "荣格八维认知功能测评") : "Jungian Cognitive Functions")
-                        : item.scale_code}
+                        : item.scale_code === "CAREER94" ? (zh ? accountText(locale, "职业测试 94 题") : "Career Assessment 94")
+                          : item.scale_code === "DISC_BEHAVIOR" ? (zh ? accountText(locale, "DISC 行为风格") : "DISC behavioral styles")
+                            : item.scale_code}
                   {item.type_code && <span>{item.type_code}</span>}
                 </h3>
                 <p>

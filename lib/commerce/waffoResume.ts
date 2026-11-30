@@ -1,4 +1,5 @@
 import { buildApiUrl } from "@/lib/api-base";
+import type { OrderStatusResponse } from "@/lib/api/v0_3";
 import { hasAnalyticsConsent } from "@/lib/consent/store";
 
 const RESUME_KEY = "checkout_resume";
@@ -15,6 +16,31 @@ export function buildCheckoutResumePath(locale: string, orderNo: string, token?:
 
 export function readWaffoResumeToken(hash: string): string | null {
   return validateResumeToken(new URLSearchParams(hash.replace(/^#/, "")).get(RESUME_KEY));
+}
+
+function waffoBrowserPath(orderNo: string): string {
+  return "/api/commerce/waffo/" + encodeURIComponent(orderNo);
+}
+
+export async function getWaffoBrowserOrder(orderNo: string, locale?: string): Promise<OrderStatusResponse | null> {
+  const query = locale ? "?" + new URLSearchParams({ locale }) : "";
+  const response = await fetch(waffoBrowserPath(orderNo) + query, {
+    cache: "no-store", credentials: "same-origin", redirect: "error", signal: AbortSignal.timeout(18000),
+  });
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error("Unable to check the Waffo browser order");
+  return response.json() as Promise<OrderStatusResponse>;
+}
+
+export async function authorizeWaffoBrowser(orderNo: string, resumeToken: string): Promise<OrderStatusResponse> {
+  const response = await fetch(waffoBrowserPath(orderNo), {
+    method: "POST", cache: "no-store", credentials: "same-origin", redirect: "error", referrerPolicy: "no-referrer",
+    headers: { "X-Payment-Recovery-Token": resumeToken },
+    signal: AbortSignal.timeout(18000),
+  });
+  const order = response.status === 204 ? await getWaffoBrowserOrder(orderNo) : null;
+  if (!order) throw new Error("Waffo checkout authorization unavailable");
+  return order;
 }
 
 export function validateResumeToken(token: string | null): string | null {

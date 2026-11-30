@@ -2,6 +2,8 @@ import type { DisplayLocale } from "@/lib/i18n/locales";
 import { apiClient } from "@/lib/api-client";
 import { buildApiUrl } from "@/lib/api-base";
 import { getFmToken } from "@/lib/auth/fmToken";
+import { careerGuestHeaders } from "@/lib/commerce/guestOwnership";
+import { readResultAccessTokenForAttempt } from "@/lib/result/resultAccessTokenHandoff";
 import {
   readOwnershipProofs,
   removeOwnershipProofs,
@@ -52,6 +54,14 @@ export const getLoginChallenge = () =>
   apiClient.post<LoginChallenge>("/v0.3/auth/google/challenge", {});
 export const requestEmailLogin = (email: string, locale: string) =>
   apiClient.post<{ verification_email_sent: boolean; verification_email_captured?: boolean }>("/v0.3/auth/account/email", { email, locale });
+export function requestPaidReportSave(email: string, locale: DisplayLocale, attemptId: string) {
+  const token = readResultAccessTokenForAttempt(attemptId);
+  return apiClient.post<{ verification_email_sent: boolean; verification_email_captured?: boolean }>(
+    "/v0.3/auth/account/email",
+    { email, locale, report_attempt_id: attemptId },
+    { headers: { ...careerGuestHeaders(), ...(token ? { "X-Result-Access-Token": token } : {}) } },
+  );
+}
 export const googleLogin = (
   credential: string,
   challenge_id: string,
