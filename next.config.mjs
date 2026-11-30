@@ -184,6 +184,9 @@ const nextConfig = {
     "/*": [
       "./content/career-comparisons/**/*.json",
       "./content/career-comparisons/README.md",
+      // Career94 preview tracing can match these statically bundled sources.
+      "./content/career94/**/*.json",
+      "./content/career-recommendation/**/*.json",
       "./AGENTS.md",
       "./CONTRIBUTING.md",
       "./README.md",
