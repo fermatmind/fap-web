@@ -115,10 +115,16 @@ function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
   const enneaHome = link("/personality/enneagram", labels.ennea);
   if (seed.id === "enneagram-overview") return [enneagramTest];
   if (seed.id !== "type4" && seed.id !== "wing") {
-    const wings = ENNEAGRAM_PUBLIC_ROUTE_ENTRIES.filter(entry => entry.entityType === "wing" &&
-      entry.code.startsWith(seed.slug.slice(-1) + "w"));
-    return [enneagramTest, enneaHome, ...wings.map(({ code, pathSuffix }) =>
-      link("/personality/enneagram" + pathSuffix, code))];
+    const wingBase = /^([1-9])w[1-9]$/u.exec(seed.slug)?.[1];
+    const core = wingBase ?? seed.slug.slice(-1);
+    const wings = ENNEAGRAM_PUBLIC_ROUTE_ENTRIES.filter(entry =>
+      entry.entityType === "wing" && entry.code.startsWith(core + "w") && entry.code !== seed.slug,
+    );
+    return [
+      enneagramTest, enneaHome,
+      ...(wingBase ? [link("/personality/enneagram/type-" + core, enneagramTypeLabel(locale, core))] : []),
+      ...wings.map(({ code, pathSuffix }) => link("/personality/enneagram" + pathSuffix, code)),
+    ];
   }
   return [
     enneagramTest,

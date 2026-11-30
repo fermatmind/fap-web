@@ -85,7 +85,7 @@ export function seedGraph(data: EncyclopediaPageData, locale: EncyclopediaLocale
       "@type": "DefinedTerm", "@id": termId, name: page.title, termCode: seed.slug,
       ...(seed.family === "jung-archetypes" ? {
         inDefinedTermSet: origin + "/" + locale + "/learn/jung-archetypes#termset",
-      } : seed.family === "enneagram" && seed.id !== "type4" && seed.id !== "wing" ? {
+      } : seed.family === "enneagram" && seed.slug.startsWith("type-") && seed.id !== "type4" ? {
         inDefinedTermSet: origin + "/" + locale + "/personality/enneagram#termset",
       } : seed.family === "riasec" && seed.id.length === 1 && seed.id !== "s" ? {
         inDefinedTermSet: origin + "/" + locale + "/learn/riasec#termset",

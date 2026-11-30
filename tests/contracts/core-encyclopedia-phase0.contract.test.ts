@@ -6,6 +6,7 @@ import glossary from "@/core-encyclopedia-kb/terminology/trilingual-glossary.v1.
 import { markets, projectionSchema } from "@/core-encyclopedia-kb/schemas/entities";
 import { careerEvidence, readEncyclopedia, sourceList } from "@/lib/encyclopedia/content";
 import { encyclopediaEntry, encyclopediaLocales, publishedJungArchetypes } from "@/lib/encyclopedia/registry";
+import { ENNEAGRAM_PUBLIC_ROUTE_ENTRIES } from "@/lib/personality/enneagramPublicRoutes";
 import { seedGraph } from "@/lib/encyclopedia/metadata";
 import { learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
 import { staticEvidenceShards } from "@/lib/encyclopedia/staticAssets";
@@ -16,9 +17,9 @@ import { traditionalPath } from "@/lib/i18n/traditionalRoutes";
 import legacyInterest from "@/lib/career/interestRelease.json";
 
 describe("Core encyclopedia manifest and Phase 0 preservation", () => {
-  it("binds exactly 35 canonical trilingual page groups to complete authored data", () => {
+  it("binds exactly 52 canonical trilingual page groups to complete authored data", () => {
     const paths = new Set<string>();
-    expect(manifest.entries).toHaveLength(35);
+    expect(manifest.entries).toHaveLength(52);
     for (const entry of manifest.entries) {
       for (const locale of encyclopediaLocales) {
         const path = entry.canonicalPaths[locale];
@@ -78,7 +79,7 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
         }
       }
     }
-    expect(paths.size).toBe(105);
+    expect(paths.size).toBe(156);
   });
 
   it("keeps all market shards source-bound, below 650 bytes and free of cross-market salaries", () => {
@@ -173,6 +174,22 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
       expect(graph.filter(node => node["@type"] === "FAQPage")).toHaveLength(1);
       expect(graph.find(node => node["@type"] === "FAQPage")?.mainEntity).toHaveLength(data.page.faq.length);
       expect(graph.some(node => node["@type"] === "Dataset")).toBe(false);
+    }
+  });
+
+  it("binds all 18 adjacent Enneagram wing assets to their original URLs across three languages", () => {
+    const wings = ENNEAGRAM_PUBLIC_ROUTE_ENTRIES.filter(entry => entry.entityType === "wing");
+    expect(wings).toHaveLength(18);
+    const originalPaths = wings.map(({ pathSuffix }) => "/personality/enneagram" + pathSuffix);
+    expect(manifest.entries.filter(entry => entry.family === "enneagram" && entry.path.includes("/wings/")).map(entry => entry.path).sort())
+      .toEqual(originalPaths.sort());
+    for (const wing of wings) for (const locale of encyclopediaLocales) {
+      const path = "/" + locale + "/personality/enneagram" + wing.pathSuffix;
+      const data = readEncyclopedia(locale, path)!;
+      expect(data.seed.slug).toBe(wing.code);
+      expect(data.seed.jobs).toEqual([]);
+      expect(data.page.reflection).toHaveLength(3);
+      expect(JSON.stringify(data.page)).toContain("105");
     }
   });
 

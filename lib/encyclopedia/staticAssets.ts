@@ -115,7 +115,110 @@ import type9En from "@/core-encyclopedia-kb/entities/enneagram/types/type-9.en.j
 import type9Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-9.zh.json";
 import type9Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-9.zh-TW.json";
 
+import wing1w9En from "@/core-encyclopedia-kb/entities/enneagram/wings/1w9.en.json";
+import wing1w9Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/1w9.zh.json";
+import wing1w9Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/1w9.zh-TW.json";
+import wing1w2En from "@/core-encyclopedia-kb/entities/enneagram/wings/1w2.en.json";
+import wing1w2Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/1w2.zh.json";
+import wing1w2Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/1w2.zh-TW.json";
+import wing2w1En from "@/core-encyclopedia-kb/entities/enneagram/wings/2w1.en.json";
+import wing2w1Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/2w1.zh.json";
+import wing2w1Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/2w1.zh-TW.json";
+import wing2w3En from "@/core-encyclopedia-kb/entities/enneagram/wings/2w3.en.json";
+import wing2w3Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/2w3.zh.json";
+import wing2w3Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/2w3.zh-TW.json";
+import wing3w2En from "@/core-encyclopedia-kb/entities/enneagram/wings/3w2.en.json";
+import wing3w2Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/3w2.zh.json";
+import wing3w2Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/3w2.zh-TW.json";
+import wing3w4En from "@/core-encyclopedia-kb/entities/enneagram/wings/3w4.en.json";
+import wing3w4Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/3w4.zh.json";
+import wing3w4Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/3w4.zh-TW.json";
+import wing4w3En from "@/core-encyclopedia-kb/entities/enneagram/wings/4w3.en.json";
+import wing4w3Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/4w3.zh.json";
+import wing4w3Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/4w3.zh-TW.json";
+import wing5w4En from "@/core-encyclopedia-kb/entities/enneagram/wings/5w4.en.json";
+import wing5w4Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/5w4.zh.json";
+import wing5w4Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/5w4.zh-TW.json";
+import wing5w6En from "@/core-encyclopedia-kb/entities/enneagram/wings/5w6.en.json";
+import wing5w6Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/5w6.zh.json";
+import wing5w6Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/5w6.zh-TW.json";
+import wing6w5En from "@/core-encyclopedia-kb/entities/enneagram/wings/6w5.en.json";
+import wing6w5Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/6w5.zh.json";
+import wing6w5Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/6w5.zh-TW.json";
+import wing6w7En from "@/core-encyclopedia-kb/entities/enneagram/wings/6w7.en.json";
+import wing6w7Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/6w7.zh.json";
+import wing6w7Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/6w7.zh-TW.json";
+import wing7w6En from "@/core-encyclopedia-kb/entities/enneagram/wings/7w6.en.json";
+import wing7w6Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/7w6.zh.json";
+import wing7w6Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/7w6.zh-TW.json";
+import wing7w8En from "@/core-encyclopedia-kb/entities/enneagram/wings/7w8.en.json";
+import wing7w8Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/7w8.zh.json";
+import wing7w8Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/7w8.zh-TW.json";
+import wing8w7En from "@/core-encyclopedia-kb/entities/enneagram/wings/8w7.en.json";
+import wing8w7Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/8w7.zh.json";
+import wing8w7Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/8w7.zh-TW.json";
+import wing8w9En from "@/core-encyclopedia-kb/entities/enneagram/wings/8w9.en.json";
+import wing8w9Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/8w9.zh.json";
+import wing8w9Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/8w9.zh-TW.json";
+import wing9w8En from "@/core-encyclopedia-kb/entities/enneagram/wings/9w8.en.json";
+import wing9w8Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/9w8.zh.json";
+import wing9w8Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/9w8.zh-TW.json";
+import wing9w1En from "@/core-encyclopedia-kb/entities/enneagram/wings/9w1.en.json";
+import wing9w1Zh from "@/core-encyclopedia-kb/entities/enneagram/wings/9w1.zh.json";
+import wing9w1Tw from "@/core-encyclopedia-kb/entities/enneagram/wings/9w1.zh-TW.json";
+
 export const localizedSeedFiles: Record<string, unknown> = {
+  "1w9:en": wing1w9En,
+  "1w9:zh": wing1w9Zh,
+  "1w9:zh-TW": wing1w9Tw,
+  "1w2:en": wing1w2En,
+  "1w2:zh": wing1w2Zh,
+  "1w2:zh-TW": wing1w2Tw,
+  "2w1:en": wing2w1En,
+  "2w1:zh": wing2w1Zh,
+  "2w1:zh-TW": wing2w1Tw,
+  "2w3:en": wing2w3En,
+  "2w3:zh": wing2w3Zh,
+  "2w3:zh-TW": wing2w3Tw,
+  "3w2:en": wing3w2En,
+  "3w2:zh": wing3w2Zh,
+  "3w2:zh-TW": wing3w2Tw,
+  "3w4:en": wing3w4En,
+  "3w4:zh": wing3w4Zh,
+  "3w4:zh-TW": wing3w4Tw,
+  "4w3:en": wing4w3En,
+  "4w3:zh": wing4w3Zh,
+  "4w3:zh-TW": wing4w3Tw,
+  "5w4:en": wing5w4En,
+  "5w4:zh": wing5w4Zh,
+  "5w4:zh-TW": wing5w4Tw,
+  "5w6:en": wing5w6En,
+  "5w6:zh": wing5w6Zh,
+  "5w6:zh-TW": wing5w6Tw,
+  "6w5:en": wing6w5En,
+  "6w5:zh": wing6w5Zh,
+  "6w5:zh-TW": wing6w5Tw,
+  "6w7:en": wing6w7En,
+  "6w7:zh": wing6w7Zh,
+  "6w7:zh-TW": wing6w7Tw,
+  "7w6:en": wing7w6En,
+  "7w6:zh": wing7w6Zh,
+  "7w6:zh-TW": wing7w6Tw,
+  "7w8:en": wing7w8En,
+  "7w8:zh": wing7w8Zh,
+  "7w8:zh-TW": wing7w8Tw,
+  "8w7:en": wing8w7En,
+  "8w7:zh": wing8w7Zh,
+  "8w7:zh-TW": wing8w7Tw,
+  "8w9:en": wing8w9En,
+  "8w9:zh": wing8w9Zh,
+  "8w9:zh-TW": wing8w9Tw,
+  "9w8:en": wing9w8En,
+  "9w8:zh": wing9w8Zh,
+  "9w8:zh-TW": wing9w8Tw,
+  "9w1:en": wing9w1En,
+  "9w1:zh": wing9w1Zh,
+  "9w1:zh-TW": wing9w1Tw,
   "enneagram-overview:en": enneaOverviewEn,
   "enneagram-overview:zh": enneaOverviewZh,
   "enneagram-overview:zh-TW": enneaOverviewTw,
