@@ -18,6 +18,7 @@ describe("article body image alternative text", () => {
     const articleList: GetCmsArticlesResult = {
       items: [],
       pagination: { currentPage: 1, perPage: 100, total: 0, lastPage: 1 },
+      landingSurface: null,
     };
     const article: CmsArticle = {
       id: 69, slug: "enneagram-workplace-friction-core-motivations", locale,
