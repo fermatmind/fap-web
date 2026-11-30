@@ -10461,7 +10461,7 @@ html[lang="zh-TW"] :is(body, .font-sans) {
   font-family: var(--font-fm-sans), "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
 }
 
-@media (max-width: 767px) {
+@media screen and (max-width: 767px) {
   html:has([data-assessment-cookie-banner="true"]) {
     scroll-padding-block-end: var(--fm-assessment-cookie-clearance, 0px);
   }
