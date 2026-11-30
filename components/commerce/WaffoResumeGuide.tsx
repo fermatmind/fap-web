@@ -52,11 +52,15 @@ export function WaffoResumeGuide({ link, traditional, onRefresh, onClose }: {
       </p>
       <ol className="my-6 space-y-3 p-0">
         <li className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-3">
-          <Ellipsis aria-hidden="true" className="size-9 shrink-0 rounded-full bg-white/15 p-1.5" />
+          <span aria-hidden="true" className="grid size-9 shrink-0 place-items-center rounded-full bg-white/15">
+            <Ellipsis className="size-6" />
+          </span>
           <span className="font-semibold">{t("点击右上角「⋯」", "點擊右上角「⋯」")}</span>
         </li>
         <li className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-3">
-          <Compass aria-hidden="true" className="size-9 shrink-0 rounded-full bg-blue-500/20 p-1.5 text-blue-300" />
+          <span aria-hidden="true" className="grid size-9 shrink-0 place-items-center rounded-full bg-blue-500/20 text-blue-300">
+            <Compass className="size-6" />
+          </span>
           <span><strong>{t("选择「在默认浏览器中打开」", "選擇「在預設瀏覽器中開啟」")}</strong>
             <small className="block text-slate-300">Safari / {traditional ? "瀏覽器" : "浏览器"} · Open in Default Browser</small>
           </span>
