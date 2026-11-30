@@ -48,6 +48,7 @@ import { manufacturingMechatronicsComparisonEnSpec } from "./manufacturingMechat
 import { manufacturingMechatronicsComparisonZhTwSpec } from "./manufacturingMechatronicsComparisonZhTw";
 import { dieteticNutritionComparisonEnSpec } from "./dieteticNutritionComparisonEn";
 import { dieteticNutritionComparisonZhTwSpec } from "./dieteticNutritionComparisonZhTw";
+import { wave2ComparisonSpecs } from "./wave2/index";
 
 const MODULAR_COMPARISON_SPECS: readonly ModularComparisonSpec[] = [
   infosecComparisonZhSpec,
@@ -95,6 +96,7 @@ const MODULAR_COMPARISON_SPECS: readonly ModularComparisonSpec[] = [
   manufacturingMechatronicsComparisonZhTwSpec,
   dieteticNutritionComparisonEnSpec,
   dieteticNutritionComparisonZhTwSpec,
+  ...wave2ComparisonSpecs,
 ];
 
 export function listModularComparisonSpecs(): readonly ModularComparisonSpec[] {

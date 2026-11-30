@@ -128,7 +128,9 @@ export type ModularThirtyDayPluginSpec = {
 export type ModularDesktopExerciseSpec = {
   sectionTitle: string;
   summary: string;
+  collapseAnswersInitially?: boolean;
   publicLinksHeading?: string;
+  showPublicLinkNotes?: boolean;
   factSummaryHeading?: string;
   factSummarySegments?: readonly { text: string; tone?: "strong" | "code" }[];
   factSummary?: string;

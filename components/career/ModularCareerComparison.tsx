@@ -450,6 +450,7 @@ export function ModularCareerComparison({
   }, [selectedSkills, selectedConditions, spec.checklist]);
 
   const { desktopExercise, matrix } = spec;
+  const [matrixSummary, ...matrixNotes] = splitParagraphs(matrix.summary);
   const ui = UI_COPY[locale] ?? UI_COPY.zh;
   const factParagraphs = desktopExercise.factSummary ? splitParagraphs(desktopExercise.factSummary) : [];
   const topologyLayout = useMemo(() => buildTopologySvgLayout(spec.topology), [spec.topology]);
@@ -862,7 +863,7 @@ export function ModularCareerComparison({
                 <h2 className="text-xl font-bold sm:text-2xl">{view.sectionByKey.matrix.heading}</h2>
                 <p className="text-sm text-[var(--mc-muted)]">
                   <strong className="text-[var(--mc-text)]">{ui.oneLineConclusion}</strong>
-                  {spec.matrix.summary}
+                  {matrixSummary}
                 </p>
               </div>
               {hasExtraMatrixRows && (
@@ -880,7 +881,6 @@ export function ModularCareerComparison({
                 </button>
               )}
             </div>
-
             <div className="overflow-hidden rounded-2xl border border-[var(--mc-border)] bg-[var(--mc-card)]">
               <div role="region" aria-label={ui.matrixRegionAriaLabel(matrix.rows.length)} tabIndex={0} className={styles.tableWrap}>
                 <table id="core-comparison-matrix-table" className="w-full border-collapse text-left text-xs sm:text-sm">
@@ -932,6 +932,11 @@ export function ModularCareerComparison({
                 </div>
               )}
             </div>
+            {matrixNotes.map((paragraph, index) => (
+              <p key={index} className="text-sm leading-7 text-[var(--mc-muted)]">
+                {paragraph}
+              </p>
+            ))}
           </section>
         )}
 
@@ -1428,6 +1433,9 @@ export function ModularCareerComparison({
                       >
                         {link.label}
                       </a>
+                      {desktopExercise.showPublicLinkNotes && link.note && (
+                        <span>{` (${link.note})`}</span>
+                      )}
                     </span>
                   ))}
                 </div>
@@ -1462,7 +1470,7 @@ export function ModularCareerComparison({
               </div>
 
               <details
-                open
+                open={!desktopExercise.collapseAnswersInitially}
                 className={`${styles.detailsReset} ${styles.printAllowBreak} rounded-xl border border-[var(--mc-border)] bg-[var(--mc-surface)] p-4`}
               >
                 <summary className="flex cursor-pointer items-center justify-between gap-4 text-xs font-semibold sm:text-sm">
@@ -1585,7 +1593,11 @@ export function ModularCareerComparison({
                       ▾
                     </span>
                   </summary>
-                  <p className="mt-2 text-xs leading-6 text-[var(--mc-muted)] sm:text-sm">{faq.answer}</p>
+                  {splitParagraphs(faq.answer).map((paragraph, paragraphIndex) => (
+                    <p key={paragraphIndex} className="mt-2 text-xs leading-6 text-[var(--mc-muted)] sm:text-sm">
+                      {paragraph}
+                    </p>
+                  ))}
                 </details>
               ))}
             </div>

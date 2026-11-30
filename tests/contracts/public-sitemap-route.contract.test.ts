@@ -66,7 +66,8 @@ describe("public sitemap route", () => {
   it("lists exactly the released comparison cohort with source dates in root and career XML", async () => {
     vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", "1");
     const specs = listModularComparisonSpecs();
-    expect(specs).toHaveLength(45);
+    expect(specs).toHaveLength(45 + 207);
+    expect(new Set(specs.map(({ pairId }) => pairId)).size).toBe(15 + 69);
     const expected = specs.map(({ locale, pairId, dateModified }) => [
       `${locale}/career-compare/${pairId}`,
       new Date(dateModified).toISOString(),
@@ -88,7 +89,7 @@ describe("public sitemap route", () => {
       const xml = await response.text();
       const comparisons = [...xml.matchAll(/<loc>https:\/\/fermatmind\.com\/([^<]*\/career-compare\/[^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)];
       expect(comparisons.map(([, path, lastmod]) => [path, lastmod]).sort()).toEqual(expected);
-      expect(xml.match(/\/career-compare(?:\/|<)/g)).toHaveLength(45);
+      expect(xml.match(/\/career-compare(?:\/|<)/g)).toHaveLength(45 + 207);
     }
     for (const name of PUBLIC_SITEMAP_FAMILIES.filter((name) => name !== "career")) {
       expect(await (await family(name)).text()).not.toContain("/career-compare");

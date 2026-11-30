@@ -2,6 +2,7 @@ import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { ModularCareerComparison } from "@/components/career/ModularCareerComparison";
 import { resolveFixedComparisonPair } from "@/lib/career/fixedComparisonPreview";
+import interestRelease from "@/lib/career/interestRelease.json";
 import {
   buildModularComparisonView,
   pruneModularComparisonSpec,
@@ -12,10 +13,88 @@ import {
 } from "@/lib/career/modularComparison";
 import { infosecComparisonZhSpec } from "@/lib/career/modularComparisons/infosecComparisonZh";
 import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { wave2ComparisonSpecs } from "@/lib/career/modularComparisons/wave2";
 
 const pair = resolveFixedComparisonPair(infosecComparisonZhSpec.pairId)!;
 
 describe("ModularCareerComparison v5.0 master contract", () => {
+  it("distinguishes the three highest Wave 2 interest dimensions from a different profile code", () => {
+    const labels = {
+      zh: { top: "霍兰德 前三维", code: "档案码" },
+      en: { top: "Holland top 3", code: "profile code" },
+      "zh-TW": { top: "何倫 前三維", code: "檔案碼" },
+    };
+    const careers: Record<string, { interest: string; interestVector: number[] }> = interestRelease.careers;
+
+    expect(wave2ComparisonSpecs).toHaveLength(207);
+    for (const spec of wave2ComparisonSpecs) {
+      const [slugA, slugB] = spec.pairId.split("-vs-");
+      const roles = [[slugA, spec.hero.roleA], [slugB, spec.hero.roleB]] as const;
+      const label = labels[spec.locale];
+      for (const [slug, role] of roles) {
+        const { interest, interestVector } = careers[slug];
+        const top = Array.from("RIASEC", (dimension, index) => ({ dimension, score: interestVector[index] }))
+          .sort((a, b) => b.score - a.score)
+          .slice(0, 3)
+          .map(({ dimension }) => dimension)
+          .join("");
+        const expected = top === interest
+          ? `${label.top} ${top}`
+          : `${label.top} ${top} · ${label.code} ${interest}`;
+        expect(role.riasecLabel, `${spec.locale}: ${slug}`).toBe(expected);
+      }
+    }
+  });
+
+  it("keeps Wave 2 answers collapsed with the exercise tasks still available", () => {
+    const wave2 = listModularComparisonSpecs().find(
+      (spec) => spec.locale === "zh" && spec.pairId === "acupuncturists-vs-physical-therapists"
+    )!;
+    const wave2Pair = resolveFixedComparisonPair(wave2.pairId)!;
+    const pluginFlags = { ai: false, thirtyDay: false };
+    const { container, rerender } = render(
+      <ModularCareerComparison spec={wave2} locale="zh" pair={wave2Pair} pluginFlags={pluginFlags} />
+    );
+    const exercise = container.querySelector("#sec-trial")!;
+    const answers = exercise.querySelector("details")!;
+    expect(answers).not.toHaveAttribute("open");
+    expect(answers).toHaveTextContent(wave2.desktopExercise.sampleAnswerA);
+    expect(answers).not.toHaveTextContent(wave2.desktopExercise.taskA.instruction);
+    expect(exercise).toHaveTextContent(wave2.desktopExercise.taskA.instruction);
+
+    rerender(
+      <ModularCareerComparison spec={infosecComparisonZhSpec} locale="zh" pair={pair} pluginFlags={pluginFlags} />
+    );
+    expect(container.querySelector("#sec-trial details")).toHaveAttribute("open");
+  });
+
+  it("renders desktop exercise source notes when the exercise opts in", () => {
+    const note = "Read the dates on the record before comparing them.";
+    const desktopExercise = {
+      ...infosecComparisonZhSpec.desktopExercise,
+      publicLinks: [{ label: "Public evidence", href: "https://example.com/record", note }],
+    };
+    const { container, rerender } = render(
+      <ModularCareerComparison
+        spec={{ ...infosecComparisonZhSpec, desktopExercise }}
+        locale="zh"
+        pair={pair}
+        pluginFlags={{ ai: false, thirtyDay: false }}
+      />
+    );
+    expect(container.querySelector("#sec-trial")?.textContent).not.toContain(note);
+    rerender(
+      <ModularCareerComparison
+        spec={{ ...infosecComparisonZhSpec, desktopExercise: { ...desktopExercise, showPublicLinkNotes: true } }}
+        locale="zh"
+        pair={pair}
+        pluginFlags={{ ai: false, thirtyDay: false }}
+      />
+    );
+    expect(container.querySelector("#sec-trial")?.textContent).toContain(note);
+    expect(container.querySelector("[data-fixed-comparison-faq]")?.textContent).not.toContain(note);
+  });
+
   it.each([
     ["en", [": ", "? ", ": ", "! ", ": "]],
     ["zh-TW", ["：", "？", "：", "！", "："]],
