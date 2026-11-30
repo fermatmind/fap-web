@@ -1154,6 +1154,7 @@ export type CheckoutResponse = {
   order_no?: string;
   attempt_id?: string;
   payment_recovery_token?: string | null;
+  payment_resume_token?: string | null;
   wait_url?: string | null;
   result_url?: string | null;
   checkout_url?: string;
@@ -1175,6 +1176,7 @@ export type CheckoutResponse = {
 export type CheckoutRegion = "CN_MAINLAND" | "US" | "EU";
 
 export type OrderStatusResponse = {
+  payment_resume_token?: string | null;
   ok?: boolean;
   order_no?: string;
   attempt_id?: string;
@@ -3940,12 +3942,14 @@ export async function getOrderStatus({
   anonId,
   includePaymentAction,
   paymentRecoveryToken,
+  recoveryHeaderOnly,
   locale,
 }: {
   orderNo: string;
   anonId?: string;
   includePaymentAction?: boolean;
   paymentRecoveryToken?: string;
+  recoveryHeaderOnly?: boolean;
   locale?: string;
 }): Promise<OrderStatusResponse> {
   const resolvedAnonId = resolveAnonId(anonId);
@@ -3954,7 +3958,7 @@ export async function getOrderStatus({
     params.set("include_payment_action", "1");
   }
   const normalizedPaymentRecoveryToken = normalizeOptionalString(paymentRecoveryToken) ?? undefined;
-  if (normalizedPaymentRecoveryToken) {
+  if (normalizedPaymentRecoveryToken && !recoveryHeaderOnly) {
     params.set("payment_recovery_token", normalizedPaymentRecoveryToken);
   }
   if (locale) {

@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { createCheckoutOrOrder } from "@/lib/api/v0_3";
+import { buildWaffoResumePath, isMobileCheckout } from "@/lib/commerce/waffoResume";
 import { resolveCheckoutAction } from "@/lib/commerce/checkoutAction";
 import { writePendingOrder } from "@/lib/commerce/pendingOrder";
 import { buildApiUrl } from "@/lib/api-base";
@@ -14,6 +15,10 @@ import styles from "./CareerAssessmentResult.module.css";
 import type { Career94Market, Career94Offer, Career94Result } from "./career94-api";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import type { Locale } from "./CareerAssessmentForm";
+
+const subscribeToBrowser = () => () => {};
+const readMobile = () => isMobileCheckout(navigator.userAgent);
+const readServerMobile = () => false;
 
 function offerLabel(offer: Career94Offer, zh: boolean): string {
   const channel = offer.provider === "alipay" ? (zh ? "支付宝" : "Alipay")
@@ -43,6 +48,8 @@ async function launchCheckout(offer: Career94Offer, attemptId: string, locale: D
     const redirect = normalizeCommercePaymentRedirectUrl((await response.json()).redirect_url, "alipay");
     if (!redirect) throw new Error("CHECKOUT_UNAVAILABLE");
     window.location.assign(redirect);
+  } else if (action.provider === "waffo" && isMobileCheckout(navigator.userAgent)) {
+    navigate(buildWaffoResumePath(locale, action.orderNo, order.payment_resume_token));
   } else if (action.kind === "redirect") window.location.assign(action.url);
   else if (action.payType === "html" && action.payValue) window.location.assign(action.payValue);
   else navigate(`/${locale}/pay/wait?order_no=${encodeURIComponent(action.orderNo)}`);
@@ -102,6 +109,10 @@ export function Career94Checkout({ locale, attemptId, offers, displayLocale = lo
   const failure = zh ? copy("暂时无法发起支付。请重试或查看已有订单。", "暫時無法發起付款。請重試或查看現有訂單。") : "Checkout is unavailable. Try again or check your existing order.";
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
+  const mobile = useSyncExternalStore(subscribeToBrowser, readMobile, readServerMobile);
+  const displayedOffers = displayLocale === "zh" && mobile
+    ? [...offers].sort((a, b) => Number(b.provider === "alipay" && b.currency === "CNY") - Number(a.provider === "alipay" && a.currency === "CNY"))
+    : offers;
 
   async function checkout(offer: Career94Offer) {
     setBusy(true);
@@ -115,7 +126,7 @@ export function Career94Checkout({ locale, attemptId, offers, displayLocale = lo
   }
 
   return <div className={styles.purchase}>
-    {offers.map(offer => {
+    {displayedOffers.map(offer => {
       return <button key={`${offer.provider}:${offer.sku}`} type="button" className={styles.cta} onClick={() => { onPaymentClick?.(); void checkout(offer); }} disabled={busy}>
         {busy ? (zh ? copy("正在打开收银台…", "正在開啟收銀台…") : "Opening checkout…") : (displayLocale === "zh-TW" ? offerLabel(offer, zh).replace("支付宝", "支付寶").replace("海外银行卡", "海外銀行卡") : offerLabel(offer, zh))}
       </button>;
@@ -124,6 +135,7 @@ export function Career94Checkout({ locale, attemptId, offers, displayLocale = lo
       <Link href={`/${displayLocale}/support/payment-refund`}>{zh ? "退款政策" : "refund policy"}</Link>
       {zh ? "。" : "."}
     </p>
+    {offers.some(offer => offer.provider === "waffo") && <p>{zh ? copy("使用 Waffo 支付时，收银台可能会请你填写接收收据的邮箱。", "使用 Waffo 付款時，收銀台可能會請你填寫接收收據的電子郵件。") : "Waffo may ask for an email address to send your receipt."}</p>}
     {offers.some(offer => offer.currency === "USD") && <p>{zh ? copy("发卡机构可能按本币结算。", "發卡機構可能按本幣結算。") : "Your card issuer may convert the charge to your local currency."}</p>}
     {failed && <p role="alert">{failure}{" "}<Link href={`/${displayLocale}/account?section=orders`}>{zh ? copy("我的订单", "我的訂單") : "My orders"}</Link></p>}
   </div>;

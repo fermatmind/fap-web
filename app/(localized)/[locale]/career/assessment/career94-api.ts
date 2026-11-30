@@ -1,3 +1,4 @@
+import { readResultAccessTokenForAttempt } from "@/lib/result/resultAccessTokenHandoff";
 import { careerGuestHeaders } from "@/lib/commerce/guestOwnership";
 import { resolveApiBaseUrl } from "@/lib/api-base";
 import { ApiError } from "@/lib/api-client";
@@ -31,6 +32,7 @@ export type Career94Result = {
 export const careerAssessmentEndpoint = `${process.env.NODE_ENV === "development" ? "/api" : resolveApiBaseUrl()}/v0.5/career-assessment`;
 
 export async function requestCareer94Result(path: string, body?: object, signal?: AbortSignal): Promise<Career94Result> {
+  const resultToken = !body ? readResultAccessTokenForAttempt(path.slice(1)) : null;
   await ensureFmTokenReady({ locale: typeof document !== "undefined" ? document.documentElement.lang : "en" });
   return runWithGuestTokenRetry({ runner: async () => {
     const token = getFmToken();
@@ -40,7 +42,7 @@ export async function requestCareer94Result(path: string, body?: object, signal?
       cache: "no-store",
       credentials: "omit",
       method: body ? "POST" : "GET",
-      headers: { ...careerGuestHeaders(Boolean(body)), Authorization: `Bearer ${token}`, ...(body ? { "Content-Type": "application/json" } : {}) },
+      headers: { ...careerGuestHeaders(Boolean(body)), Authorization: `Bearer ${token}`, ...(resultToken ? { "X-Result-Access-Token": resultToken } : {}), ...(body ? { "Content-Type": "application/json" } : {}) },
       body: body ? JSON.stringify(body) : undefined,
       signal: signal ?? AbortSignal.timeout(15000),
     });

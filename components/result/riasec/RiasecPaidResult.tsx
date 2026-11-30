@@ -38,7 +38,7 @@ export function RiasecPaidResult({ data, purchase, locale, pdfAction }: { data: 
       : <UnlockReportExperience model={model} locale={locale}
         mobilePurchase={mobilePurchase}
         sampleHref={sampleHref}
-        purchase={existing ? <p role="status">{purchase.payment_state === "refunded" ? t("此订单已退款。", "此訂單已退款。", "This order was refunded.") : t("此报告已有订单。", "此報告已有訂單。", "This report has an existing order.")}{" "}<Link className="underline" href={`/${locale}/pay/wait?order_no=${encodeURIComponent(purchase.order_no!)}`}>{t("查看订单", "查看訂單", "View order")}</Link></p>
+        purchase={existing ? <p role="status">{purchase.payment_state === "refunded" ? t("此订单已退款。", "此訂單已退款。", "This order was refunded.") : t("此报告已有订单。", "此報告已有訂單。", "This report has an existing order.")}{" "}<Link className="underline" href={`/${locale}/pay/wait?order_no=${encodeURIComponent(purchase.order_no!)}`}>{["created", "pending"].includes(purchase.payment_state ?? "") ? t("继续当前订单支付", "繼續支付原訂單", "Continue payment") : t("查看订单", "查看訂單", "View order")}</Link></p>
           : <Career94Checkout locale={sourceLocale} displayLocale={locale} attemptId={purchase.attempt_id} offers={purchase.offers} onPaymentClick={() => observe("payment_clicked")} />} />}
   </div>;
 }
