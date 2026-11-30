@@ -72,6 +72,7 @@ describe("analytics SEO metadata sitemap canonical governance", () => {
       "/account",
       "/account/*",
       "/result/*",
+      "/career/assessment/result/*",
       "/orders/*",
       "/share/*",
       "/pay/*",
@@ -102,6 +103,8 @@ describe("analytics SEO metadata sitemap canonical governance", () => {
       "/zh/payment/stripe/success",
       "/zh/tests/mbti-personality-test-16-personality-types/take",
       "/zh/career/assessment/take",
+      "/zh-TW/career/assessment/result/11111111-2222-4333-8444-555555555555",
+      "/en/career/assessment/result/11111111-2222-4333-8444-555555555555/report",
     ]) {
       expect(isSharedDiscoverabilityDeniedPath(sample), sample).toBe(true);
       expect(shouldNoindex(sample, "zh"), sample).toBe(true);

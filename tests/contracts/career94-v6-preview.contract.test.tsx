@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import questionContract from "./fixtures/career94-question-contract.json";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it } from "vitest";
@@ -30,8 +31,8 @@ describe("Career94 final local result", () => {
   beforeEach(() => sessionStorage.clear());
 
   it("matches all 94 signed questionnaire items, reverse keys, real axes and context enums", () => {
-    const file = process.env.CAREER94_QUESTION_BANK_PATH ?? "/Users/rainie/Desktop/GitHub/fap-api/backend/resources/assessment/career-v1/questions.json";
-    const source = JSON.parse(readFileSync(file, "utf8")) as { items: { id: string; axis: string; section: string; reverse?: boolean; options?: Record<string, { "zh-CN": string }> }[] };
+    const file = process.env.CAREER94_QUESTION_BANK_PATH;
+    const source = (file ? JSON.parse(readFileSync(file, "utf8")) : questionContract) as { items: { id: string; axis: string; section: string; reverse?: boolean; options?: Record<string, { "zh-CN": string }> }[] };
     expect(source.items.map(({ section }) => section)).toEqual([...Array(42).fill("interest"), ...Array(20).fill("style"), ...Array(24).fill("value"), ...Array(8).fill("context")]);
     expect(source.items.slice(42, 62).filter(item => item.reverse).map(item => Number(item.id.slice(-3)))).toEqual([53, 54, 56, 57, 58, 59, 60, 61, 62]);
     for (const sample of samples) {
