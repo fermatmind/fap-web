@@ -455,14 +455,34 @@ describe("ENNEAGRAM-PUBLIC-AUTHORITY-V2-FRONTEND-CONSUMER-21", () => {
       hasBackendEnneagramMetadataAuthority("en", CORE_ENTRY, asset?.canonicalPath ?? "", asset!.hreflang)
     ).toBe(false);
 
-    for (const route of [
-      "app/(localized)/[locale]/personality/enneagram/page.tsx",
-      "app/(localized)/[locale]/personality/enneagram/[...slug]/page.tsx",
-    ]) {
-      const source = fs.readFileSync(path.join(ROOT, route), "utf8");
-      const schemaGate = source.slice(source.indexOf("const schemaEligible"), source.indexOf("const pageJsonLd"));
-      expect(schemaGate).toContain("hasBackendEnneagramMetadataAuthority");
-      expect(schemaGate).toContain("isEnneagramAuthoritySchemaEligible");
+    const { default: Page } = await import("@/app/(localized)/[locale]/personality/enneagram/[...slug]/page");
+    const { container } = render(await Page({ params: Promise.resolve({ locale: "en", slug: ["type-5"] }) }));
+    expect(container.querySelector('[type="application/ld+json"]')).toBeNull();
+    expect(container.querySelector("[data-encyclopedia]")).toBeNull();
+    expect(screen.getByText("Backend supplied public body.")).toBeInTheDocument();
+  });
+
+  it.each([false, true])("keeps the CMS v1 runtime gate separate from V2 citations (%s)", async (runtimeEligible) => {
+    const authority = v2Authority();
+    const evidence = authority.visible_evidence as Record<string, unknown>;
+    vi.stubGlobal("fetch", vi.fn(async () => jsonResponse({
+      ok: true,
+      personality_public_content_asset_v1: v1Asset({ schema_runtime_eligible: runtimeEligible }),
+      personality_public_content_asset_v2: v2Authority({ visible_evidence: { ...evidence, claim_mapping: [] } }),
+    })));
+    const { default: Page } = await import("@/app/(localized)/[locale]/personality/enneagram/[...slug]/page");
+    const { container } = render(await Page({ params: Promise.resolve({ locale: "en", slug: ["type-5"] }) }));
+    expect(screen.getByText("Backend supplied public body.")).toBeInTheDocument();
+    const scripts = container.querySelectorAll('[type="application/ld+json"]');
+    expect(scripts).toHaveLength(runtimeEligible ? 1 : 0);
+    if (runtimeEligible) {
+      const graph = JSON.parse(scripts[0].textContent!)["@graph"];
+      const article = graph.find((node: { "@type": string }) => node["@type"] === "Article");
+      expect(article.citation).toContain("https://www.enneagraminstitute.com/type-5/");
+      expect(article.citation).not.toContain("https://example.org/enneagram-source");
+      expect(article).not.toHaveProperty("datePublished");
+      expect(container.querySelector("#faq")).not.toBeNull();
+      expect(container.querySelectorAll("[data-seed-faq]")).toHaveLength(5);
     }
   });
 

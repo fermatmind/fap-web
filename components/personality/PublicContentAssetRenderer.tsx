@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, ShieldCheck } from "lucide-react";
 import { SanitizedCmsHtml } from "@/components/content/SanitizedCmsHtml";
+import { enneagramTypeLabel } from "@/lib/personality/enneagramPublicRoutes";
 import { PublicReviewStatus } from "@/components/public-content/PublicReviewStatus";
 import { buttonVariants } from "@/components/ui/button";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
@@ -77,17 +78,24 @@ export function PublicContentAssetRenderer({
   asset,
   locale,
   embedded = false,
+  localizeTypeLinks = false,
 }: {
   asset: PersonalityPublicContentAsset;
   locale: AssetDisplayLocale;
   embedded?: boolean;
+  localizeTypeLinks?: boolean;
 }) {
   const Root = embedded || locale === "zh-TW" ? "div" : "main";
   const Title = embedded ? "h2" : "h1";
   const testCta = frameworkCta(asset, locale);
   const visibleSections = asset.sections.filter(hasRenderableSectionBody);
   const visibleFaq = asset.faq.filter((item) => item.question && item.answer);
-  const visibleLinks = asset.internalLinks.filter((item) => item.label && item.href);
+  const visibleLinks = asset.internalLinks.filter((item) => item.label && item.href).map(item => {
+    if (asset.framework !== "enneagram" || locale === "en") return item;
+    const type = /^Type ([1-9])$/u.exec(item.label.trim())?.[1];
+    if (!type || (!localizeTypeLinks && type !== "5")) return item;
+    return { ...item, label: enneagramTypeLabel(locale, type) };
+  });
   const boundary = asset.methodBoundary;
   const authority = asset.authorityV2;
   const visibleEvidence = authority?.visibleEvidence.eligible ? authority.visibleEvidence : null;
@@ -330,9 +338,7 @@ export function PublicContentAssetRenderer({
                     prefetch={false}
                     className="group flex items-center justify-between rounded-xl border border-[var(--fm-border)] px-4 py-3 text-sm font-medium text-[var(--fm-text)] transition hover:border-[var(--fm-trust-blue)] hover:text-[var(--fm-trust-blue)]"
                   >
-                    <span>{asset.framework === "enneagram" && item.label === "Type 5" && locale !== "en"
-                      ? locale === "zh-TW" ? "九型人格 5 號" : "九型人格 5 号"
-                      : item.label}</span>
+                    <span>{item.label}</span>
                     <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden="true" />
                   </Link>
                 ))}

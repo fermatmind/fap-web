@@ -6,6 +6,7 @@ import glossary from "@/core-encyclopedia-kb/terminology/trilingual-glossary.v1.
 import { markets, projectionSchema } from "@/core-encyclopedia-kb/schemas/entities";
 import { careerEvidence, readEncyclopedia, sourceList } from "@/lib/encyclopedia/content";
 import { encyclopediaEntry, encyclopediaLocales, publishedJungArchetypes } from "@/lib/encyclopedia/registry";
+import { seedGraph } from "@/lib/encyclopedia/metadata";
 import { learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
 import { staticEvidenceShards } from "@/lib/encyclopedia/staticAssets";
 import { hasReleasedCareerInterestCode, traditionalInterestReleaseCodes } from "@/lib/career/interestReleaseCodes";
@@ -15,9 +16,9 @@ import { traditionalPath } from "@/lib/i18n/traditionalRoutes";
 import legacyInterest from "@/lib/career/interestRelease.json";
 
 describe("Core encyclopedia manifest and Phase 0 preservation", () => {
-  it("binds exactly 26 canonical trilingual page groups to complete authored data", () => {
+  it("binds exactly 35 canonical trilingual page groups to complete authored data", () => {
     const paths = new Set<string>();
-    expect(manifest.entries).toHaveLength(26);
+    expect(manifest.entries).toHaveLength(35);
     for (const entry of manifest.entries) {
       for (const locale of encyclopediaLocales) {
         const path = entry.canonicalPaths[locale];
@@ -77,7 +78,7 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
         }
       }
     }
-    expect(paths.size).toBe(78);
+    expect(paths.size).toBe(105);
   });
 
   it("keeps all market shards source-bound, below 650 bytes and free of cross-market salaries", () => {
@@ -152,6 +153,40 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
       const overview = readEncyclopedia(locale, "/" + locale + "/learn/jung-archetypes")!;
       expect(Object.values(overview.page.tables[0].destinations ?? {}).sort())
         .toEqual(slugs.map(slug => "/learn/jung-archetypes/" + slug));
+    }
+  });
+
+  it("gives the Enneagram overview nine local term links and a single graph FAQ", () => {
+    const suffix = "/personality/enneagram";
+    const paths = Array.from({ length: 9 }, (_, i) => suffix + "/type-" + (i + 1));
+    for (const locale of encyclopediaLocales) {
+      const path = "/" + locale + suffix;
+      const data = readEncyclopedia(locale, path)!;
+      const graph = seedGraph(data, locale, [{ text: data.page.title, path }])["@graph"];
+      const tableLinks = data.page.tables.flatMap(table => Object.values(table.destinations ?? {}));
+      expect(tableLinks.sort()).toEqual(paths);
+      const set = graph.find(node => node["@type"] === "DefinedTermSet");
+      expect(set?.hasDefinedTerm).toMatchObject(paths.map(typePath => ({
+        "@type": "DefinedTerm",
+        url: "https://fermatmind.com/" + locale + typePath,
+      })));
+      expect(graph.filter(node => node["@type"] === "FAQPage")).toHaveLength(1);
+      expect(graph.find(node => node["@type"] === "FAQPage")?.mainEntity).toHaveLength(data.page.faq.length);
+      expect(graph.some(node => node["@type"] === "Dataset")).toBe(false);
+    }
+  });
+
+  it("adds Enneagram sitemap alternates only when CMS includes the three members", () => {
+    const suffix = "/personality/enneagram";
+    const url = (locale: string) => "https://fermatmind.com/" + locale + suffix;
+    const alternates = { "zh-CN": url("zh"), "zh-TW": url("zh-TW"), en: url("en"), "x-default": url("en") };
+    const base = [url("en"), url("zh")].map(loc => ({ loc }));
+    const incomplete = buildCompletePublicSitemapEntries(base);
+    expect(incomplete.find(row => row.loc === url("en"))?.alternates).toBeUndefined();
+    expect(incomplete.some(row => row.loc === url("zh-TW"))).toBe(false);
+    const complete = buildCompletePublicSitemapEntries([...base, { loc: url("zh-TW") }]);
+    for (const loc of new Set(Object.values(alternates))) {
+      expect(complete.find(row => row.loc === loc)?.alternates).toEqual(alternates);
     }
   });
 

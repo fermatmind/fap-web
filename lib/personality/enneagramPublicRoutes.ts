@@ -76,6 +76,10 @@ export const ENNEAGRAM_PUBLIC_ROUTE_ENTRIES: readonly EnneagramPublicRouteEntry[
   ...INSTINCTUAL_SUBTYPE_ENTRIES,
 ] as const;
 
+export function enneagramTypeLabel(locale: Locale | "zh-TW", code: string) {
+  return locale === "zh-TW" ? `九型人格 ${code} 號` : locale === "zh" ? `九型人格 ${code} 号` : `Type ${code}`;
+}
+
 export function buildEnneagramPublicContentPath(locale: Locale, entry: EnneagramPublicRouteEntry): string {
   return `/${locale}/personality/enneagram${entry.pathSuffix}`;
 }

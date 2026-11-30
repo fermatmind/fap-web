@@ -1,4 +1,4 @@
-import { encyclopediaSitemapEntries, learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
+import { encyclopediaSitemapEntries, enneagramEncyclopediaSitemapAlternates, learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
 import { traditionalCombinationCodes } from "@/lib/career/interestDirectoryRoutes";
 import { supportDetailPath } from "@/lib/support/publicPaths";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
@@ -328,6 +328,12 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
     for (const loc of [alternates["zh-CN"], alternates["zh-TW"], alternates.en]) {
       byLocation.set(loc, { ...byLocation.get(loc), loc, alternates });
     }
+  }
+  // CMS continues to own membership for existing Enneagram routes.
+  for (const alternates of enneagramEncyclopediaSitemapAlternates()) {
+    const locations = [...new Set(Object.values(alternates))];
+    if (!locations.every(loc => byLocation.has(loc))) continue;
+    for (const loc of locations) byLocation.set(loc, { ...byLocation.get(loc), loc, alternates });
   }
   for (const entry of encyclopediaSitemapEntries()) byLocation.set(entry.loc, { ...byLocation.get(entry.loc), ...entry });
   const completed = [...byLocation.values()].sort((left, right) => left.loc.localeCompare(right.loc));

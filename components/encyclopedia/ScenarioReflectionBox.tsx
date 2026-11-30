@@ -6,7 +6,11 @@ const labels = {
   en: ["A 14-day reflection", "Record the facts, expectations and response separately.", "For a career decision, use the career exploration worksheet."],
 };
 
-export function ScenarioReflectionBox({ locale, steps }: { locale: EncyclopediaLocale; steps: string[] }) {
+export function ScenarioReflectionBox({ locale, steps, showCareerWorksheet = true }: {
+  locale: EncyclopediaLocale;
+  steps: string[];
+  showCareerWorksheet?: boolean;
+}) {
   const [name, prompt, link] = labels[locale];
   return (
     <aside aria-labelledby="reflection-title" className="rounded-3xl border border-indigo-200 bg-indigo-50 p-5 sm:p-7">
@@ -15,7 +19,9 @@ export function ScenarioReflectionBox({ locale, steps }: { locale: EncyclopediaL
       <ol className="mt-3 list-decimal space-y-2 pl-6">
         {steps.map(step => <li key={step}>{step}</li>)}
       </ol>
-      <p className="mt-4 text-sm"><a href={"/" + locale + "/career/interest-worksheet"} className="underline">{link}</a></p>
+      {showCareerWorksheet && (
+        <p className="mt-4 text-sm"><a href={"/" + locale + "/career/interest-worksheet"} className="underline">{link}</a></p>
+      )}
     </aside>
   );
 }

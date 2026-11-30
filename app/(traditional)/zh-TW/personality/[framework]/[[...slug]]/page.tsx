@@ -66,8 +66,13 @@ export default async function TraditionalPersonalityAssetPage(props: Props) {
   const content = await loadPage(props);
   const canonical = content.kind === "mbti" ? content.reader.canonical : content.asset.canonicalPath;
   const suffix = canonical.slice("/zh-TW".length);
-  if (content.kind === "asset" && content.asset.framework === "enneagram" && encyclopediaEntry("zh-TW", canonical)) {
-    return <EncyclopediaPage locale="zh-TW" suffix={suffix} asset={content.asset} />;
+  if (content.kind === "asset" && content.asset.framework === "enneagram") {
+    const candidate = encyclopediaEntry("zh-TW", canonical);
+    const publishedEnhancement = content.asset.indexEligible && content.asset.schemaRuntimeEligible &&
+      content.asset.robots === "index,follow";
+    if (candidate && (publishedEnhancement || candidate.id === "type4" || candidate.id === "wing")) {
+      return <EncyclopediaPage locale="zh-TW" suffix={suffix} asset={content.asset} />;
+    }
   }
   const policies = canonical === "/zh-TW/personality/big-five"
     ? (await Promise.allSettled(["methodology", "source-review-policy"].map(async slug => {

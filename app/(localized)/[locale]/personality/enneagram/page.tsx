@@ -1,5 +1,7 @@
 import { withTraditionalPersonalityLanguageAlternates } from "@/lib/seo/personalityLanguageAlternates";
 import type { Metadata } from "next";
+import { EncyclopediaPage } from "@/components/encyclopedia/EncyclopediaPage";
+import { encyclopediaEntry } from "@/lib/encyclopedia/registry";
 import { notFound } from "next/navigation";
 import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
 import { PublicContentAssetRenderer } from "@/components/personality/PublicContentAssetRenderer";
@@ -107,6 +109,11 @@ export default async function EnneagramHubPage({
   }
 
   const pathname = buildEnneagramPublicContentPath(locale, entry);
+  const metadataAuthority = hasBackendEnneagramMetadataAuthority(locale, entry, asset.canonicalPath, asset.hreflang);
+  if (metadataAuthority && asset.schemaRuntimeEligible && asset.indexEligible && asset.robots === "index,follow" &&
+    encyclopediaEntry(locale, pathname)) {
+    return <EncyclopediaPage locale={locale} suffix="/personality/enneagram" asset={asset} />;
+  }
   const personalityHref = `/${locale}/personality`;
   const hubHref = buildEnneagramPublicContentPath(locale, { entityType: "hub", code: "enneagram", routeSlug: "", pathSuffix: "" });
   const breadcrumbItems = [
@@ -114,9 +121,7 @@ export default async function EnneagramHubPage({
     { name: localizedEnneagramLabel(locale), path: hubHref },
   ];
   const visibleFaq = asset.faq.filter((item) => item.question && item.answer);
-  const schemaEligible =
-    hasBackendEnneagramMetadataAuthority(locale, entry, asset.canonicalPath, asset.hreflang) &&
-    isEnneagramAuthoritySchemaEligible(asset);
+  const schemaEligible = metadataAuthority && isEnneagramAuthoritySchemaEligible(asset);
   const pageJsonLd = asset.schemaRuntimeEligible && schemaEligible
     ? withEnneagramVisibleAuthorityJsonLd(
         buildCollectionPageJsonLd({

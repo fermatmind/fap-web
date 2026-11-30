@@ -110,7 +110,11 @@ export default async function EnneagramSubPage({
   }
 
   const pathname = buildEnneagramPublicContentPath(locale, entry);
-  if (encyclopediaEntry(locale, pathname)) {
+  const metadataAuthority = hasBackendEnneagramMetadataAuthority(locale, entry, asset.canonicalPath, asset.hreflang);
+  const candidate = encyclopediaEntry(locale, pathname);
+  const publishedEnhancement = metadataAuthority && asset.schemaRuntimeEligible && asset.indexEligible &&
+    asset.robots === "index,follow";
+  if (candidate && (publishedEnhancement || candidate.id === "type4" || candidate.id === "wing")) {
     return <EncyclopediaPage locale={locale} suffix={pathname.slice(locale.length + 1)} asset={asset} />;
   }
   const personalityHref = `/${locale}/personality`;
@@ -122,9 +126,7 @@ export default async function EnneagramSubPage({
     { name: asset.title, path: pathname },
   ];
   const visibleFaq = asset.faq.filter((item) => item.question && item.answer);
-  const schemaEligible =
-    hasBackendEnneagramMetadataAuthority(locale, entry, asset.canonicalPath, asset.hreflang) &&
-    isEnneagramAuthoritySchemaEligible(asset);
+  const schemaEligible = metadataAuthority && isEnneagramAuthoritySchemaEligible(asset);
   const pageJsonLd = schemaEligible
     ? withEnneagramVisibleAuthorityJsonLd(
         buildWebPageJsonLd({

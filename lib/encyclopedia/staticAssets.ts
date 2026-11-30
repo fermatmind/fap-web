@@ -87,7 +87,62 @@ import fieldGuideEn from "@/core-encyclopedia-kb/entities/career-planning/learn/
 import fieldGuideZh from "@/core-encyclopedia-kb/entities/career-planning/learn/work-style-conditions-field-guide.zh.json";
 import fieldGuideTw from "@/core-encyclopedia-kb/entities/career-planning/learn/work-style-conditions-field-guide.zh-TW.json";
 
+import enneaOverviewEn from "@/core-encyclopedia-kb/entities/enneagram/overview.en.json";
+import enneaOverviewZh from "@/core-encyclopedia-kb/entities/enneagram/overview.zh.json";
+import enneaOverviewTw from "@/core-encyclopedia-kb/entities/enneagram/overview.zh-TW.json";
+import type1En from "@/core-encyclopedia-kb/entities/enneagram/types/type-1.en.json";
+import type1Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-1.zh.json";
+import type1Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-1.zh-TW.json";
+import type2En from "@/core-encyclopedia-kb/entities/enneagram/types/type-2.en.json";
+import type2Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-2.zh.json";
+import type2Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-2.zh-TW.json";
+import type3En from "@/core-encyclopedia-kb/entities/enneagram/types/type-3.en.json";
+import type3Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-3.zh.json";
+import type3Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-3.zh-TW.json";
+import type5En from "@/core-encyclopedia-kb/entities/enneagram/types/type-5.en.json";
+import type5Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-5.zh.json";
+import type5Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-5.zh-TW.json";
+import type6En from "@/core-encyclopedia-kb/entities/enneagram/types/type-6.en.json";
+import type6Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-6.zh.json";
+import type6Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-6.zh-TW.json";
+import type7En from "@/core-encyclopedia-kb/entities/enneagram/types/type-7.en.json";
+import type7Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-7.zh.json";
+import type7Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-7.zh-TW.json";
+import type8En from "@/core-encyclopedia-kb/entities/enneagram/types/type-8.en.json";
+import type8Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-8.zh.json";
+import type8Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-8.zh-TW.json";
+import type9En from "@/core-encyclopedia-kb/entities/enneagram/types/type-9.en.json";
+import type9Zh from "@/core-encyclopedia-kb/entities/enneagram/types/type-9.zh.json";
+import type9Tw from "@/core-encyclopedia-kb/entities/enneagram/types/type-9.zh-TW.json";
+
 export const localizedSeedFiles: Record<string, unknown> = {
+  "enneagram-overview:en": enneaOverviewEn,
+  "enneagram-overview:zh": enneaOverviewZh,
+  "enneagram-overview:zh-TW": enneaOverviewTw,
+  "type-1:en": type1En,
+  "type-1:zh": type1Zh,
+  "type-1:zh-TW": type1Tw,
+  "type-2:en": type2En,
+  "type-2:zh": type2Zh,
+  "type-2:zh-TW": type2Tw,
+  "type-3:en": type3En,
+  "type-3:zh": type3Zh,
+  "type-3:zh-TW": type3Tw,
+  "type-5:en": type5En,
+  "type-5:zh": type5Zh,
+  "type-5:zh-TW": type5Tw,
+  "type-6:en": type6En,
+  "type-6:zh": type6Zh,
+  "type-6:zh-TW": type6Tw,
+  "type-7:en": type7En,
+  "type-7:zh": type7Zh,
+  "type-7:zh-TW": type7Tw,
+  "type-8:en": type8En,
+  "type-8:zh": type8Zh,
+  "type-8:zh-TW": type8Tw,
+  "type-9:en": type9En,
+  "type-9:zh": type9Zh,
+  "type-9:zh-TW": type9Tw,
   "salary-and-working-conditions-comparison:en": salaryEn,
   "salary-and-working-conditions-comparison:zh": salaryZh,
   "salary-and-working-conditions-comparison:zh-TW": salaryTw,

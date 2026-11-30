@@ -2,14 +2,23 @@ import manifest from "@/core-encyclopedia-kb/manifest.json";
 import { CANONICAL_SITE_URL } from "@/lib/site";
 import { encyclopediaAlternates, encyclopediaLocales } from "./registry";
 
+function absoluteAlternates(entry: (typeof manifest.entries)[number]) {
+  return Object.fromEntries(Object.entries(encyclopediaAlternates(entry)).map(([lang, path]) => [
+    lang, CANONICAL_SITE_URL + path,
+  ]));
+}
+
+export function enneagramEncyclopediaSitemapAlternates() {
+  return manifest.entries.filter(entry => entry.family === "enneagram" && entry.status === "published" &&
+    entry.wave !== "phase-0").map(absoluteAlternates);
+}
+
 export function encyclopediaSitemapEntries() {
   return manifest.entries.filter(entry => entry.status === "published" && (
     entry.path.startsWith("/learn/") || entry.id === "sia" ||
     (entry.family === "riasec" && /^[riaec]$/.test(entry.id))
   )).flatMap(entry => {
-    const alternates = Object.fromEntries(Object.entries(encyclopediaAlternates(entry)).map(([lang, path]) => [
-      lang, CANONICAL_SITE_URL + path,
-    ]));
+    const alternates = absoluteAlternates(entry);
     return encyclopediaLocales.map(locale => ({
       loc: CANONICAL_SITE_URL + entry.canonicalPaths[locale], lastmod: manifest.modified, alternates,
     }));

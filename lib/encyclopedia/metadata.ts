@@ -1,5 +1,6 @@
 import { withEnneagramVisibleAuthorityJsonLd, type PersonalityPublicContentAsset } from "@/lib/cms/personality-public-content-assets";
 import type { Metadata } from "next";
+import { ENNEAGRAM_PUBLIC_ROUTE_ENTRIES, enneagramTypeLabel } from "@/lib/personality/enneagramPublicRoutes";
 import { CANONICAL_SITE_URL, isConfiguredStagingSiteUrl } from "@/lib/site";
 import { readEncyclopedia, sourceList, editorialDate, archetypeTerms, riasecTerms } from "./content";
 import type { EncyclopediaLocale } from "./registry";
@@ -68,17 +69,24 @@ export function seedGraph(data: EncyclopediaPageData, locale: EncyclopediaLocale
     },
   ];
   if (seed.term === "set") {
-    graph.push({
-      "@type": "DefinedTermSet", "@id": termId, name: page.title,
-      hasDefinedTerm: Object.entries(seed.family === "riasec" ? riasecTerms : archetypeTerms).map(([termCode, names]) => ({
-        "@type": "DefinedTerm", name: names[locale], termCode,
-      })),
-    });
+    const terms = seed.family === "enneagram"
+      ? ENNEAGRAM_PUBLIC_ROUTE_ENTRIES.filter(entry => entry.entityType === "core_type").map(({ code, pathSuffix }) => ({
+          "@type": "DefinedTerm",
+          name: enneagramTypeLabel(locale, code.slice("type-".length)),
+          termCode: code,
+          url: canonical + pathSuffix,
+        }))
+      : Object.entries(seed.family === "riasec" ? riasecTerms : archetypeTerms).map(([termCode, names]) => ({
+          "@type": "DefinedTerm", name: names[locale], termCode,
+        }));
+    graph.push({ "@type": "DefinedTermSet", "@id": termId, name: page.title, hasDefinedTerm: terms });
   } else {
     graph.push({
       "@type": "DefinedTerm", "@id": termId, name: page.title, termCode: seed.slug,
       ...(seed.family === "jung-archetypes" ? {
         inDefinedTermSet: origin + "/" + locale + "/learn/jung-archetypes#termset",
+      } : seed.family === "enneagram" && seed.id !== "type4" && seed.id !== "wing" ? {
+        inDefinedTermSet: origin + "/" + locale + "/personality/enneagram#termset",
       } : seed.family === "riasec" && seed.id.length === 1 && seed.id !== "s" ? {
         inDefinedTermSet: origin + "/" + locale + "/learn/riasec#termset",
       } : {}),

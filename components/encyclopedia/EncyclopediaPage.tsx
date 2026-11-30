@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { archetypeTerms, careerEvidence, readEncyclopedia, riasecTerms, sourceList } from "@/lib/encyclopedia/content";
 import { seedGraph, seedMetadata, type Crumb } from "@/lib/encyclopedia/metadata";
 import { isEncyclopediaLocale, publishedJungArchetypes, type EncyclopediaLocale } from "@/lib/encyclopedia/registry";
+import { ENNEAGRAM_PUBLIC_ROUTE_ENTRIES, enneagramTypeLabel } from "@/lib/personality/enneagramPublicRoutes";
 import type { Seed, SeedPage } from "@/core-encyclopedia-kb/schemas/entities";
 import { CareerTaskVerificationCard } from "./CareerTaskVerificationCard";
 import { ScenarioReflectionBox } from "./ScenarioReflectionBox";
@@ -110,10 +111,19 @@ function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
         .map(entry => link(entry.path, archetypeTerms[entry.slug as keyof typeof archetypeTerms][locale])),
     ] : []),
   ];
+  const enneagramTest = link("/tests/enneagram-personality-test-nine-types", labels.enneaTest);
+  const enneaHome = link("/personality/enneagram", labels.ennea);
+  if (seed.id === "enneagram-overview") return [enneagramTest];
+  if (seed.id !== "type4" && seed.id !== "wing") {
+    const wings = ENNEAGRAM_PUBLIC_ROUTE_ENTRIES.filter(entry => entry.entityType === "wing" &&
+      entry.code.startsWith(seed.slug.slice(-1) + "w"));
+    return [enneagramTest, enneaHome, ...wings.map(({ code, pathSuffix }) =>
+      link("/personality/enneagram" + pathSuffix, code))];
+  }
   return [
-    link("/tests/enneagram-personality-test-nine-types", labels.enneaTest),
+    enneagramTest,
     link(seed.id === "wing" ? "/personality/enneagram/type-4" : "/personality/enneagram/wings/4w5", seed.id === "wing" ? "Type 4" : "4w5"),
-    link("/personality/enneagram/type-5", locale === "en" ? "Type 5" : locale === "zh-TW" ? "九型人格 5 號" : "九型人格 5 号"),
+    link("/personality/enneagram/type-5", enneagramTypeLabel(locale, "5")),
     link("/personality/enneagram/wings/4w3", "4w3"),
   ];
 }
@@ -134,7 +144,11 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
   } else if (seed.family === "jung-archetypes" && seed.id !== "overview") {
     crumbs.push({ text: labels.jung, path: prefix + "/learn/jung-archetypes" });
   } else if (seed.family === "enneagram") {
-    crumbs.push({ text: labels.ennea, path: prefix + "/personality/enneagram" });
+    if (seed.term === "set") {
+      crumbs.push({ text: locale === "en" ? "Personality" : "人格", path: prefix + "/personality" });
+    } else {
+      crumbs.push({ text: labels.ennea, path: prefix + "/personality/enneagram" });
+    }
   }
   crumbs.push({ text: asset?.title ?? page.title, path: prefix + suffix });
   const jobs = careerEvidence(locale, seed.jobs);
@@ -143,6 +157,11 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
     ? { title: labels.jungTest, url: prefix + "/tests/jung-test" }
     : id === "riasec60"
     ? { title: labels.holland, url: prefix + "/tests/holland-career-interest-test-riasec" }
+    : id === "enneagram105"
+    ? {
+        title: locale === "zh" ? "费马九型 105 题技术说明" : locale === "zh-TW" ? "費馬九型 105 題技術說明" : "FermatMind Enneagram 105-item technical note",
+        url: prefix + "/tests/enneagram-personality-test-nine-types/technical-note",
+      }
     : id === "career94"
     ? { title: labels.careerTest, url: prefix + "/tests/career-planning-and-work-style-test" }
     : locale === "zh-TW" && id === "nbs"
@@ -153,7 +172,8 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
     ? { ...sourceList[id], title: "中國大陸人力資源和社會保障部：工業機器人系統維運職業技能標準" }
     : sourceList[id];
   const sources = seed.citations.map(citation);
-  const mobileColumns = seed.id === "salary-methodology" || seed.id === "work-style-field-guide";
+  const enneagramUpgrade = seed.family === "enneagram" && seed.id !== "type4" && seed.id !== "wing";
+  const mobileColumns = seed.id === "salary-methodology" || seed.id === "work-style-field-guide" || enneagramUpgrade;
   const editorialNote = locale === "zh-TW" ? "情境與練習由費馬編輯設計。" :
     locale === "zh" ? "情境与练习由费马编辑设计。" :
     "FermatMind developed these examples and exercises.";
@@ -208,7 +228,7 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
             </section>
           ))}
           {jobs.length > 0 && <CareerTaskVerificationCard {...evidenceProps} />}
-          {page.reflection && <ScenarioReflectionBox locale={locale} steps={page.reflection} />}
+          {page.reflection && <ScenarioReflectionBox locale={locale} steps={page.reflection} showCareerWorksheet={!enneagramUpgrade} />}
           <section className="rounded-2xl bg-slate-50 p-5">
             <h2 className="text-xl font-bold">{labels.tests}</h2>
             <p className="mt-2 leading-7">{labels.neutral}</p>
@@ -219,8 +239,8 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
             </ul>
           </section>
           {beforeFaq}
-          {asset && <PublicContentAssetRenderer asset={asset} locale={locale} embedded />}
-          <section aria-labelledby="seed-faq-title">
+          {asset && <PublicContentAssetRenderer asset={asset} locale={locale} embedded localizeTypeLinks={enneagramUpgrade} />}
+          <section id={asset && enneagramUpgrade ? "faq" : undefined} aria-labelledby="seed-faq-title">
             <h2 id="seed-faq-title" className="text-2xl font-bold">{labels.faq}</h2>
             <div className="mt-3 divide-y divide-slate-200">
               {faq.map(qa => <div data-seed-faq key={qa.question} className="py-4">
