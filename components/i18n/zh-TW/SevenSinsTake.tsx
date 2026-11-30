@@ -59,7 +59,7 @@ export function SevenSinsTake() {
     record("start");
   }
   if (score.status === "unavailable" || score.status === "invalid") return <p role="alert">本次結果暫不可用，請重新開始。</p>;
-  return <Container as="main" className={submitted ? "max-w-3xl space-y-3 py-3" : "max-w-3xl space-y-6 py-10"} data-stage={submitted ? "result" : "answer"}>
+  return <Container as="main" className={submitted ? "max-w-3xl space-y-3 py-3" : `max-w-3xl space-y-6 py-10 ${takeStyles.traditionalSevenSinsAnswer}`} data-stage={submitted ? "result" : "answer"}>
     {submitted && score.status === "complete" && score.model === "dual" ? <>
       <QuestionnaireSevenSinsOverview result={score} locale="zh-TW" headingRef={resultHeading} />
       <SevenSinsPersonalCard result={score} locale="zh-TW" formCode={quiz.source.formCode} onRetake={retake} />

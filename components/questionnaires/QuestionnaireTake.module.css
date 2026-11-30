@@ -118,7 +118,13 @@
   .engine :global(#take-test):has(> :global([data-seven-sins-board])) { width: 100%; }
 }
 
-@media (max-width: 480px) {
+@media screen and (max-width: 480px) {
+  :global(html):has(:global([data-assessment-cookie-banner="true"])) .traditionalSevenSinsAnswer {
+    padding-block-start: 16px;
+  }
+  :global(html):has(:global([data-assessment-cookie-banner="true"])) .traditionalSevenSinsAnswer > :not(:last-child) {
+    margin-block-end: 10px;
+  }
   :global(html):has(:global([data-assessment-cookie-banner="true"])) .engine :global([data-stage="answer"]) > h2 {
     min-height: 0;
     margin-block: 14px;

@@ -278,13 +278,13 @@
 .shareGrid button { min-height: 44px; border: 1px solid #aa8b62; border-radius: .65rem; padding: .4rem; font-size: .88rem; font-weight: 700; cursor: pointer; }
 .shareGrid button:first-child { color: #241b1a; background: #f1cd92; }
 .shareGrid button:disabled { opacity: .55; cursor: wait; }
-@media (max-width: 480px) {
-  .honor:lang(en) { gap: .35rem; padding: .6rem; }
-  .honor:lang(en) .honorHeader h2 { margin-block: 0; }
-  .honor:lang(en) .honorRadar { inline-size: min(100%, 15rem); }
-  .shareTools:lang(en) { margin-block: .45rem .8rem; }
-  .shareTools:lang(en) .shareGrid { gap: .3rem; }
-  .shareTools:lang(en) .shareGrid button { padding: .23rem .4rem; line-height: 1.2; }
+@media screen and (max-width: 480px) {
+  .honor:is(:lang(en), :lang(zh-TW)) { gap: .35rem; padding: .6rem; }
+  .honor:is(:lang(en), :lang(zh-TW)) .honorHeader h2 { margin-block: 0; }
+  .honor:is(:lang(en), :lang(zh-TW)) .honorRadar { inline-size: min(100%, 15rem); }
+  .shareTools:is(:lang(en), :lang(zh-TW)) { margin-block: .45rem .8rem; }
+  .shareTools:is(:lang(en), :lang(zh-TW)) .shareGrid { gap: .3rem; }
+  .shareTools:is(:lang(en), :lang(zh-TW)) .shareGrid button { padding: .23rem .4rem; line-height: 1.2; }
 }
 .cardLightbox { position: fixed; inset: 0; width: fit-content; max-width: calc(100% - 1.5rem); max-height: calc(100dvh - 1.5rem); margin: auto; padding: 0; border: 1px solid #9b7a50; border-radius: .9rem; background: #1c1b21; color: #fbebd4; overflow: auto; }
 .cardLightbox::backdrop { background: #100e15e8; }
