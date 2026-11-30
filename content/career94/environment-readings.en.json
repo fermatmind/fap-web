@@ -1,0 +1,194 @@
+{
+  "workRhythms": {
+    "coordination": {
+      "low": {
+        "slider_note": "Once responsibilities and handoff times are clear, you may prefer to finish your part before reviewing the result with colleagues.",
+        "thrive_env": "At handoff, agree on the inputs, what counts as done and when to meet again. Then you can follow your own line of work through to completion.",
+        "friction_trigger": "You have to report the same progress in a group chat, a meeting and a private message, then work out where you left off.",
+        "micro_adjustment": "Set a regular time to check in and put scattered updates into one short shared note."
+      },
+      "neutral": {
+        "slider_note": "When you know which parts you can decide, you can work separately and come together when a decision affects what each person delivers.",
+        "flex_guidance": {
+          "thrive_env": "At the start, you know what you can decide and when you will make a decision together.",
+          "friction_trigger": "A task assigned to you changes direction when someone joins midway, and you have to agree on responsibilities again.",
+          "micro_adjustment": "Add one line to the task brief specifying what each person does first and when everyone needs to come together."
+        }
+      },
+      "high": {
+        "slider_note": "When two people's choices affect each other's work, you may prefer to check in as you go so you find any differences before the work is finished.",
+        "thrive_env": "When people disagree, you can show everyone the same version, agree on an approach and then return to your work.",
+        "friction_trigger": "A key answer arrives late. People act on different assumptions and find their work cannot be combined.",
+        "micro_adjustment": "Pick the step most likely to stall while waiting for a reply. Schedule a short meeting with the people who can resolve that one issue."
+      }
+    },
+    "method_discretion": {
+      "low": {
+        "slider_note": "For a new kind of assignment, you may prefer to use an approved example and follow the checks once before asking what can change for exceptions.",
+        "thrive_env": "For a recurring task, you have an example to work from and know when to stop and ask someone to make a judgment.",
+        "friction_trigger": "An approach passed yesterday and is rejected today. You cannot find the new version or anyone who can explain which standard applies.",
+        "micro_adjustment": "Give the reviewer two examples of the step people disagree on and ask them to mark why one would pass."
+      },
+      "neutral": {
+        "slider_note": "You can follow a process that works and try something different when an exception comes up, as long as the acceptance criteria are clear.",
+        "flex_guidance": {
+          "thrive_env": "There is an example for routine work. For a new case, you can make a sample and ask whether the team can use it.",
+          "friction_trigger": "You are asked to find your own approach, then told after finishing that you should have followed a process you had never seen.",
+          "micro_adjustment": "Before starting, agree on one requirement that cannot change and one step you can try your own way."
+        }
+      },
+      "high": {
+        "slider_note": "For a report that needs review, you may want to agree on definitions and timing first, then pick your tools and order of checks.",
+        "thrive_env": "The goal and fixed constraints are clear. If you get stuck, you can change one condition and run a small test.",
+        "friction_trigger": "The old tool repeatedly fails to give the needed result, but you cannot try an alternative without several approvals and keep repeating the work.",
+        "micro_adjustment": "Propose a small trial you can reverse and state when you would go back to the original method."
+      }
+    },
+    "task_switching": {
+      "low": {
+        "slider_note": "When evidence is scattered across records, you may want an uninterrupted stretch to reach a conclusion you can explain before moving on.",
+        "thrive_env": "When writing, debugging or reviewing complex material, you can follow the evidence and finish a version someone else can check before taking another task.",
+        "friction_trigger": "An unexpected request interrupts just as the records start to line up. When you return, you have to find everything again and may repeat checks.",
+        "micro_adjustment": "Set aside a block of focus time with colleagues. Agree on one channel for genuinely urgent issues and a time for everything else."
+      },
+      "neutral": {
+        "slider_note": "You can focus or switch tasks when it is clear who judges urgency and how far the original assignment can be delayed.",
+        "flex_guidance": {
+          "thrive_env": "You know what must happen first and what can wait. You can switch more easily when the current task is at a point you can resume.",
+          "friction_trigger": "Every new request is urgent and no one says when to return to the original work. After several switches, many tasks are half done.",
+          "micro_adjustment": "Before taking an interruption, note where you stopped and ask the requester what takes priority."
+        }
+      },
+      "high": {
+        "slider_note": "While waiting for materials on one task, you may prefer to move another one forward and note what to check when you return.",
+        "thrive_env": "You can make progress elsewhere while waiting for feedback or a result, then return to the original checkpoint.",
+        "friction_trigger": "Materials for several tasks are ready, but the same person must approve them one by one. Work you could do starts to pile up.",
+        "micro_adjustment": "Mark the next action and dependency for each task. Deliver one you can complete independently first."
+      }
+    },
+    "external_contact": {
+      "low": {
+        "slider_note": "When feedback is vague, you may want to establish what happened internally and let a regular contact respond, with you adding details as needed.",
+        "thrive_env": "You can check material, develop a plan or handle an issue behind the scenes. You document the result and what can be shared, and a colleague who knows the case handles the outside conversation.",
+        "friction_trigger": "There is no rotation for support. Questions and reminders reach you all day, and you run out of time for work that takes concentration.",
+        "micro_adjustment": "Set a time for questions. Separate what someone else can answer from points you need to verify."
+      },
+      "neutral": {
+        "slider_note": "You can check most matters internally and contact users directly when details may get lost as a request passes through several people.",
+        "flex_guidance": {
+          "thrive_env": "Routine matters can be handled in writing. If details are easy to misunderstand, you can arrange a focused conversation with the person involved.",
+          "friction_trigger": "You are asked to speak for the team at short notice, then learn that the scope was never agreed and spend time correcting expectations.",
+          "micro_adjustment": "Before speaking to someone outside the team, agree on what to learn and what you may commit to there and then."
+        }
+      },
+      "high": {
+        "slider_note": "When a user says something is hard to use, you may want to ask what they were doing and exactly where they stopped.",
+        "thrive_env": "You can review a draft with users, ask for examples and use what they tell you to make revisions.",
+        "friction_trigger": "A request passes through several people until all you know is that a customer was unhappy. You cannot locate the issue or ask whether the fix helped.",
+        "micro_adjustment": "Ask your main contact to include you in a short follow-up about one disputed point and the result the user would accept."
+      }
+    },
+    "physical_activity": {
+      "low": {
+        "slider_note": "You may prefer to keep materials and records at one workstation and go elsewhere when there is a measurement, sample or procedure to verify.",
+        "thrive_env": "Materials, tools and screens are close at hand. You can take a specific question on site once you know it needs an in-person check.",
+        "friction_trigger": "Unplanned pickups, inspections and moves divide the day. Each time you sit down you have to reopen material and find where you were.",
+        "micro_adjustment": "Group trips away from your desk by location and leave an uninterrupted stretch for the work you do when you return."
+      },
+      "neutral": {
+        "slider_note": "You can go on site when the paperwork cannot answer a question and return to one workstation for analysis and records.",
+        "flex_guidance": {
+          "thrive_env": "You have time for both field checks and desk work, and can add observations to the same record on return.",
+          "friction_trigger": "As soon as your tools are ready, you are called away. When you return, you cannot find the sample or record and end up making several trips without finishing the check.",
+          "micro_adjustment": "Before leaving, note one question to check and what you need to take. Resume from that note when you return."
+        }
+      },
+      "high": {
+        "slider_note": "Some problems are invisible in the records. You may prefer to walk to the affected area and see how people used the equipment or materials.",
+        "thrive_env": "You can alternate observing the site, trying a tool and documenting the result, with a specific thing to verify on each trip.",
+        "friction_trigger": "You can only handle a site issue through other people's accounts. You need to see the layout or operation yourself but cannot schedule a check.",
+        "micro_adjustment": "Choose one issue the records do not explain and arrange a short visit with a clear observation goal."
+      }
+    }
+  },
+  "missingWorkStyle": {
+    "label": "Unscored",
+    "slider_note": "This area has no score yet. Observe how you prefer to take over a real assignment, then come back to compare.",
+    "guidance": {
+      "thrive_env": "With limited information, notice which division of work leaves you with enough energy after finishing a task.",
+      "friction_trigger": "The answers do not show a source of friction yet. Start by noting what happened the last time you got stuck.",
+      "micro_adjustment": "Pick a task you already do. Afterward, note which step was easiest and which took the most effort."
+    }
+  },
+  "workConditions": {
+    "predictable_hours": {
+      "high": "Compare a recent week's schedule and the last short-notice change. When is the schedule usually confirmed, and who tells people? Also ask when normal hours resume after overtime.",
+      "tradeoff": "If occasional pressure is acceptable, ask when the peak started and ended and whether people took time off afterward. Find out whether this has become routine."
+    },
+    "learning_support": {
+      "high": "Ask what happened on the last new hire's first assignment. Who demonstrated the work, who reviewed it and how long did feedback take?",
+      "tradeoff": "If you can learn part of the work on your own, ask about the step where feedback matters most. For example, who could explain why a first submission was returned?"
+    },
+    "visible_benefit": {
+      "high": "Ask for a deliverable people actually used and what feedback showed it solved the problem. That links what you would own to the result.",
+      "tradeoff": "If the final impact takes time to see, check whether people used the deliverable and whether the reviewer reports back. If both are unclear, keep that open."
+    },
+    "stable_income": {
+      "high": "Use actual payment records to check fixed pay, variable pay rules and expected payment dates separately. Compare confirmed income with necessary expenses.",
+      "tradeoff": "If you can accept short-term changes in income, budget for a lower-pay example and see whether you can cover a late payment."
+    },
+    "advancement_path": {
+      "high": "Ask for the last example of someone gaining responsibility. What did they deliver, who assessed it and when did they reach another review?",
+      "tradeoff": "Even if promotion can wait, see whether a strong deliverable leads to work you can own more fully. Record changes in workload separately from changes in responsibility."
+    },
+    "flexible_location": {
+      "high": "Use a typical week to check in-person days, locations and notice. Occasional permission to work elsewhere gives you different options than being able to plan a whole week in advance.",
+      "tradeoff": "If regular site visits are acceptable, estimate the cost of travel time. Ask who confirms any added visits and how much notice they give."
+    }
+  },
+  "conditionBalance": {
+    "many": "If several conditions matter, write down a minimum you could accept for the one that affects you most. Then compare what each remaining condition would make possible. Use the limits you marked in the context questions.",
+    "priorities": "Ask two teams the same question and record each specific answer and where it came from. Keep statements about possible flexibility open until you can verify them.",
+    "exploratory": "If no condition stands out in your answers, compare what a week actually looks like and note which arrangement is most likely to change your decision."
+  },
+  "missingWorkCondition": {
+    "label": "Unscored",
+    "note": "There are too few answers to score this condition. Consider how much it matters when you can look at an actual arrangement."
+  },
+  "workSchedule": {
+    "night_shifts": {
+      "accept": "Open to regular night shifts",
+      "cannot": "Cannot take regular night shifts",
+      "missing": "Regular night shifts · Unanswered, verify"
+    },
+    "travel": {
+      "accept": "Open to frequent overnight travel",
+      "cannot": "Cannot take frequent overnight travel",
+      "missing": "Frequent overnight travel · Unanswered, verify"
+    }
+  },
+  "workflow": {
+    "byStyle": {
+      "coordination": {
+        "low": "Agree who owns each part and when you will review the result, then complete your portion.",
+        "neutral": "Start separately on tasks you can do alone. Come back together to make decisions that affect what each person delivers.",
+        "high": "Agree on an easy way to share findings and check changes that affect teammates as you go."
+      },
+      "method_discretion": {
+        "low": "Find an existing guide or approved example. Complete one round against that standard and record exceptions separately.",
+        "neutral": "Follow the existing approach for routine work. For an exception, check what you are allowed to change.",
+        "high": "Agree on the deliverable and how it will be accepted. Choose which approach to try first and keep the results of the comparison."
+      },
+      "task_switching": {
+        "low": "Keep one stretch of time for making the key step reviewable. Have one person judge whether a new request needs to interrupt it.",
+        "neutral": "Complete one small part when you can. While waiting for a reply, work on something else and note the next step for the original task.",
+        "high": "Switch tasks while one is blocked. Check the progress and open questions you recorded before returning."
+      }
+    },
+    "start": "Take over",
+    "work": "Do the work",
+    "handoff": "Hand off",
+    "handoffNote": "Say which version you delivered, what remains to verify and who should check it next.",
+    "join": " "
+  }
+}

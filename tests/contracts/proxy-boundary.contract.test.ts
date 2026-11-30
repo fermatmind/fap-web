@@ -252,6 +252,9 @@ describe("proxy boundary contract", () => {
       "https://example.com/en/result/SYNTHETIC_DO_NOT_USE",
       "https://example.com/en/orders/lookup?orderNo=SYNTHETIC_DO_NOT_USE",
       "https://example.com/en/share/SYNTHETIC_DO_NOT_USE",
+      ...["zh", "zh-TW", "en"].flatMap(locale => ["", "/report"].map(suffix =>
+        `https://example.com/${locale}/career/assessment/result/11111111-2222-4333-8444-555555555555${suffix}`,
+      )),
     ]) {
       const response = proxy(new NextRequest(url));
 

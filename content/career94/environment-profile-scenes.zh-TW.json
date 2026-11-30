@@ -1,0 +1,1408 @@
+{
+  "flat_high": {
+    "title": "小專案輪調",
+    "scene": "團隊讓你在準備、執行和驗收之間輪調，最後要交出一份能回看的成果。",
+    "styles": {
+      "coordination": "輪調後誰繼續跟原成果？",
+      "method_discretion": "能選擇下一段的做法嗎？",
+      "task_switching": "輪調日能留一段收尾時間嗎？",
+      "external_contact": "聯絡窗口會跟著任務切換嗎？",
+      "physical_activity": "每一輪必須到哪些地方？"
+    },
+    "conditions": {
+      "predictable_hours": "輪換日期提前多久確定？",
+      "learning_support": "換到新職責時安排誰帶一遍？",
+      "visible_benefit": "輪調後還能看到上輪成果被採用嗎？",
+      "stable_income": "輪換會改變報酬的結算方式嗎？",
+      "advancement_path": "長期發展看輪過多少崗，還是看完整交付？",
+      "flexible_location": "哪幾段可以在不同地點完成？"
+    }
+  },
+  "flat_mid": {
+    "title": "第一次獨立交付",
+    "scene": "新任務可以先看示範，再做一份小樣。等有結果後再決定要不要多承擔。",
+    "styles": {
+      "coordination": "示範後能自己先做一段嗎？",
+      "method_discretion": "第一次要照哪個樣例做？",
+      "task_switching": "答疑能否攢到試做後一起問？",
+      "external_contact": "回饋來自帶教還是實際使用者？",
+      "physical_activity": "初次練習要到哪個工作地點？"
+    },
+    "conditions": {
+      "predictable_hours": "首次練習時間可以預先定嗎？",
+      "learning_support": "交出第一份小樣由誰復看？",
+      "visible_benefit": "什麼結果說明這次做成了？",
+      "stable_income": "試崗和正式承擔的報酬怎麼分別約定？",
+      "advancement_path": "一份試做作品能換來哪項新職責？",
+      "flexible_location": "練習和現場驗收必須在同一處嗎？"
+    }
+  },
+  "R_focus": {
+    "title": "重新架一次拍攝器材",
+    "scene": "器材第一次擺好可以用，搬到另一處重灌時，還要把攝影機位置重新對準。",
+    "styles": {
+      "coordination": "能自己調完攝影機位置再請人複查嗎？",
+      "method_discretion": "支腳位置允許自己試嗎？",
+      "task_switching": "留多長時間能完整重架一次？",
+      "external_contact": "佈置問題由誰同場地方說？",
+      "physical_activity": "要每次跑現場，還是可在固定處預裝？"
+    },
+    "conditions": {
+      "predictable_hours": "場地視窗改動通常提前多久說？",
+      "learning_support": "新人第一次重灌時誰會看對準結果？",
+      "visible_benefit": "怎樣紀錄收起再架後仍能用？",
+      "stable_income": "準備、測試和出場分別怎樣計酬？",
+      "advancement_path": "做過哪些布場成果才會獨立負責攝影機位置？",
+      "flexible_location": "預裝和試擺可在不同地點完成嗎？"
+    }
+  },
+  "R_collab": {
+    "title": "撤場後器材歸位",
+    "scene": "活動散場，各人領走的器材要歸位，通道堵塞時需要互換搬運和清點。",
+    "styles": {
+      "coordination": "分頭歸還還是隨時換位？",
+      "method_discretion": "可以調整搬運路線和清點次序嗎？",
+      "task_switching": "臨時借道時誰接未清點的箱子？",
+      "external_contact": "場地方臨時加要求時誰回應？",
+      "physical_activity": "歸還需要在幾個場地之間移動？"
+    },
+    "conditions": {
+      "predictable_hours": "撤場要加時怎樣通知下一班？",
+      "learning_support": "第一次參加撤場會和誰一起做？",
+      "visible_benefit": "離場前誰核實賬和實物已對上？",
+      "stable_income": "按班還是按場結算，額外收尾如何算？",
+      "advancement_path": "帶一段撤場與承擔整場協調差在哪？",
+      "flexible_location": "是否需要去多個庫房歸還？"
+    }
+  },
+  "I_focus": {
+    "title": "兩份報名統計對不上",
+    "scene": "同一場活動的報名數有差額，當天還需要給物料負責人一個可用範圍。",
+    "styles": {
+      "coordination": "核完一批紀錄後再對齊口徑可以嗎？",
+      "method_discretion": "能自行選擇先核哪個報名來源嗎？",
+      "task_switching": "能留一段時間不中途換表嗎？",
+      "external_contact": "發現異常要直接找報名方解釋嗎？",
+      "physical_activity": "原名單能在固定工位查全嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "什麼時點會凍結當天的統計？",
+      "learning_support": "初次做對賬時誰能核判斷依據？",
+      "visible_benefit": "訂貨決定怎樣使用你給的區間？",
+      "stable_income": "查證與臨時補報是否按同一口徑結算？",
+      "advancement_path": "哪些追溯成果能讓你獨立管一套統計？",
+      "flexible_location": "查明細時是否必須到資料所在處？"
+    }
+  },
+  "I_collab": {
+    "title": "各組解釋報名變動",
+    "scene": "幾組人對報名變少有不同解釋，需要把發生時間與紀錄範圍對齊。",
+    "styles": {
+      "coordination": "各人先查還是邊查邊交換髮現？",
+      "method_discretion": "組內可選擇先核哪段時間嗎？",
+      "task_switching": "臨時有人補材料時誰決定先看？",
+      "external_contact": "會不會由原分析人直接訪談報名者？",
+      "physical_activity": "對照登記材料一週要跑幾個點？"
+    },
+    "conditions": {
+      "predictable_hours": "證據碰頭會什麼時候定時間？",
+      "learning_support": "遇到相互矛盾的資料時誰帶你複查？",
+      "visible_benefit": "該解釋後來改了哪一項安排？",
+      "stable_income": "跨組會議和獨立複查的時間如何計入報酬？",
+      "advancement_path": "能主持共同查證前，先要做成哪項工作？",
+      "flexible_location": "各組能否用共享材料完成對照？"
+    }
+  },
+  "A_focus": {
+    "title": "重排活動通知",
+    "scene": "一張現成通知同時講報名、時間和地點，讀者卻總找不到入口。",
+    "styles": {
+      "coordination": "先完成兩版再集中收意見可以嗎？",
+      "method_discretion": "可以自行更換入口的表達方式嗎？",
+      "task_switching": "改稿時會不會同時被派其它內容？",
+      "external_contact": "能直接看讀者如何使用通知嗎？",
+      "physical_activity": "改版主要在桌面做還是要去釋出點試張貼？"
+    },
+    "conditions": {
+      "predictable_hours": "臨時改日期會給改稿留多長時間？",
+      "learning_support": "最早的一版由誰試讀和點評？",
+      "visible_benefit": "怎樣知道新稿減少了報名詢問？",
+      "stable_income": "是否按版結算，超出幾輪後怎麼計？",
+      "advancement_path": "什麼樣的獨立作品可以拿來爭取版式責任？",
+      "flexible_location": "試讀和編輯必須在同一現場嗎？"
+    }
+  },
+  "A_collab": {
+    "title": "共做展覽入口畫面",
+    "scene": "不同人對展覽入口各有想法，需要把草圖做成能被觀眾理解的畫面。",
+    "styles": {
+      "coordination": "誰在草圖階段就一起看，誰到定稿確認？",
+      "method_discretion": "能否為同一入口同時保留兩種提法？",
+      "task_switching": "意見突然變多時能否推遲別的稿件？",
+      "external_contact": "場館和觀眾的回饋由誰歸攏？",
+      "physical_activity": "需要到展館走幾次視線和入口？"
+    },
+    "conditions": {
+      "predictable_hours": "評審加輪時截止日期能同步改嗎？",
+      "learning_support": "新人第一次參加共創能看到什麼範例？",
+      "visible_benefit": "哪一次觀眾反應確實改變了畫面？",
+      "stable_income": "共創、修改和布展分別怎麼計工時？",
+      "advancement_path": "從出單張草圖到負責整面畫面看哪些作品？",
+      "flexible_location": "圖稿能異地完成，哪次必須去現場？"
+    }
+  },
+  "S_focus": {
+    "title": "一對一陪練起步",
+    "scene": "一位同事看懂了示例，換一題卻不知道怎樣開始，需要自己做一次再得到回饋。",
+    "styles": {
+      "coordination": "先單獨帶一人再與同事討論可以嗎？",
+      "method_discretion": "可為這一處困難自己挑一個新例子嗎？",
+      "task_switching": "帶練中途另有人求助由誰接？",
+      "external_contact": "你直接回應本人還是由值班人統一聯絡？",
+      "physical_activity": "一對一練習在固定處還是需切換到不同教室？"
+    },
+    "conditions": {
+      "predictable_hours": "個別回訪能提前約到具體時段嗎？",
+      "learning_support": "第一次給回饋有沒有帶教在旁復看？",
+      "visible_benefit": "怎麼紀錄下一題能獨立起步？",
+      "stable_income": "準備練習和課後回訪算哪些工時？",
+      "advancement_path": "能獨立設計帶練需要什麼實際回饋？",
+      "flexible_location": "回訪能線上做嗎，哪些練習得當面？"
+    }
+  },
+  "S_collab": {
+    "title": "給團體培訓補練",
+    "scene": "同一場培訓各組進度不一，幾個帶練人要約好補哪一步、誰再跟一次。",
+    "styles": {
+      "coordination": "現場幾位帶練人怎樣分組和合流？",
+      "method_discretion": "可以按各組起點改示範順序嗎？",
+      "task_switching": "兩組同時卡住時誰決定先支援哪組？",
+      "external_contact": "參加者回饋直接給誰？",
+      "physical_activity": "是否要在不同練習臺之間來回？"
+    },
+    "conditions": {
+      "predictable_hours": "補練和準備時間能否隨課表一起定？",
+      "learning_support": "新人第一次共帶時誰與他搭檔？",
+      "visible_benefit": "各組獨立完成情況由誰回收？",
+      "stable_income": "團體授課、備課與補帶通常分別算嗎？",
+      "advancement_path": "做幾輪共帶以後可以負責一整個小組？",
+      "flexible_location": "共同練習在哪開展，回饋能否遠端歸併？"
+    }
+  },
+  "E_focus": {
+    "title": "為兩項工作定時段",
+    "scene": "兩項工作都想用同一段時間，需要先寫清取捨，再請有許可權的人確認。",
+    "styles": {
+      "coordination": "可以獨自準備兩個選項，見面只決定一次嗎？",
+      "method_discretion": "能自行決定怎樣把請求說清嗎？",
+      "task_switching": "等定案時是否要同時處理多個臨時要求？",
+      "external_contact": "對外確認由誰承諾時段？",
+      "physical_activity": "核實際佔用要在現場跑幾趟？"
+    },
+    "conditions": {
+      "predictable_hours": "改期最晚何時截單？",
+      "learning_support": "第一次提排期建議能否看以往的約定？",
+      "visible_benefit": "確認後怎樣看到它實際進了日曆？",
+      "stable_income": "是否有按承諾達成結算的部分？",
+      "advancement_path": "什麼樣的協調結果會換來排期授權？",
+      "flexible_location": "準備選項能否異地做，決定必須見面嗎？"
+    }
+  },
+  "E_collab": {
+    "title": "聯合活動的資源確認",
+    "scene": "場地、人手和物料分別掌握在幾組手裡，大家要談到可以排班。",
+    "styles": {
+      "coordination": "需要常開聯席會，還是由一人收各方承諾？",
+      "method_discretion": "協商遇阻時可自行替換哪類安排？",
+      "task_switching": "幾方同時改口時誰分流待辦？",
+      "external_contact": "物料和場地的條款由誰對外確認？",
+      "physical_activity": "是否常需往返幾處地點看實際可用性？"
+    },
+    "conditions": {
+      "predictable_hours": "活動檔期變了會提前幾天通知執行方？",
+      "learning_support": "剛接多方協調時誰幫你核承諾範圍？",
+      "visible_benefit": "到場人員與各方承諾怎樣逐項對上？",
+      "stable_income": "現場協調的報酬是按月還是按活動發？",
+      "advancement_path": "從提供一項資源到牽頭聯合活動如何評估？",
+      "flexible_location": "場地勘察以外哪些協調可以線上完成？"
+    }
+  },
+  "C_focus": {
+    "title": "整理可追查的資料目錄",
+    "scene": "同一份資料有多個版本，負責整理的人要讓下一位能找回當前依據。",
+    "styles": {
+      "coordination": "能獨自歸好一類，再集中處理例外嗎？",
+      "method_discretion": "檔案命名允許自定還是照既有規則？",
+      "task_switching": "歸檔途中有急查請求由誰優先處理？",
+      "external_contact": "需要直接向外部供稿人追回原件嗎？",
+      "physical_activity": "原始資料是否分散在實體檔案點？"
+    },
+    "conditions": {
+      "predictable_hours": "目錄更新有固定截止時點嗎？",
+      "learning_support": "新人整理第一批時誰判斷哪些欄位必須留？",
+      "visible_benefit": "接手者怎樣證明能查回正確版？",
+      "stable_income": "例行整理是固定職責還是按批核算？",
+      "advancement_path": "哪類維護成果會被用來評估擴大職責？",
+      "flexible_location": "實物檔案和可線上核對的紀錄各在哪裡？"
+    }
+  },
+  "C_collab": {
+    "title": "多人共用借用紀錄",
+    "scene": "幾個班各記一份借用表，歸還後無法確認是不是更新了同一處。",
+    "styles": {
+      "coordination": "每班單獨登記，還是發現不符就一起對？",
+      "method_discretion": "誰可以修改歸還狀態的定義？",
+      "task_switching": "換班高峰是否還要處理聊天裡的臨時借用？",
+      "external_contact": "供需兩側的人直接找登記員嗎？",
+      "physical_activity": "更新歸還需去不同庫位點驗嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "臺賬切換的日期和通知誰定？",
+      "learning_support": "第一次接班時誰示範如何標待查？",
+      "visible_benefit": "之後少了幾次誤催，怎樣查得到？",
+      "stable_income": "加班盤點有沒有固定工時演算法？",
+      "advancement_path": "能負責整套借用流程要展示哪些改進？",
+      "flexible_location": "日常登記可線上做嗎，點驗必須到哪？"
+    }
+  },
+  "RI_focus": {
+    "title": "修完腳踏車再試轉彎",
+    "scene": "車在直行時沒問題，轉彎時偶爾摩擦，修完後需要回到原條件驗證。",
+    "styles": {
+      "coordination": "調完一段再讓人復騎可以嗎？",
+      "method_discretion": "能自主決定先調哪處間隙嗎？",
+      "task_switching": "試修中有新活時怎樣記下原進度？",
+      "external_contact": "調整理由直接向使用者解釋嗎？",
+      "physical_activity": "試車和維修臺之間一天往返幾次？"
+    },
+    "conditions": {
+      "predictable_hours": "復騎視窗能先約，還是隨時催交？",
+      "learning_support": "第一次遇到這種偏差由誰補示範？",
+      "visible_benefit": "哪一種複試結果能確認問題消失？",
+      "stable_income": "返工時材料和工時怎麼計？",
+      "advancement_path": "由單項維修接到整車驗證需要哪些結果？",
+      "flexible_location": "調整和復騎是否都在同一點完成？"
+    }
+  },
+  "RI_collab": {
+    "title": "兩端配合試一組話筒",
+    "scene": "一人發聲、一人聽結果，需要在換裝置時保留能用和待查的紀錄。",
+    "styles": {
+      "coordination": "試音過程即時通話還是先分頭錄？",
+      "method_discretion": "能否用自選的換件順序查原因？",
+      "task_switching": "有新裝置送來時先測哪一組？",
+      "external_contact": "誰會向演出方回饋暫時可用數量？",
+      "physical_activity": "兩端的位置和移動路線固定嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "開場前能保留多少聯調時間？",
+      "learning_support": "新人首次進試音組怎樣分配角色？",
+      "visible_benefit": "換裝置後怎樣確認斷聲確實消失？",
+      "stable_income": "等待和複試的額外時間怎麼結算？",
+      "advancement_path": "能負責整組試音通常看哪些配合結果？",
+      "flexible_location": "遠端紀錄能線上核對，哪次要同場？"
+    }
+  },
+  "RA_focus": {
+    "title": "試做工具放置槽",
+    "scene": "取放工具總會碰到旁邊東西，可以用一件常用物品先試新擺法。",
+    "styles": {
+      "coordination": "能獨自完成樣件再請人試嗎？",
+      "method_discretion": "槽口和高度能自行改嗎？",
+      "task_switching": "收新需求前能試完這一輪嗎？",
+      "external_contact": "要直接問每位使用者意見嗎？",
+      "physical_activity": "製作和試用在同一張工位嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "樣件評審日期何時凍結？",
+      "learning_support": "第一次打樣有誰幫核材料？",
+      "visible_benefit": "能對照改前改後的取放次數嗎？",
+      "stable_income": "材料和試樣的費用分別怎麼結？",
+      "advancement_path": "能獨自負責下一項改造要看什麼？",
+      "flexible_location": "樣件能拿到別處製作嗎？"
+    }
+  },
+  "RA_collab": {
+    "title": "重排共用借用櫃",
+    "scene": "取裡層盒子要先搬外層，可以同使用者實際走一次再調隔板。",
+    "styles": {
+      "coordination": "隔板調整時誰操作、誰觀察？",
+      "method_discretion": "使用者可當場提出替代擺法嗎？",
+      "task_switching": "有新人來借時誰接試擺？",
+      "external_contact": "不同使用者的意見從哪收？",
+      "physical_activity": "需要反覆在幾組之間走動嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "櫃子停用的時段能提早確認嗎？",
+      "learning_support": "第一次整理由誰示範拆裝流程？",
+      "visible_benefit": "誰檢查新來者能自己找到盒子？",
+      "stable_income": "需要增加現場時間時怎麼算工時？",
+      "advancement_path": "體現組織能力的是設計還是共用成果？",
+      "flexible_location": "可先線上商量擺法，哪次必須到櫃子旁？"
+    }
+  },
+  "RS_focus": {
+    "title": "整理可復做的封口步驟",
+    "scene": "封口時袋子容易壓偏，修正後的步驟還要交給下一位使用者。",
+    "styles": {
+      "coordination": "先自己走通再約複查可以嗎？",
+      "method_discretion": "允許換對齊標記嗎？",
+      "task_switching": "複試兩隻袋子時能先不接新單嗎？",
+      "external_contact": "要直接給使用者說明什麼？",
+      "physical_activity": "是固定一張檯面還是到各處示範？"
+    },
+    "conditions": {
+      "predictable_hours": "驗收時點能預先知道嗎？",
+      "learning_support": "第一次換尺寸誰會在旁核對？",
+      "visible_benefit": "換人操作還能壓準怎麼確認？",
+      "stable_income": "示範和復做時間是否有報酬？",
+      "advancement_path": "能接下一項改進需要哪些驗收？",
+      "flexible_location": "紀錄可異地完成，示範必須去哪？"
+    }
+  },
+  "RS_collab": {
+    "title": "輪流安裝摺疊架",
+    "scene": "一組人裝摺疊架，新成員在同一處連線停住，需要現場輪換示範。",
+    "styles": {
+      "coordination": "誰示範、誰陪新人接手？",
+      "method_discretion": "能根據卡點改演示站位嗎？",
+      "task_switching": "其它架子催交時誰保住練習？",
+      "external_contact": "培訓需求要向使用方當面收嗎？",
+      "physical_activity": "示範是否要到多個場地重複？"
+    },
+    "conditions": {
+      "predictable_hours": "開場前能預留一次共同練習嗎？",
+      "learning_support": "首次負責示範有無搭檔回看？",
+      "visible_benefit": "怎樣核每人都裝過一次？",
+      "stable_income": "準備和輪換額外工時怎麼紀錄？",
+      "advancement_path": "從搭一處到帶完整裝配組看哪些表現？",
+      "flexible_location": "能線上講哪部分，什麼必須現場演示？"
+    }
+  },
+  "RE_focus": {
+    "title": "爭取試用新工具擺法",
+    "scene": "先試重排一小塊工作臺，確認少了往返，再拿結果爭取有限試用。",
+    "styles": {
+      "coordination": "可以獨自預試再同同事確認範圍嗎？",
+      "method_discretion": "哪些工具能自行挪，哪些須批准？",
+      "task_switching": "檯面有急用時試驗怎樣暫停？",
+      "external_contact": "試用由本人向受影響的同事承諾嗎？",
+      "physical_activity": "調佈局要同時使用幾張工作臺？"
+    },
+    "conditions": {
+      "predictable_hours": "一週試用什麼時候開始和結束？",
+      "learning_support": "第一次改擺法誰幫核受影響範圍？",
+      "visible_benefit": "怎樣知道另一班也少走了冤枉路？",
+      "stable_income": "改佈局佔用常規班次時工時怎麼記？",
+      "advancement_path": "從提建議到獲准試行要出示何種結果？",
+      "flexible_location": "試用紀錄可在哪整理，實測需要到哪？"
+    }
+  },
+  "RE_collab": {
+    "title": "共同試擺展示現場",
+    "scene": "展示空間臨時縮小，夥伴需要一起搬擺，試出能用的動線再與場地方確認。",
+    "styles": {
+      "coordination": "誰看通道、誰改位置、誰向外確認？",
+      "method_discretion": "現場發現衝突時可以當場換方案嗎？",
+      "task_switching": "新展品送來時原任務如何接續？",
+      "external_contact": "場地方的改動要求由誰接？",
+      "physical_activity": "不同展位之間實際走動多少？"
+    },
+    "conditions": {
+      "predictable_hours": "佈置時段臨時變更如何分派人員？",
+      "learning_support": "新人第一次參與走場由誰校對？",
+      "visible_benefit": "能用一次完整通行確認動線嗎？",
+      "stable_income": "現場延時和等待按什麼結算？",
+      "advancement_path": "能牽頭一次佈置需要哪些協作成果？",
+      "flexible_location": "圖面確認可線上做，何時必須共同到場？"
+    }
+  },
+  "RC_focus": {
+    "title": "第一張標籤對齊",
+    "scene": "連續貼標時第一張總有偏差，需要邊除錯邊留下下一批可照做的檢查位置。",
+    "styles": {
+      "coordination": "能獨自試完第一張再讓人驗收嗎？",
+      "method_discretion": "可以改變基準或檢查次序嗎？",
+      "task_switching": "試完前臨時追加批次由誰接？",
+      "external_contact": "規格疑問直接找需求方還是由主管核對？",
+      "physical_activity": "貼標和紀錄是否能在固定檯面完成？"
+    },
+    "conditions": {
+      "predictable_hours": "批次數量變化最晚何時確認？",
+      "learning_support": "第一次遇到偏差由誰示範複查？",
+      "visible_benefit": "下一批按同一基準還能貼準嗎？",
+      "stable_income": "返工件和正常批次數量如何計？",
+      "advancement_path": "做成一套檢驗辦法以後能否負責規範維護？",
+      "flexible_location": "生產和紀錄核對可以在不同位置嗎？"
+    }
+  },
+  "RC_collab": {
+    "title": "領料與歸還的換班核對",
+    "scene": "晚班歸還後數字對不上，雙方要一起核可用件和未檢查件。",
+    "styles": {
+      "coordination": "下一班是否和上一班共同點驗？",
+      "method_discretion": "兩班可自行約定待查的標法嗎？",
+      "task_switching": "交班前又來領料時誰接舊差異？",
+      "external_contact": "供應方直接找當班人還是固定視窗？",
+      "physical_activity": "點驗需要跑幾個庫位？"
+    },
+    "conditions": {
+      "predictable_hours": "交班時點變更會同步到兩邊嗎？",
+      "learning_support": "新班員第一次點驗由誰陪同？",
+      "visible_benefit": "能查到減少了幾次誤領嗎？",
+      "stable_income": "重盤和跨班延時怎麼計？",
+      "advancement_path": "從配合交接到管理整條領用流程要看什麼？",
+      "flexible_location": "整理臺賬可線上做，點驗通常到哪？"
+    }
+  },
+  "IR_focus": {
+    "title": "查找報帳附件上傳失敗的原因",
+    "scene": "同一套流程，有人能順利上傳，有人卻收到錯誤訊息。先保留相關紀錄，再驗證最可能出問題的條件。",
+    "styles": {
+      "coordination": "查證到什麼節點再和業務同事合看？",
+      "method_discretion": "允許先自行驗證檔案格式或大小嗎？",
+      "task_switching": "能留多久不中斷地查完一條線索？",
+      "external_contact": "報帳同事的回饋直接給查找原因人嗎？",
+      "physical_activity": "重現可以案頭完成，哪些核查要到現場？"
+    },
+    "conditions": {
+      "predictable_hours": "問題高峰多久能恢復原安排？",
+      "learning_support": "第一次接手異常誰複查查找原因思路？",
+      "visible_benefit": "用什麼證據確認其他人也能上傳？",
+      "stable_income": "正常處理和額外值守如何分別約定？",
+      "advancement_path": "多次交付後能否獨立負責一類分析？",
+      "flexible_location": "查找原因、溝通和驗收各在哪裡完成？"
+    }
+  },
+  "IR_collab": {
+    "title": "兩處服務點重複預約",
+    "scene": "兩個服務點都說有重複預約。登記與維護可以各取一個可重現例子來核。",
+    "styles": {
+      "coordination": "兩邊同步查還是帶著結果再集中看？",
+      "method_discretion": "誰能約定同一版本的測試條件？",
+      "task_switching": "多處同時出現重複時先給哪組人？",
+      "external_contact": "服務點的問題直接交給驗證人嗎？",
+      "physical_activity": "是否必須輪流到服務點重現？"
+    },
+    "conditions": {
+      "predictable_hours": "兩個團隊的聯驗時段什麼時候鎖定？",
+      "learning_support": "新人第一次聯查誰檢查紀錄能否復做？",
+      "visible_benefit": "修正後誰確認兩處都沒有重複？",
+      "stable_income": "跨點聯查的等候與額外時間如何記？",
+      "advancement_path": "能牽頭聯合查找原因需要什麼成果？",
+      "flexible_location": "可線上共享哪些紀錄，哪處必須到現場？"
+    }
+  },
+  "IA_focus": {
+    "title": "把兩組矛盾說法畫成圖",
+    "scene": "紀錄對同一現象給出相反說法，先查明條件，再做讀者能沿著回查的圖。",
+    "styles": {
+      "coordination": "可以獨自回查後只安排一次校圖嗎？",
+      "method_discretion": "能自己決定用圖、表或說明嗎？",
+      "task_switching": "製圖中遇到急稿能先留出處再換嗎？",
+      "external_contact": "成圖會直接給受眾試讀嗎？",
+      "physical_activity": "查原資料是否要經常離開工位？"
+    },
+    "conditions": {
+      "predictable_hours": "原材料與成圖分幾次鎖版本？",
+      "learning_support": "第一張圖誰核事實與表達？",
+      "visible_benefit": "試讀者是否能區分原話和歸納？",
+      "stable_income": "額外補材料和改圖是否另計報酬？",
+      "advancement_path": "哪類證據圖能讓你接獨立表達專案？",
+      "flexible_location": "回查和試讀分別需要去哪做？"
+    }
+  },
+  "IA_collab": {
+    "title": "共同核對一張使用者流程圖",
+    "scene": "幾組都報告使用者在流程中退出，紀錄的退出位置卻不同，需要合成一張說明。",
+    "styles": {
+      "coordination": "各組先報原紀錄，還是當面畫到一起？",
+      "method_discretion": "可以一起換一種圖例嗎？",
+      "task_switching": "討論受新紀錄打斷時誰處理另一個版本？",
+      "external_contact": "誰找實際使用者補充困惑？",
+      "physical_activity": "畫圖之外是否要去觀察使用現場？"
+    },
+    "conditions": {
+      "predictable_hours": "共審能提早排還是隨資料臨時約？",
+      "learning_support": "第一次跨組合圖有誰負責帶著核證？",
+      "visible_benefit": "圖是否真的幫助各組確認同一問題？",
+      "stable_income": "評審、補訪和改稿如何紀錄工時？",
+      "advancement_path": "什麼成果能讓你責任擴大到多個小組？",
+      "flexible_location": "共用原始材料可線上看嗎？"
+    }
+  },
+  "IS_focus": {
+    "title": "弄清新人為什麼填錯",
+    "scene": "新人重複填錯一欄。缺少上游資訊和看錯欄目名稱，都可能導致同樣的錯。",
+    "styles": {
+      "coordination": "查完前幾次輸入後再請帶教確認可以嗎？",
+      "method_discretion": "能自行挑一條最能區分原因的樣本嗎？",
+      "task_switching": "別人再來提問時誰接正在核的例子？",
+      "external_contact": "需直接向新人問過程，還是經帶教轉述？",
+      "physical_activity": "可在桌面重現，哪段要去實際辦事點？"
+    },
+    "conditions": {
+      "predictable_hours": "補練時間能否提前跟新人約定？",
+      "learning_support": "第一次核學習困難誰復看推斷？",
+      "visible_benefit": "新材料還能正確填一次嗎？",
+      "stable_income": "練習準備和補講怎樣計入投入？",
+      "advancement_path": "什麼回饋使你能負責後續帶教設計？",
+      "flexible_location": "示範和回看分別能在哪裡做？"
+    }
+  },
+  "IS_collab": {
+    "title": "合看兩組帶教紀錄",
+    "scene": "兩個小組都說新人卡在同一步，團隊需要先確認觀察是否真的講的是一件事。",
+    "styles": {
+      "coordination": "各帶教人先紀錄還是一起看復做？",
+      "method_discretion": "兩組能試不同的提示方法嗎？",
+      "task_switching": "突然再來一組時誰先接？",
+      "external_contact": "觀察和回訪要直接聯絡參加者嗎？",
+      "physical_activity": "需在兩組現場輪流觀察嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "復盤和補帶安排何時同步？",
+      "learning_support": "新人做紀錄可和誰對照異樣回饋？",
+      "visible_benefit": "怎樣驗證兩組改法是否各自有效？",
+      "stable_income": "共同帶教和紀錄整理怎樣核工時？",
+      "advancement_path": "從負責一組到培訓改進可拿出什麼證據？",
+      "flexible_location": "能否遠端看練習回傳，哪段必須現場？"
+    }
+  },
+  "IE_focus": {
+    "title": "比較哪個服務點延時最有用",
+    "scene": "只有一處能延長開放，需在決定前弄清等待人數和各時段的實際限制。",
+    "styles": {
+      "coordination": "能先獨立核依據，再請負責人定選項嗎？",
+      "method_discretion": "能選不同方式核對等待變化嗎？",
+      "task_switching": "決定臨近時可先查會改變結果的一項嗎？",
+      "external_contact": "需要直接對外解釋改時段的理由嗎？",
+      "physical_activity": "是否要跑到現場核客流？"
+    },
+    "conditions": {
+      "predictable_hours": "分析完成與定案各有多長時間？",
+      "learning_support": "第一次提建議能否查到往次資料？",
+      "visible_benefit": "延長後由誰複查等待時間？",
+      "stable_income": "臨時增加分析與追蹤時間如何計？",
+      "advancement_path": "哪些報告能讓你進入後續決策？",
+      "flexible_location": "資料核對與現場觀察可分別安排地點嗎？"
+    }
+  },
+  "IE_collab": {
+    "title": "對齊幾組的服務排班判斷",
+    "scene": "幾個小組各用一張時間表，需要把人流和人員可用時段對齊後才能決定。",
+    "styles": {
+      "coordination": "是先分頭查口徑還是坐在一起核？",
+      "method_discretion": "能共同更換原先的比較方法嗎？",
+      "task_switching": "新增一項限制時誰調整評審順序？",
+      "external_contact": "各組意見是否都由同一人對外答覆？",
+      "physical_activity": "核現場安排需要到幾個點？"
+    },
+    "conditions": {
+      "predictable_hours": "可用時段更新後何時再次碰頭？",
+      "learning_support": "第一次支撐多方決定有誰帶你核證？",
+      "visible_benefit": "採納新版後怎樣知道人員確實到位？",
+      "stable_income": "跨組決定後的實際追蹤用時如何算？",
+      "advancement_path": "能主持一次排期討論要先達到什麼？",
+      "flexible_location": "哪些複查能在線上做，何時一起到場？"
+    }
+  },
+  "IC_focus": {
+    "title": "回查分母不同的兩份表",
+    "scene": "兩份相似的彙總表算出不同參與率，需要找到原名單和欄位定義。",
+    "styles": {
+      "coordination": "能獨自回查樣本再找紀錄維護人嗎？",
+      "method_discretion": "允許自行先核可能影響結果的欄位嗎？",
+      "task_switching": "核一批時能把例行報表暫緩嗎？",
+      "external_contact": "源材料缺失時需要對外追回嗎？",
+      "physical_activity": "紙質名單和系統紀錄在哪裡核？"
+    },
+    "conditions": {
+      "predictable_hours": "什麼時候需要凍結口徑交數字？",
+      "learning_support": "新人第一次回源由誰複查計算？",
+      "visible_benefit": "換一批資料還能復算出來嗎？",
+      "stable_income": "修正歷史表格的工時怎麼記？",
+      "advancement_path": "怎樣的複查結果能讓你負責一套口徑？",
+      "flexible_location": "資料許可權只在辦公室可用嗎？"
+    }
+  },
+  "IC_collab": {
+    "title": "用同一條原紀錄做跨組對賬",
+    "scene": "兩個組填同一列時使用了不同定義，要對著原紀錄決定這條例外該怎樣寫。",
+    "styles": {
+      "coordination": "各組先獨立判還是現場共同歸類？",
+      "method_discretion": "可以由參與核對的人改欄位說明嗎？",
+      "task_switching": "其它組同時提差異時怎麼分流？",
+      "external_contact": "業務夥伴的例子由誰收進共用表？",
+      "physical_activity": "資料源是否分散在各組工位？"
+    },
+    "conditions": {
+      "predictable_hours": "新口徑生效日期哪一方通知？",
+      "learning_support": "第一次跨組複查誰檢查例外解釋？",
+      "visible_benefit": "新同事能用同一規則復算嗎？",
+      "stable_income": "多部門補錄是否算原職務的工時？",
+      "advancement_path": "什麼結果代表你能維護跨組口徑？",
+      "flexible_location": "能否共享明細，什麼材料必須到場查？"
+    }
+  },
+  "AR_focus": {
+    "title": "把桌牌構想折成樣件",
+    "scene": "桌牌要方便攜帶並能站直，可以先折一個粗樣檢查展開動作。",
+    "styles": {
+      "coordination": "能自己折完再給人看嗎？",
+      "method_discretion": "支撐結構能試幾種？",
+      "task_switching": "等材料時誰接其它改動？",
+      "external_contact": "是否直接請擺放的人試用？",
+      "physical_activity": "切裁和試擺在一處嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "樣件交出前可留幾輪復做？",
+      "learning_support": "誰教新人從圖變成樣件？",
+      "visible_benefit": "再次展開時會不會倒？",
+      "stable_income": "材料誤差導致返工如何計？",
+      "advancement_path": "可以從做樣件到決定結構嗎？",
+      "flexible_location": "紙樣可在別處做完帶來嗎？"
+    }
+  },
+  "AR_collab": {
+    "title": "同伴一起走一次路線圖",
+    "scene": "團隊把路線圖粗稿帶到場地，邊走邊看轉角資訊能不能及時找到。",
+    "styles": {
+      "coordination": "走場時誰看圖，誰記實際路線？",
+      "method_discretion": "能當場換箭頭和標籤嗎？",
+      "task_switching": "遇到臨時施工誰先處理？",
+      "external_contact": "是否由設計人直接聽訪客回饋？",
+      "physical_activity": "到現場反覆走多少段？"
+    },
+    "conditions": {
+      "predictable_hours": "路線試走什麼時候定？",
+      "learning_support": "誰帶新人檢查第一處轉角？",
+      "visible_benefit": "陌生訪客能跟圖走下去嗎？",
+      "stable_income": "走場和改圖分別怎麼計？",
+      "advancement_path": "何種交付能讓你統籌整段路線？",
+      "flexible_location": "哪一輪能線上看稿，哪一輪要走場？"
+    }
+  },
+  "AI_focus": {
+    "title": "改寫一段難懂的背景",
+    "scene": "先起兩種講法，再回查其中哪些說法漏掉了原始材料的前提。",
+    "styles": {
+      "coordination": "能獨立起稿後再約事實複查嗎？",
+      "method_discretion": "可以自己換比喻與結構嗎？",
+      "task_switching": "事實未核完遇到新稿誰接？",
+      "external_contact": "編寫人可以找讀者試讀嗎？",
+      "physical_activity": "原材料必須去哪裡查？"
+    },
+    "conditions": {
+      "predictable_hours": "事實核對和定稿各到哪天？",
+      "learning_support": "第一次引用由誰複查？",
+      "visible_benefit": "讀者複述還保留原限制嗎？",
+      "stable_income": "回查來源花的時間怎麼算？",
+      "advancement_path": "怎樣從改稿接到獨立選題？",
+      "flexible_location": "資料庫能否異地訪問？"
+    }
+  },
+  "AI_collab": {
+    "title": "把兩版展板交叉核一遍",
+    "scene": "夥伴各做一版展板，聽眾複述不一樣，需要聯合校對事實和表達。",
+    "styles": {
+      "coordination": "交叉核對各帶一條還是現場全部翻？",
+      "method_discretion": "合稿能自行換讀法嗎？",
+      "task_switching": "臨時又來一條異議誰登記？",
+      "external_contact": "誰和講解員或觀眾核覆述？",
+      "physical_activity": "試讀要在展廳還是可在工位做？"
+    },
+    "conditions": {
+      "predictable_hours": "換稿意見最晚何時給？",
+      "learning_support": "第一次合展板誰幫核出處？",
+      "visible_benefit": "聽眾能說出正確事實嗎？",
+      "stable_income": "合稿和走館的時間分別計嗎？",
+      "advancement_path": "從做一塊到主持內容評審需要什麼？",
+      "flexible_location": "讀者回饋哪些能遠端收？"
+    }
+  },
+  "AS_focus": {
+    "title": "給初次操作做一頁圖解",
+    "scene": "原說明讓新手看漏了一個動作，需做一版圖找出能否自行起步。",
+    "styles": {
+      "coordination": "能單獨做圖再找一人試用嗎？",
+      "method_discretion": "能畫手的位置或換成截圖嗎？",
+      "task_switching": "第一次試用中誰接其它問題？",
+      "external_contact": "新手意見會回到畫圖的人嗎？",
+      "physical_activity": "圖解可在桌面做，哪次需用真實工具？"
+    },
+    "conditions": {
+      "predictable_hours": "誰提前定試用時段？",
+      "learning_support": "第一次畫示意有誰複查動作？",
+      "visible_benefit": "圖能讓人少問一次嗎？",
+      "stable_income": "圖解和陪試按什麼工時算？",
+      "advancement_path": "可單獨負責引導設計要有何種結果？",
+      "flexible_location": "哪段製作可以異地，哪段現場？"
+    }
+  },
+  "AS_collab": {
+    "title": "給迎新活動換一個講法",
+    "scene": "來訪者容易在入場流程上卡住，團隊要改示例，並回收實際試走的表現。",
+    "styles": {
+      "coordination": "一同寫講法還是各帶一版比較？",
+      "method_discretion": "可臨時改用圖和動作演示嗎？",
+      "task_switching": "人多時誰接其它求助？",
+      "external_contact": "對來訪者說明的人也收回饋嗎？",
+      "physical_activity": "示範需走幾個服務檯？"
+    },
+    "conditions": {
+      "predictable_hours": "什麼時候安排一次獨立試走？",
+      "learning_support": "新人首次共講誰搭伴？",
+      "visible_benefit": "聽眾能複述下一步嗎？",
+      "stable_income": "活動現場和準備怎麼計工時？",
+      "advancement_path": "從共講到負責迎新流程需要什麼？",
+      "flexible_location": "改稿可線上做，哪次交接要到場？"
+    }
+  },
+  "AE_focus": {
+    "title": "做一頁能爭取試行的提議",
+    "scene": "活動還沒得到支援，可以先把構想做成一頁，明確本輪請求批准哪一段。",
+    "styles": {
+      "coordination": "能自己準備一頁再找負責人嗎？",
+      "method_discretion": "提議的表達和形式可自選嗎？",
+      "task_switching": "等回覆時其它專案怎樣排？",
+      "external_contact": "向負責人講稿和談承諾都是本人嗎？",
+      "physical_activity": "展示提案需經常去不同會議點嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "試行截止日前留幾天給修改？",
+      "learning_support": "第一次提議由誰幫看可兌現範圍？",
+      "visible_benefit": "批准後怎樣查到實際落實？",
+      "stable_income": "提議被退回後的修改如何計？",
+      "advancement_path": "哪份提議能讓你掌握後續試行？",
+      "flexible_location": "提案准備和試行是否在同一地點？"
+    }
+  },
+  "AE_collab": {
+    "title": "多人出創意後選一案",
+    "scene": "推廣團隊提出不同主張，再請執行者挑可以實際兌現的方案。",
+    "styles": {
+      "coordination": "創意先獨立寫還是現場一起改？",
+      "method_discretion": "執行方能一起換一種傳播方式嗎？",
+      "task_switching": "評審中增加目標時誰處理原稿？",
+      "external_contact": "最終採用方案由誰給夥伴回覆？",
+      "physical_activity": "是否需去執行現場確認條件？"
+    },
+    "conditions": {
+      "predictable_hours": "創意評審和首次試行何時鎖定？",
+      "learning_support": "新人首次共創誰說明不能承諾什麼？",
+      "visible_benefit": "選中的主張後來出現在哪次活動？",
+      "stable_income": "改稿、外聯和試行各按什麼算？",
+      "advancement_path": "主持多方選案要有哪些成果？",
+      "flexible_location": "共同試可線上做哪部分？"
+    }
+  },
+  "AC_focus": {
+    "title": "重新整理一套專案手冊版式",
+    "scene": "現有手冊結構不一致，先選一份重排，再檢驗結構能否複用於另一篇。",
+    "styles": {
+      "coordination": "可以獨自排兩套再核哪份穩定嗎？",
+      "method_discretion": "欄目與標題規則能自行改嗎？",
+      "task_switching": "維護舊版的急件會打斷起稿嗎？",
+      "external_contact": "用手冊的人會直接提問題嗎？",
+      "physical_activity": "紙稿、目錄和模板能在一處核嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "改目錄要避開哪些交付日？",
+      "learning_support": "第一次試排誰看能不能延用？",
+      "visible_benefit": "另一篇材料還能照著排嗎？",
+      "stable_income": "建模板和日常維護分別怎麼計？",
+      "advancement_path": "能負責全書規範需要哪套樣稿？",
+      "flexible_location": "模板維護是否必須到辦公室？"
+    }
+  },
+  "AC_collab": {
+    "title": "讓幾組共用一套學習材料",
+    "scene": "各組查詢方式不同，需要共同做可更新的版面，再處理跨頁重複。",
+    "styles": {
+      "coordination": "各組先交一頁還是同步做結構？",
+      "method_discretion": "跨頁歸屬能由編輯一起定嗎？",
+      "task_switching": "有新材料插入時誰保老版工作？",
+      "external_contact": "不同使用者的回饋由誰收集？",
+      "physical_activity": "查學習材料要往返實物檔案和工位嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "新模板什麼時候換，舊稿留多久？",
+      "learning_support": "新人歸類第一次誰複查？",
+      "visible_benefit": "能否由另一組獨立加新材料？",
+      "stable_income": "跨組複查和彙總工作如何計算？",
+      "advancement_path": "能統籌共同結構拿什麼證明？",
+      "flexible_location": "大家能線上更新，哪項得現場查？"
+    }
+  },
+  "SR_focus": {
+    "title": "陪新同事用電子秤",
+    "scene": "第一次稱量總讀不對，先聽對方描述，再讓他換一個容器獨立操作。",
+    "styles": {
+      "coordination": "可單獨陪一人做完再同步結果嗎？",
+      "method_discretion": "能換容器解釋同一步嗎？",
+      "task_switching": "練到一半再來求助誰接？",
+      "external_contact": "受助者直接給帶練人回饋嗎？",
+      "physical_activity": "能在固定練習臺完成嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "獨立復做時間可以提前定嗎？",
+      "learning_support": "第一次帶操作時誰看回饋？",
+      "visible_benefit": "對方換容器後能獨立歸零嗎？",
+      "stable_income": "帶練和準備工具的時間怎麼計？",
+      "advancement_path": "承擔下一項操作培訓需要何種證明？",
+      "flexible_location": "哪些示範一定要兩人在場？"
+    }
+  },
+  "SR_collab": {
+    "title": "給志願者輪換示範",
+    "scene": "多人準備工具，熟手輪流示範，讓每位新人真實完成一個動作。",
+    "styles": {
+      "coordination": "幾名熟手怎樣交接示範位？",
+      "method_discretion": "新人可換一種站位試嗎？",
+      "task_switching": "有人耽誤時誰接下一組？",
+      "external_contact": "回饋要直接交給活動負責人嗎？",
+      "physical_activity": "輪換要在幾個練習點之間走？"
+    },
+    "conditions": {
+      "predictable_hours": "各組練習能一起寫進日程嗎？",
+      "learning_support": "新人自己示範時由哪位搭檔復看？",
+      "visible_benefit": "是否能核每個人都動過手？",
+      "stable_income": "場地準備和補練算哪類時間？",
+      "advancement_path": "什麼進步可以讓你獨立帶全班？",
+      "flexible_location": "可影片回看，哪些動作必須在場？"
+    }
+  },
+  "SI_focus": {
+    "title": "找出彙報開頭卡住的原因",
+    "scene": "同事幾次在不同位置停下，可能是順序沒想好，也可能是不知道聽眾想聽什麼。",
+    "styles": {
+      "coordination": "可先一對一瞭解再找同事討論嗎？",
+      "method_discretion": "能自行挑一組短練習來驗證嗎？",
+      "task_switching": "輔導中進來別的事情誰轉接？",
+      "external_contact": "回饋給彙報者本人還是一起給主管？",
+      "physical_activity": "演練能在安靜工位還是要找會議點？"
+    },
+    "conditions": {
+      "predictable_hours": "第二次練習多久能約定？",
+      "learning_support": "第一次給回饋誰幫糾正推斷？",
+      "visible_benefit": "換聽眾還能順利起步嗎？",
+      "stable_income": "短輔導與材料準備工時怎麼計？",
+      "advancement_path": "什麼樣的練後回饋可換來獨立帶教？",
+      "flexible_location": "回聽和跟練可分別在哪做？"
+    }
+  },
+  "SI_collab": {
+    "title": "合查一條被誤讀的工作說明",
+    "scene": "同一條要求出來後，團隊有人用成幾個不同意思，需要聽各方複述並尋找共同困難。",
+    "styles": {
+      "coordination": "先各記案例還是一同看實際做法？",
+      "method_discretion": "可換一種複述順序核差別嗎？",
+      "task_switching": "出現多個卡點時誰分工先查？",
+      "external_contact": "回訪是否直接接觸實際執行者？",
+      "physical_activity": "共同復做時需要去幾個小組？"
+    },
+    "conditions": {
+      "predictable_hours": "復做和回訪可提前放在同一週嗎？",
+      "learning_support": "誰檢查新人紀錄裡哪些是原話？",
+      "visible_benefit": "全組復做後哪些錯誤消失？",
+      "stable_income": "復盤和再培訓是否計入同一任務？",
+      "advancement_path": "能牽頭改說明要有哪些觀察結果？",
+      "flexible_location": "觀察可遠端回收，哪個環節要到場？"
+    }
+  },
+  "SA_focus": {
+    "title": "把移動端操作畫成指引",
+    "scene": "一位使用者找不到下一步，需要先聽困惑，再畫一版可以自己照做的路徑。",
+    "styles": {
+      "coordination": "可以先自己改圖再請使用者看嗎？",
+      "method_discretion": "截圖和手畫可以自由選嗎？",
+      "task_switching": "改圖期間的其它請求誰先收？",
+      "external_contact": "路徑問題回給畫圖的人嗎？",
+      "physical_activity": "測試需要去辦理現場還是手機就能做？"
+    },
+    "conditions": {
+      "predictable_hours": "使用者何時有空試圖？",
+      "learning_support": "首份指引由誰核操作路徑？",
+      "visible_benefit": "能獨立完成一次嗎？",
+      "stable_income": "每次頁面更新的改圖怎麼計？",
+      "advancement_path": "何種作品能讓你負責全年指引？",
+      "flexible_location": "試用可影片完成還是需要同桌？"
+    }
+  },
+  "SA_collab": {
+    "title": "一起做兩種新人演示",
+    "scene": "新人不敢問看似簡單的問題，帶教夥伴準備兩種示範，讓每個人先試。",
+    "styles": {
+      "coordination": "設計示例和觀察由誰分開？",
+      "method_discretion": "各組可以換講法嗎？",
+      "task_switching": "有人反覆停住時誰照顧接下來的人？",
+      "external_contact": "最沒把握的回饋直接給誰？",
+      "physical_activity": "要跨幾個位置收學習結果？"
+    },
+    "conditions": {
+      "predictable_hours": "兩種演示的時間能一起提前約嗎？",
+      "learning_support": "初次同帶的夥伴怎麼提意見？",
+      "visible_benefit": "哪組下一次能自己開始？",
+      "stable_income": "設計與實際示範時間怎麼分別算？",
+      "advancement_path": "帶過不同起點的人後能負責什麼？",
+      "flexible_location": "課後回饋可以在哪提交？"
+    }
+  },
+  "SE_focus": {
+    "title": "為同事爭取補練時段",
+    "scene": "同事趕不上訓練，要先確認缺哪一段，再找負責人爭取能單獨補上的安排。",
+    "styles": {
+      "coordination": "可以先單獨問完再和負責人談嗎？",
+      "method_discretion": "能自行提出補時和補材料兩案嗎？",
+      "task_switching": "突然新增請求時能先把一項跟完嗎？",
+      "external_contact": "獲得答覆後由誰告訴本人？",
+      "physical_activity": "看訓練場地要去幾個點？"
+    },
+    "conditions": {
+      "predictable_hours": "補練安排最晚多久確認？",
+      "learning_support": "誰陪新人核對可承諾的範圍？",
+      "visible_benefit": "同事實際補過哪一段怎麼查？",
+      "stable_income": "臨時追蹤的時間應該怎樣紀錄？",
+      "advancement_path": "從協助一人到安排帶練可憑什麼？",
+      "flexible_location": "補練是否每項都需要當面？"
+    }
+  },
+  "SE_collab": {
+    "title": "給幾人拼出可用支援",
+    "scene": "原安排無法同時提供給幾個人，需要夥伴一起確認缺口和可用的替代方案。",
+    "styles": {
+      "coordination": "各組同時聽需求還是分別談再匯合？",
+      "method_discretion": "能改回訪順序或替代辦法嗎？",
+      "task_switching": "支援臨時落空時誰接另一邊？",
+      "external_contact": "當事人的資訊由哪個角色聯絡？",
+      "physical_activity": "確認新安排需要跑幾個點？"
+    },
+    "conditions": {
+      "predictable_hours": "資源臨時變化誰提前發訊息？",
+      "learning_support": "新人第一次參與協調誰幫核授權？",
+      "visible_benefit": "最終有沒有人收到需要的幫助？",
+      "stable_income": "多邊追蹤的工時或費用怎樣算？",
+      "advancement_path": "能負責整段協調要有何種交付？",
+      "flexible_location": "聯絡可以線上，哪次需到支援點？"
+    }
+  },
+  "SC_focus": {
+    "title": "把一次支援接到下次回訪",
+    "scene": "同一個人隔幾天就來問進度，需要將前一條已解決的事項和下一步紀錄下來。",
+    "styles": {
+      "coordination": "可以單獨整理後再請人複查嗎？",
+      "method_discretion": "用短卡還是郵件能自己定嗎？",
+      "task_switching": "回訪中途新求助由誰先接？",
+      "external_contact": "回訪是本人做，還是由共用視窗轉達？",
+      "physical_activity": "一段回訪需在不同地點見人嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "下一次何時聯絡能預先定嗎？",
+      "learning_support": "誰教新人區分待查和已解決？",
+      "visible_benefit": "下次是否免去重新解釋一遍？",
+      "stable_income": "主動回訪時間是否算入正常工作？",
+      "advancement_path": "連續支援做得好能擴大哪些職責？",
+      "flexible_location": "整理可線上，聯絡需要在哪裡做？"
+    }
+  },
+  "SC_collab": {
+    "title": "幾個人接續同一條求助",
+    "scene": "多人輪值，後班要知道已經提供過的幫助，以及下一次應該聯絡誰。",
+    "styles": {
+      "coordination": "交班要一起走一次還是留一行足夠？",
+      "method_discretion": "能改成先寫待回撥的嗎？",
+      "task_switching": "多個求助同時進來誰分級？",
+      "external_contact": "輪換後誰對當事人作正式答覆？",
+      "physical_activity": "幾個班組是同一處還是不同視窗？"
+    },
+    "conditions": {
+      "predictable_hours": "輪班安排能提前多久看到？",
+      "learning_support": "首次交接會有誰看下一步能否做？",
+      "visible_benefit": "換人後當事人還要重複講嗎？",
+      "stable_income": "超出班次的追訪如何核算？",
+      "advancement_path": "從接手單條到維護支援流程看什麼？",
+      "flexible_location": "哪些回訪可以遠端，哪些要到場？"
+    }
+  },
+  "ER_focus": {
+    "title": "把登記改法做成首步演示",
+    "scene": "先確定誰能答應小範圍試行，再做一個能讓對方看到實際操作的首步版本。",
+    "styles": {
+      "coordination": "能獨立備演示再找負責人嗎？",
+      "method_discretion": "試行方式有哪部分能自己定？",
+      "task_switching": "等答覆時其他開發工作要穿插嗎？",
+      "external_contact": "是否由演示者本人談許可？",
+      "physical_activity": "演示需要跑幾個視窗？"
+    },
+    "conditions": {
+      "predictable_hours": "批准的日期和試用結束日何時定？",
+      "learning_support": "首輪提議有誰幫複查承諾邊界？",
+      "visible_benefit": "線上使用後是否少填一步？",
+      "stable_income": "演示和正式實施各怎麼計酬？",
+      "advancement_path": "能從說服試用到負責實施要哪些結果？",
+      "flexible_location": "可遠端演示，哪一步需到現場？"
+    }
+  },
+  "ER_collab": {
+    "title": "把臨時服務點排進首班",
+    "scene": "幾方同意設點，還沒人確認首班。可以和實際接手的人先走一遍接待步驟。",
+    "styles": {
+      "coordination": "職務佈置是當面一起做還是先分工？",
+      "method_discretion": "首班能現場調整動線嗎？",
+      "task_switching": "試走時再來了臨時安排誰處理？",
+      "external_contact": "誰跟承辦方確認到場和替補？",
+      "physical_activity": "需在入口、物料點和前臺往返幾次？"
+    },
+    "conditions": {
+      "predictable_hours": "首班員工多久能看到排班？",
+      "learning_support": "第一次組織走場有誰教核人手？",
+      "visible_benefit": "真正開門後怎樣檢查接待順利？",
+      "stable_income": "試走與額外現場時間怎麼算？",
+      "advancement_path": "何種首班交付能讓你獲得排班許可權？",
+      "flexible_location": "首班確認哪些可線上完成？"
+    }
+  },
+  "EI_focus": {
+    "title": "用實際需求申請保留預算",
+    "scene": "你想把一項經費留到下月，先查使用和剩餘需求，再準備一條可被推翻的建議。",
+    "styles": {
+      "coordination": "可獨立核材料到成稿再約評審嗎？",
+      "method_discretion": "能選擇不同依據來測試原先提案嗎？",
+      "task_switching": "資料未齊時要切多少次其它事務？",
+      "external_contact": "預算質疑由建議人本人答覆嗎？",
+      "physical_activity": "核原始憑證需去哪些地方？"
+    },
+    "conditions": {
+      "predictable_hours": "第一次稽核和最終確認何時定？",
+      "learning_support": "誰看新人有沒有漏掉反例？",
+      "visible_benefit": "預算決定後來改變了哪項行動？",
+      "stable_income": "補查和審批返工的工時怎麼計？",
+      "advancement_path": "能負責更多預算選擇需要何種交付？",
+      "flexible_location": "相關資料可異地檢視嗎？"
+    }
+  },
+  "EI_collab": {
+    "title": "兩組協商共用場地",
+    "scene": "兩邊都想搶先使用一處場地，需要比較人數、改期代價和實際可用的替代。",
+    "styles": {
+      "coordination": "先讓各組提方案，還是會中一起算？",
+      "method_discretion": "可共同約定按時段還是按優先順序嗎？",
+      "task_switching": "突然又有團隊申請時誰先處理？",
+      "external_contact": "誰對場地方確認最終決定？",
+      "physical_activity": "需幾方一起到實地檢查嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "換檔後哪天必須通知全部人？",
+      "learning_support": "新人第一次主持多方比較有誰復看？",
+      "visible_benefit": "被推遲的一方最後用上備選時段了嗎？",
+      "stable_income": "臨時重排的協調時長怎麼核算？",
+      "advancement_path": "能決定公共安排前要交何種成果？",
+      "flexible_location": "哪些環節可以線上清點限制？"
+    }
+  },
+  "EA_focus": {
+    "title": "把延長服務的申請寫得清楚",
+    "scene": "先寫準請負責人批哪一段，再把理由整理成一頁便於對方作答的提議。",
+    "styles": {
+      "coordination": "能自己寫到可答覆再約決定人嗎？",
+      "method_discretion": "方案可換為圖示、短稿或演示嗎？",
+      "task_switching": "調稿時有別的對外請求由誰回應？",
+      "external_contact": "需要本人跟負責人繼續談條件嗎？",
+      "physical_activity": "準備提議要走訪幾個服務點？"
+    },
+    "conditions": {
+      "predictable_hours": "什麼時候能確定第一輪迴復？",
+      "learning_support": "首次寫提議誰幫核可兌現內容？",
+      "visible_benefit": "批准是口頭答應還是有實際時段？",
+      "stable_income": "反覆調稿與試行準備怎樣另計？",
+      "advancement_path": "能承擔後續推廣先要證明什麼？",
+      "flexible_location": "可以異地準備，決定是否當面？"
+    }
+  },
+  "EA_collab": {
+    "title": "讓夥伴從回覆走到實際參與",
+    "scene": "幾種邀請方式被拿來試用，最終需要把答應什麼、何時到場、由誰負責說清楚。",
+    "styles": {
+      "coordination": "邀請先各試一版還是團隊即時改？",
+      "method_discretion": "到場人聽不清時誰能改文字和流程？",
+      "task_switching": "同時來多個回覆由誰先追蹤？",
+      "external_contact": "是由實際執行人和報名人直接溝通嗎？",
+      "physical_activity": "準備邀請和活動接待是否在多點？"
+    },
+    "conditions": {
+      "predictable_hours": "參與確認最遲何時關閉？",
+      "learning_support": "首次邀請與承諾誰比較容易幫核？",
+      "visible_benefit": "回覆的人後來有多少實際到了？",
+      "stable_income": "邀約、現場交付和回訪分別怎麼計？",
+      "advancement_path": "能組織整場合作要拿出什麼結果？",
+      "flexible_location": "邀約線上做，哪些確認必須到場？"
+    }
+  },
+  "ES_focus": {
+    "title": "為排不上服務的人爭取名額",
+    "scene": "先弄清誰最難約到，再拿一個具體可用時段去爭取，最後看對方能否實際參加。",
+    "styles": {
+      "coordination": "可以單獨收困難再去爭取嗎？",
+      "method_discretion": "可以提增開、換時段兩種辦法嗎？",
+      "task_switching": "有新需求時誰保證原物件有人跟？",
+      "external_contact": "確認後是本人通知使用者嗎？",
+      "physical_activity": "爭取到名額後要趕去哪些地點核實？"
+    },
+    "conditions": {
+      "predictable_hours": "額外名額何時能給到確切答覆？",
+      "learning_support": "新人第一次協調由誰核可用人手？",
+      "visible_benefit": "最難預約的人是否真的用上？",
+      "stable_income": "追蹤與額外服務的時長怎麼記？",
+      "advancement_path": "能自主管資源前要有什麼跟訪結果？",
+      "flexible_location": "哪些需求需當面確認，哪些可線上問？"
+    }
+  },
+  "ES_collab": {
+    "title": "幾方把支援做到實際可用",
+    "scene": "調整後想讓原本容易被遺漏的人也能參加，需要負責安排和一線同事共同追蹤。",
+    "styles": {
+      "coordination": "安排者和接待者在哪一步一起確認？",
+      "method_discretion": "可以臨時給找不到入口的人改通知嗎？",
+      "task_switching": "多個人來問時誰來分發任務？",
+      "external_contact": "誰負責給仍沒接上安排的人回覆？",
+      "physical_activity": "需跑哪些服務點看使用情況？"
+    },
+    "conditions": {
+      "predictable_hours": "臨時加入一個時段時由誰儘早通知？",
+      "learning_support": "初次聯絡不同角色誰帶著核邊界？",
+      "visible_benefit": "此前遺漏的人後來進到服務了嗎？",
+      "stable_income": "安排、現場支援和回訪怎樣算工時？",
+      "advancement_path": "從只執行一環到參與資源安排看哪些結果？",
+      "flexible_location": "回訪可用電話，哪一步需要在場？"
+    }
+  },
+  "EC_focus": {
+    "title": "把口頭協助寫成可追查事項",
+    "scene": "有人口頭答應協助，需要補上負責人、期限以及到時看什麼才算完成。",
+    "styles": {
+      "coordination": "可在桌面先理清證據再聯絡執行者嗎？",
+      "method_discretion": "進度跟蹤用日曆還是清單可自行選嗎？",
+      "task_switching": "突發延期時誰接新的溝通任務？",
+      "external_contact": "由誰向上遊確認可以改截止日？",
+      "physical_activity": "驗收內容實際要到哪個位置看？"
+    },
+    "conditions": {
+      "predictable_hours": "什麼時候決定新的完成時點？",
+      "learning_support": "第一次把承諾落到表上誰復看？",
+      "visible_benefit": "從哪裡可以找到真實的交付物？",
+      "stable_income": "額外催辦和核結果有無工時安排？",
+      "advancement_path": "能負責協調變更需要哪種兌現紀錄？",
+      "flexible_location": "哪些交付物可以異地確認？"
+    }
+  },
+  "EC_collab": {
+    "title": "把多方承諾變成同一份計劃",
+    "scene": "臨時專案幾方都答應幫忙，需要共識誰拿得出什麼、哪一項依賴另一項。",
+    "styles": {
+      "coordination": "誰收各方資訊，誰在場確認最後順序？",
+      "method_discretion": "條件發生變化時誰有權改計劃？",
+      "task_switching": "新承諾衝突時誰先處理原項？",
+      "external_contact": "對外確認能代表哪幾組的決定？",
+      "physical_activity": "收材料與驗收需到哪幾個點？"
+    },
+    "conditions": {
+      "predictable_hours": "調整版本多久會通知實際做事的人？",
+      "learning_support": "第一次主持交接誰能幫你核重複承諾？",
+      "visible_benefit": "共享計劃中的完成項在哪能查驗？",
+      "stable_income": "跨組加會和等待是否算工作投入？",
+      "advancement_path": "什麼成果能讓你主持下一輪改期？",
+      "flexible_location": "各方在哪裡能夠看到及時更新的狀態？"
+    }
+  },
+  "CR_focus": {
+    "title": "驗證一份場地檢查單",
+    "scene": "按寫好的順序獨自走一次場地，再為進不去的區域補上例外處理。",
+    "styles": {
+      "coordination": "能走完主要路線再約別人複查嗎？",
+      "method_discretion": "檢查順序可自行調整嗎？",
+      "task_switching": "臨時叫走時怎樣記未查點？",
+      "external_contact": "例外要直接通知場地方嗎？",
+      "physical_activity": "檢查路徑一天要走多少次？"
+    },
+    "conditions": {
+      "predictable_hours": "進場視窗可以提前確定嗎？",
+      "learning_support": "首次獨立檢查有誰複查？",
+      "visible_benefit": "換一位同事照清單還能走通嗎？",
+      "stable_income": "重複到場與漏項複查怎麼算？",
+      "advancement_path": "哪些檢查結果能讓你負責修訂規範？",
+      "flexible_location": "整理結果在哪做，複查需到哪？"
+    }
+  },
+  "CR_collab": {
+    "title": "兩班按同一份說明驗收",
+    "scene": "不同班次對同一器材的驗收說法不同，需要各試一遍再把結果放到一起比。",
+    "styles": {
+      "coordination": "先由兩班各自查再合看嗎？",
+      "method_discretion": "發現說明不夠時誰決定改哪條？",
+      "task_switching": "交班遇加急時怎樣保住驗收？",
+      "external_contact": "結果由哪一方通知用裝置的人？",
+      "physical_activity": "需要跨不同班組的實際工作地點嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "新步驟啟用會提前多久通知兩班？",
+      "learning_support": "誰帶新同事走一輪整套驗收？",
+      "visible_benefit": "換個操作人後結果還一致嗎？",
+      "stable_income": "聯班驗收和等待的工時怎麼核？",
+      "advancement_path": "共同維護規範需要哪些被採用的修改？",
+      "flexible_location": "能遠端看驗收證據，哪些必須同場做？"
+    }
+  },
+  "CI_focus": {
+    "title": "給異常課程紀錄找回定義",
+    "scene": "不同時期的紀錄需要能查回來。一個條目放不進欄位時，先沿原用途確認再決定如何留存。",
+    "styles": {
+      "coordination": "可獨立歸完一批再對例外嗎？",
+      "method_discretion": "能自行決定先標記還是調欄位嗎？",
+      "task_switching": "未核完有新條目時可延後錄入嗎？",
+      "external_contact": "原含義要向供稿者本人確認嗎？",
+      "physical_activity": "不同期原件是否在幾個位置存放？"
+    },
+    "conditions": {
+      "predictable_hours": "新欄位生效前有多少時間回查？",
+      "learning_support": "第一次整理例外有誰校對定義？",
+      "visible_benefit": "按舊名稱還能查回對應材料嗎？",
+      "stable_income": "歷史資料清理的工時怎麼算？",
+      "advancement_path": "何種歸檔結果能讓你負責規則維護？",
+      "flexible_location": "原件可異地核查，哪類須現場？"
+    }
+  },
+  "CI_collab": {
+    "title": "共同歸類一份未確認的材料",
+    "scene": "幾組共用目錄，需要把待確認與已有正式材料區分開，併為模糊的例外留出口。",
+    "styles": {
+      "coordination": "各組先獨立歸類還是共同討論？",
+      "method_discretion": "定義由誰能一起改？",
+      "task_switching": "積壓來件時誰先核模糊專案？",
+      "external_contact": "需要向材料提供者直接追回確認嗎？",
+      "physical_activity": "各組要去哪個工作地點查原材料？"
+    },
+    "conditions": {
+      "predictable_hours": "新狀態通知各組的日期誰定？",
+      "learning_support": "首次跨組標狀態誰複查？",
+      "visible_benefit": "不參會的人會不會歸到同一類？",
+      "stable_income": "跨組回查和批次登記分別怎麼計？",
+      "advancement_path": "能負責多人目錄要留下哪些一致性結果？",
+      "flexible_location": "哪些授權材料能在線上檢視？"
+    }
+  },
+  "CA_focus": {
+    "title": "讓舊名稱能找到新版手冊",
+    "scene": "重排主題和入口時，需要讓按舊稱呼查詢的人也能到達新條目。",
+    "styles": {
+      "coordination": "可獨自梳理舊名稱再請接手人試嗎？",
+      "method_discretion": "目錄形式和標記可自行選嗎？",
+      "task_switching": "更換入口時遇急稿誰維護舊版？",
+      "external_contact": "是否可以直接請讀者說明怎麼找？",
+      "physical_activity": "舊手冊和新頁面需要在哪裡對照？"
+    },
+    "conditions": {
+      "predictable_hours": "遷移前哪天停止舊入口更新？",
+      "learning_support": "首次改結構由誰驗證舊連結？",
+      "visible_benefit": "讀者按舊稱呼還能找到條目嗎？",
+      "stable_income": "目錄遷移與後續更新的時間怎麼算？",
+      "advancement_path": "哪些改版結果能讓你負責資訊結構？",
+      "flexible_location": "異地能維護目錄，哪一類材料到場核？"
+    }
+  },
+  "CA_collab": {
+    "title": "讓各組共用資料櫃分類",
+    "scene": "幾組人用同一櫃子，先定哪些東西放在哪一層，再用顏色和標籤讓人能獨立歸檔。",
+    "styles": {
+      "coordination": "各組一起歸一份還是先分開再比？",
+      "method_discretion": "顏色和類目可由使用者合改嗎？",
+      "task_switching": "臨時新增材料時誰更新共用規則？",
+      "external_contact": "使用者的歸類困惑給誰說明？",
+      "physical_activity": "歸檔需要在幾個櫃位之間走？"
+    },
+    "conditions": {
+      "predictable_hours": "舊標記換掉前能提前多久通知？",
+      "learning_support": "新同事首次歸檔誰確認位置？",
+      "visible_benefit": "另一組能不用提示歸到同一層嗎？",
+      "stable_income": "搬放、設計和維護工時各怎樣算？",
+      "advancement_path": "什麼共同結果可讓你負責資料管理？",
+      "flexible_location": "類別討論可以異地，何時必須當場歸一次？"
+    }
+  },
+  "CS_focus": {
+    "title": "整理值班請求給下一班",
+    "scene": "值班有幾件來不及處理的事，要先排出順序，並給接手人留可做的一步。",
+    "styles": {
+      "coordination": "能先整理清單再和接班人通一次嗎？",
+      "method_discretion": "可自己決定把緊急程度放哪嗎？",
+      "task_switching": "新請求出現時原待辦如何暫停？",
+      "external_contact": "仍未解決的請求下一班由誰回覆？",
+      "physical_activity": "需親自移交材料還是電子紀錄足夠？"
+    },
+    "conditions": {
+      "predictable_hours": "交班提前多久開始做清單？",
+      "learning_support": "帶班人如何指導判斷哪條最急？",
+      "visible_benefit": "下一班能否先找到最影響使用者的一條？",
+      "stable_income": "延長交班時間怎麼紀錄？",
+      "advancement_path": "哪些紀錄能讓你負責最佳化值班規則？",
+      "flexible_location": "交接表在哪都能看，哪次要當面？"
+    }
+  },
+  "CS_collab": {
+    "title": "幾個視窗統一升級路徑",
+    "scene": "支援請求在不同視窗的答覆不一致，需要讓執行者知道何時轉交以及轉給誰。",
+    "styles": {
+      "coordination": "視窗各先測試還是即時一起答？",
+      "method_discretion": "新例外誰可以調升級步驟？",
+      "task_switching": "高峰時誰接需要進一步處理的請求？",
+      "external_contact": "換班後誰向使用者回電？",
+      "physical_activity": "處理例外時要跑其他視窗嗎？"
+    },
+    "conditions": {
+      "predictable_hours": "更新的說明什麼時候會傳到每班？",
+      "learning_support": "新視窗人員由誰帶過一次案例？",
+      "visible_benefit": "各個班對同一例外給的路徑一致嗎？",
+      "stable_income": "跨視窗支援怎樣計入排班和報酬？",
+      "advancement_path": "能負責共用流程要做到哪些交接結果？",
+      "flexible_location": "哪些例外線上可處理，哪些必須到視窗？"
+    }
+  },
+  "CE_focus": {
+    "title": "理清互相等待的計劃",
+    "scene": "幾項工作互相等，要先獨立查日期與交付，再拿最需要決定的一項找負責人。",
+    "styles": {
+      "coordination": "能先整理完整依賴再約一次確認嗎？",
+      "method_discretion": "可選擇用清單還是時間線解釋嗎？",
+      "task_switching": "新事項進入時怎樣保住待決定專案？",
+      "external_contact": "由誰通知受影響的人新的時點？",
+      "physical_activity": "確認實際交付是否要跑幾個工作地點？"
+    },
+    "conditions": {
+      "predictable_hours": "優先順序變動前何時可以預知？",
+      "learning_support": "第一次維護依賴清單誰幫核？",
+      "visible_benefit": "改了期限後實際開始工作了嗎？",
+      "stable_income": "額外追蹤和跨部門追蹤怎麼計？",
+      "advancement_path": "哪份計劃成果能讓你負責協調規則？",
+      "flexible_location": "依賴證據可共享，哪項必須現場驗收？"
+    }
+  },
+  "CE_collab": {
+    "title": "用新版交接表排一次班",
+    "scene": "各組對同一個日期含義不同，重設欄位後需要請接班團隊真的排一次班。",
+    "styles": {
+      "coordination": "由誰維護欄位、誰聯合確認生效？",
+      "method_discretion": "規則有衝突時執行組能提出改法嗎？",
+      "task_switching": "重排當天臨時插任務由誰負責？",
+      "external_contact": "排班變動由誰統一對外回應？",
+      "physical_activity": "需在各組現場協調多少次？"
+    },
+    "conditions": {
+      "predictable_hours": "新版表多久能讓需要接手的人看到？",
+      "learning_support": "新人第一次跨組改安排誰複查？",
+      "visible_benefit": "下一班能按新表實際排出去嗎？",
+      "stable_income": "共同調班和臨時追加的工時怎麼算？",
+      "advancement_path": "何種交接改善能讓你牽頭管理變更？",
+      "flexible_location": "哪些排班可以線上確認，哪些必須到崗核？"
+    }
+  }
+}

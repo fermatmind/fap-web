@@ -1,0 +1,1070 @@
+{
+  "schema_version": "career94.archetypes.v2",
+  "rules": {
+    "special_precedence": [
+      "protected",
+      "flat_high",
+      "flat_mid"
+    ],
+    "protected": {
+      "any_missing": true,
+      "mean_max_inclusive": 35
+    },
+    "flat": {
+      "sd_max_exclusive": 10,
+      "high_mean_min_inclusive": 65
+    },
+    "core": {
+      "single_lead_gap_exclusive": 12,
+      "tie_order": [
+        "R",
+        "I",
+        "A",
+        "S",
+        "E",
+        "C"
+      ]
+    },
+    "work_mode": {
+      "axes": [
+        "coordination",
+        "task_switching",
+        "external_contact"
+      ],
+      "focus_max_exclusive": 50,
+      "when_all_missing": "collab",
+      "all_missing_label": "工作方式未计分，模式仅用于展示回退"
+    }
+  },
+  "entries": [
+    {
+      "id": "protected",
+      "name_zh": "留一点余力",
+      "name_en": "Room to recover",
+      "kind": "special",
+      "interest_core": null,
+      "work_mode": null,
+      "illustration": "public/images/career94/archetypes/protected.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "flat_high",
+      "name_zh": "很多活动都愿意试",
+      "name_en": "Broad readiness to explore",
+      "kind": "special",
+      "interest_core": null,
+      "work_mode": null,
+      "illustration": "public/images/career94/archetypes/flat_high.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "flat_mid",
+      "name_zh": "从短体验开始",
+      "name_en": "Start with short trials",
+      "kind": "special",
+      "interest_core": null,
+      "work_mode": null,
+      "illustration": "public/images/career94/archetypes/flat_mid.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "R_focus",
+      "name_zh": "动手实操 · 独立深耕",
+      "name_en": "Hands-on work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "R"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/R_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "R_collab",
+      "name_zh": "动手实操 · 协同推进",
+      "name_en": "Hands-on work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "R"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/R_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "I_focus",
+      "name_zh": "研究思考 · 独立深耕",
+      "name_en": "Investigation · Focused",
+      "kind": "core",
+      "interest_core": [
+        "I"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/I_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "I_collab",
+      "name_zh": "研究思考 · 协同推进",
+      "name_en": "Investigation · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "I"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/I_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "A_focus",
+      "name_zh": "构思创造 · 独立深耕",
+      "name_en": "Creative work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "A"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/A_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "A_collab",
+      "name_zh": "构思创造 · 协同推进",
+      "name_en": "Creative work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "A"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/A_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "S_focus",
+      "name_zh": "辅导助人 · 独立深耕",
+      "name_en": "Helping others · Focused",
+      "kind": "core",
+      "interest_core": [
+        "S"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/S_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "S_collab",
+      "name_zh": "辅导助人 · 协同推进",
+      "name_en": "Helping others · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "S"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/S_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "E_focus",
+      "name_zh": "说服推动 · 独立深耕",
+      "name_en": "Enterprise · Focused",
+      "kind": "core",
+      "interest_core": [
+        "E"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/E_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "E_collab",
+      "name_zh": "说服推动 · 协同推进",
+      "name_en": "Enterprise · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "E"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/E_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "C_focus",
+      "name_zh": "流程整理 · 独立深耕",
+      "name_en": "Structured work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "C"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/C_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "C_collab",
+      "name_zh": "流程整理 · 协同推进",
+      "name_en": "Structured work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "C"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/C_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RI_focus",
+      "name_zh": "动手实操与研究思考 · 独立深耕",
+      "name_en": "Hands-on work and Investigation · Focused",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "I"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/RI_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RI_collab",
+      "name_zh": "动手实操与研究思考 · 协同推进",
+      "name_en": "Hands-on work and Investigation · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "I"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/RI_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RA_focus",
+      "name_zh": "动手实操与构思创造 · 独立深耕",
+      "name_en": "Hands-on work and Creative work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "A"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/RA_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RA_collab",
+      "name_zh": "动手实操与构思创造 · 协同推进",
+      "name_en": "Hands-on work and Creative work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "A"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/RA_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RS_focus",
+      "name_zh": "动手实操与辅导助人 · 独立深耕",
+      "name_en": "Hands-on work and Helping others · Focused",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "S"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/RS_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RS_collab",
+      "name_zh": "动手实操与辅导助人 · 协同推进",
+      "name_en": "Hands-on work and Helping others · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "S"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/RS_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RE_focus",
+      "name_zh": "动手实操与说服推动 · 独立深耕",
+      "name_en": "Hands-on × Enterprise · Focused",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "E"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/RE_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RE_collab",
+      "name_zh": "动手实操与说服推动 · 协同推进",
+      "name_en": "Hands-on × Enterprise · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "E"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/RE_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RC_focus",
+      "name_zh": "动手实操与流程整理 · 独立深耕",
+      "name_en": "Hands-on work and Structured work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "C"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/RC_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "RC_collab",
+      "name_zh": "动手实操与流程整理 · 协同推进",
+      "name_en": "Hands-on work and Structured work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "R",
+        "C"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/RC_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IR_focus",
+      "name_zh": "研究思考与动手实操 · 独立深耕",
+      "name_en": "Investigation and Hands-on work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "R"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/IR_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "ready"
+    },
+    {
+      "id": "IR_collab",
+      "name_zh": "研究思考与动手实操 · 协同推进",
+      "name_en": "Investigation and Hands-on work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "R"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/IR_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IA_focus",
+      "name_zh": "研究思考与构思创造 · 独立深耕",
+      "name_en": "Investigation and Creative work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "A"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/IA_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IA_collab",
+      "name_zh": "研究思考与构思创造 · 协同推进",
+      "name_en": "Investigation and Creative work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "A"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/IA_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IS_focus",
+      "name_zh": "研究思考与辅导助人 · 独立深耕",
+      "name_en": "Investigation and Helping others · Focused",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "S"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/IS_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IS_collab",
+      "name_zh": "研究思考与辅导助人 · 协同推进",
+      "name_en": "Investigation and Helping others · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "S"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/IS_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IE_focus",
+      "name_zh": "研究思考与说服推动 · 独立深耕",
+      "name_en": "Inquiry × Enterprise · Focused",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "E"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/IE_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IE_collab",
+      "name_zh": "研究思考与说服推动 · 协同推进",
+      "name_en": "Inquiry × Enterprise · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "E"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/IE_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IC_focus",
+      "name_zh": "研究思考与流程整理 · 独立深耕",
+      "name_en": "Investigation and Structured work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "C"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/IC_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "IC_collab",
+      "name_zh": "研究思考与流程整理 · 协同推进",
+      "name_en": "Investigation and Structured work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "I",
+        "C"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/IC_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AR_focus",
+      "name_zh": "构思创造与动手实操 · 独立深耕",
+      "name_en": "Creative work and Hands-on work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "R"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/AR_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AR_collab",
+      "name_zh": "构思创造与动手实操 · 协同推进",
+      "name_en": "Creative work and Hands-on work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "R"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/AR_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AI_focus",
+      "name_zh": "构思创造与研究思考 · 独立深耕",
+      "name_en": "Creative work and Investigation · Focused",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "I"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/AI_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AI_collab",
+      "name_zh": "构思创造与研究思考 · 协同推进",
+      "name_en": "Creative work and Investigation · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "I"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/AI_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AS_focus",
+      "name_zh": "构思创造与辅导助人 · 独立深耕",
+      "name_en": "Creative work and Helping others · Focused",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "S"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/AS_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AS_collab",
+      "name_zh": "构思创造与辅导助人 · 协同推进",
+      "name_en": "Creative work and Helping others · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "S"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/AS_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AE_focus",
+      "name_zh": "构思创造与说服推动 · 独立深耕",
+      "name_en": "Creative × Enterprise · Focused",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "E"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/AE_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AE_collab",
+      "name_zh": "构思创造与说服推动 · 协同推进",
+      "name_en": "Creative × Enterprise · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "E"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/AE_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AC_focus",
+      "name_zh": "构思创造与流程整理 · 独立深耕",
+      "name_en": "Creative work and Structured work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "C"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/AC_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "AC_collab",
+      "name_zh": "构思创造与流程整理 · 协同推进",
+      "name_en": "Creative work and Structured work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "A",
+        "C"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/AC_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SR_focus",
+      "name_zh": "辅导助人与动手实操 · 独立深耕",
+      "name_en": "Helping others and Hands-on work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "R"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/SR_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SR_collab",
+      "name_zh": "辅导助人与动手实操 · 协同推进",
+      "name_en": "Helping others and Hands-on work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "R"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/SR_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SI_focus",
+      "name_zh": "辅导助人与研究思考 · 独立深耕",
+      "name_en": "Helping others and Investigation · Focused",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "I"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/SI_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SI_collab",
+      "name_zh": "辅导助人与研究思考 · 协同推进",
+      "name_en": "Helping others and Investigation · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "I"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/SI_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SA_focus",
+      "name_zh": "辅导助人与构思创造 · 独立深耕",
+      "name_en": "Helping others and Creative work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "A"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/SA_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SA_collab",
+      "name_zh": "辅导助人与构思创造 · 协同推进",
+      "name_en": "Helping others and Creative work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "A"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/SA_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SE_focus",
+      "name_zh": "辅导助人与说服推动 · 独立深耕",
+      "name_en": "Helping × Enterprise · Focused",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "E"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/SE_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SE_collab",
+      "name_zh": "辅导助人与说服推动 · 协同推进",
+      "name_en": "Helping × Enterprise · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "E"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/SE_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SC_focus",
+      "name_zh": "辅导助人与流程整理 · 独立深耕",
+      "name_en": "Helping others and Structured work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "C"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/SC_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "SC_collab",
+      "name_zh": "辅导助人与流程整理 · 协同推进",
+      "name_en": "Helping others and Structured work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "S",
+        "C"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/SC_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "ER_focus",
+      "name_zh": "说服推动与动手实操 · 独立深耕",
+      "name_en": "Enterprise × Hands-on · Focused",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "R"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/ER_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "ER_collab",
+      "name_zh": "说服推动与动手实操 · 协同推进",
+      "name_en": "Enterprise × Hands-on · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "R"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/ER_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "EI_focus",
+      "name_zh": "说服推动与研究思考 · 独立深耕",
+      "name_en": "Enterprise × Inquiry · Focused",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "I"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/EI_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "EI_collab",
+      "name_zh": "说服推动与研究思考 · 协同推进",
+      "name_en": "Enterprise × Inquiry · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "I"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/EI_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "EA_focus",
+      "name_zh": "说服推动与构思创造 · 独立深耕",
+      "name_en": "Enterprise × Creative · Focused",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "A"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/EA_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "EA_collab",
+      "name_zh": "说服推动与构思创造 · 协同推进",
+      "name_en": "Enterprise × Creative · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "A"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/EA_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "ES_focus",
+      "name_zh": "说服推动与辅导助人 · 独立深耕",
+      "name_en": "Enterprise × Helping · Focused",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "S"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/ES_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "ES_collab",
+      "name_zh": "说服推动与辅导助人 · 协同推进",
+      "name_en": "Enterprise × Helping · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "S"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/ES_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "EC_focus",
+      "name_zh": "说服推动与流程整理 · 独立深耕",
+      "name_en": "Enterprise × Organizing · Focused",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "C"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/EC_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "EC_collab",
+      "name_zh": "说服推动与流程整理 · 协同推进",
+      "name_en": "Enterprise × Organizing · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "E",
+        "C"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/EC_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CR_focus",
+      "name_zh": "流程整理与动手实操 · 独立深耕",
+      "name_en": "Structured work and Hands-on work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "R"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/CR_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CR_collab",
+      "name_zh": "流程整理与动手实操 · 协同推进",
+      "name_en": "Structured work and Hands-on work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "R"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/CR_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CI_focus",
+      "name_zh": "流程整理与研究思考 · 独立深耕",
+      "name_en": "Structured work and Investigation · Focused",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "I"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/CI_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CI_collab",
+      "name_zh": "流程整理与研究思考 · 协同推进",
+      "name_en": "Structured work and Investigation · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "I"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/CI_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CA_focus",
+      "name_zh": "流程整理与构思创造 · 独立深耕",
+      "name_en": "Structured work and Creative work · Focused",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "A"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/CA_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CA_collab",
+      "name_zh": "流程整理与构思创造 · 协同推进",
+      "name_en": "Structured work and Creative work · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "A"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/CA_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CS_focus",
+      "name_zh": "流程整理与辅导助人 · 独立深耕",
+      "name_en": "Structured work and Helping others · Focused",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "S"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/CS_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CS_collab",
+      "name_zh": "流程整理与辅导助人 · 协同推进",
+      "name_en": "Structured work and Helping others · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "S"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/CS_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CE_focus",
+      "name_zh": "流程整理与说服推动 · 独立深耕",
+      "name_en": "Organizing × Enterprise · Focused",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "E"
+      ],
+      "work_mode": "focus",
+      "illustration": "public/images/career94/archetypes/CE_focus.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    },
+    {
+      "id": "CE_collab",
+      "name_zh": "流程整理与说服推动 · 协同推进",
+      "name_en": "Organizing × Enterprise · Collaborative",
+      "kind": "core",
+      "interest_core": [
+        "C",
+        "E"
+      ],
+      "work_mode": "collab",
+      "illustration": "public/images/career94/archetypes/CE_collab.webp",
+      "copy_status": "ready",
+      "illustration_status": "pending"
+    }
+  ]
+}

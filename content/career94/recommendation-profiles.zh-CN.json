@@ -1,0 +1,7619 @@
+{
+  "schema_version": "career94.recommendation_profiles.v1",
+  "market": "CN_MAINLAND",
+  "method": "费马按同一 canonical slug 的职业档案任务和 Career94 微解剖编写活动标签。标签用于比较任务范围，属于编辑判断。准入强度仅按本地岗位入口判断，尚未核准的先留空。",
+  "entries": {
+    "computer-systems-analysts": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "排查业务系统异常，用验收用例把需求变为可测试的改动。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [],
+      "entry": "open"
+    },
+    "statisticians": {
+      "activities": [
+        "I",
+        "C"
+      ],
+      "basis": "核对数据口径并复现比较，说明结论和限制。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "information-security-engineers": {
+      "activities": [
+        "I",
+        "C",
+        "R"
+      ],
+      "basis": "复核风险证据，测试安全控制并跟进修复。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [],
+      "entry": "open"
+    },
+    "web-administrators": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "检查服务状态，重现异常并验证交接后的恢复结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "data-warehousing-specialists": {
+      "activities": [
+        "C",
+        "I"
+      ],
+      "basis": "统一数据字段和校验规则，追溯异常记录的来路。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "information-security-analysts": {
+      "activities": [
+        "C",
+        "I"
+      ],
+      "basis": "整理日志证据，用规则归类风险并决定何时升级。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "graphic-designers": {
+      "activities": [
+        "A",
+        "R"
+      ],
+      "basis": "通过版式小样比较不同的信息表达，再按渠道调整交付。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [],
+      "entry": "open"
+    },
+    "logisticians": {
+      "activities": [
+        "C",
+        "E",
+        "I"
+      ],
+      "basis": "跟踪货物流转，核对异常并协调承运、仓储和交付。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "business"
+      ],
+      "work": [],
+      "entry": "open"
+    },
+    "photonics-engineers": {
+      "activities": [
+        "I",
+        "R"
+      ],
+      "basis": "把成像需求变成可验证的光路设计，再比较仿真与台架结果。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "astronomers": {
+      "activities": [
+        "I",
+        "R"
+      ],
+      "basis": "制定观测方案，使用仪器与观测记录验证天体变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "biochemists-and-biophysicists": {
+      "activities": [
+        "I",
+        "R"
+      ],
+      "basis": "安排对照实验，通过仪器观察分子反应并判断可重复性。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "soil-and-plant-scientists": {
+      "activities": [
+        "I",
+        "R"
+      ],
+      "basis": "记录土样、作物和环境差异，比较田间试验与采样结果。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "operations-research-analysts": {
+      "activities": [
+        "I",
+        "C"
+      ],
+      "basis": "用约束与数据比较排程或资源分配，说明方案在哪些条件下可行。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "editors": {
+      "activities": [
+        "A",
+        "C",
+        "S"
+      ],
+      "basis": "核对稿件，按读者和载体调整表达、结构和出版规范。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "social-science-research-assistants": {
+      "activities": [
+        "I",
+        "C"
+      ],
+      "basis": "根据研究问题清理调查材料、编码并复核分析结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis"
+      ],
+      "work": [],
+      "entry": "open"
+    },
+    "training-and-development-specialists": {
+      "activities": [
+        "S",
+        "A",
+        "E"
+      ],
+      "basis": "根据学习需求设计培训，观察学员反馈再调整讲解。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "business"
+      ],
+      "work": [],
+      "entry": "open"
+    },
+    "market-research-analysts": {
+      "activities": [
+        "I",
+        "E",
+        "C"
+      ],
+      "basis": "比较用户样本与市场资料，把可核查的发现交给业务团队。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [],
+      "entry": "open"
+    },
+    "credit-analysts": {
+      "activities": [
+        "C",
+        "I"
+      ],
+      "basis": "核对财务记录和申请条件，把风险依据写进审查意见。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "automotive-service-technicians-and-mechanics": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "接车记录故障现象，用测量缩小范围，再把检修结果交回工单。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "bakers": {
+      "activities": [
+        "R",
+        "C",
+        "A"
+      ],
+      "basis": "按批次称量、成型和烘烤，通过颜色与重量记录校正下一盘。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "cabinetmakers-and-bench-carpenters": {
+      "activities": [
+        "R",
+        "C",
+        "A"
+      ],
+      "basis": "按规格制作和检查家具组件，使接头、尺寸和表面能配套。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "machinists": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "读图核公差和程序版本，加工完成后留首件测量记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "industrial-machinery-mechanics": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "围绕生产设备运行状态排查异常，复核更换或维护前后的表现。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "heating-air-conditioning-and-refrigeration-mechanics-and-installers": {
+      "activities": [
+        "R",
+        "I",
+        "S"
+      ],
+      "basis": "到服务现场了解故障，核对温度等读数和设备资料，记录处理范围。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "highway-maintenance-workers": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "在道路养护现场配合作业布置、路面修补和设施维护。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "operating-engineers-and-other-construction-equipment-operators": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "按工地指令操作工程设备，先确认障碍与人员位置，再复核作业交接。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "baristas": {
+      "activities": [
+        "R",
+        "S",
+        "C"
+      ],
+      "basis": "从复述订单到按配方出杯，把交接、出品与保质期记录接起来。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "water-and-wastewater-treatment-plant-and-system-operators": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "在处理厂按班记录样品读数和设备运行，发现异常后完成交接。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "electrical-and-electronics-engineering-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "按工程指示读图、组装和测试电子部件，留下故障观察与原型变更记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "robotics-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "围绕工业机器人及外围设备做装调和故障复核，确认部件与控制记录对应。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "aircraft-mechanics-and-service-technicians": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "按维护资料检查机身与系统部件，把检测和换件结果留给复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "wind-turbine-service-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "在风场检查机组和控制设备，用例行维护及故障记录支撑复工。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "medical-equipment-repairers": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "按设备厂商规范排查和校准仪器，把维修状态交还给终端使用方。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "data-scientists": {
+      "activities": [
+        "I",
+        "C",
+        "A"
+      ],
+      "basis": "从业务问题选择可检验的指标，用清理后的数据比较模型和解释。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "environmental-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "根据环境影响、采样资料与现场限制比较治理方案，交付能实施的技术建议。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "survey-researchers": {
+      "activities": [
+        "I",
+        "S",
+        "C"
+      ],
+      "basis": "把客户问题转成可调查的问项，整理样本并解释结果的范围。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "food-scientists-and-technologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "比较食材或成品在储存、加工中的变化，把检验结果写入生产规格建议。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "materials-scientists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "比较材料结构与测试表现，将强度或耐久差异转为可复查的分析。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "camera-operators-television-video-and-film": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "把镜头方案落实为现场画面，记录机位、设置和素材编号供后续剪辑。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "craft-artists": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "按质感、强度和用途选择材料，把创意做成能用或能陈列的手工件。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "dancers": {
+      "activities": [
+        "A",
+        "R",
+        "S"
+      ],
+      "basis": "把角色动作与音乐节拍合到同一段演出，并通过训练保持动作质量。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "field"
+      ],
+      "entry": "open"
+    },
+    "film-and-video-editors": {
+      "activities": [
+        "A",
+        "C",
+        "I"
+      ],
+      "basis": "标记素材起止帧，重组镜头与声音，把版本收敛为可交付成片。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "photographers": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "根据主体与用途调构图、焦点和照明，留下可以比较的成片。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "writers-and-authors": {
+      "activities": [
+        "A",
+        "I",
+        "E"
+      ],
+      "basis": "把主题写成可阅读的稿件，再按受众、编辑意见和用途修订。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "web-and-digital-interface-designers": {
+      "activities": [
+        "A",
+        "I",
+        "C"
+      ],
+      "basis": "用交互稿表达页面流程，再依据测试和反馈修复使用中的卡点。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "makeup-artists-theatrical-and-performance": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "按剧本和人物在灯光下完成造型，并靠照片和记录保持场次连续。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "industrial-designers": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "用草图和工作模型表达产品想法，再核对功能、生产和使用要求。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "fashion-designers": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "用款式图与规格说明表达服装构想，根据样衣和评审反馈改版。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "multimedia-artists-and-animators": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "把分镜转成关键帧和镜头节奏，用光影及材质使运动和形态可信。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "set-and-exhibit-designers": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "从脚本、预算和场地出发布置展陈或布景，交付可核施工图。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "field",
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "video-game-designers": {
+      "activities": [
+        "A",
+        "I",
+        "C"
+      ],
+      "basis": "设计任务、挑战和规则，再通过试玩反馈调节游戏体验。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "customer-service-representatives": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "接住用户询问与投诉，留存处理记录并核对问题是否解决。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "hotel-motel-and-resort-desk-clerks": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "核对房态、预订和客人信息，办入住并把需要的事项交给客房。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "open"
+    },
+    "educational-guidance-and-career-counselors-and-advisors": {
+      "activities": [
+        "S",
+        "I",
+        "C"
+      ],
+      "basis": "围绕学生的选课和升学困惑澄清需求，把可核选项与跟进记录整理给本人。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "self-enrichment-teachers": {
+      "activities": [
+        "S",
+        "A",
+        "C"
+      ],
+      "basis": "给兴趣课学员示范、安排练习，并根据起点差异调整材料。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "open"
+    },
+    "tutors": {
+      "activities": [
+        "S",
+        "I",
+        "C"
+      ],
+      "basis": "用讨论和练习定位学员没弄懂的地方，给反馈并追踪下一次表现。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "nannies": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "照顾儿童安全与日常作息，并组织适龄游戏等活动。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support"
+      ],
+      "work": [
+        "external",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "tour-guides-and-escorts": {
+      "activities": [
+        "S",
+        "E",
+        "C"
+      ],
+      "basis": "面向参观者讲解地点和路线，边回答问题边照看团队行动。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "business"
+      ],
+      "work": [
+        "external",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "instructional-coordinators": {
+      "activities": [
+        "S",
+        "I",
+        "A"
+      ],
+      "basis": "观察教师使用教材的情况，把教学反馈整理成培训议题与改进建议。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "receptionists-and-information-clerks": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "接听来电、确认来访目的，分流访客并给下一位经办人留下可查记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "open"
+    },
+    "elementary-school-teachers-except-special-education": {
+      "activities": [
+        "S",
+        "A",
+        "C"
+      ],
+      "basis": "用教案安排讲解、练习和反馈，维护课堂秩序并记录学生进展。",
+      "tier": "specialized_track",
+      "experience": [
+        "support"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "high-school-teachers": {
+      "activities": [
+        "S",
+        "I",
+        "C"
+      ],
+      "basis": "依学科要求准备教学活动，通过讲授、讨论和练习检查高中生理解。",
+      "tier": "specialized_track",
+      "experience": [
+        "support"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "child-family-and-school-social-workers": {
+      "activities": [
+        "S",
+        "C",
+        "I"
+      ],
+      "basis": "面谈儿童与家庭、梳理需要，把服务计划和后续跟进登记到个案记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "support"
+      ],
+      "work": [
+        "external",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "occupational-therapists": {
+      "activities": [
+        "S",
+        "I",
+        "R"
+      ],
+      "basis": "根据功能评估和日常活动目标安排康复服务，持续记录变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "health-educators": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "依据社区需求调查设计健康教育材料，并和公共卫生机构协作组织项目。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "advertising-sales-agents": {
+      "activities": [
+        "E",
+        "A",
+        "S"
+      ],
+      "basis": "听清广告客户想触达的人群，组合媒体资源和报价并确认交付。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "fundraisers": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "维护捐赠人与机构联系，组织筹款活动并书面跟进承诺。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "open"
+    },
+    "marketing-managers": {
+      "activities": [
+        "E",
+        "I",
+        "C"
+      ],
+      "basis": "把市场需求变成预算、定价和渠道行动，再跟踪执行结果与调整。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "public-relations-specialists": {
+      "activities": [
+        "E",
+        "A",
+        "S"
+      ],
+      "basis": "在组织、媒体和受众之间协调可引用的对外信息，把存疑内容交回确认。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "purchasing-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "比较供应条件，组织供应商洽谈、评审和合同审批。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "project-management-specialists": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "澄清交付范围，协调资源与负责人承诺，维持可核对的项目基线。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "sales-representatives-of-services-except-advertising-insurance-financial-services-and-travel": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "听懂客户需求，按可交付的服务范围沟通报价并跟进异议。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "retail-salespersons": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "向顾客核实用途与预算，对照商品选项说明差别并完成交易。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "external",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "real-estate-brokers": {
+      "activities": [
+        "E",
+        "I",
+        "C"
+      ],
+      "basis": "连接业主与买方，比较相近物业资料并协调价格和交割条件。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business"
+      ],
+      "work": [
+        "external",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "food-service-managers": {
+      "activities": [
+        "E",
+        "C",
+        "S"
+      ],
+      "basis": "根据客流安排前厅后厨和订货，处理缺货、卫生或出餐异常。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "external",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "property-real-estate-and-community-association-managers": {
+      "activities": [
+        "E",
+        "C",
+        "S"
+      ],
+      "basis": "在住户、工程团队与承包方之间排维修计划，跟踪费用和现场交付。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "external",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "sales-engineers": {
+      "activities": [
+        "E",
+        "I",
+        "R"
+      ],
+      "basis": "核对客户技术条件，组织方案和演示，用结果说明能覆盖与不能覆盖之处。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "analysis"
+      ],
+      "work": [
+        "external",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "agents-and-business-managers-of-artists-performers-and-athletes": {
+      "activities": [
+        "E",
+        "A",
+        "C"
+      ],
+      "basis": "用作品材料为合作对象争取演出或赞助，协调合同范围与报酬事项。",
+      "tier": "specialized_track",
+      "experience": [
+        "business"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "open"
+    },
+    "social-and-community-service-managers": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "把社区服务目标变成团队分工和资源安排，检查志愿者与人员的交付。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "securities-commodities-and-financial-services-sales-agents": {
+      "activities": [
+        "E",
+        "I",
+        "C"
+      ],
+      "basis": "跟踪市场和客户委托，按真实岗位授权核对报价以及交易沟通。",
+      "tier": "specialized_track",
+      "experience": [
+        "business"
+      ],
+      "work": [
+        "external",
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "accountants-and-auditors": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "按准则识别交易、核对账目并写清差异，保留可复核的财务证据。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "procurement-clerks": {
+      "activities": [
+        "C",
+        "E",
+        "I"
+      ],
+      "basis": "编制采购单，把合同条款、订单状态和供应方回件对照着跟进。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "shipping-receiving-and-inventory-clerks": {
+      "activities": [
+        "C",
+        "R",
+        "I"
+      ],
+      "basis": "复核货品编号、数量和破损，更新库存流转记录并准备交接凭证。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "payroll-and-timekeeping-clerks": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "对照考勤、变更和扣款依据，核算薪资并保留差异处理记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "compliance-officers": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "对照适用要求核查申请与记录，标出责任、疑点和后续说明。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "document-management-specialists": {
+      "activities": [
+        "C",
+        "I",
+        "A"
+      ],
+      "basis": "制定文件分类与检索规则，配合团队设置电子内容的查找和分发路径。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "customs-brokers": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "核对商品归类、费用资料与清关记录，协调异常申报事项。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "clinical-data-managers": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "在临床数据系统中安排逻辑检查，追踪录入差异与数据查询。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "archivists": {
+      "activities": [
+        "C",
+        "I",
+        "A"
+      ],
+      "basis": "登记档案来源与权利限制，维护分类、唯一编号和检索路径。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "regulatory-affairs-specialists": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "按适用要求核对申报文件和版本，跟进沟通、补件与提交。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "aerospace-engineering-and-operations-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "先校验传感器和量程，再按规定工况采集航空部件数据。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "aircraft-and-avionics-equipment-mechanics-and-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "按工卡检查机体和液压等部件，量测磨损并记录修换结果。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "audio-and-video-technicians": {
+      "activities": [
+        "R",
+        "A",
+        "I"
+      ],
+      "basis": "检查音视频设备和信号路径，现场排除影响收音或画面的故障。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "automotive-body-and-glass-repairers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "对照工单找出车身受损结构，校正或更换部件后复测尺寸。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "bus-and-truck-mechanics-and-diesel-engine-specialists": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "使用工具检查商用车制动和转向等系统，修复后复核运行。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "carpenters": {
+      "activities": [
+        "R",
+        "A",
+        "C"
+      ],
+      "basis": "依据放样和下料单加工木件，并核对尺寸与材料损耗。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "computer-hardware-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "A"
+      ],
+      "basis": "按产品需求开发硬件及外围接口，并用样件检验配合情况。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "electrical-and-electronics-installers-and-repairers-transportation-equipment": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "沿接线图排查车载线路异常，修复后复装并验证记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "electricians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "对照图纸布设线路并检查位置、连接和通电前记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "industrial-engineering-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "观察产线动作与设备状态，找出效率或质量改进的工位。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "inspectors-testers-sorters-samplers-and-weighers": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "按规格抽样、量测并留存不合格判定及量具状态。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "manufacturing-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "E"
+      ],
+      "basis": "排查产品制造中的材料或工序瓶颈，并验证修订工艺。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "mechanical-engineering-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "按工艺卡出草图、试装并记录首件实测与公差。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "telecommunications-line-installers-and-repairers": {
+      "activities": [
+        "R",
+        "I",
+        "S"
+      ],
+      "basis": "调测接入线路、定位断点并写下修复后的链路结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "welders-cutters-solderers-and-brazers": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "按工艺完成金属连接并以直尺或模板复核缺陷与尺寸。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "business-intelligence-analysts": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "核对业务数据口径，用报表和仪表板解释指标变化。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "chemical-technicians": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "按规程使用实验设备，测定样品特性并记录实验条件。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "chemists": {
+      "activities": [
+        "I",
+        "R",
+        "A"
+      ],
+      "basis": "分析化合物特性，再按实验结果改进配方、产品或方法。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "computer-network-architects": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "用拓扑和流量数据评估容量、可用性与恢复方案。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "computer-network-support-specialists": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "分析连接或访问问题，调整权限并检查网络备份与恢复。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "computer-programmers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "沿程序流程定位逻辑错误，修改后用测试验证预期结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "computer-systems-engineers-architects": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "明确功能与接口清单，比较组件在成本、兼容性和维护上的差异。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "environmental-science-and-protection-technicians": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "取得有代表性的环境样本并用检测结果记录污染物浓度。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "financial-analysts": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "验证报表与模型的勾稽关系，再按检验后的假设比较估值。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "financial-risk-specialists": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "界定风险范围、感知异常暴露并核对评估数据的一致性。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "food-science-technicians": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "登记批次和留样状态，检测样品指标并保留原始读数。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "industrial-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "估算装配次序或设计变更对成本和产线的影响。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "logistics-analysts": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "用运输、库存与订单数据解释履约波动并提出合并或调度建议。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "web-developers": {
+      "activities": [
+        "I",
+        "A",
+        "R"
+      ],
+      "basis": "分析页面需求，编写支持性代码并验证网站的不同使用状态。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "quality-control-analysts": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "比较样品结果、规格和控制限，并查证仪器状态是否支持判断。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "desktop-publishers": {
+      "activities": [
+        "A",
+        "C",
+        "R"
+      ],
+      "basis": "在出版软件中安排字体、图片和页式，检查成品在不同载体上的呈现。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "architectural-and-civil-drafters": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "把建筑和结构草图转成符合比例及尺寸的详细图，并核查冲突。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "architects-except-landscape-and-naval": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "把业主需求转成空间流线和图纸，再整合结构、机电与法规限制。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "reporters-correspondents-and-broadcast-news-analysts": {
+      "activities": [
+        "A",
+        "I",
+        "S"
+      ],
+      "basis": "准备采访并核对来源，组织证据形成可发布的新闻文本。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "merchandise-displayers-and-window-trimmers": {
+      "activities": [
+        "A",
+        "R",
+        "E"
+      ],
+      "basis": "用草图、道具和商品位置组织店面或橱窗呈现。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "business"
+      ],
+      "work": [
+        "field"
+      ],
+      "entry": "open"
+    },
+    "technical-writers": {
+      "activities": [
+        "A",
+        "I",
+        "C"
+      ],
+      "basis": "把技术材料写成顺序清楚、术语一致的说明，并管理修订版本。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "prepress-technicians-and-workers": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "协调文字、图像和设备文件规格，用校样检验印前制作。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "poets-lyricists-and-creative-writers": {
+      "activities": [
+        "A",
+        "I",
+        "E"
+      ],
+      "basis": "发展题材、人物视角和叙事结构，经过改稿形成可读作品。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "interior-designers": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "根据使用需求绘制室内施工图，并核对材料、规范和现场条件。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "producers-and-directors": {
+      "activities": [
+        "A",
+        "R",
+        "E"
+      ],
+      "basis": "组织镜头、声音与现场动作，按制作要求协调团队完成拍摄。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "business"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "art-directors": {
+      "activities": [
+        "A",
+        "E",
+        "C"
+      ],
+      "basis": "从创意简报定视觉方向，评审中间稿并确保媒介间一致。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "floral-designers": {
+      "activities": [
+        "A",
+        "R",
+        "E"
+      ],
+      "basis": "按场合、配色、预算和到货条件完成花材选择及布置。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "business"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "media-technical-directors-managers": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "按节目脚本安排画面和声音的切换，实测信号并定位故障。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "fabric-and-apparel-patternmakers": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "把设计规格变成各尺码纸样，核对可裁剪性和样衣差异。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "media-programming-directors": {
+      "activities": [
+        "A",
+        "E",
+        "C"
+      ],
+      "basis": "按时段、受众和内容授权把节目素材排成可播出的计划。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "career-technical-education-teachers-middle-school": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "把劳动与职业技术操作拆成能示范、能练习的课堂步骤。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "business-teachers-postsecondary": {
+      "activities": [
+        "S",
+        "I",
+        "E"
+      ],
+      "basis": "用商学案例讲授概念，主持讨论并根据学习表现指导学生。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "human-resources-specialists": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "解释人事流程，为申请人与用人团队澄清岗位要求并筛选匹配材料。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "computer-science-teachers-postsecondary": {
+      "activities": [
+        "S",
+        "I",
+        "R"
+      ],
+      "basis": "按课程目标组织编程与数据结构教学，用示例和练习检验理解。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "training-and-development-managers": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "收集团队学习需求，组织培训方案并用反馈评估效果。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "social-and-human-service-assistants": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "记录服务对象的实际需求，协同执行支持计划并追踪变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "librarians-and-media-collections-specialists": {
+      "activities": [
+        "S",
+        "C",
+        "I"
+      ],
+      "basis": "访谈读者以澄清问题，检索参考资料并指引可用馆藏。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "community-health-workers": {
+      "activities": [
+        "S",
+        "C",
+        "I"
+      ],
+      "basis": "记录社区居民健康需求和变化，向合适的支持方转介。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "healthcare-social-workers": {
+      "activities": [
+        "S",
+        "C",
+        "I"
+      ],
+      "basis": "与医院团队核对患者需求，协调可获得的照护和社会资源并跟进。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "marriage-and-family-therapists": {
+      "activities": [
+        "S",
+        "I",
+        "A"
+      ],
+      "basis": "引导家庭成员描述互动和情绪，用会谈帮助辨认可调整的做法。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "mental-health-counselors": {
+      "activities": [
+        "S",
+        "I",
+        "A"
+      ],
+      "basis": "帮助来访者理清情绪和行为线索，保密记录会谈并持续复核边界。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "special-education-teachers-preschool": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "按儿童的参与情况调整学习材料，并记录支持程度与发展观察。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "coaches-and-scouts": {
+      "activities": [
+        "S",
+        "R",
+        "E"
+      ],
+      "basis": "按运动员强弱项安排训练，观察表现并调整比赛准备。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "interpreters-and-translators": {
+      "activities": [
+        "S",
+        "A",
+        "C"
+      ],
+      "basis": "让两种语言的对话或文本保持语境和表达意图，并保护所接触资料。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "occupational-therapy-assistants": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "在治疗师指导下准备辅具，记录活动协助程度并提交交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "advertising-and-promotions-managers": {
+      "activities": [
+        "E",
+        "A",
+        "I"
+      ],
+      "basis": "以受众研究定推广目标，审核文案与媒介素材并推动投放。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "public-relations-managers": {
+      "activities": [
+        "E",
+        "A",
+        "S"
+      ],
+      "basis": "维系媒体与利害关系方沟通，管理公关团队并审阅对外材料。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "management-analysts": {
+      "activities": [
+        "E",
+        "I",
+        "C"
+      ],
+      "basis": "以访谈、过程数据和基准比较现行做法，再推动建议进入实施。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "human-resources-managers": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "在管理层与员工之间协调人事问题并统筹雇佣、薪酬和岗位安排。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "supply-chain-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "统筹采购、物料计划、库存与仓储资源，平衡交付和备货。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "information-technology-project-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "组织技术项目范围、排期、变更评审和验收，并跟进风险。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "general-and-operations-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "把经营数据和团队反馈转为运营指标，协调产销与资源动作。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products": {
+      "activities": [
+        "E",
+        "I",
+        "S"
+      ],
+      "basis": "与采购方核实技术使用场景，沟通报价、服务条款并整理订单。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "search-marketing-strategists": {
+      "activities": [
+        "E",
+        "I",
+        "C"
+      ],
+      "basis": "按搜索数据比较推广表现，改进网页内容并向营销团队报告。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "computer-and-information-systems-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "制定 IT 团队日常优先级和交付标准，协调部门及供应商处理问题。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "meeting-convention-and-event-planners": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "与客户对齐活动目标，协调场地与执行流程并复核付款。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "transportation-storage-and-distribution-managers": {
+      "activities": [
+        "E",
+        "C",
+        "R"
+      ],
+      "basis": "监督货物收存发运，安排仓库作业并落实安全和安保计划。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "insurance-sales-agents": {
+      "activities": [
+        "E",
+        "S",
+        "I"
+      ],
+      "basis": "了解客户想保障的风险，按条款说明保险方案并推动办理。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "loan-officers": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "访谈借款申请人，说明办理流程并核对财务和信用资料。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "financial-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "根据经营目标安排预算和资金，协调预算执行、授信或融资。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "administrative-services-managers": {
+      "activities": [
+        "C",
+        "E",
+        "I"
+      ],
+      "basis": "核对行政运营报告与排期，写明目标、责任和最后期限。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "billing-and-posting-clerks": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "按规则核算账单项目并登记应收，留存合同与费率依据。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "bookkeeping-accounting-and-auditing-clerks": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "用会计系统记录分录并逐笔核对金额、编码和单据。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "budget-analysts": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "定期复核预算与会计报告，给分配和成本决定提供对照。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "cargo-and-freight-agents": {
+      "activities": [
+        "C",
+        "E",
+        "S"
+      ],
+      "basis": "跟进运输安排，核对提单、发票与出运信息。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "claims-adjusters-appraisers-examiners-and-investigators": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "按保单和证据复核责任范围，汇整查勘与费用资料提出结案建议。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "compliance-managers": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "识别需要调查的合规事项，梳理证据和适用规范，按授权跟进。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "data-entry-keyers": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "整理、核验并录入原始数据，发现差异后更正或移交。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "executive-secretaries-and-executive-administrative-assistants": {
+      "activities": [
+        "C",
+        "E",
+        "S"
+      ],
+      "basis": "维护高管日程并安排出行，整理临时变动和对接事项。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "general-office-clerks": {
+      "activities": [
+        "C",
+        "S",
+        "E"
+      ],
+      "basis": "处理行政来件与咨询，整理表格、文档和待办交接。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "health-information-technologists-and-medical-registrars": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "依分类规则编码患者数据，维护检索和登记记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "human-resources-assistants-except-payroll-and-timekeeping": {
+      "activities": [
+        "C",
+        "S",
+        "E"
+      ],
+      "basis": "校验员工档案与招聘、考勤等变更资料，保存过程记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "insurance-claims-and-policy-processing-clerks": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "核验保单及理赔资料，填录表单并按授权移交差异件。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "production-planning-and-expediting-clerks": {
+      "activities": [
+        "C",
+        "E",
+        "I"
+      ],
+      "basis": "核对订单缺项和库存可用量，登记生产计划并追踪交期。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "proofreaders-and-copy-markers": {
+      "activities": [
+        "C",
+        "A",
+        "I"
+      ],
+      "basis": "对照校样逐项标出形式、语法和排版差异，并复查改回结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "agricultural-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "A"
+      ],
+      "basis": "把农机和设施需求转成图纸与规格，并在现场复核细部条件。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "automotive-engineering-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "准备车辆试验台和传感器，在指定工况下采集并记录结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "chefs-and-head-cooks": {
+      "activities": [
+        "R",
+        "E",
+        "C"
+      ],
+      "basis": "制定出餐分工，巡视烹调和卫生过程并核对成品。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations",
+        "business"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "cleaners-of-vehicles-and-equipment": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "清洗车辆或设备并按材质处理表面、检查是否残留损伤。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "electrical-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "把电气设备要求落到系统设计并核对安装与运行结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "electronic-equipment-installers-and-repairers-motor-vehicles": {
+      "activities": [
+        "R",
+        "I",
+        "E"
+      ],
+      "basis": "估算装调所需零件与工时，按工单安装车载电子配件。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "electronics-engineers-except-computer": {
+      "activities": [
+        "R",
+        "I",
+        "A"
+      ],
+      "basis": "核对电路设计与物料表，把仿真结果和板级实测对照。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "forest-and-conservation-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "布置样地并测量林分，回填地图和数据库供管理比较。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "hydroelectric-plant-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "巡视水电站设备性能，记录异常并按值班边界交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "light-truck-drivers": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "按运输规程驾驶轻型货车，记录车况异常并完成到点交接。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "logging-workers": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "核对班组采运边界，按授权记录原木尺寸、材积与设备状态。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "mechanical-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "A"
+      ],
+      "basis": "根据载荷、材料和工况设计机械方案，用验证结果评估可靠性。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "mechatronics-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "A"
+      ],
+      "basis": "建立机电设备的机械文件，围绕定位精度比较传动和控制组合。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "mobile-heavy-equipment-mechanics-except-engines": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "检查移动重型设备的故障信号并按工单验证总成维修结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "motion-picture-projectionists": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "校准放映设备的画幅、焦点与声道，巡查影厅并登记故障。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "packaging-and-filling-machine-operators-and-tenders": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "启动并监看灌装及封口环节，换型后按要求记录净含量与标识。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "photonics-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "在受控工作环境中按要求测试光电样件并留存数据。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "power-plant-operators": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "对照仪表读数监看发电机输出，在授权范围内执行运行调整。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "printing-press-operators": {
+      "activities": [
+        "R",
+        "A",
+        "C"
+      ],
+      "basis": "按订单确认印量与纸张，在机台抽校样复核密度、对齐和套准。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "rail-car-repairers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "检查铁路车辆部件磨损，按指定工序更换并记录修后状态。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "sewing-machine-operators": {
+      "activities": [
+        "R",
+        "A",
+        "C"
+      ],
+      "basis": "按工序准备布料和机台，试缝后检查部件位置与线迹连续性。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "shoe-and-leather-workers-and-repairers": {
+      "activities": [
+        "R",
+        "A",
+        "C"
+      ],
+      "basis": "按样板裁切并修复皮革边缘，复查缝合后的形状和表面。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "solar-photovoltaic-installers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "对照图纸完成分工内的光伏安装，交接前核查接线和标识。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "surveying-and-mapping-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "搜索并恢复现场标志点，测量后整理坐标成果与记录。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "textile-knitting-and-weaving-machine-setters-operators-and-tenders": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "调设织造设备并观察织物，记录断线、偏纹等生产异常。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "actuaries": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "核对统计期间与定义，用数据和假设解释风险与预测的不确定性。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "aerospace-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "A"
+      ],
+      "basis": "比较航空器的气动、结构或控制方案，保留约束与计算依据。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "atmospheric-and-space-scientists": {
+      "activities": [
+        "I",
+        "C",
+        "R"
+      ],
+      "basis": "比较预报模型与实测信息，形成对时段和区域有边界的判断。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "automotive-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "A"
+      ],
+      "basis": "把整车性能和法规约束转成验证指标，用模型比较替代设计。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "biologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "比对样本标识、原始记录和导出数据，把实验观察写成研究报告。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "biostatisticians": {
+      "activities": [
+        "I",
+        "C",
+        "R"
+      ],
+      "basis": "用统计模型分析生物、调查或临床数据，并说明限制。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "blockchain-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "核对分布式业务要求，与工程团队规划组件、状态和异常恢复。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "chemical-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "研究化工生产的异常原因并据此制定工艺或现场安全核查要求。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "civil-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "用荷载、坡度或材料条件确定设计规格，并检查施工是否符合方案。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "computer-and-information-research-scientists": {
+      "activities": [
+        "I",
+        "R",
+        "A"
+      ],
+      "basis": "将计算问题抽象成模型，通过原型或实验比较新方案。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "conservation-scientists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "结合土壤和林地资料设计保育方案，并比较植被与用水条件。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "database-architects": {
+      "activities": [
+        "I",
+        "C",
+        "R"
+      ],
+      "basis": "定义数据库结构并和系统团队核对读写、兼容性与保存要求。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "economists": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "结合经济领域数据和模型解释变化，并注明预测成立的条件。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "financial-quantitative-analysts": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "按研究问题选统计方法处理缺失和异常，复查结论对口径的依赖。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "geodetic-surveyors": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "按基准精度设计观测，再用测点与复测结果验证控制网。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "geographic-information-systems-technologists-and-technicians": {
+      "activities": [
+        "I",
+        "A",
+        "C"
+      ],
+      "basis": "核查空间数据质量并整合图层，用分析流程交付地图或图表。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "geological-and-petroleum-technicians": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "在勘查中记录点位和现场参数，把样本与后续检测结果配对。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "field",
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "health-and-safety-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "检查设施和设备风险，用检测与现场复核评估整改。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "human-factors-engineers-and-ergonomists": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "通过现场观察和访谈找出界面、动作或疲劳问题，再比较设计。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "intelligence-analysts": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "交叉核实多来源资料，分开已证实的信息、疑点和推断。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "logistics-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "按运量、仓储和费率约束比较物流网络、设备与设施方案。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "microsystems-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "A"
+      ],
+      "basis": "建立微机电器件及封装布局，用仿真比较性能与工艺限制。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "network-and-computer-systems-administrators": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "配置服务器与网络设备，读日志核查运行、告警及备份结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "open"
+    },
+    "remote-sensing-scientists-and-technologists": {
+      "activities": [
+        "I",
+        "A",
+        "C"
+      ],
+      "basis": "用多平台观测和图像资料比较地表变化，输出解释与质量说明。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "robotics-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "A"
+      ],
+      "basis": "复核机器人设计及传感器资料，判断结构与控制方案何处偏离。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "telecommunications-engineering-specialists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "记录通信设备规格，诊断网络问题并复查改动后效果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "making",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "validation-engineers": {
+      "activities": [
+        "I",
+        "C",
+        "R"
+      ],
+      "basis": "把产品用途拆成验证标准，依据测试数据区分通过项和偏差。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "water-resource-specialists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "用水文、水力或水质模型比较排水和资源管理方案。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "actors": {
+      "activities": [
+        "A",
+        "S",
+        "R"
+      ],
+      "basis": "依据剧本和导演反馈调整表演选择，排练并完成角色呈现。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "broadcast-and-sound-engineering-technicians": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "依场地和演出要求测试各路信号，在调音台控制听众实际听到的效果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "broadcast-announcers-and-radio-disc-jockeys": {
+      "activities": [
+        "A",
+        "S",
+        "E"
+      ],
+      "basis": "在节目时段播读信息、串联内容并处理听众互动。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "choreographers": {
+      "activities": [
+        "A",
+        "R",
+        "S"
+      ],
+      "basis": "组织动作和节奏，并指导舞者排练以达到预期效果。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "electrical-and-electronics-drafters": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "把电路和连接规格转成可安装、可复核的零件与接线图。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "fine-artists-including-painters-sculptors-and-illustrators": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "以线、空间和色彩组织材料，形成明确视觉表达。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "open"
+    },
+    "jewelers-and-precious-stone-and-metal-workers": {
+      "activities": [
+        "A",
+        "R",
+        "C"
+      ],
+      "basis": "制作首饰金属件，用细部修整和抛光校正形态与表面。",
+      "tier": "specialized_track",
+      "experience": [
+        "making"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "landscape-architects": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "和委托方核对需求，结合地形与排水条件比较空间方案。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "mechanical-drafters": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "按功能和装配要求出零件图与装配图，注明公差和修订版次。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "music-directors-and-composers": {
+      "activities": [
+        "A",
+        "S",
+        "E"
+      ],
+      "basis": "围绕音乐作品安排节奏、音色与动态，并在排练和录制中复核效果。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "business",
+        "support"
+      ],
+      "work": [
+        "field",
+        "external",
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "animal-caretakers": {
+      "activities": [
+        "S",
+        "R",
+        "A"
+      ],
+      "basis": "听取宠物主的需求，按动物状态调整洗护与修剪并记录交接。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "barbers-hairstylists-and-cosmetologists": {
+      "activities": [
+        "S",
+        "A",
+        "R"
+      ],
+      "basis": "把顾客造型要求与发质限制对齐，用剪裁与塑形交付结果。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "flight-attendants": {
+      "activities": [
+        "S",
+        "C",
+        "R"
+      ],
+      "basis": "按标准逐项核对客舱设备与旅客安全状态，异常及时报告。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "industrial-organizational-psychologists": {
+      "activities": [
+        "S",
+        "I",
+        "C"
+      ],
+      "basis": "先厘清选拔或成长目标，再设计评估工具并用结果复核项目。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "labor-relations-specialists": {
+      "activities": [
+        "S",
+        "C",
+        "I"
+      ],
+      "basis": "澄清申诉双方的事实与合同边界，在授权范围内组织沟通和留痕。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "manicurists-and-pedicurists": {
+      "activities": [
+        "S",
+        "A",
+        "R"
+      ],
+      "basis": "按顾客需求准备图样和颜色，完成甲面造型并复核工具卫生。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "reservation-and-transportation-ticket-agents-and-travel-clerks": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "解释票价条件并留存预订日期、人数与确认信息。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "skincare-specialists": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "确认护理服务和记录范围，遇到疑似医疗问题时及时转介。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "telephone-operators": {
+      "activities": [
+        "S",
+        "C",
+        "E"
+      ],
+      "basis": "按分流规则识别来电、对应接听人和需要升级的问题。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "personal-financial-advisors": {
+      "activities": [
+        "S",
+        "I",
+        "E"
+      ],
+      "basis": "访谈客户确定目标、期限与约束，汇总财务资料并解释可比较的选项。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "advertising-promotions-and-marketing-managers": {
+      "activities": [
+        "E",
+        "A",
+        "I"
+      ],
+      "basis": "围绕受众和预算统筹创意简报、媒介安排及审核。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "chief-executives": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "组织战略、财务与运营决策，调配部门资源并复核执行偏差。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "lodging-managers": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "协调酒店各部门服务和投诉处理，同时管理房价、预算及人员安排。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "support",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "loss-prevention-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "牵头库存损耗与内部异常调查，管理防损程序和协作处置。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "real-estate-sales-agents": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "与买卖双方核实需求与报价，协助处理看房、沟通和交易交接。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "sales-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "组织区域销售团队分工，处理升级投诉并追踪交付与目标。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "用价格、可用数量和客户用途说明产品选择并跟进订单。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "spa-managers": {
+      "activities": [
+        "E",
+        "C",
+        "S"
+      ],
+      "basis": "统筹水疗门店排班、耗材、账务与卫生记录，跟进顾客投诉。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "agricultural-inspectors": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "依农业货品与作业检查标准记录不符合项，并向经办方说明。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "business-continuity-planners": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "梳理关键业务与依赖顺序，组织恢复演练并维护计划记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "compensation-benefits-and-job-analysis-specialists": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "用岗位分类和福利资料复核薪酬标准、员工申诉与调整建议。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "couriers-and-messengers": {
+      "activities": [
+        "C",
+        "R",
+        "S"
+      ],
+      "basis": "依路线将包件交给相应收件人，核对取件、签收和异常交接。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "making"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "database-administrators": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "管理数据库变更和数据权限，跟踪修改与恢复状态。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "freight-forwarders": {
+      "activities": [
+        "C",
+        "E",
+        "S"
+      ],
+      "basis": "对照运价、时效与单证要求安排舱位，并逐份核对出运资料。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "insurance-underwriters": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "复核申请材料与风险因素，按承保规则整理结论或待核事项。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "loan-interviewers-and-clerks": {
+      "activities": [
+        "C",
+        "S",
+        "I"
+      ],
+      "basis": "向申请人问明信息并补齐材料，按流程登记和提交复核。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "tax-preparers": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "核对申报资料并按适用表格填列，记录计算与需要核实的扣减项。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "acupuncturists": {
+      "activities": [
+        "S",
+        "I",
+        "R"
+      ],
+      "basis": "在针灸诊疗中沟通就诊情况，留存治疗、随访和安全记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "acute-care-nurses": {
+      "activities": [
+        "S",
+        "I",
+        "C"
+      ],
+      "basis": "对接急诊患者及家属，记录病情变化并与医护团队交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "anesthesiologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "结合病史、检查和手术信息评估麻醉风险并跟进围术期监测。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "art-therapists": {
+      "activities": [
+        "S",
+        "A",
+        "I"
+      ],
+      "basis": "在艺术表达活动中与参与者交流，记录反馈与活动变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "athletic-trainers": {
+      "activities": [
+        "S",
+        "R",
+        "I"
+      ],
+      "basis": "观察运动员状态和恢复进展，将需要复核的情况交给医疗或教练团队。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "audiologists": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "复核听力及平衡评估信息，管理初评至随访的连续记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "biomedical-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "basis": "收集医疗器械使用场景和风险需求，安排可验证的设计输入与验收。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "cardiovascular-technologists-and-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "按分工完成心血管功能检查的记录与设备交接，向受检者说明配合事项。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "clinical-neuropsychologists": {
+      "activities": [
+        "I",
+        "S",
+        "C"
+      ],
+      "basis": "整合访谈、行为观察与测评资料，按临床职责形成评估报告。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "clinical-nurse-specialists": {
+      "activities": [
+        "S",
+        "C",
+        "R"
+      ],
+      "basis": "围绕专科照护需求，与其他医护人员协调病区和门诊护理。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "clinical-research-coordinators": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "跟进入组和回访安排，核对受试者同意及研究方案规定的记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "critical-care-nurses": {
+      "activities": [
+        "S",
+        "I",
+        "R"
+      ],
+      "basis": "连续跟进重症患者状态，记录监护变化并和治疗团队复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "cytogenetic-technologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "对照遗传检验资料和标本编号，整理供专业复核的异常发现。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "dental-assistants": {
+      "activities": [
+        "S",
+        "C",
+        "R"
+      ],
+      "basis": "为口腔诊疗做好器械和记录交接，在牙医指导下协助。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "dental-laboratory-technicians": {
+      "activities": [
+        "R",
+        "A",
+        "C"
+      ],
+      "basis": "依据制作要求和模型加工口腔修复体，核对形状、尺寸与咬合规格。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "dermatologists": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "依据皮肤检查、病史和复诊信息作专业判断，核对需要追加检查的发现。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "diagnostic-medical-sonographers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "按检查要求获取合格超声图像，保存对应位置及受检者记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "dietetic-technicians": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "核对团膳食材验收、留样和卫生记录，检查营养表与餐份成本口径。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "dietitians-and-nutritionists": {
+      "activities": [
+        "I",
+        "S",
+        "C"
+      ],
+      "basis": "依据营养评估、饮食限制和既有健康资料，随访实际执行情况。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "emergency-medicine-physicians": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "整合急诊检查及病情资料，辨别紧急程度并协调进一步诊疗。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "emts-and-paramedics": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "按调度核对出车授权与设备状态，记录现场情况并完成转运交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "epidemiologists": {
+      "activities": [
+        "I",
+        "C",
+        "S"
+      ],
+      "basis": "统一病例定义和问卷口径，用监测与调查资料解释人群变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "exercise-physiologists": {
+      "activities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "basis": "整理运动测试资料，比较训练前后的变化并与训练团队沟通。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "analysis",
+        "support",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "family-medicine-physicians": {
+      "activities": [
+        "S",
+        "I",
+        "C"
+      ],
+      "basis": "处理基层常见健康问题，跟进连续照护并协调转诊和复查。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "general-internal-medicine-physicians": {
+      "activities": [
+        "I",
+        "S",
+        "C"
+      ],
+      "basis": "整合成人病历和多项检查结果，处理并存疾病及长期随访。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "genetic-counselors": {
+      "activities": [
+        "S",
+        "I",
+        "C"
+      ],
+      "basis": "收集家族健康史并向家庭解释遗传检测能回答的问题与局限。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "health-informatics-specialists": {
+      "activities": [
+        "I",
+        "S",
+        "C"
+      ],
+      "basis": "把临床人员的流程要求翻译为信息系统设计与测试条件。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "hearing-aid-specialists": {
+      "activities": [
+        "R",
+        "S",
+        "I"
+      ],
+      "basis": "依据听力评估和实际使用反馈，复核助听设备适配表现。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "histology-technicians": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "准备组织学检视用材料并按标本标识交接可供观察的玻片。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "histotechnologists": {
+      "activities": [
+        "C",
+        "R",
+        "I"
+      ],
+      "basis": "核对病理标本与申请资料，记录接收状态并衔接后续制备。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "home-health-aides": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "按照护分工协助居家服务对象的起居，记录变化并交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "massage-therapists": {
+      "activities": [
+        "S",
+        "R",
+        "A"
+      ],
+      "basis": "核对生活保健服务的预约、同意和卫生记录，涉及医疗机构中医推拿时另核机构及人员执业范围。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "medical-and-clinical-laboratory-technologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "用检验数据核对样本变化，复查结果准确性并标明需复核项目。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "medical-and-health-services-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "整合科室运行和护理质量信息，安排院内运营与质控复查。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "medical-appliance-technicians": {
+      "activities": [
+        "R",
+        "A",
+        "C"
+      ],
+      "basis": "按获授权的制作要求核对模型、标识和成件的质量记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "medical-dosimetrists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "把放疗计划的目标与限制转为可复核的物理方案和安全记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "medical-records-and-health-information-technicians": {
+      "activities": [
+        "C",
+        "S",
+        "I"
+      ],
+      "basis": "维护住院及出院资料的病案索引，并核对病历录入信息。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "medical-scientists-except-epidemiologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "在受控环境中整理实验或观察资料，比较健康影响并说明研究限制。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "medical-transcriptionists": {
+      "activities": [
+        "C",
+        "A",
+        "S"
+      ],
+      "basis": "把口述医疗文书转录为可复核文本，提交指定人员核订。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "making"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "midwives": {
+      "activities": [
+        "S",
+        "I",
+        "R"
+      ],
+      "basis": "持续记录分娩过程及产妇状态，有异常时协同产科团队。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "neurologists": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "结合神经系统检查和不同类型的辅助资料，对照症状变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "nuclear-medicine-technologists": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "按机构分工完成核医学影像与相关记录，配合专业人员复核辐射安全。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "nurse-anesthetists": {
+      "activities": [
+        "S",
+        "R",
+        "I"
+      ],
+      "basis": "配合麻醉医师核对监测、准备与术后恢复记录，按授权交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "nursing-assistants": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "协助患者日常起居，按分工观察并向医护人员报告变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "obstetricians-and-gynecologists": {
+      "activities": [
+        "S",
+        "I",
+        "R"
+      ],
+      "basis": "结合产前、分娩与产后资料提供连续照护，并判断需专科复查的情况。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "opticians-dispensing": {
+      "activities": [
+        "R",
+        "S",
+        "I"
+      ],
+      "basis": "比对书面验配资料与实际佩戴尺寸，复核成镜并处理交付反馈。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "optometrists": {
+      "activities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "basis": "核对眼部症状和屈光检查资料，记录问题并识别需要转介的情况。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "orthodontists": {
+      "activities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "basis": "综合牙齿位置、咬合与发育资料，在就诊期间复核矫治进展。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "orthotists-and-prosthetists": {
+      "activities": [
+        "R",
+        "S",
+        "A"
+      ],
+      "basis": "根据患者的使用目标比较矫形器适配情况，记录功能与舒适反馈。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "paramedics": {
+      "activities": [
+        "S",
+        "I",
+        "R"
+      ],
+      "basis": "在团队职责内复核复杂伤病信息，向指挥或院内团队持续交接变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "field",
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "pharmacists": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "核对处方资料和药房权限，信息不明时联系相关人员复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "pharmacy-technicians": {
+      "activities": [
+        "C",
+        "S",
+        "R"
+      ],
+      "basis": "按药房分工登记处方信息与领用记录，发现不全材料及时上报。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "phlebotomists": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "核对受检者身份、检验申请与采集记录，保障临床标本可追溯。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "physical-medicine-and-rehabilitation-physicians": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "核查患者功能基线、已有检查和具体目标，用持续记录复核康复进展。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "physical-therapists": {
+      "activities": [
+        "S",
+        "R",
+        "I"
+      ],
+      "basis": "按机构分工制定并追踪身体功能康复安排，记录活动变化与本人反馈。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "preventive-medicine-physicians": {
+      "activities": [
+        "I",
+        "C",
+        "S"
+      ],
+      "basis": "整理职业或环境风险与人群健康资料，组织与评估预防项目。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "prosthodontists": {
+      "activities": [
+        "R",
+        "S",
+        "I"
+      ],
+      "basis": "根据口腔检查与功能需求组织修复设计，随访试戴效果。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "psychiatrists": {
+      "activities": [
+        "S",
+        "I",
+        "C"
+      ],
+      "basis": "结合会谈、健康史与随访资料作精神科临床评估，与团队协商照护。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "radiologic-technologists-and-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "根据已审核申请核对影像检查信息、记录图像质量并完成归档。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "respiratory-therapists": {
+      "activities": [
+        "S",
+        "R",
+        "I"
+      ],
+      "basis": "按医嘱与机构分工记录呼吸支持反应，将超出权限的异常交由医师判断。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "speech-language-pathologists": {
+      "activities": [
+        "S",
+        "A",
+        "I"
+      ],
+      "basis": "记录言语和沟通评估资料，比较支持计划实施前后的具体表达变化。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "sports-medicine-physicians": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "把运动史、体征和检查资料结合起来，判断肌骨伤病与后续照护方向。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "surgical-technologists": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "按团队分工核对器械和计数记录，协助保持手术器械交接完整。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "urologists": {
+      "activities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "basis": "整合泌尿系统相关问诊、影像和随访资料，组织检查与诊疗复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "veterinarians": {
+      "activities": [
+        "I",
+        "S",
+        "R"
+      ],
+      "basis": "结合动物症状与病史进行诊疗，向饲主说明健康管理和复查要求。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "veterinary-technologists-and-technicians": {
+      "activities": [
+        "S",
+        "R",
+        "C"
+      ],
+      "basis": "在执业兽医指导下跟进动物术后状态、记录观察与交接情况。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "arbitrators-mediators-and-conciliators": {
+      "activities": [
+        "S",
+        "E",
+        "I"
+      ],
+      "basis": "梳理双方争议和提交的材料，依受理权限协调沟通并留下记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "career-technical-education-teachers-secondary-school": {
+      "activities": [
+        "S",
+        "R",
+        "I"
+      ],
+      "basis": "把职业技能拆成课堂示范和练习，记录学生的学习过程。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "chemistry-teachers-postsecondary": {
+      "activities": [
+        "S",
+        "I",
+        "R"
+      ],
+      "basis": "围绕化学学科目标组织讲授与实验课，记录学习效果和实验安全反馈。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "court-reporters": {
+      "activities": [
+        "C",
+        "A",
+        "S"
+      ],
+      "basis": "按岗位授权记录庭审发言，回核文本中的人员、顺序和更正标记。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "support"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "education-administrators-kindergarten-through-secondary": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "协调教职工、家长与学校资源，跟进教学安排和学生事务。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "support",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "education-teachers-postsecondary": {
+      "activities": [
+        "S",
+        "I",
+        "A"
+      ],
+      "basis": "依据教育学研究设计大纲和作业，并结合课堂反馈更新课程。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "fire-inspectors-and-investigators": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "依授权保存消防巡查、整改复核或火灾现场调查的材料。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "field",
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "fire-prevention-and-protection-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "评估建筑与场地的消防条件，检查方案是否满足风险防护要求。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "firefighters": {
+      "activities": [
+        "R",
+        "S",
+        "I"
+      ],
+      "basis": "按指挥和班组分工执行应急救援，完成装备与现场任务交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "field",
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "forensic-science-technicians": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "核对物证来源和交接链，记录检验所见并保留复核线索。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "judicial-law-clerks": {
+      "activities": [
+        "C",
+        "I",
+        "S"
+      ],
+      "basis": "查阅案件资料与引用来源，为司法团队准备备忘录和索引。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "lawyers": {
+      "activities": [
+        "E",
+        "I",
+        "S"
+      ],
+      "basis": "把委托人的陈述与材料核实，整理争点并交付可追溯的法律文书。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "paralegals-and-legal-assistants": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "维护案件材料、文书版本和提交时点，按律师分工补齐记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "philosophy-and-religion-teachers-postsecondary": {
+      "activities": [
+        "S",
+        "A",
+        "I"
+      ],
+      "basis": "用文本与动笔作业引导哲学讨论，并复核论证能否成立。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "regulatory-affairs-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "按产品分解注册申报路径，组织补正材料和版本复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "security-guards": {
+      "activities": [
+        "C",
+        "S",
+        "R"
+      ],
+      "basis": "依据已授权安排核对出入与巡查记录，及时交接未经确认的现场异常。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "support"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "security-management-specialists": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "归类场所安全威胁与发现记录，协调安排核对与通报。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "special-education-teachers-elementary-school": {
+      "activities": [
+        "S",
+        "A",
+        "I"
+      ],
+      "basis": "按学习需要调整教学材料和支持方法，记录学生参与和完成情况。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "tax-examiners-and-collectors-and-revenue-agents": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "对照申报及账表材料整理差异与澄清记录，依具体岗位权限交办。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "air-traffic-controllers": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "跟踪责任空域的航迹变化，按职责通报和交接管制信息。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "aircraft-service-attendants": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "在机坪按授权完成航班进出协作并提交勤务记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "making"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "airfield-operations-specialists": {
+      "activities": [
+        "C",
+        "R",
+        "I"
+      ],
+      "basis": "巡查飞行区设施和准入状态，将缺陷按地点与责任归口通报。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "field",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "airline-pilots-copilots-and-flight-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "复核航班计划、飞行条件与航空器状态，和机组保持信息同步。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "animal-scientists": {
+      "activities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "basis": "按畜牧研发问题归整营养和性状观测数据，比较不同饲养条件下的结果。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "animal-trainers": {
+      "activities": [
+        "S",
+        "R",
+        "I"
+      ],
+      "basis": "根据动物状态和既往经历判断训练安排，持续观察目标行为。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "making"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "anthropologists-and-archeologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "将遗址记录、访问材料和馆藏档案交叉核对，形成文化解释。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "appraisers-and-assessors-of-real-estate": {
+      "activities": [
+        "I",
+        "C",
+        "R"
+      ],
+      "basis": "用交易、权属和现场查勘材料检验估价依据和适用范围。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "athletes-and-sports-competitors": {
+      "activities": [
+        "R",
+        "C",
+        "E"
+      ],
+      "basis": "依据训练和比赛记录复核竞技表现，并与教练确认下阶段目标。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "bartenders": {
+      "activities": [
+        "R",
+        "S",
+        "A"
+      ],
+      "basis": "确认顾客需求与吧台服务限制，按场所标准完成饮品交付。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "equipment",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "bioinformatics-scientists": {
+      "activities": [
+        "I",
+        "C",
+        "R"
+      ],
+      "basis": "将研究问题转成可检查的计算分析，维护数据版本及结果解释。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "biological-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "按实验室授权记录样本与仪器状态，交接观察数据与待核问题。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "bus-drivers-school": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "执行校车运行职责，配合随车人员核清站点、学生及交接信息。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations",
+        "support"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "calibration-technologists-and-technicians": {
+      "activities": [
+        "C",
+        "R",
+        "I"
+      ],
+      "basis": "比较量具状态与检定资料，保留测量条件和复核依据。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "captains-mates-and-pilots-of-water-vessels": {
+      "activities": [
+        "R",
+        "E",
+        "C"
+      ],
+      "basis": "综合船况、航段信息和港口条件核对船舶运行安排及指挥交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations",
+        "business"
+      ],
+      "work": [
+        "field",
+        "equipment",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "climate-change-policy-analysts": {
+      "activities": [
+        "I",
+        "C",
+        "E"
+      ],
+      "basis": "用技术和行业资料比较气候政策选项，明确分析口径和局限。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "cost-estimators": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "按项目图纸估算材料工量和成本，并解释变更对费用的影响。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "crematory-operators": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "核对火化服务安排、身份文件与场所记录，交接未解决事项。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "curators": {
+      "activities": [
+        "A",
+        "C",
+        "I"
+      ],
+      "basis": "研究展品和观众需求，将主题、藏品目录与展示安排连起来。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "explosives-workers-ordnance-handling-experts-and-blasters": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "在许可作业范围内维护人员授权、物品台账与安全交接记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "facilities-managers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "统筹设施运维和维修团队，按影响范围跟进故障及复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "financial-examiners": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "对照金融机构的资产负债与授权材料复核风险和偿付信息。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "first-line-supervisors-of-housekeeping-and-janitorial-workers": {
+      "activities": [
+        "E",
+        "C",
+        "S"
+      ],
+      "basis": "按客房或公共区域的状态排班派工，现场复核完成情况。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations",
+        "support"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "foresters": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "结合林地资源情况制定经营计划，并跟进项目实施与成效。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "field",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "fraud-examiners-investigators-and-analysts": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "依据授权核对业务、线索和原始记录，整理可复查的调查材料。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "fuel-cell-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "比较燃料电池设计约束和试验记录，说明材料与系统选择的影响。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "funeral-attendants": {
+      "activities": [
+        "S",
+        "C",
+        "R"
+      ],
+      "basis": "配合家属迎送与告别厅安排，核对仪式流程和现场交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "funeral-home-managers": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "统筹殡仪环节、人员和档期，并复查服务约定及运行记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "support",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "advanced"
+    },
+    "geological-technicians-except-hydrologic-technicians": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "按勘查方案留存现场样品和测量信息，对照后续检测记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "field",
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "historians": {
+      "activities": [
+        "I",
+        "C",
+        "A"
+      ],
+      "basis": "选取档案、影像和口述材料核对来源，解释已有证据能支持的历史判断。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "hydrologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "观察流域和地下水的变化，用调查资料说明水资源管理中的不确定性。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "field",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "insurance-appraisers-auto-damage": {
+      "activities": [
+        "C",
+        "R",
+        "I"
+      ],
+      "basis": "比较车辆损伤记录、修理报价和保险资料，提交待审核的定损依据。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "field",
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "investment-fund-managers": {
+      "activities": [
+        "E",
+        "I",
+        "C"
+      ],
+      "basis": "在投资组合授权范围内作配置决策，并对持仓、绩效与风险进行复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "janitors-and-cleaners-except-maids-and-housekeeping-cleaners": {
+      "activities": [
+        "R",
+        "C"
+      ],
+      "basis": "按场所要求记录楼面、公共设施与清洁状态，并上报异常。",
+      "tier": "broad_mainstream",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "open"
+    },
+    "locomotive-engineers": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "遵照行车调度与岗位权限运行机车，核对信号和异常交接记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "marine-engineers-and-naval-architects": {
+      "activities": [
+        "I",
+        "R",
+        "A"
+      ],
+      "basis": "按船体规格和试验资料评审总体设计，并核对规则约束。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "mathematicians": {
+      "activities": [
+        "I",
+        "C",
+        "A"
+      ],
+      "basis": "围绕一个数学问题检查假设、推理和证明，并组织可复审的文本。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "microbiologists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "把微生物相关观察和原始记录对应，注明样本与质量核查情况。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "mining-and-geological-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "把地质条件转成矿山设施和生产方案需核对的安全约束。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "field",
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "morticians-undertakers-and-funeral-arrangers": {
+      "activities": [
+        "S",
+        "E",
+        "C"
+      ],
+      "basis": "和家属确认服务选项、地点及时段，登记授权和待核事项。",
+      "tier": "specialized_track",
+      "experience": [
+        "support",
+        "business",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "museum-technicians-and-conservators": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "比较馆藏状况和历史材料，评估修复必要性并留存处理档案。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "musicians-and-singers": {
+      "activities": [
+        "A",
+        "R",
+        "S"
+      ],
+      "basis": "按曲目和演出安排参与排练，反复校对表现并完成现场演奏或演唱。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "support"
+      ],
+      "work": [
+        "field",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "non-destructive-testing-specialists": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "依据工件和任务要求记录检测状态，核对异常的追溯材料。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "nuclear-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "复核核设施项目的设计与安全文件，跟进监测记录和评审问题。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "penetration-testers": {
+      "activities": [
+        "I",
+        "C",
+        "R"
+      ],
+      "basis": "在书面授权范围审阅安全评估结果，记录风险、影响和修复复核条件。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "operations"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "petroleum-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "结合油气生产记录和现场约束，解释产量变化与待核项目。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "field",
+        "desk",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "physicists": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "用测量和分析结果检验物理解释，注明假设、误差及复核条件。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "pile-driver-operators": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "核对桩基施工记录、现场点检和分工，交接异常工况。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "political-scientists": {
+      "activities": [
+        "I",
+        "C",
+        "S"
+      ],
+      "basis": "比较政策文本和政治制度资料，形成有界限的研究和教学解释。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "power-distributors-and-dispatchers": {
+      "activities": [
+        "C",
+        "R",
+        "I"
+      ],
+      "basis": "在调度权限内核运行状态和指令记录，协调跨席位信息复查。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "precision-agriculture-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "采集并核对田块、土壤及产量信息，将原始记录与图层对应。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "field",
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "quality-control-systems-managers": {
+      "activities": [
+        "C",
+        "E",
+        "I"
+      ],
+      "basis": "统筹检验规则、异常复核和质量体系运行，追查记录与标准版本差异。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "business",
+        "analysis"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "railroad-conductors-and-yardmasters": {
+      "activities": [
+        "E",
+        "C",
+        "R"
+      ],
+      "basis": "按调度要求统筹列车与调车班组分工，复核编组及站场交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "equipment"
+      ],
+      "entry": "advanced"
+    },
+    "remote-sensing-technicians": {
+      "activities": [
+        "C",
+        "I",
+        "R"
+      ],
+      "basis": "核对遥感资料的完整性和坐标口径，整理供分析使用的图像数据。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "roustabouts-oil-and-gas": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "按油气场站责任分工留存设备和物料状态，交接异常和维修需求。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "sailors-and-marine-oilers": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "在船员分工内核对甲板或机舱值班事项，及时上报设备与交接异常。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "security-and-fire-alarm-systems-installers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "依据获批点位和工单要求记录安装质量，将未核项目移交。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "semiconductor-processing-technicians": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "依据工单记录半导体批次检查与测量信息，标注异常并配合复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "desk"
+      ],
+      "entry": "major_bound"
+    },
+    "ship-engineers": {
+      "activities": [
+        "R",
+        "I",
+        "C"
+      ],
+      "basis": "按轮机岗位分工记录设备工况，并跟进异常报告和交接。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "sociologists": {
+      "activities": [
+        "I",
+        "S",
+        "C"
+      ],
+      "basis": "从访谈、观察与数据整理中解释社会行为，写明研究适用范围。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "advanced"
+    },
+    "solar-energy-systems-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "整理现场结构、电气和环境限制，对照光伏系统设计与监测资料。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "sound-engineering-technicians": {
+      "activities": [
+        "A",
+        "R",
+        "I"
+      ],
+      "basis": "对齐制作团队的声音目标，比较录音结果与现场设备条件。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "analysis"
+      ],
+      "work": [
+        "equipment",
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "subway-and-streetcar-operators": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "按线路运行分工观察信号和站点状态，留存轮班及异常通报。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "surveyors": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "核对项目边界、现场测量和坐标依据，形成可复核图件。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "sustainability-specialists": {
+      "activities": [
+        "C",
+        "I",
+        "E"
+      ],
+      "basis": "复核能源、材料与废物等指标来源，配合制定可持续项目记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "operations",
+        "analysis",
+        "business"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "telemarketers": {
+      "activities": [
+        "E",
+        "S",
+        "C"
+      ],
+      "basis": "电话说明服务范围、核对客户需求及后续订单记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "support"
+      ],
+      "work": [
+        "desk",
+        "external"
+      ],
+      "entry": "open"
+    },
+    "tool-and-die-makers": {
+      "activities": [
+        "R",
+        "A",
+        "C"
+      ],
+      "basis": "按图纸核对工装、模具的成件尺寸及装配间隙，留存复验记录。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "transportation-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "比较交通系统工程方案，核对设计计算、施工资料和成本假设。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "treasurers-and-controllers": {
+      "activities": [
+        "E",
+        "C",
+        "I"
+      ],
+      "basis": "持续核对现金流和储备，评估融资与资金配置安排并提交复核。",
+      "tier": "specialized_track",
+      "experience": [
+        "business",
+        "operations",
+        "analysis"
+      ],
+      "work": [
+        "desk"
+      ],
+      "entry": "advanced"
+    },
+    "urban-and-regional-planners": {
+      "activities": [
+        "I",
+        "A",
+        "C"
+      ],
+      "basis": "对照土地利用、住房、设施和交通数据，比较区域规划情景。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making",
+        "operations"
+      ],
+      "work": [
+        "desk",
+        "field",
+        "external"
+      ],
+      "entry": "major_bound"
+    },
+    "water-transportation-occupations": {
+      "activities": [
+        "R",
+        "C",
+        "S"
+      ],
+      "basis": "以实际船员分工维护值班、靠离泊及承运交接资料。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "field",
+        "equipment"
+      ],
+      "entry": "major_bound"
+    },
+    "water-wastewater-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "评审给水或排水项目的系统设计，核对现场条件与方案限制。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "wellhead-pumpers": {
+      "activities": [
+        "R",
+        "C",
+        "I"
+      ],
+      "basis": "按井场授权登记设备状态和生产记录，核对井号并上报异常。",
+      "tier": "specialized_track",
+      "experience": [
+        "making",
+        "operations"
+      ],
+      "work": [
+        "equipment",
+        "field"
+      ],
+      "entry": "major_bound"
+    },
+    "wind-energy-engineers": {
+      "activities": [
+        "I",
+        "R",
+        "C"
+      ],
+      "basis": "完善风电场布局和运行评审资料，比较提升性能的工程方案。",
+      "tier": "specialized_track",
+      "experience": [
+        "analysis",
+        "making"
+      ],
+      "work": [
+        "desk",
+        "field"
+      ],
+      "entry": "major_bound"
+    }
+  }
+}

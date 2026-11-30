@@ -1,0 +1,574 @@
+{
+  "profileAngles": {
+    "flat_high": {
+      "accountants-and-auditors": "看你是否願意按規則逐筆核對，並把有疑問的款項留給複核。",
+      "advertising-sales-agents": "比較聽需求、談報價、跟到上線三段裡，哪一段做完還想繼續。",
+      "graphic-designers": "用同一份資訊做兩種版式，看看是想再試一個呈現方式還是已經滿足。",
+      "logisticians": "在到貨時間改變時，觀察更新狀態和聯絡不同環節哪一步更願意做。",
+      "educational-guidance-and-career-counselors-and-advisors": "給同一個模擬個案留兩條可核選項，感受是否願意持續跟進當事人的選擇。",
+      "editors": "對一篇短稿分別查事實和改結構，看哪部分會讓你主動多做一輪。"
+    },
+    "flat_mid": {
+      "graphic-designers": "拿一張熟悉主題的通知改佈局，隔天換一張，比較興趣是否隨著材料一起變。",
+      "logisticians": "模擬一次延期交接，只補收貨人下一步必需的資訊，看看這段協調是否值得再試。",
+      "training-and-development-specialists": "先設計一個五分鐘練習，再帶一人做完，區分喜歡編教材還是陪人練。",
+      "accountants-and-auditors": "試著找出一筆重複記錄，看看短時間核對舒服之外，願不願每週做。",
+      "advertising-sales-agents": "試一次問預算和核答覆邊界，再看你是否想長期承擔類似商談。",
+      "editors": "把一篇現成短文按兩個讀者物件分別修一處，比較意願來自表達還是校對。",
+      "educational-guidance-and-career-counselors-and-advisors": "拿一個具體選課問題，分別試一次傾聽和一次整理選項，隔天想想哪一件願意再做。"
+    },
+    "R_focus": {
+      "computer-programmers": "用一個小指令碼把重複動作跑通，再試邊界輸入，觀察你是否願把實際行為調穩定。",
+      "computer-systems-analysts": "先親手走一次業務流程，把卡住的動作寫成驗收條件，比較自己還想不想持續解釋規則。",
+      "network-and-computer-systems-administrators": "挑一次模擬恢復，自己按約定結果核驗一遍，看看是否也願承擔常規檢查。"
+    },
+    "R_collab": {
+      "computer-programmers": "和複核人交接一次復現動作，看看你想留在共同調通的一段，還是更偏小組協調。",
+      "computer-systems-analysts": "和使用者、測試人員各走一次同一規則，把不一致的結果說清再寫用例。",
+      "network-and-computer-systems-administrators": "比較親手核恢復和換班複核，尤其關注下一班能否照你的記錄接手。"
+    },
+    "I_focus": {
+      "web-developers": "從一次頁面異常獨自排出兩條解釋，檢視記錄能否找到分岔點，再去修反饋。",
+      "computer-systems-analysts": "把爭議規則追到源材料，先寫明哪個證據會改變驗收判斷。",
+      "network-and-computer-systems-administrators": "給幾條中斷與恢復記錄排時間，看看最想做的是追清原因還是持續巡查。"
+    },
+    "I_collab": {
+      "web-developers": "請使用者講清卡住的一步，再與同伴用相同輸入復做，兩邊觀察都寫清。",
+      "computer-systems-analysts": "讓業務和測試各說一項不能變的規則，再對照已有材料找出衝突。",
+      "network-and-computer-systems-administrators": "模擬兩班各持一條告警證據，看看你更享受合查還是負責下一輪恢復檢查。"
+    },
+    "A_focus": {
+      "technical-writers": "選一種常被誤讀的技術概念重寫一頁，比較你對想新講法和核事實的投入。",
+      "web-and-digital-interface-designers": "獨自做兩個互動方案，比較探索結構和一次次按產研規範改版的吸引力。",
+      "web-developers": "介面想法要從草稿變成程式碼，試試你對實際實現與維護願投入多少。"
+    },
+    "A_collab": {
+      "technical-writers": "把一頁新說明交給使用者試讀，再同工序負責人核能不能按文字做。",
+      "web-and-digital-interface-designers": "請同伴各看一個線框，在共同評審時用實際操作變化選擇下一版。",
+      "web-developers": "看書面設計意見怎樣改成頁面反饋，然後讓設計和開發共同複查狀態。"
+    },
+    "S_focus": {
+      "computer-network-support-specialists": "讓一位虛構使用者描述斷開連線的情形，做完一條排查還要試著把下一步講到對方能照做。",
+      "computer-programmers": "程式排錯可以對照你是否也喜歡獨自處理邏輯，另問日常是否有帶教責任。",
+      "computer-systems-analysts": "從一個具體使用困難出發，寫清規則後看看與人跟進的任務能否持續。"
+    },
+    "S_collab": {
+      "instructional-coordinators": "把兩位教師的難點合成一項可練習安排，再共同觀察下一輪課堂反饋。",
+      "educational-guidance-and-career-counselors-and-advisors": "把諮詢方與合作方的邊界寫清，看看是否願繼續參與後續選項核實。",
+      "computer-network-support-specialists": "試一次前臺收集報障資訊與後臺排障的交接，區分你想承擔的合作環節。"
+    },
+    "E_focus": {
+      "search-marketing-strategists": "先獨立核一組搜尋表現，再寫出能讓內容方明確答覆的改動建議。",
+      "market-research-analysts": "看看會影響選擇的證據能否說服業務方，尤其比較獨立分析和後續推進的比例。",
+      "computer-programmers": "把程式設計當一次動手任務的對照，先問職務是不是主要寫程式碼，再看是否有足夠推動決策的機會。"
+    },
+    "E_collab": {
+      "management-analysts": "用團隊訪談中的兩條限制拼出一個能真正被採用的小範圍改法。",
+      "search-marketing-strategists": "和內容方、投放方分別明確什麼可以承諾，再確認誰決定採用調整。",
+      "market-research-analysts": "讓兩位業務使用者分別複核同一發現，感受市場研究裡解釋和推進的投入。"
+    },
+    "C_focus": {
+      "accountants-and-auditors": "獨自從一筆模擬交易回到憑證，留出別人可以按順序複查的路徑。",
+      "information-security-engineers": "選一組虛構風控記錄核時間或責任欄位，看看是否願意持續維護完成證據。",
+      "computer-programmers": "把錯誤路徑與對應的測試編號對齊，判斷你想主要寫功能還是維護可追查規則。"
+    },
+    "C_collab": {
+      "accountants-and-auditors": "把兩方手裡的對賬口徑放在一張單上，分清誰能確認差異、誰負責回查。",
+      "compliance-officers": "和執行者約清一項規則如何核查，讓另一個人按同一說明作出可對照的判斷。",
+      "information-security-engineers": "把虛構安全問題的整改證據交來交去，觀察是否願承擔跨組確認修復的職責。"
+    },
+    "RI_focus": {
+      "computer-programmers": "先讓一個實際輸入恢復正確，再回頭定位哪條分支造成偏差。",
+      "computer-systems-analysts": "先實際走通一條例外流程，再保留條件和一次可復現的證據。",
+      "network-and-computer-systems-administrators": "把服務恢復作為這一輪交付，隨後用模擬日誌對照哪個動作確實有效。"
+    },
+    "RI_collab": {
+      "computer-programmers": "兩人各跑一次修正程式，先確認做法可交給下一位，再找剩餘差異。",
+      "computer-systems-analysts": "讓一位同伴按你的用例試驗收，小組根據結果判斷哪條規則還沒有寫實。",
+      "network-and-computer-systems-administrators": "共同完成一次恢復核驗，然後明確哪一位繼續調查還會復現的現象。"
+    },
+    "RA_focus": {
+      "web-developers": "先把頁面動作做得可試，再比較兩種實現哪一版更方便調整。",
+      "technical-writers": "親手按上手說明走一遍軟體功能，發現卡點後重畫一處即可複用的步驟。",
+      "web-and-digital-interface-designers": "把一個想法做到可點選，把原型反饋留給下一輪版式取捨。"
+    },
+    "RA_collab": {
+      "web-developers": "與使用者同場試頁面，現場確認哪一處改動使步驟少繞一次。",
+      "technical-writers": "拿一版操作說明和熟手並排走兩遍，再用反饋調整圖示。",
+      "web-and-digital-interface-designers": "讓設計和開發一起試一個真能動起來的流程，再談畫面往哪裡改。"
+    },
+    "RS_focus": {
+      "computer-network-support-specialists": "先親手走通一個模擬故障的處理，最後給使用者留一句能照著做的指引。",
+      "computer-programmers": "試一段能替別人減少重複操作的小程式，同時核實職務是否會接觸使用者。",
+      "computer-systems-analysts": "拿一條明顯示卡住的業務規則寫成可執行用例，看看你更願改流程還是持續帶人上手。"
+    },
+    "RS_collab": {
+      "computer-network-support-specialists": "兩人輪換處理者和求助者，在交接後看誰還能按步驟恢復。",
+      "instructional-coordinators": "把一個實際動作帶進教研演練，讓教師依不同起點各試一次。",
+      "educational-guidance-and-career-counselors-and-advisors": "跟帶教同伴模擬一次選課支援，練讓對方自己完成接下來一個動作。"
+    },
+    "RE_focus": {
+      "search-marketing-strategists": "先做一處能實際落在示例頁上的改動，再用明確請求爭取一次試行。",
+      "computer-programmers": "獨自做好能演示一條流程的指令碼，核職務能否參與決定何時交給使用方。",
+      "computer-systems-analysts": "把小樣跑過之後寫清需要業務方同意的一條變更，不把能動手當成有決定權。"
+    },
+    "RE_collab": {
+      "management-analysts": "讓同伴走一遍模擬流程，在現場用實測阻礙爭取改動範圍。",
+      "search-marketing-strategists": "請內容、運營各測試一輪改動，再談它怎樣進入執行排期。",
+      "computer-programmers": "和實際接手人共同做示例，觀察你更願寫功能，還是願意一起推動它被採用。"
+    },
+    "RC_focus": {
+      "computer-programmers": "先把一項重複操作跑通，再寫出能長期檢查輸入和結果的規則。",
+      "computer-systems-analysts": "把親自發現的一處操作偏差寫成固定驗收步驟，讓下一輪還能照著核。",
+      "network-and-computer-systems-administrators": "親手讀一次模擬恢復結果，之後把能追查的狀態和實際操作先後寫清。"
+    },
+    "RC_collab": {
+      "computer-programmers": "交換一套例行測試並各跑一次，觀察有沒有靠口頭補充才能通過的步驟。",
+      "computer-systems-analysts": "跟使用方和驗收方共同試走，把各自預設的操作修成一條明確標準。",
+      "network-and-computer-systems-administrators": "試一次換班複驗，把已恢復和待核實分別交到下一位手上。"
+    },
+    "IR_focus": {
+      "web-developers": "先對照錯誤狀態與輸入條件，找清原因，再用查詢頁把排查結果落成可測試的改動。",
+      "computer-systems-analysts": "預約改期一旦出現爭議，先定位規則在哪分岔，再寫一條能區分例外的用例。",
+      "network-and-computer-systems-administrators": "給虛構告警列出兩種解釋，再決定哪一項恢復結果能把它們區分開。"
+    },
+    "IR_collab": {
+      "web-developers": "和同伴從不同端復現一個頁面問題，再共同做一個能確認原假設的修正。",
+      "computer-systems-analysts": "請業務和測試各帶一條原始例子，分頭驗證以後再合併成可驗收規則。",
+      "network-and-computer-systems-administrators": "交班前讓另一人用同一模擬記錄複查一次，先取得共同證據再談排除哪種原因。"
+    },
+    "IA_focus": {
+      "web-developers": "先核使用者在哪裡沒完成，再做兩版反饋呈現，看哪一版保留了真實限制。",
+      "technical-writers": "獨自查技術說明的原依據，把推斷與能直接驗證的步驟分開寫。",
+      "web-and-digital-interface-designers": "先用觀察區分流程和提示上的問題，再畫出兩種可比較的互動表達。"
+    },
+    "IA_collab": {
+      "web-developers": "讓同伴從測試記錄裡指出一個事實，再共改一版使用者看得懂的頁面反饋。",
+      "technical-writers": "請一人負責核證據、一人試讀，把技術糾錯和表達最佳化分開談。",
+      "web-and-digital-interface-designers": "在共同評審前先帶一條試用觀察，每處線框改動都註明它回應什麼問題。"
+    },
+    "IS_focus": {
+      "computer-network-support-specialists": "先聽一次故障細節，再用一條驗證改變初步判斷，最後陪使用者確認已經能繼續。",
+      "computer-programmers": "程式邏輯能讓你查因，但要另核是否有直接幫人解決困難的工作。",
+      "computer-systems-analysts": "用一段真實障礙式的模擬輸入定位問題，再看看你是否想跟著反饋多做一輪。"
+    },
+    "IS_collab": {
+      "computer-network-support-specialists": "對兩次相似求助分頭查證，讓對方復做後再一起確認是不是同一個卡點。",
+      "survey-researchers": "同研究夥伴核對問題怎樣被理解，把原反饋變成一條有針對性的後續問項。",
+      "instructional-coordinators": "和教師一起比較原始記錄以後，再選一種效果能被觀察的帶練。"
+    },
+    "IE_focus": {
+      "market-research-analysts": "獨自提出一個會改變業務判斷的反例，寫進簡報再拿去討論。",
+      "search-marketing-strategists": "找到最能解釋搜尋表現的條件後，用一條有明確資源要求的建議試推進。",
+      "computer-programmers": "從一個有實際取捨的邊界測試看程式設計工作，另問你能否影響需求前後順序。"
+    },
+    "IE_collab": {
+      "market-research-analysts": "請兩位業務夥伴各挑一條疑點，查證後共同改成一個可決定的問題。",
+      "management-analysts": "讓不同意見帶同一套材料入會，先統一依據再討論誰來試實施。",
+      "search-marketing-strategists": "請內容和營銷分別說清約束，以同一條可核證據推動一項決定。"
+    },
+    "IC_focus": {
+      "information-security-engineers": "用虛構許可權複核記錄先找真實差異，再將來源和整改狀態寫成可追查交付。",
+      "computer-programmers": "從一個結果錯誤回查輸入口徑，再把例外留進測試防止下次重現。",
+      "computer-systems-analysts": "先查清一個欄位或規則為何不一致，再定一項能被複算的驗收要求。"
+    },
+    "IC_collab": {
+      "information-security-engineers": "讓負責維護和稽核的人使用同一份模擬證據判斷整改進度，保留未統一的口徑。",
+      "computer-programmers": "合作複查同一條錯誤結果時，各自保留資料記錄，再合併成一套測試條件。",
+      "computer-systems-analysts": "讓使用者與開發交流各自的定義，核清出入後共同寫回例外說明。"
+    },
+    "AR_focus": {
+      "technical-writers": "先改一版表達工具用法的草稿，再親手走通它描述的一段。",
+      "web-and-digital-interface-designers": "從一個新的互動構想開始獨立做可點選原型，實際測試第一步有沒有照設想發生。",
+      "web-developers": "如果你更想創作頁面，也要試一次由自己把草稿實現並修到可用。"
+    },
+    "AR_collab": {
+      "technical-writers": "拿自己的草稿讓不同人實際操作，再一起決定首處實用改動。",
+      "web-and-digital-interface-designers": "集體構思兩個介面後，請負責實現的人一起走通一版可試原型。",
+      "web-developers": "比較團隊改畫面和親自參與實現，觀察是否願承擔共同測試後的返工。"
+    },
+    "AI_focus": {
+      "technical-writers": "用兩種原創講法解釋同一功能，再各查一次是否省掉了原資料的必要條件。",
+      "web-and-digital-interface-designers": "先獨立提出兩版線框，再用試讀證據留下表達準確的一版。",
+      "web-developers": "做出新的介面反饋後，自己按測試結果判斷哪種寫法可能被理解錯。"
+    },
+    "AI_collab": {
+      "technical-writers": "請兩位讀者各說一遍理解到的規則，再和核稿人回查出現歧義的原說明。",
+      "web-and-digital-interface-designers": "先合作形成兩種介面方案，用不同使用者的反饋核哪一版更容易理解。",
+      "web-developers": "看設計反饋和試用證據怎樣一起進入開發，比較會不會想接實現這段。"
+    },
+    "AS_focus": {
+      "technical-writers": "獨自改一頁新手很難自己開始的說明，觀察修改後第一次使用是否順利。",
+      "web-and-digital-interface-designers": "用一版線框引導新手獨立操作，先看什麼時候會回頭找提示。",
+      "web-developers": "把清楚的引導做成頁面功能，看看自己是否還願意接下持續修程式碼的日常。"
+    },
+    "AS_collab": {
+      "technical-writers": "一人試讀、一人按說明實際做，把發現的兩種卡點帶回共同改稿。",
+      "web-and-digital-interface-designers": "分頭觀察新手完成同一動作，再選不同呈現方式協助他們自己繼續。",
+      "instructional-coordinators": "和教師共同做一個練習版本，核日常是否有機會觀察學習者而非只收彙總。"
+    },
+    "AE_focus": {
+      "technical-writers": "獨立把功能的使用價值寫清，再問這類職務會不會讓你參與推動內容採用。",
+      "web-and-digital-interface-designers": "給一個可試的互動構想做說明，明確希望使用方這次答應什麼。",
+      "search-marketing-strategists": "用兩種內容表達服務同一目標，同時試一次爭取試行範圍的溝通。"
+    },
+    "AE_collab": {
+      "technical-writers": "同使用方與釋出方一起改一頁引導，先查每條表達是否都能促成真實動作。",
+      "web-and-digital-interface-designers": "邀請會決定和會使用的人同看原型，談清最後到底會試哪一版。",
+      "management-analysts": "用一張原創流程草圖讓各方看見不同方案，再與執行者談可落地的調整。"
+    },
+    "AC_focus": {
+      "technical-writers": "做一份可複用內容模板，先寫出清楚表達，再標出哪些欄位必須一致。",
+      "web-and-digital-interface-designers": "試一張易找入口的線框，留下哪些佈局可變、哪些規則必須全年一致。",
+      "accountants-and-auditors": "會計可以對照你對組織資料的興趣，另核有多少空間把複雜說明做得易懂。"
+    },
+    "AC_collab": {
+      "technical-writers": "請另一人用你擬的新版結構交付一頁文件，觀察更喜歡討論呈現還是維護規則。",
+      "web-and-digital-interface-designers": "讓各組按同一導航邏輯分別做一屏，再核實際使用是否一致。",
+      "accountants-and-auditors": "跟一位複核人測試同樣格式的對賬單，看看長久合作對賬是否也有吸引力。"
+    },
+    "SR_focus": {
+      "computer-network-support-specialists": "先了解對方的具體困難，再讓他親手完成一條安全的模擬處理，觀察你對反饋的興趣。",
+      "computer-programmers": "模擬寫一個小指令碼幫人省去一步，問清職務平日是否能直接看到對方怎樣使用。",
+      "computer-systems-analysts": "選一個新人操作遇到的困難，區分陪他上手和修改業務規則的職責。"
+    },
+    "SR_collab": {
+      "instructional-coordinators": "同帶教夥伴分組做一次器材或流程練習，觀察能否把原來不敢操作的人帶到獨立。",
+      "educational-guidance-and-career-counselors-and-advisors": "試一次和同伴接力支援模擬學習者，留意你是更想跟到學會還是偏執行工具操作。",
+      "computer-network-support-specialists": "請另一位同事接替復練，看看交出去的提示能否幫助使用者獨立完成。"
+    },
+    "SI_focus": {
+      "computer-network-support-specialists": "先聽清使用者從哪裡開始失敗，再核一條證據選擇有用的下一步。",
+      "computer-programmers": "如果你特別在意對人的持續幫助，核編程式時是否有定期和使用者回看問題的機會。",
+      "computer-systems-analysts": "把一例常見困難問到可以分辨規則和說明兩個原因，做完後再向使用者複查。"
+    },
+    "SI_collab": {
+      "instructional-coordinators": "請同伴收集不同學習者的障礙，共同追清一項可以通過補練檢驗的原因。",
+      "educational-guidance-and-career-counselors-and-advisors": "和另一位顧問按事先設定的材料核對一個模擬個案，最後把還需追問的事交給本人。",
+      "computer-network-support-specialists": "在多人支援流程中，一人聽求助、一人核證據，再用一次驗證確認處理有效。"
+    },
+    "SA_focus": {
+      "technical-writers": "從初學者的一句困惑出發，設計另一種寫法讓他能自己起步。",
+      "web-and-digital-interface-designers": "先觀察哪一步讓人不知道怎麼辦，再用替代呈現幫他專注到下一次操作。",
+      "computer-network-support-specialists": "用一份好懂的說明幫助使用者同時記得核實日常的工單量。"
+    },
+    "SA_collab": {
+      "instructional-coordinators": "和帶教者交換兩種講法，讓不同起點的人真的有一次自主練習機會。",
+      "educational-guidance-and-career-counselors-and-advisors": "同夥伴為模擬諮詢者準備不同形式的選項，先聽對方用自己的話複述。",
+      "technical-writers": "先和答疑者對齊實際困惑，再共同編輯一頁能讓後來者使用的說明。"
+    },
+    "SE_focus": {
+      "search-marketing-strategists": "看看職務圍繞讀者需求改內容的部分，另核是否還要承擔增長和說服任務。",
+      "computer-network-support-specialists": "先獨立處理一次影響使用者的請求，再問把難題推進到其他部門算不算日常。",
+      "market-research-analysts": "做一頁來自使用者困難的簡報，試著向能調整資源的人提出一個具體請求。"
+    },
+    "SE_collab": {
+      "instructional-coordinators": "把培訓者和能提供資源的人聚到一起，談成會實際照顧學習者的練習安排。",
+      "educational-guidance-and-career-counselors-and-advisors": "跟同伴模擬一次需求確認，再核支援事項有沒有真正由一方認領。",
+      "management-analysts": "把一項改進措施談清以後，問清誰能跟回來瞭解受影響的人有沒有得到幫助。"
+    },
+    "SC_focus": {
+      "accountants-and-auditors": "對賬能對照秩序維護的意願；若你重視持續幫助，另外問會不會和被服務的人直接核問題。",
+      "computer-network-support-specialists": "先獨自處理一條求助，把可用的步驟留給下一個人，看看願不願維護這種連續支援。",
+      "information-security-engineers": "可對照記錄和整改核驗，是否也有面向業務夥伴的安全答疑需逐崗確認。"
+    },
+    "SC_collab": {
+      "educational-guidance-and-career-counselors-and-advisors": "和其他支援角色約好回訪分工，讓當事人下一次不必從頭講。",
+      "instructional-coordinators": "把教師的建議和接手的計劃排到一張共享單上，驗證教研討論後有人繼續支援。",
+      "survey-researchers": "和研究同伴核對匿名記錄，讓後續回訪人知道需要補問哪一處。"
+    },
+    "ER_focus": {
+      "search-marketing-strategists": "先定一個要爭取的改動，再做一個夠用的示例讓內容負責人可以明確答覆。",
+      "market-research-analysts": "為提議補一項看得見的驗證，比較推動採用和繼續查市場哪段更想做。",
+      "computer-programmers": "寫一段可展示改法的小程式，事前核是否有選擇範圍和安排試用的機會。"
+    },
+    "ER_collab": {
+      "management-analysts": "與實際執行者當面走一次擬定做法，然後談誰能先抽時間試一輪。",
+      "search-marketing-strategists": "召集頁面和運營同事，用一個可試示例明確誰能把改動排進當前計劃。",
+      "market-research-analysts": "和同伴拿一份具體選擇給決策者試看，觀察共同驗證是否真能換到行動。"
+    },
+    "EI_focus": {
+      "search-marketing-strategists": "先明確想推動的頁面決策，再核搜尋資料有沒有足以推翻原主張的反例。",
+      "market-research-analysts": "把市場發現變成兩個可決定的選項，給每個選項留一條可回查的依據。",
+      "logistics-analysts": "先問誰能改排程方案，再查一條資料能不能讓對方明白可讓步的空間。"
+    },
+    "EI_collab": {
+      "management-analysts": "先召集需要共同決定的夥伴，再讓每一方拿一份可複核依據商量改變範圍。",
+      "search-marketing-strategists": "以內容方和運營方準備改什麼為起點，請兩方各驗證一條理由。",
+      "market-research-analysts": "把會讓不同人改變意見的證據分開記錄，談到可行動的選擇後再補查。"
+    },
+    "EA_focus": {
+      "search-marketing-strategists": "先寫清要推動的一項內容變更，再拿兩種表達測試使用者能否看出下一步。",
+      "technical-writers": "為一種新解釋找一位能決定是否釋出的人，看看願不願同時推進和寫作。",
+      "web-and-digital-interface-designers": "先明確希望對方接受怎樣的決策，再用一個能讀懂的互動稿幫助作選擇。"
+    },
+    "EA_collab": {
+      "management-analysts": "把執行者、拍板人和有創意的夥伴聚到一起，拿兩張示意圖確定實際可以試的一案。",
+      "search-marketing-strategists": "共同起草兩種邀請或頁面表達，讓各方按資源條件說清願承諾什麼。",
+      "technical-writers": "邀會用材料的人和會發布的人一起試讀，明確改完實際會拿去哪裡用。"
+    },
+    "ES_focus": {
+      "search-marketing-strategists": "從一項使用者障礙出發推進內容變更，核這個職位能否持續接觸需要幫助的人。",
+      "market-research-analysts": "選一項服務調整做模擬建議，讓需要幫助的人和能決定的人各給一次回應。",
+      "computer-network-support-specialists": "用一條已經復現的困難爭取內部幫助，另核是否願承擔長期服務和跟單任務。"
+    },
+    "ES_collab": {
+      "management-analysts": "請資源方與使用方共同排一項改動，並約好下一輪怎樣聽到實際幫助效果。",
+      "search-marketing-strategists": "讓推廣和客服分別講使用者遇到的困難，談成一次有可核結果的內容改動。",
+      "instructional-coordinators": "跟教研同伴爭取給還沒跟上的人留一處練習，再核由誰補帶。"
+    },
+    "EC_focus": {
+      "search-marketing-strategists": "先把要推動的內容目標談清，再設一項能追到實際執行的記錄。",
+      "accountants-and-auditors": "對賬可檢驗材料維護意願；若想經常推動決定，要另問對外協調和提交判斷的職責。",
+      "market-research-analysts": "將簡報交給會作決定的人，再用一條記錄跟進這種建議有沒有被採用。"
+    },
+    "EC_collab": {
+      "management-analysts": "組織各方談一項變化，並共同記清先由誰改、誰確認已經執行。",
+      "search-marketing-strategists": "主動協調要改的頁面和釋出時間，交接時讓兩方都能查到誰負責確認。",
+      "accountants-and-auditors": "若希望組織協作，看看職務除了留證還會不會牽頭找相關方處理差異。"
+    },
+    "CR_focus": {
+      "accountants-and-auditors": "先明確按什麼規則對賬，再親自用兩筆虛擬記錄驗證一項差異怎樣標。",
+      "information-security-engineers": "從檢查表挑一項防護控制，比較你更願維護完成證據還是自己試著核驗。",
+      "computer-programmers": "先寫一條統一的邊界要求，再執行程式，檢視它有沒有照要求處理。"
+    },
+    "CR_collab": {
+      "accountants-and-auditors": "和另一位同事定好抽查步驟，再交換各自證據，看是不是同一套標準。",
+      "compliance-officers": "先寫清判斷例外的記錄格式，讓兩個人實際照著稽核一次。",
+      "information-security-engineers": "共同確定整改回查步驟，模擬交給下一位後再按記錄確認完成。"
+    },
+    "CI_focus": {
+      "accountants-and-auditors": "先把兩種來源的模擬憑證排到統一口徑，然後回查一筆最可能影響餘額的差異。",
+      "information-security-engineers": "給整改狀態設一條可複核規則，再追一條為什麼系統狀態和記錄說法不同。",
+      "business-intelligence-analysts": "從穩定的分母定義開始，再用一組模擬資料查哪一環真正改變數值。",
+      "data-entry-keyers": "在一批資料裡先統一欄位，再追回一條異常的來源，看看這類核驗比持續錄入更吸引你嗎。",
+      "web-administrators": "先把異常交接狀態記清，再查一個為什麼還沒能確認恢復的例子。"
+    },
+    "CI_collab": {
+      "accountants-and-auditors": "讓兩人按同一賬目口徑各核一次，碰見不同結果時先回查原憑證。",
+      "compliance-officers": "與執行方統一證據格式，再找一件無法歸類的模擬申請核真實差別。",
+      "information-security-engineers": "先同團隊約好完成狀態的填寫方法，再讓未參會的人複核一條整改記錄。"
+    },
+    "CA_focus": {
+      "accountants-and-auditors": "可以試做一份有清楚版式的對賬單，同時問日常是否主要按固定模板交付。",
+      "technical-writers": "先歸整版本和術語，再試用一種讓讀者更快查到資訊的頁面結構。",
+      "web-and-digital-interface-designers": "從易找且可更新的導航規則開始，再重新畫一版入口比較效果。"
+    },
+    "CA_collab": {
+      "accountants-and-auditors": "跟接手人共同測試憑證索引，比較規則維護與設計更清楚的呈現哪段想負責。",
+      "compliance-officers": "先與執行者約好證據怎樣存，再做一版能讓新人容易辨認的核查表。",
+      "technical-writers": "各組先統一什麼必須歸檔，然後共同改不同使用者看不懂的那一欄。"
+    },
+    "CS_focus": {
+      "accountants-and-auditors": "把憑證和未補證事項整理到接手人能繼續查的程度，另問直接帶人或答疑的頻率。",
+      "information-security-engineers": "先更新模擬整改記錄，再寫清哪項需要人繼續解釋或協助。",
+      "business-intelligence-analysts": "整理好分母和報表入口後，讓使用者查回一個數，看看是否願意繼續幫他讀懂。"
+    },
+    "CS_collab": {
+      "accountants-and-auditors": "同複核人先把誰處理未補資料約清，實際幫對方找到一次所需憑證。",
+      "compliance-officers": "讓新同事照清單核一條申請，現場發現例外時幫他找到該請誰決定。",
+      "educational-guidance-and-career-counselors-and-advisors": "同夥伴統一模擬個案的交接範圍，再陪諮詢者用儲存的選項走下一步。"
+    },
+    "CE_focus": {
+      "accountants-and-auditors": "先把對賬異常和截止日標清，再選擇一條需找負責人決定如何補證的事項。",
+      "search-marketing-strategists": "先整理頁面修改記錄和搜尋資料，再用結果談一項能在本週落實的調整。",
+      "business-intelligence-analysts": "用一份可查的指標稿支援一個業務決定，觀察你是否願意繼續爭取採用。"
+    },
+    "CE_collab": {
+      "accountants-and-auditors": "先定不同同事該補哪份憑證，再協調彼此的交付日期。",
+      "compliance-officers": "和各組核清更新時點後，推動其中一組領走需要重新檢查的事項。",
+      "management-analysts": "用共同更新的流程記錄找出相互等待的一處，再與執行者談成換順序的方案。"
+    }
+  },
+  "trials": {
+    "accountants-and-auditors": {
+      "trial": "拿六筆虛構交易和相應單據，找一筆金額不符、一筆單據缺失，寫成一頁對帳說明。",
+      "check": "把說明交給別人，檢查他能不能追回原單據，並分清可以確認的差異和待補證的事項。"
+    },
+    "advertising-sales-agents": {
+      "trial": "為虛構商家列兩種廣告方案，分別寫目標受眾、預算和要等對方確認的交付條件。",
+      "check": "請人扮演客戶，問每種方案實際能交付什麼，檢查是否有未經確認就寫成承諾的項目。"
+    },
+    "graphic-designers": {
+      "trial": "給同一則虛構活動訊息畫兩張海報線框稿，一張突出日期、一張突出報名入口。",
+      "check": "請兩位試讀者分別找出日期和報名方式，紀錄他們在哪個位置停頓或看錯。"
+    },
+    "logisticians": {
+      "trial": "用三條虛構物流紀錄做一頁延期交接，標出哪件貨卡在哪、下一步找誰、何時回頭核對。",
+      "check": "讓不熟悉情況的人拿表接手，看能否找到責任環節，並分清已知到貨時間與仍待確認的預計時間。"
+    },
+    "educational-guidance-and-career-counselors-and-advisors": {
+      "trial": "用虛構選課情境整理一頁對照，寫明本人在意的條件、兩項可查選項和需要向學校確認的事項。",
+      "check": "問試讀者能否區分本人意願和已有學校資訊，能否說清下一步該查什麼。"
+    },
+    "editors": {
+      "trial": "選一段允許引用的公開短稿，糾正一處事實或歧義，重排一段順序，留下修改前後和理由。",
+      "check": "請人對照原稿回頭核對一條修改，看能否說清事實依據與表達調整各是什麼。"
+    },
+    "training-and-development-specialists": {
+      "trial": "為虛構入職任務做一份十分鐘練習，寫清示範、獨立操作和兩項可觀察的完成標誌。",
+      "check": "請同伴做一遍，自己儘量少提示，紀錄哪一步仍需要口頭說明。"
+    },
+    "computer-programmers": {
+      "trial": "用虛構訂單寫一個只做金額彙總的程式，試正常訂單、空清單、退款紀錄和格式不全四種輸入。",
+      "check": "把輸入和預期結果寫在同一頁，請人重跑一遍，看能否找出一條未被處理的例外。"
+    },
+    "computer-systems-analysts": {
+      "trial": "挑一條預約改期規則，畫出流程，再寫兩個驗收情境，分別說明何時允許改期、何時應拒絕。",
+      "check": "請別人只看流程和驗收文字，試著判斷這兩種申請各該怎麼處理，再記下他還需要確認哪條規則。"
+    },
+    "network-and-computer-systems-administrators": {
+      "trial": "用虛構的服務告警做一頁查找問題紀錄，標出異常何時開始、影響哪些功能，以及你會怎樣確認服務恢復。",
+      "check": "把紀錄交給沒看過告警的人，看看他能否說清哪些功能受影響、用什麼證據判斷已經恢復。"
+    },
+    "web-developers": {
+      "trial": "用虛構訂單做一個能在本機執行的查詢頁面。試著輸入格式錯誤的訂單編號，再查一筆不存在的訂單，看看頁面能否清楚說明兩種情況。",
+      "check": "請別人分別輸入格式錯誤的訂單編號和一筆不存在的訂單編號，看看他能否說出發生什麼事、下一步可以怎麼做。"
+    },
+    "technical-writers": {
+      "trial": "給一個虛構軟體功能寫一頁上手說明，標出開始前需要什麼、怎麼確認做成了，以及卡住怎麼辦。",
+      "check": "請人按說明走一遍，紀錄第一處要你補講的前提，再把它補進正文。"
+    },
+    "web-and-digital-interface-designers": {
+      "trial": "為一個虛構預約頁畫兩種線框稿，標出從選時段到確認的動作，並包含時段已滿的狀態。",
+      "check": "讓人不聽講解先選一次時段，再試已滿情形，紀錄最先遇到的卡點。"
+    },
+    "computer-network-support-specialists": {
+      "trial": "用三條模擬求助做一份支援紀錄，先寫影響範圍，再為每條安排一個核對動作和升級條件。",
+      "check": "請人扮演接班同事，核對能否區分下一步要問使用者什麼、需要誰繼續處理。"
+    },
+    "instructional-coordinators": {
+      "trial": "從虛構課堂觀察裡挑三條實際行為，把共通困難寫成一次教研議題和一個可試的改動。",
+      "check": "請同伴指出哪條是觀察、哪條是推測，再看改動有沒有一個下一輪可觀察的結果。"
+    },
+    "search-marketing-strategists": {
+      "trial": "用一組虛構搜尋詞挑一頁模擬內容，寫下兩種改法，以及一條判斷是否值得保留的觀察指標。",
+      "check": "讓人沿搜尋詞找到對應頁面，核目標和改法能否一一對上、還有哪條資料未知。"
+    },
+    "market-research-analysts": {
+      "trial": "對照兩組虛構訪談紀錄，寫一頁發現、一個替代解釋和最值得補的一條證據。",
+      "check": "請人按原紀錄複核，看是否把少數人的回答直接推成所有使用者的看法。"
+    },
+    "management-analysts": {
+      "trial": "把虛構報銷流程裡的角色、等待和退回畫出來，提出兩種範圍不同的調整。",
+      "check": "請一位同伴扮演執行者，核兩種改法分別要誰同意，怎樣知道實際少了一次等待。"
+    },
+    "information-security-engineers": {
+      "trial": "用虛構的安全複核紀錄做一頁整改單，分開寫已看到的證據、待補項、負責人和複查時間。",
+      "check": "請複核人只看整改單判斷哪一項還須補證，核完成狀態是否有紀錄支援。"
+    },
+    "compliance-officers": {
+      "trial": "用自擬的部門規則檢查三條虛構申請，分為可以確認、材料缺失和須上報判斷。",
+      "check": "把核查表交給同伴，核他能否照規則得出同樣分類，並指出由誰處理例外。"
+    },
+    "survey-researchers": {
+      "trial": "為一次虛構服務寫六道簡短問項，找同伴試填，紀錄哪一題容易有兩種理解。",
+      "check": "重寫一題後再試一次，說明當前這些回答能解釋什麼、不能推到哪些人身上。"
+    },
+    "logistics-analysts": {
+      "trial": "用十筆模擬訂單標出發貨時間、實際到達和延遲節點，交一頁延遲分佈加一個待核原因。",
+      "check": "請人對照訂單紀錄判斷建議針對的是哪個節點，並指出實際排程仍需要誰確認。"
+    },
+    "business-intelligence-analysts": {
+      "trial": "做一張虛構渠道漏斗，明確每一層的分母，留一條例外和一項變化解釋。",
+      "check": "請試讀者復算一個數字，再問他能否知道兩批資料為什麼可比。"
+    },
+    "data-entry-keyers": {
+      "trial": "把二十條虛構紀錄錄入同一張表，標出兩個缺失欄位和一條疑似重複。",
+      "check": "讓別人抽查三條能否追回輸入，核是否把原紀錄沒有的資訊擅自補上。"
+    },
+    "web-administrators": {
+      "trial": "用虛構的網站異常做一頁交接單，列受到影響的網頁、已觀察到的情況和恢復後要查的兩項結果。",
+      "check": "請接手者只按交接單判斷可以交班還是仍需複查，看看哪一步還要口頭補。"
+    }
+  },
+  "references": {
+    "electronics-engineers-except-computer": "請團隊舉一項板級實測和原模擬不一致的工作，問實測與改設計分別由誰負責。",
+    "mechanical-engineers": "問上一次機械方案改變了哪條材料或載荷約束，設計人是否參加實際驗證。",
+    "electronic-equipment-installers-and-repairers-motor-vehicles": "請對方講一次典型車載配件工單，問新手從識別零件還是實際裝調開始。",
+    "airline-pilots-copilots-and-flight-engineers": "以目標航司或培養單位的官方入口核訓練和招錄，再問典型任務如何在機組之間分工。",
+    "exercise-physiologists": "問團隊一份訓練前後對照報告由誰出具，以及是否需要親自參與現場測試。",
+    "civil-engineers": "選設計和駐場兩種職位各看一份，核設計圖、現場複核和簽署責任各由誰承擔。",
+    "computer-and-information-research-scientists": "找目標團隊一項確實完成的實驗或原型，問新人會從實驗設計還是復現開始。",
+    "aerospace-engineers": "請對方用一項實際專案說明氣動、結構、控制哪一段由此崗承擔，以及誰負責驗證。",
+    "interior-designers": "問上一次現場尺寸限制改變圖紙時，誰負責測量、出圖和同施工方對齊。",
+    "mechanical-drafters": "看一張公開的成圖示例，問零件功能、裝配衝突和版次複核分別由誰確認。",
+    "industrial-designers": "請團隊舉一例模型改變產品方案的工作，區分提概念、做模型和生產前核驗。",
+    "museum-technicians-and-conservators": "問館藏處理前由誰完成狀況記錄，何時會進入有授權的修復環節。",
+    "marriage-and-family-therapists": "先核目標機構的專業背景、督導和接案邊界，再區分支援性工作與實際會談職責。",
+    "personal-financial-advisors": "請招募方講服務流程，核訪談、產品銷售與建議稽核各佔多少時間。",
+    "athletic-trainers": "問評估記錄交給誰複核，以及固定訓練點和隨隊工作在實際排班裡各佔多少。",
+    "physical-therapists": "核目標機構認可的專業背景，再問評估、隨訪和記錄的責任範圍。",
+    "loan-officers": "問貸款資料不全時該崗負責補證、與申請人溝通，還是有權進入稽核。",
+    "lawyers": "先按目標司法轄區與招聘要求核執業路徑，再問材料複核、起草文書和客戶溝通各由誰負責。",
+    "investment-fund-managers": "問職位實際提供資料研究、組合監測或投資決定中的哪一項，以及決定經誰複核。",
+    "marketing-managers": "拿一次活動做例子，問預算、渠道選擇和效果彙報分別是不是該崗直接負責。",
+    "bookkeeping-accounting-and-auditing-clerks": "請團隊說明一週核對多少類憑證，並舉例說明金額不符後該崗可以怎樣交接。",
+    "database-administrators": "核工作時間內變更、備份檢查和輪值各有多少，再問恢復結果由誰複核。",
+    "airfield-operations-specialists": "問飛行區巡查佔多少班時，以及發現缺陷後由誰負責記錄、複核和處置。",
+    "calibration-technologists-and-technicians": "請對方舉一例測量記錄要返回重核的情況，分清操作和簽發責任。",
+    "computer-hardware-engineers": "比較兩份硬體崗中介面設計、樣件測試和實地除錯各佔多少。",
+    "dental-laboratory-technicians": "問一份成件怎樣按指定規格核驗，以及新手首先會上手哪一段。",
+    "medical-appliance-technicians": "先核目標製作機構認可的背景和授權範圍，再問模型複核與成件檢查由誰籤認。",
+    "telecommunications-line-installers-and-repairers": "問平日上門、線路檢查和交接記錄各佔多少，緊急工單怎麼輪值。",
+    "agricultural-engineers": "問同類職務是主要畫圖、驗證樣件，還是經常到設施現場複測。",
+    "prosthodontists": "先核目標機構的執業與專業培養要求，再問檢查、製作協作與隨訪怎樣分工。",
+    "firefighters": "檢視目標隊伍的正式招錄資料，核訓練安排、值守和職務分工。",
+    "captains-mates-and-pilots-of-water-vessels": "先把目標船種、航線與職務區分清楚，再從正式材料核相應資格和在船週期。",
+    "power-plant-operators": "問該崗通常監看執行記錄、參與現場檢查還是兩邊都做，並核輪班頻率。",
+    "welders-cutters-solderers-and-brazers": "先看招聘列的工藝和資格，再問成品由誰複核、日常工作有多少重複操作。",
+    "aircraft-mechanics-and-service-technicians": "核目標維修單位的培養與授權，再問記錄整理、實際維修和複核各佔多少。",
+    "explosives-workers-ordnance-handling-experts-and-blasters": "以目標地主管部門和僱主的正式材料核准入、現場責任和安全管理邊界。",
+    "conservation-scientists": "問典型專案裡誰親自採樣、誰做案頭對照，以及野外季節持續多久。",
+    "chemists": "問目標團隊怎樣分配實驗、結果複核和配方文件，是否需要定期到現場。",
+    "audiologists": "先核目標機構的專業與授權要求，再問評估記錄和後續轉介由誰跟進。",
+    "dermatologists": "先核目標機構的執業與培養路徑，再區分門診、記錄複核和複診跟進。",
+    "sales-engineers": "請團隊講一個演示未能覆蓋客戶條件的例子，問誰負責技術核實、誰負責商務答覆。",
+    "data-scientists": "問一項分析從指標定義到模型複核是哪些人在做，崗內是否能查到原資料。",
+    "chemical-engineers": "請對方說明是主要分析和寫規格，還是參與現場複核，問典型工作周怎麼安排。",
+    "atmospheric-and-space-scientists": "問從看到實測偏離到調整區域判斷，哪個環節由該崗負責、有誰會複核。",
+    "bioinformatics-scientists": "問一項分析的輸入由誰準備，結果和資料版本由誰確認，再核背景要求。",
+    "architectural-and-civil-drafters": "找一份樣圖分辨日常主要出圖還是也要到施工現場核對尺寸。",
+    "broadcast-and-sound-engineering-technicians": "問普通專案裡裝置除錯、現場值守和收尾交接分別佔多少時間。",
+    "broadcast-announcers-and-radio-disc-jockeys": "問節目準備、實際播出和現場互動是否由同一人負責，核典型排班。",
+    "philosophy-and-religion-teachers-postsecondary": "核目標院系的招聘要求，再問備課、反饋作業和學術研究各佔多少。",
+    "floral-designers": "請團隊舉一次到貨變化導致換佈置的場景，問負責設計和實際製作的時間。",
+    "merchandise-displayers-and-window-trimmers": "問上次陳列更新時是否既做草圖也負責搬放，以及更新主要在哪個時段完成。",
+    "electrical-and-electronics-drafters": "請團隊用一張公開接線圖舉例，問職務要把哪些規格轉成圖紙，以及誰對安裝方的反饋負責。",
+    "curators": "比較目標館的藏品研究、展場溝通與實際布展分別由誰負責。",
+    "multimedia-artists-and-animators": "問一項鏡頭從分鏡到交付包含多少輪評審，以及該崗負責動畫還是材質。",
+    "acupuncturists": "先核目標機構認可的執業範圍，再問隨訪和記錄協調是不是該崗職責。",
+    "chemistry-teachers-postsecondary": "問目標院系實驗課準備、教學與實驗室管理怎樣分工。",
+    "computer-science-teachers-postsecondary": "核院系職務實際是講授、點評程式碼還是兼做科研，再看準備要求。",
+    "labor-relations-specialists": "請團隊以匿名流程說明申訴材料由誰核驗、由誰對雙方作正式答覆。",
+    "special-education-teachers-elementary-school": "先核目標機構專業要求，再問適配材料、與家庭聯絡和記錄分別由誰承擔。",
+    "arbitrators-mediators-and-conciliators": "按用工或委任單位的資料核參與資格，問案卷整理和主持溝通的分工。",
+    "coaches-and-scouts": "請團隊說明該崗通常負責觀察、帶練還是選材，以及表現由誰複核。",
+    "clinical-nurse-specialists": "先核目標機構的護理資格和專科培養，再問臨床參與、協調和交接比例。",
+    "dental-assistants": "問真實職務如何區分器械準備、患者溝通和按授權協助，通常誰複核。",
+    "chefs-and-head-cooks": "問繁忙時段是親自出餐還是主要排班複核，核出餐結束後的職責。",
+    "art-directors": "請團隊舉一項被退回的稿件，問視覺決定、意見傳達和實作分別由誰負責。",
+    "media-programming-directors": "問臨時撤換節目時哪個角色核授權，哪個角色確認新時段可播。",
+    "education-administrators-kindergarten-through-secondary": "核目標學校的任職要求，再問教學、人員協調和家長溝通在一週裡各佔多少。",
+    "funeral-home-managers": "請機構講一次檔期變更如何交接，問家屬溝通、排班和記錄怎樣分工。",
+    "human-resources-managers": "問一項職務變動中，人力資源負責整理資料、談協同還是作決定。",
+    "telemarketers": "看招聘如何區分撥打電話、記錄訂單與售後接力，再確認考核方式。",
+    "railroad-conductors-and-yardmasters": "核正式招錄與執行排班，再問日常在列車、站場和記錄交接之間怎樣分工。",
+    "transportation-storage-and-distribution-managers": "請對方舉一次發運調整，核負責改排程、到現場和複查交付分別是誰。",
+    "treasurers-and-controllers": "問資金核驗與資源配置建議是否在同一崗，以及公司內部誰負責審批。",
+    "regulatory-affairs-managers": "選一個目標產品型別，問該崗負責準備、提交還是複核註冊材料。",
+    "health-information-technologists-and-medical-registrars": "核目標醫療機構的用工條件，看編碼、檢索和核查差異怎麼分工。",
+    "clinical-data-managers": "問一個數據查詢從發出到關掉由誰核證，職務是否要聯絡中心及管理許可權。",
+    "remote-sensing-technicians": "找一份公開資料說明，問初檢資料、校對座標和後續分析是否分別由不同角色承擔。",
+    "court-reporters": "核目標僱主的職務與授權要求，再問即時記錄、校對和更正日常各佔多少。",
+    "medical-transcriptionists": "問現有流程如何將口述轉為文本、誰最終複核，及該崗能接觸的資訊範圍。",
+    "tax-preparers": "對照目標機構描述，問資料整理、表格填列和正式稽核分別由誰負責。",
+    "pharmacy-technicians": "先核目標藥房對背景和職務授權的要求，再區分登記、庫存和藥師複核。",
+    "security-guards": "明確目標職務的班次與授權範圍，再問巡查、登記、交接不同任務佔多少。",
+    "budget-analysts": "問一次預算偏差由誰解釋，最終改變預算的許可權在哪。",
+    "quality-control-systems-managers": "看看實際職務是負責體系與文件，還是還要主持現場複核和整改。",
+    "administrative-services-managers": "請團隊舉一次會議之外的具體行政交付，問日程變更誰能批准、誰通知人員。",
+    "business-continuity-planners": "問一次演練後該崗負責更新哪幾項恢復記錄，資源依賴由誰確認。",
+    "financial-examiners": "核目標招聘的專業與授權，再問材料核驗、解釋疑點和提交意見分別由誰負責。"
+  }
+}

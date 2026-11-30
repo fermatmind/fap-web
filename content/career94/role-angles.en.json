@@ -1,0 +1,381 @@
+{
+  "flat_high": {
+    "accountants-and-auditors": "See whether you are willing to check entries one by one against the rules and flag doubtful amounts for review.",
+    "advertising-sales-agents": "Try hearing the client's needs, negotiating the price and following delivery to launch. Which would you want to repeat?",
+    "graphic-designers": "Try two layouts using the same information. Would you like to try a third way of presenting it, or have you had enough?",
+    "logisticians": "When an arrival time changes, compare updating the status with contacting people at different stages.",
+    "educational-guidance-and-career-counselors-and-advisors": "Find two verifiable options for one simulated case. See whether you want to keep following the person's choices.",
+    "editors": "Check the facts and reorganize a short draft. Which part would you do for another round?"
+  },
+  "flat_mid": {
+    "graphic-designers": "Revise the layout of a notice on a familiar topic. Try with another notice a day later to see how much the material changes your interest.",
+    "logisticians": "Simulate a delay handoff. Include only what the recipient needs to act, then see whether you would coordinate another case.",
+    "training-and-development-specialists": "Design a five-minute exercise and guide someone through it. Would you rather prepare the material or help someone practice?",
+    "accountants-and-auditors": "Find a duplicate entry. Notice whether you would want to do this every week as well as in a short trial.",
+    "advertising-sales-agents": "Ask about a budget and confirm what can be promised. See whether you want to handle these discussions regularly.",
+    "editors": "Revise one part of the same short text for two audiences. Is the appeal in wording it differently or checking it for accuracy?",
+    "educational-guidance-and-career-counselors-and-advisors": "Use a specific course-selection question to try listening and organizing options. See which you would do again a day later."
+  },
+  "R_focus": {
+    "computer-programmers": "Get one repeated action working with a short script, then try an edge case. See whether you would keep adjusting it until it behaves reliably.",
+    "computer-systems-analysts": "Walk through a business process yourself and make the sticking point an acceptance criterion. Do you also want to keep explaining the rules?",
+    "network-and-computer-systems-administrators": "Run a simulated recovery and personally verify the agreed results. See whether routine checks also appeal to you."
+  },
+  "R_collab": {
+    "computer-programmers": "Hand the reproduction steps to a reviewer. See whether you prefer working through the fix together or coordinating the group.",
+    "computer-systems-analysts": "Walk through the same rule with a user and a tester. Clarify why their results differ before writing cases.",
+    "network-and-computer-systems-administrators": "Try verifying recovery and reviewing it at shift change. Can the next shift pick up the work using your record?"
+  },
+  "I_focus": {
+    "web-developers": "List two explanations for a page issue on your own. Look for the point where the records separate them before fixing the feedback.",
+    "computer-systems-analysts": "Trace a disputed rule to its source. Write down what evidence would change how you assess the result.",
+    "network-and-computer-systems-administrators": "Put simulated outage and recovery records in time order. Would you rather find the cause or keep doing routine monitoring?"
+  },
+  "I_collab": {
+    "web-developers": "Ask a user where they got stuck, then repeat the task with a colleague using the same input. Record what both of you saw.",
+    "computer-systems-analysts": "Ask business and testing colleagues each to name one rule that has to stay. Compare their accounts with the existing material for conflicts.",
+    "network-and-computer-systems-administrators": "Give each simulated shift one piece of alert evidence. Would you rather investigate together or take the next recovery check?"
+  },
+  "A_focus": {
+    "technical-writers": "Rewrite a page about a technical concept people often misread. Compare your interest in finding new wording with checking the facts.",
+    "web-and-digital-interface-designers": "Create two interaction designs independently. Compare exploring the structure with making repeated revisions to product and engineering specifications.",
+    "web-developers": "Take an interface idea from sketch to code. See how much you want to invest in implementing and maintaining it."
+  },
+  "A_collab": {
+    "technical-writers": "Ask a user to try a new one-page guide. Then check with the process owner whether the written steps are workable.",
+    "web-and-digital-interface-designers": "Have colleagues each try one wireframe. In the joint review, use what changed in the actual task to choose the next version.",
+    "web-developers": "See how written design feedback could change a page response. Then have design and development check the resulting states together."
+  },
+  "S_focus": {
+    "computer-network-support-specialists": "Ask someone playing a user to describe a disconnection. After one troubleshooting step, explain the next step so they can do it themselves.",
+    "computer-programmers": "Use debugging to see whether you also enjoy working through logic independently. Ask whether the role includes training others.",
+    "computer-systems-analysts": "Start with a real difficulty a user has and clarify the rules. See whether you also want to keep following up with people."
+  },
+  "S_collab": {
+    "instructional-coordinators": "Use two teachers' difficulties to plan one practice activity, then observe the next classroom feedback together.",
+    "educational-guidance-and-career-counselors-and-advisors": "Set out the boundaries for the person receiving guidance and everyone helping. See whether you want to take part in checking the options afterward.",
+    "computer-network-support-specialists": "Try handing off a problem from front-line intake to troubleshooting. Which part of that collaboration would you want to own?"
+  },
+  "E_focus": {
+    "search-marketing-strategists": "Review a set of search results on your own, then write a change proposal the content team can respond to directly.",
+    "market-research-analysts": "See whether the evidence that could change a choice persuades the business team. Compare the share of time spent analyzing alone and getting the change adopted.",
+    "computer-programmers": "Use coding as a hands-on comparison. Ask whether the job is mainly writing code and whether it gives you enough chances to influence decisions."
+  },
+  "E_collab": {
+    "management-analysts": "Use two constraints from team interviews to propose a small change people could actually adopt.",
+    "search-marketing-strategists": "Ask the content and advertising teams what each can commit to, then confirm who decides whether to make the change.",
+    "market-research-analysts": "Let two business users check the same finding. Notice how much you want to explain it and get it used."
+  },
+  "C_focus": {
+    "accountants-and-auditors": "Trace a simulated transaction back to its evidence independently. Leave a path someone else can follow in order.",
+    "information-security-engineers": "Check the dates or owners in a fictional set of risk records. See whether you want to keep documenting completion.",
+    "computer-programmers": "Match error paths to test IDs. Would you rather write features or maintain a set of rules people can trace?"
+  },
+  "C_collab": {
+    "accountants-and-auditors": "Put two groups' reconciliation rules on one sheet. Confirm who can accept a discrepancy and who checks its source.",
+    "compliance-officers": "Agree with the people doing the work on how to check a rule. Ask someone else to use the instructions and compare their judgment.",
+    "information-security-engineers": "Hand off evidence for a fictional security fix. See whether you would keep checking across teams that fixes were completed."
+  },
+  "RI_focus": {
+    "computer-programmers": "Get one real input working correctly, then go back and identify the branch that caused the error.",
+    "computer-systems-analysts": "Walk through an exception until it works, then save its conditions and one repeatable piece of evidence.",
+    "network-and-computer-systems-administrators": "Make service recovery the deliverable for this round. Use simulated logs afterward to identify which step worked."
+  },
+  "RI_collab": {
+    "computer-programmers": "Have two people run the corrected program. Confirm that another person can take over before checking the remaining differences.",
+    "computer-systems-analysts": "Ask a colleague to test your acceptance case. Use the result as a group to identify a rule you have not yet described accurately.",
+    "network-and-computer-systems-administrators": "Verify recovery together, then agree who will continue investigating any problem that still recurs."
+  },
+  "RA_focus": {
+    "web-developers": "Make a page action work well enough to test, then compare which of two implementations is easier to change.",
+    "technical-writers": "Follow the quick-start guide yourself. When you get stuck, redraw that step so it can be used again.",
+    "web-and-digital-interface-designers": "Make an idea clickable and use the prototype feedback to guide the next layout decision."
+  },
+  "RA_collab": {
+    "web-developers": "Try the page with a user and confirm together which change removes one unnecessary step.",
+    "technical-writers": "Walk through a version of the instructions twice with an experienced user and use their feedback to revise the diagram.",
+    "web-and-digital-interface-designers": "Have design and development try an interactive flow together before deciding what to change on screen."
+  },
+  "RS_focus": {
+    "computer-network-support-specialists": "Work through one simulated incident yourself. Leave the user one instruction they can follow.",
+    "computer-programmers": "Try a short program that saves someone a repeated step. Ask whether the role puts you in contact with users.",
+    "computer-systems-analysts": "Turn a business rule that gets in the way into a testable case. Would you rather change the process or keep helping people learn it?"
+  },
+  "RS_collab": {
+    "computer-network-support-specialists": "Take turns playing the person handling an issue and the person asking for help. See whether the next person can restore service using the handoff.",
+    "instructional-coordinators": "Bring an actual task into a staff training exercise and have teachers at different starting points try it.",
+    "educational-guidance-and-career-counselors-and-advisors": "Practice advising on course choices with a training partner. Help the other person get to the point where they can take the next action independently."
+  },
+  "RE_focus": {
+    "search-marketing-strategists": "Make one change that works on a sample page, then request a specific trial.",
+    "computer-programmers": "Build a script that demonstrates a process on your own. Check whether the role helps decide when to hand it over to users.",
+    "computer-systems-analysts": "After running the sample, name one change that needs business approval. Check who can authorize it."
+  },
+  "RE_collab": {
+    "management-analysts": "Have a colleague try the simulated process. Use the difficulty you observe to make a case for what the change should cover.",
+    "search-marketing-strategists": "Have content and operations each test the change, then discuss how to schedule it.",
+    "computer-programmers": "Make a sample with the person who will take it over. Notice whether you would rather write the feature or work with others to get it adopted."
+  },
+  "RC_focus": {
+    "computer-programmers": "Get one repeated operation working, then write rules for checking inputs and outputs over time.",
+    "computer-systems-analysts": "Turn a problem you found yourself into a repeatable acceptance step so the next round can check for it.",
+    "network-and-computer-systems-administrators": "Read the results of a simulated recovery yourself, then record the state and the order of actions so someone can trace them."
+  },
+  "RC_collab": {
+    "computer-programmers": "Swap a routine test and have both people run it. Look for steps that still need a verbal explanation to pass.",
+    "computer-systems-analysts": "Walk through the operation with the user and the person accepting the work. Turn each person's assumptions into one clear standard.",
+    "network-and-computer-systems-administrators": "Repeat the check at shift change and tell the next person separately what recovered and what still needs verification."
+  },
+  "IR_focus": {
+    "web-developers": "Compare error states with the inputs to find the cause. Use the lookup page to turn the finding into a change you can test.",
+    "computer-systems-analysts": "If a booking change is disputed, locate where the rule branches. Write a test case that distinguishes the exception.",
+    "network-and-computer-systems-administrators": "Give a fictional alert two plausible explanations, then decide which recovery result could tell them apart."
+  },
+  "IR_collab": {
+    "web-developers": "Reproduce the same page issue from different endpoints with a colleague. Make one fix together that can test the original explanation.",
+    "computer-systems-analysts": "Ask business and testing colleagues to bring one original example each. Verify the examples independently before agreeing on a rule you can test.",
+    "network-and-computer-systems-administrators": "Before handing over, ask someone else to check the same simulated record. Agree on the evidence before deciding what it rules out."
+  },
+  "IA_focus": {
+    "web-developers": "Find where a user failed to complete the task. Try two ways to present feedback and see which one retains the real constraint.",
+    "technical-writers": "Check the source of the technical explanation on your own. Separate inferences from steps that can be verified directly.",
+    "web-and-digital-interface-designers": "Use observations to separate problems with the process from problems with the instructions. Draw two versions people can compare."
+  },
+  "IA_collab": {
+    "web-developers": "Ask a colleague to point to one fact from the test notes. Rewrite the page feedback together so users can understand it.",
+    "technical-writers": "Have one person check the evidence and another try reading the text. Discuss factual corrections separately from wording changes.",
+    "web-and-digital-interface-designers": "Bring one observation from the trial to the review. State which problem each wireframe change addresses."
+  },
+  "IS_focus": {
+    "computer-network-support-specialists": "Hear what happened, then run one check that could change your initial view. Stay with the user until you can confirm they can continue.",
+    "computer-programmers": "Program logic gives you a way to trace a cause. Ask whether the role also includes helping people solve problems directly.",
+    "computer-systems-analysts": "Use a simulated input based on a real difficulty to locate the problem. See whether you want to keep working through another round of feedback."
+  },
+  "IS_collab": {
+    "computer-network-support-specialists": "Investigate two similar support requests separately. Once the users retry, decide together whether they got stuck at the same point.",
+    "survey-researchers": "Check how a question was understood with a research partner. Turn the original feedback into one focused follow-up question.",
+    "instructional-coordinators": "Review the original records with teachers before choosing a practice activity with an observable result."
+  },
+  "IE_focus": {
+    "market-research-analysts": "Identify a counterexample that could change a business decision on your own. Put it in a brief and take it to the discussion.",
+    "search-marketing-strategists": "After identifying the conditions that best explain search performance, propose a change with clear resource needs and try moving it forward.",
+    "computer-programmers": "Use an edge-case test with a practical trade-off to see how programming work feels. Ask whether you can influence the order of requirements."
+  },
+  "IE_collab": {
+    "market-research-analysts": "Ask two business colleagues to pick one question each. Verify both and agree on one question the team can decide.",
+    "management-analysts": "Have people with different views bring the same material. Agree on the evidence before deciding who will try the change.",
+    "search-marketing-strategists": "Ask the content and marketing teams for their constraints. Use one verifiable piece of evidence to support a decision."
+  },
+  "IC_focus": {
+    "information-security-engineers": "Use fictional access review records to find an actual discrepancy. Record the source and status of the fix so another person can follow them.",
+    "computer-programmers": "Trace one wrong result to how the input was defined. Add the exception to a test so it does not recur.",
+    "computer-systems-analysts": "Find out why a field or rule differs. Set one acceptance criterion someone else can recalculate."
+  },
+  "IC_collab": {
+    "information-security-engineers": "Have the people responsible for maintenance and review use the same simulated evidence to assess progress. Record any definitions they still disagree on.",
+    "computer-programmers": "When colleagues check the same wrong result, keep individual records before agreeing on a set of test conditions.",
+    "computer-systems-analysts": "Ask users and developers to explain their definitions. Once you understand the difference, document the exception together."
+  },
+  "AR_focus": {
+    "technical-writers": "Revise a draft explaining how to use a tool. Then work through one of the steps it describes yourself.",
+    "web-and-digital-interface-designers": "Start from a new interaction idea and independently make a clickable prototype. Test whether the user's first step works as you expected.",
+    "web-developers": "If designing pages appeals to you, try turning a sketch into a usable page and correcting it yourself."
+  },
+  "AR_collab": {
+    "technical-writers": "Have different people try your draft, then decide together on the first practical improvement.",
+    "web-and-digital-interface-designers": "After the group proposes two interfaces, test one working prototype with the people who will build it.",
+    "web-developers": "Compare changing the design with helping implement it. Notice whether you want to handle the rework after joint testing."
+  },
+  "AI_focus": {
+    "technical-writers": "Explain the same feature in two original ways. Check both against the source for any required condition you left out.",
+    "web-and-digital-interface-designers": "Draft two wireframes independently and keep the one that communicates accurately when someone tries to read it.",
+    "web-developers": "After making new interface feedback, use test results to decide which wording could be misread."
+  },
+  "AI_collab": {
+    "technical-writers": "Ask two readers to restate the rule they understood. Work with the reviewer to trace any ambiguity to the original instructions.",
+    "web-and-digital-interface-designers": "Develop two interface options together and check which is easier to understand using feedback from different users.",
+    "web-developers": "See how design feedback and usability evidence inform development. Would you want to handle implementation?"
+  },
+  "AS_focus": {
+    "technical-writers": "Revise a page that makes it hard for newcomers to start on their own. See whether it works on the first attempt afterward.",
+    "web-and-digital-interface-designers": "Use a wireframe to guide a first-time user through a task. Watch for the moment they go back to look for instructions.",
+    "web-developers": "Build the guidance into a page feature. See whether you also want the recurring work of fixing the code."
+  },
+  "AS_collab": {
+    "technical-writers": "Have one person read the instructions and one follow them. Bring both kinds of sticking points into the next revision.",
+    "web-and-digital-interface-designers": "Watch newcomers do the same task separately. Choose ways of presenting the next step so they can continue on their own.",
+    "instructional-coordinators": "Make a practice version with teachers. Ask whether the regular work gives you chances to observe learners directly or mostly involves summaries."
+  },
+  "AE_focus": {
+    "technical-writers": "Describe on your own how the feature helps its users. Ask whether a job like this also lets you make the case for adopting new content.",
+    "web-and-digital-interface-designers": "Explain an interaction idea people can test. Specify what you want the users to agree to for this round.",
+    "search-marketing-strategists": "Try two ways to present content for the same goal. Also try one conversation to agree on what a trial would cover."
+  },
+  "AE_collab": {
+    "technical-writers": "Revise a page of guidance with users and publishers. Check which wording leads to an action people can actually take.",
+    "web-and-digital-interface-designers": "Invite both decision-makers and users to look at the prototype. Confirm which version they will actually try.",
+    "management-analysts": "Sketch a new process so people can compare options, then speak to those who would implement it about what they can change."
+  },
+  "AC_focus": {
+    "technical-writers": "Make a reusable content template with clear wording, then mark the fields that must remain consistent.",
+    "web-and-digital-interface-designers": "Try a wireframe with an easy-to-find entry point. Note which layout choices can vary and which rules need to stay consistent throughout the year.",
+    "accountants-and-auditors": "Use accounting to test your interest in organizing records. Ask how much room the role offers to make complicated instructions easier to understand."
+  },
+  "AC_collab": {
+    "technical-writers": "Ask someone to use your proposed structure to deliver a page. Would you rather discuss the presentation or maintain the rules?",
+    "web-and-digital-interface-designers": "Have each group make one screen using the same navigation rules. Then check whether people use the screens consistently.",
+    "accountants-and-auditors": "Check two reconciliation sheets in the same format with a reviewer. See whether you want to keep reconciling accounts with others."
+  },
+  "SR_focus": {
+    "computer-network-support-specialists": "Find out what the person is struggling with. Have them carry out one safe simulated fix themselves and see whether their feedback holds your interest.",
+    "computer-programmers": "Make a short practice script that saves someone a step. Ask whether the job lets you see people using the result.",
+    "computer-systems-analysts": "Pick a task a newcomer struggles with. Check which part involves guiding them and which part involves changing a business rule."
+  },
+  "SR_collab": {
+    "instructional-coordinators": "Run an equipment or process exercise in groups with a training partner. See if someone who hesitated at first can complete it independently.",
+    "educational-guidance-and-career-counselors-and-advisors": "Take turns supporting a simulated learner. Notice whether you would rather follow them until they can do it or operate the tools.",
+    "computer-network-support-specialists": "Have another colleague take over the next practice round. Can the user finish independently with the instructions you handed over?"
+  },
+  "SI_focus": {
+    "computer-network-support-specialists": "Hear where the user started to struggle, then check one piece of evidence to choose the next step.",
+    "computer-programmers": "If you care about helping people over time, ask whether programmers regularly revisit issues with the users they affect.",
+    "computer-systems-analysts": "Ask about a common difficulty until you can distinguish a problem with the rule from a problem with the explanation. Check back with the user after the change."
+  },
+  "SI_collab": {
+    "instructional-coordinators": "Have colleagues collect difficulties from different learners. Together, identify a cause that could be tested with more practice.",
+    "educational-guidance-and-career-counselors-and-advisors": "Use agreed materials to review one simulated case with another adviser. Give the person the questions that still need answers.",
+    "computer-network-support-specialists": "Have one colleague listen to a support request and another verify the evidence. Then run a check together to see whether the response worked."
+  },
+  "SA_focus": {
+    "technical-writers": "Start with something a beginner found confusing. Write it another way so they can get started on their own.",
+    "web-and-digital-interface-designers": "See which step leaves a learner unsure what to do. Try a different presentation that helps them focus on the next action.",
+    "computer-network-support-specialists": "Give a user instructions they can follow. Also find out how many support tickets a typical day brings."
+  },
+  "SA_collab": {
+    "instructional-coordinators": "Exchange two explanations with another trainer. Give people at different starting points a chance to practice independently.",
+    "educational-guidance-and-career-counselors-and-advisors": "Prepare options in two formats with a partner for a simulated guidance session. First ask the person to explain the options in their own words.",
+    "technical-writers": "Agree with the people who answer questions on what users struggle with. Write a page the next person can use."
+  },
+  "SE_focus": {
+    "search-marketing-strategists": "Look at how the role adapts content to readers' needs. Ask whether it also includes growth targets and persuading others.",
+    "computer-network-support-specialists": "Handle one user issue yourself, then ask whether escalating problems to other departments is routine.",
+    "market-research-analysts": "Write a page about a difficulty users face. Make one specific request to someone who can change the allocation of resources."
+  },
+  "SE_collab": {
+    "instructional-coordinators": "Bring trainers together with the people who can provide resources. Agree on a practice setup that gives learners the help they need.",
+    "educational-guidance-and-career-counselors-and-advisors": "Practice confirming someone's needs with a colleague. Check whether anyone actually accepts responsibility for the support.",
+    "management-analysts": "Once an improvement is agreed, ask who will check whether the people affected got the help they needed."
+  },
+  "SC_focus": {
+    "accountants-and-auditors": "Try reconciling accounts to see how you feel about maintaining order. If ongoing help matters to you, ask whether the role works directly with the people it serves.",
+    "computer-network-support-specialists": "Handle one request independently and leave steps the next person can use. See whether you want to keep providing support this way.",
+    "information-security-engineers": "Try checking records and completed fixes. Ask whether each role also answers security questions from business partners."
+  },
+  "SC_collab": {
+    "educational-guidance-and-career-counselors-and-advisors": "Agree with the other support staff on who follows up so the person does not have to explain everything again.",
+    "instructional-coordinators": "Put teachers' suggestions and the handoff plan on one sheet. Verify that someone will continue supporting the teachers after the discussion.",
+    "survey-researchers": "Review anonymous records with a research partner. Show the person doing follow-up which point still needs a question."
+  },
+  "ER_focus": {
+    "search-marketing-strategists": "Choose one change to propose. Make a small example that lets the content owner give a definite answer.",
+    "market-research-analysts": "Add one observable check to the proposal. Would you rather get it adopted or keep researching the market?",
+    "computer-programmers": "Write a short program to demonstrate the change. Find out in advance who decides its scope and whether it can be tried."
+  },
+  "ER_collab": {
+    "management-analysts": "Walk through the proposal with the person who would implement it. Agree who can set aside time for the first trial.",
+    "search-marketing-strategists": "Gather web and operations colleagues around a working example. Ask who can schedule the change.",
+    "market-research-analysts": "Try a specific option with a decision-maker and a colleague. See whether checking it together leads to action."
+  },
+  "EI_focus": {
+    "search-marketing-strategists": "Define the decision you want to influence on the page. Check whether search evidence contains a counterexample that would overturn your case.",
+    "market-research-analysts": "Turn market findings into two options people can choose between. Leave one traceable piece of evidence for each.",
+    "logistics-analysts": "Find out who can change the schedule. Then check whether one piece of data can show what could be adjusted."
+  },
+  "EI_collab": {
+    "management-analysts": "Bring together the people who need to decide. Ask each to bring evidence the others can check when discussing the scope.",
+    "search-marketing-strategists": "Start with what content and operations each plan to change. Ask both teams to verify one reason.",
+    "market-research-analysts": "Record separately the evidence that could change each person's mind. Agree on an actionable option before investigating further."
+  },
+  "EA_focus": {
+    "search-marketing-strategists": "Write down the content change you want. Try two ways of presenting it and see whether users can tell what to do next.",
+    "technical-writers": "Find out who can approve the new explanation for publication. See whether you want to make that case as well as writing it.",
+    "web-and-digital-interface-designers": "Specify the decision you want the other person to make. Give them a clear interactive draft to help them choose."
+  },
+  "EA_collab": {
+    "management-analysts": "Bring together the people who will implement the idea, decide and develop it. Use two sketches to choose a version they could actually test.",
+    "search-marketing-strategists": "Draft two invitations or page options together. Ask what each group can commit to given its resources.",
+    "technical-writers": "Have the people who will use and publish the material try it. Find out where the revised version will actually be used."
+  },
+  "ES_focus": {
+    "search-marketing-strategists": "Propose a content change based on one obstacle a user faces. Check whether the role will keep you in touch with people who need help.",
+    "market-research-analysts": "Propose a simulated service change. Get one response from someone who needs it and one from a person who can decide.",
+    "computer-network-support-specialists": "Use a recurring problem you can reproduce to ask for help internally. Check whether you also want ongoing support and ticket follow-up."
+  },
+  "ES_collab": {
+    "management-analysts": "Ask the people who provide resources and the people who use them to schedule one change. Agree on how to hear whether it helped.",
+    "search-marketing-strategists": "Ask marketing and support what users have difficulty with. Agree on one content change with a result you can verify.",
+    "instructional-coordinators": "Ask teaching colleagues to make practice time for people who have fallen behind. Find out who will lead that follow-up."
+  },
+  "EC_focus": {
+    "search-marketing-strategists": "Agree on the goal for the content change and create one record that lets someone confirm it was implemented.",
+    "accountants-and-auditors": "Use reconciliation to test whether you enjoy maintaining records. If you want to drive decisions regularly, ask about external coordination and when you submit recommendations.",
+    "market-research-analysts": "Give the brief to the decision-maker, then keep one record of whether the recommendation was adopted."
+  },
+  "EC_collab": {
+    "management-analysts": "Bring the groups together to discuss one change. Document who makes it first and who confirms it is done.",
+    "search-marketing-strategists": "Coordinate which pages change and when they go live. Leave both teams a record of who verifies the result.",
+    "accountants-and-auditors": "If you want to organize collaboration, ask whether the role also leads follow-up with others when it finds discrepancies."
+  },
+  "CR_focus": {
+    "accountants-and-auditors": "Define the reconciliation rule, then use two fictional records to check how to mark one discrepancy.",
+    "information-security-engineers": "Pick one safeguard from a checklist. Would you rather maintain the evidence that it works or test it yourself?",
+    "computer-programmers": "Write one consistent requirement for an edge case. Run the program and check that it handles the input the way you specified."
+  },
+  "CR_collab": {
+    "accountants-and-auditors": "Agree on a spot check with a colleague, then exchange evidence to verify that both of you used the same standard.",
+    "compliance-officers": "Define how to record exceptions, then ask two people to review a case using that format.",
+    "information-security-engineers": "Agree on the steps for checking a fix. Simulate a handoff, then use the record to confirm it is complete."
+  },
+  "CI_focus": {
+    "accountants-and-auditors": "Apply the same definition to fictional source documents from two places. Trace the discrepancy most likely to affect the balance.",
+    "information-security-engineers": "Set a checkable rule for marking a fix complete, then investigate why the system status and notes disagree.",
+    "business-intelligence-analysts": "Start with a consistent definition of the denominator. Use simulated data to see which part of the process changes the result.",
+    "data-entry-keyers": "Standardize the fields in a batch of records and trace one exception to its source. Does checking those details appeal to you more than entering records repeatedly?",
+    "web-administrators": "Record the incident's handoff status. Then check one example where recovery has not yet been confirmed."
+  },
+  "CI_collab": {
+    "accountants-and-auditors": "Have two people reconcile the same records using the same rules. If they differ, check the original documents first.",
+    "compliance-officers": "Agree on an evidence format with the people doing the work, then use a fictional application that does not fit to test what differs.",
+    "information-security-engineers": "Agree with the team on how to record completion. Ask someone not at the meeting to review a record of a fix."
+  },
+  "CA_focus": {
+    "accountants-and-auditors": "Make a reconciliation sheet with a clear layout. Ask whether the regular work mostly uses fixed templates.",
+    "technical-writers": "Organize versions and terminology, then test a layout that helps readers find information faster.",
+    "web-and-digital-interface-designers": "Start with navigation rules that are easy to use and update. Draw a different entry point and compare the results."
+  },
+  "CA_collab": {
+    "accountants-and-auditors": "Test the document index with the person taking it over. Would you rather maintain its rules or design a clearer way to present it?",
+    "compliance-officers": "Agree with the people doing the work on how to store evidence. Make a checklist a new colleague can interpret.",
+    "technical-writers": "Have the groups agree on what must be filed. Then revise a field that different users have trouble understanding."
+  },
+  "CS_focus": {
+    "accountants-and-auditors": "Organize the evidence and outstanding items so the next person can continue. Ask how often the role directly guides people or answers questions.",
+    "information-security-engineers": "Update a simulated record of fixes and mark which item someone still needs to explain or help with.",
+    "business-intelligence-analysts": "Explain the denominator and show where to find the report. Have someone retrieve a figure and see whether you want to keep helping them interpret it."
+  },
+  "CS_collab": {
+    "accountants-and-auditors": "Agree with a reviewer on who handles missing documents. Help them find one item they need.",
+    "compliance-officers": "Ask a new colleague to check an application using the list. If they meet an exception, show them who can decide.",
+    "educational-guidance-and-career-counselors-and-advisors": "Agree with a partner on what to hand over in a simulated case. Then help the person use the saved options to take the next step."
+  },
+  "CE_focus": {
+    "accountants-and-auditors": "Record discrepancies and deadlines, then pick one item where an owner needs to decide how to obtain the missing evidence.",
+    "search-marketing-strategists": "Organize the record of page revisions and the search data. Use the results to agree on one change that can happen this week.",
+    "business-intelligence-analysts": "Use a draft of the metrics that others can check to inform a decision. See whether you want to keep working for its adoption."
+  },
+  "CE_collab": {
+    "accountants-and-auditors": "Agree on which documents each colleague needs to supply, then coordinate their delivery dates.",
+    "compliance-officers": "Confirm update timing with each group. Get one group to take ownership of an item that needs rechecking.",
+    "management-analysts": "Use a shared process record to find where teams are waiting on one another. Agree on a different order with the people doing the work."
+  }
+}
