@@ -5,6 +5,7 @@ import type { AnswerSurfaceViewModel } from "@/lib/answer/answerSurface";
 import { articleCategoryCompareBlocks, articleCategoryLabel } from "@/lib/content/articleCategoryLabel";
 
 vi.hoisted(() => { process.env.NEXT_PUBLIC_SITE_URL = "https://fermatmind.com"; });
+vi.mock("@/lib/content/articleRelated", () => ({ loadArticleRelated: vi.fn(async () => []) }));
 const category = { id: 11, slug: "career-exploration", name: "职业探索" };
 const blog = (name: string): CmsBlog => ({ configurationState: "published", isIndexable: false, title: "Blog", description: "Description",
   categories: [{ slug: category.slug, name, lineKey: "career-and-learning", description: "Description", articleCount: 2 }], featuredItems: [] });

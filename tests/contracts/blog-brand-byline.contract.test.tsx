@@ -9,6 +9,10 @@ import { getDictSync } from "@/lib/i18n/getDict";
 import type { CmsArticle } from "@/lib/cms/articles";
 
 vi.hoisted(() => { process.env.NEXT_PUBLIC_SITE_URL = "https://fermatmind.com"; });
+vi.mock("@/lib/content/articleRelated", () => ({ loadArticleRelated: vi.fn(async () => []) }));
+vi.mock("@/lib/content/blogArchive", () => ({
+  loadBlogArchive: vi.fn(async () => ({ data: null, stale: false, failed: false })),
+}));
 
 describe("operator-selected blog brand and navigation", () => {
   it("renders the localized editorial organization while keeping the publisher brand", () => {

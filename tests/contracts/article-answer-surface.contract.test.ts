@@ -8,6 +8,7 @@ import { excludeFaqCopiesInMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import type { LandingSurfaceViewModel } from "@/lib/landing/landingSurface";
 
 vi.mock("@/lib/cms/publicTopicEdges", () => ({ loadPublicTopicEdges: vi.fn(async () => null) }));
+vi.mock("@/lib/content/articleRelated", () => ({ loadArticleRelated: vi.fn(async () => []) }));
 
 const answerSurfaceFixture: AnswerSurfaceViewModel = {
   version: "answer.surface.v1",
