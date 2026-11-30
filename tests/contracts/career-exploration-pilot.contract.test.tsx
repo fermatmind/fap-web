@@ -14,13 +14,12 @@ import release from "@/lib/career/interestRelease.json";
 import { CANONICAL_SITE_URL, getSiteUrlOrThrow } from "@/lib/site";
 
 const waveTwoCodes = [
+  ["icr", 6, 56],
   ["ces", 7, 21], ["scr", 6, 7], ["cei", 5, 11], ["cer", 5, 14],
   ["cir", 5, 57], ["ecr", 5, 14], ["sic", 5, 4], ["cre", 4, 15],
   ["iec", 4, 12], ["rac", 4, 3], ["rce", 4, 15], ["rcs", 4, 9],
   ["sir", 4, 6], ["cri", 3, 59], ["eci", 3, 13], ["sce", 3, 25], ["sec", 3, 25],
 ] as const;
-
-const traditionalWaveTwoCodes = new Set<string>(["ces", "cei", "sic", "iec", "sec", "sir", "ecr"]);
 
 afterEach(cleanup);
 
@@ -171,9 +170,7 @@ describe("six-page career exploration pilot", () => {
     const metadata = await releasedMetadata(props);
     expect(metadata.robots).toMatchObject({ index: true, follow: true });
     expect(metadata.alternates?.canonical).toBe(`${getSiteUrlOrThrow()}${topic.path}`);
-    if (code !== "icr") {
-      expect(metadata.alternates?.languages).toHaveProperty("zh-TW", `${getSiteUrlOrThrow()}/zh-TW/career/interests/${code}`);
-    }
+    expect(metadata.alternates?.languages).toHaveProperty("zh-TW", `${getSiteUrlOrThrow()}/zh-TW/career/interests/${code}`);
     expect(container.querySelector('a[href*="/career-compare/"]')).toBeNull();
     if (locale === "zh") expect(container).not.toHaveTextContent(/美元|US\$|\$[\d,]+/u);
     if (code === "ric") {
@@ -203,30 +200,12 @@ describe("six-page career exploration pilot", () => {
     expect(container.querySelectorAll('a[href^="/zh-TW/career/jobs/"]')).toHaveLength(topic.exact.length + topic.related.length);
   });
 
-  it("publishes reciprocal ICR metadata only for the two selected locales", async () => {
-    const origin = getSiteUrlOrThrow();
-    for (const locale of ["zh", "en"]) {
-      const metadata = await releasedMetadata({ params: Promise.resolve({ locale, code: "icr" }) });
-      expect(metadata.robots).toMatchObject({ index: true, follow: true });
-      expect(metadata.alternates?.canonical).toBe(`${origin}/${locale}/career/interests/icr`);
-      expect(metadata.alternates?.languages).toMatchObject({
-        "zh-CN": `${origin}/zh/career/interests/icr`,
-        en: `${origin}/en/career/interests/icr`,
-      });
-      expect(metadata.alternates?.languages).not.toHaveProperty("zh-TW");
-    }
-    expect(traditionalPath("/zh-TW/career/interests/icr")).toBeNull();
-    await expect(releasedMetadata({ params: Promise.resolve({ locale: "zh-TW", code: "icr" }) }))
-      .rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
-  });
-
   it.each(waveTwoCodes)("publishes %s with the frozen exact and related cohorts in their published locales", async (code, exactCount, relatedCount) => {
     const origin = getSiteUrlOrThrow();
     const upper = code.toUpperCase();
     const suffix = `/career/interests/${code}`;
-    const traditional = traditionalWaveTwoCodes.has(code);
     const traditionalCanonical = `/zh-TW${suffix}`;
-    expect(traditionalPath(traditionalCanonical)).toBe(traditional ? traditionalCanonical : null);
+    expect(traditionalPath(traditionalCanonical)).toBe(traditionalCanonical);
     for (const locale of ["zh", "en"] as const) {
       const topic = getReleasedCareerInterest(code, locale)!;
       const view = getInterestDirectory(code, locale, topic);
@@ -248,31 +227,26 @@ describe("six-page career exploration pilot", () => {
         "zh-CN": `${origin}/zh/career/interests/${code}`,
         en: `${origin}/en/career/interests/${code}`,
       });
-      if (traditional) {
-        expect(metadata.alternates?.languages).toHaveProperty("zh-TW", origin + traditionalCanonical);
-        expect(metadata.alternates?.languages).toHaveProperty("x-default", `${origin}/en${suffix}`);
-      } else {
-        expect(metadata.alternates?.languages).not.toHaveProperty("zh-TW");
-      }
+      expect(metadata.alternates?.languages).toHaveProperty("zh-TW", origin + traditionalCanonical);
+      expect(metadata.alternates?.languages).toHaveProperty("x-default", `${origin}/en${suffix}`);
     }
     const props = { params: Promise.resolve({ locale: "zh-TW", code }) };
-    if (traditional) {
-      const metadata = await releasedMetadata(props);
-      expect(metadata.alternates?.canonical).toBe(CANONICAL_SITE_URL + traditionalCanonical);
-      expect(metadata.alternates?.languages).toEqual({
-        "zh-TW": CANONICAL_SITE_URL + traditionalCanonical,
-        "zh-CN": `${CANONICAL_SITE_URL}/zh${suffix}`,
-        en: `${CANONICAL_SITE_URL}/en${suffix}`,
-        "x-default": `${CANONICAL_SITE_URL}/en${suffix}`,
-      });
-      expect(metadata.robots).toMatchObject({ index: true, follow: true });
-      const { container } = render(await ReleasedInterestPage(props));
-      for (const [kind, count] of [["exact", exactCount], ["related", relatedCount]] as const) {
-        expect(container.querySelectorAll(`[data-interest-group="${kind}"] a[href^="/zh-TW/career/jobs/"]`)).toHaveLength(count);
-      }
-    } else {
-      await expect(releasedMetadata(props)).rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
+    const metadata = await releasedMetadata(props);
+    expect(metadata.alternates?.canonical).toBe(CANONICAL_SITE_URL + traditionalCanonical);
+    expect(metadata.alternates?.languages).toEqual({
+      "zh-TW": CANONICAL_SITE_URL + traditionalCanonical,
+      "zh-CN": `${CANONICAL_SITE_URL}/zh${suffix}`,
+      en: `${CANONICAL_SITE_URL}/en${suffix}`,
+      "x-default": `${CANONICAL_SITE_URL}/en${suffix}`,
+    });
+    expect(metadata.robots).toMatchObject({ index: true, follow: true });
+    const { container } = render(await ReleasedInterestPage(props));
+    for (const [kind, count] of [["exact", exactCount], ["related", relatedCount]] as const) {
+      expect(container.querySelectorAll(`[data-interest-group="${kind}"] a[href^="/zh-TW/career/jobs/"]`)).toHaveLength(count);
     }
+    const jsonLd = Array.from(container.querySelectorAll('script[type="application/ld+json"]'));
+    expect(jsonLd).toHaveLength(1);
+    expect(JSON.parse(jsonLd[0].textContent!)).toMatchObject({ "@type": "WebPage", inLanguage: "zh-TW" });
   });
 
   it.each([["zh", "ces"], ["en", "sir"]] as const)("reuses the directory controls on %s/%s", async (locale, code) => {
@@ -292,12 +266,12 @@ describe("six-page career exploration pilot", () => {
     if (locale === "zh") expect(container).not.toHaveTextContent(/美元|US\$|\$[\d,]+/u);
   });
 
-  it("rejects an unpublished interest code", async () => {
-    await expect(ReleasedInterestPage({ params: Promise.resolve({ locale: "en", code: "ir" }) }))
+  it.each([["en", "ir"], ["zh-TW", "sai"], ["zh-TW", "xyz"]] as const)("rejects an unpublished interest code %s/%s", async (locale, code) => {
+    await expect(ReleasedInterestPage({ params: Promise.resolve({ locale, code }) }))
       .rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
   });
 
-  it("appends the released topics and exactly seven additional Traditional directory URLs", () => {
+  it("appends the released topics and all 18 additional Traditional directory URLs", () => {
     const existing = { loc: "https://fermatmind.com/zh/career", lastmod: "2026-11-10T00:00:00.000Z" };
     const backendEntries = buildPublicSitemapEntries({ items: [
       existing,
@@ -306,7 +280,7 @@ describe("six-page career exploration pilot", () => {
     ] });
     const topics = ["a", "ac", "ari", "c", "ce", "e", "ecs", "i", "irc", "r", "rc", "rci", "ric", "s", "si"];
     const expected = ["en", "zh-TW", "zh"].flatMap((locale) =>
-      [...topics, ...(locale === "zh-TW" ? traditionalWaveTwoCodes : ["icr", ...waveTwoCodes.map(([code]) => code)])].sort().map((code) => `https://fermatmind.com/${locale}/career/interests/${code}`)
+      [...topics, ...waveTwoCodes.map(([code]) => code)].sort().map((code) => `https://fermatmind.com/${locale}/career/interests/${code}`)
     );
     const entries = appendCareerInterestPilotSitemapEntries(backendEntries);
     expect(entries).toContainEqual(existing);

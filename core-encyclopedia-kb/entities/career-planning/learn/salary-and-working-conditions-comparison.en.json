@@ -1,0 +1,106 @@
+{
+  "title": "How to compare pay and working conditions across markets",
+  "intro": "Keep a separate record for each market. Check which jobs and workers the pay source covers, then ask the employer for a recent schedule and a written pay breakdown. Keep each figure in its original currency and leave it out of any cross-market pay ranking.",
+  "cues": [
+    "Pay measure",
+    "Occupational group",
+    "Actual schedule"
+  ],
+  "blocks": [
+    {
+      "id": "CB-C5",
+      "source": "blsMay2025",
+      "supportingSources": [
+        "blsOewsMethod"
+      ],
+      "question": "United States: Which wage percentiles fit the job?",
+      "text": "Match duties to a Standard Occupational Classification (SOC) code, then choose a geographic area and release. BLS OEWS shows estimated wage percentiles in US dollars. The 25th, 50th and 75th percentiles describe a group of workers. For many occupations the annual wage represents 2,080 hours at the corresponding hourly rate. It excludes overtime pay and cannot tell you how often a crew is called out.",
+      "steps": [
+        "In the May 2025 U.S. national table, the estimated annual wage for electricians (SOC 47-2111) was USD 49,430 at P25, USD 63,190 at P50 and USD 83,940 at P75.",
+        "Look up Electricians (SOC 47-2111), then check whether the state or metro figure is published.",
+        "Record the area and May 2025 reference period with the annual figures, or use the hourly column for an hourly offer.",
+        "Ask the contractor for a recent workweek and separate guaranteed hours, callouts and overtime pay."
+      ],
+      "editorialExample": true
+    },
+    {
+      "id": "CB-C6",
+      "source": "psdn114",
+      "supportingSources": [
+        "psdn114Method"
+      ],
+      "question": "Taiwan: What does regular monthly pay include?",
+      "text": "Taiwan’s Ministry of Labor reports July 2025 regular monthly pay in New Taiwan dollars for full-time employees in covered industry and service establishments. The measure includes base pay and fixed monthly allowances and bonuses before deductions. A published occupational row can group several jobs. Separate the fixed amounts in a plant maintenance offer from variable bonuses and from any shift payments that depend on hours worked.",
+      "steps": [
+        "In July 2025, Table 3 gives TWD 42,990 in average regular monthly pay for electrical, electronic and communications equipment installers and repairers, including plumbers and electricians. This is the average for the published group across the survey, not a wage for a single trade.",
+        "Find the Table 3 group for electrical, electronic and communications equipment installation and repair, which also includes plumbing and electrical trades.",
+        "Ask whether each allowance appears on every payslip or only when you work a qualifying shift.",
+        "For a day-rate job or self-employed contract, record guaranteed paid days or contract costs separately."
+      ],
+      "editorialExample": true
+    },
+    {
+      "id": "CB-C7",
+      "source": "nbs",
+      "supportingSources": [
+        "nbs2025UrbanWages",
+        "mohrssRobotMaintenance"
+      ],
+      "question": "Mainland China: How can I use wage data and job ads together?",
+      "text": "Use China’s National Bureau of Statistics urban-unit annual averages as context for the region, industry and employer category covered. The national skills standard for industrial robot maintenance describes monitoring, fault diagnosis and preventive work. It supplies no local pay estimate. For hiring terms, compare dated listings with similar duties in one city and ask the employer to confirm shift patterns and guaranteed pay.",
+      "steps": [
+        "The 2025 NBS manufacturing figures were CNY 113,594 for urban non-private units and CNY 76,055 for urban private units, both annual means across employees. Pay for a specific robot maintenance vacancy remains Unknown until a current local posting or written offer specifies it.",
+        "Set the target city before sorting listings by maintenance duties and employer type.",
+        "Save each listing date and identify whether the stated range includes overtime or performance pay.",
+        "Ask whether an overnight production call falls to the maintenance team or to a separate on-call crew."
+      ],
+      "editorialExample": true
+    }
+  ],
+  "tables": [
+    {
+      "caption": "What each market’s evidence can tell you",
+      "note": "Keep the original currency, period, worker coverage and pay components. A currency conversion changes the unit, while the differences in coverage and definition remain.",
+      "columns": [
+        "Market",
+        "Published measure",
+        "Check with the employer"
+      ],
+      "rows": [
+        [
+          "United States",
+          "OEWS occupational wage percentiles, annual or hourly in US dollars",
+          "Guaranteed hours, extra pay and worksite travel"
+        ],
+        [
+          "Taiwan",
+          "PSDN regular monthly pay, in New Taiwan dollars, for the published full-time employee group",
+          "Written base pay, fixed allowances and the shift roster"
+        ],
+        [
+          "Mainland China",
+          "Urban-unit annual wage averages in yuan; dated listings are a separate source",
+          "City and worksite, guaranteed portion and pay during probation"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What if a local wage figure is suppressed or unavailable?",
+      "answer": "Record the missing local figure as Unknown. If you show a broader geography as context, label it separately and avoid presenting it as the city rate."
+    },
+    {
+      "question": "Does the median tell me what a new hire should earn?",
+      "answer": "It locates the middle of the reported wage distribution. To judge an entry offer, look for local roles with similar responsibilities, credentials and experience requirements."
+    },
+    {
+      "question": "How can I test whether advertised benefits are usable?",
+      "answer": "Ask when each benefit starts, whether it covers dependents and whether a waiting period applies. Give extra weight to terms stated in the written offer."
+    },
+    {
+      "question": "Can I make a cross-market choice without ranking salaries?",
+      "answer": "Build a separate living budget in each destination’s currency. Compare whether each offer meets your own needs for housing, time off and commuting, then identify which unanswered questions could change the decision."
+    }
+  ]
+}

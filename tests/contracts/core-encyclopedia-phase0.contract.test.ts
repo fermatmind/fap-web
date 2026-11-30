@@ -9,15 +9,15 @@ import { encyclopediaEntry, encyclopediaLocales, publishedJungArchetypes } from 
 import { learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
 import { staticEvidenceShards } from "@/lib/encyclopedia/staticAssets";
 import { hasReleasedCareerInterestCode, traditionalInterestReleaseCodes } from "@/lib/career/interestReleaseCodes";
-import { traditionalCombinationCodes, BILINGUAL_INTEREST_DIRECTORY_CODES } from "@/lib/career/interestDirectoryRoutes";
+import { traditionalCombinationCodes } from "@/lib/career/interestDirectoryRoutes";
 import { buildCompletePublicSitemapEntries } from "@/lib/seo/publicSitemap";
 import { traditionalPath } from "@/lib/i18n/traditionalRoutes";
 import legacyInterest from "@/lib/career/interestRelease.json";
 
 describe("Core encyclopedia manifest and Phase 0 preservation", () => {
-  it("binds exactly 24 canonical trilingual page groups to complete authored data", () => {
+  it("binds exactly 26 canonical trilingual page groups to complete authored data", () => {
     const paths = new Set<string>();
-    expect(manifest.entries).toHaveLength(24);
+    expect(manifest.entries).toHaveLength(26);
     for (const entry of manifest.entries) {
       for (const locale of encyclopediaLocales) {
         const path = entry.canonicalPaths[locale];
@@ -77,7 +77,7 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
         }
       }
     }
-    expect(paths.size).toBe(72);
+    expect(paths.size).toBe(78);
   });
 
   it("keeps all market shards source-bound, below 650 bytes and free of cross-market salaries", () => {
@@ -138,7 +138,7 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
     expect(glossary.riasec.R["zh-TW"]).toBe("現實型（又稱實作型）");
     expect(glossary.riasec.S["zh-TW"]).toContain("社交型");
     expect(glossary.riasec.C["zh-TW"]).toContain("事務型");
-    expect(learnSitemapEntries()).toHaveLength(45);
+    expect(learnSitemapEntries()).toHaveLength(51);
   });
   it("closes each three-member Jung motive group and every overview destination", () => {
     const archetypes = publishedJungArchetypes();
@@ -155,10 +155,19 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
     }
   });
 
-  it("opens exactly the seven Traditional combinations and gives all languages reciprocal sitemap alternates", () => {
+  it("includes the trilingual career guides index in the career sitemap without expanding CMS child paths", () => {
+    const paths = { "zh-CN": "https://fermatmind.com/zh/career/guides", "zh-TW": "https://fermatmind.com/zh-TW/career/guides",
+      en: "https://fermatmind.com/en/career/guides", "x-default": "https://fermatmind.com/en/career/guides" };
+    const guides = buildCompletePublicSitemapEntries([]).filter(row => new URL(row.loc).pathname.includes("/career/guides"));
+    expect(guides.map(row => row.loc).sort()).toEqual([...new Set(Object.values(paths))].sort());
+    expect(guides.every(row => JSON.stringify(row.alternates) === JSON.stringify(paths))).toBe(true);
+  });
+
+  it("opens exactly the 18 Traditional combinations and gives all languages reciprocal sitemap alternates", () => {
     const entries = buildCompletePublicSitemapEntries([]);
-    expect(traditionalCombinationCodes).toHaveLength(7);
-    expect(BILINGUAL_INTEREST_DIRECTORY_CODES).toHaveLength(11);
+    expect(new Set(traditionalCombinationCodes)).toEqual(new Set([
+      "ces", "cei", "sic", "iec", "sec", "sir", "ecr", "icr", "scr", "cer", "cir", "cre", "rac", "rce", "rcs", "cri", "eci", "sce",
+    ]));
     for (const code of traditionalCombinationCodes) {
       const suffix = "/career/interests/" + code;
       const expected = { "zh-CN": `https://fermatmind.com/zh${suffix}`, "zh-TW": `https://fermatmind.com/zh-TW${suffix}`,
@@ -168,7 +177,7 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
         expect(entries.find(row => row.loc === `https://fermatmind.com/${locale}${suffix}`)?.alternates).toEqual(expected);
       }
     }
-    for (const code of BILINGUAL_INTEREST_DIRECTORY_CODES) {
+    for (const code of ["sai", "xyz"]) {
       expect(hasReleasedCareerInterestCode("zh-TW", code)).toBe(false);
       expect(entries.some(row => row.loc.endsWith(`/zh-TW/career/interests/${code}`))).toBe(false);
     }

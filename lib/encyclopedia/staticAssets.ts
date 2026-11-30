@@ -80,7 +80,20 @@ import enus from "@/core-encyclopedia-kb/evidence-shards/en/us.2026-11.json";
 import entw from "@/core-encyclopedia-kb/evidence-shards/en/tw.2026-11.json";
 import encn from "@/core-encyclopedia-kb/evidence-shards/en/cn.2026-11.json";
 
+import salaryEn from "@/core-encyclopedia-kb/entities/career-planning/learn/salary-and-working-conditions-comparison.en.json";
+import salaryZh from "@/core-encyclopedia-kb/entities/career-planning/learn/salary-and-working-conditions-comparison.zh.json";
+import salaryTw from "@/core-encyclopedia-kb/entities/career-planning/learn/salary-and-working-conditions-comparison.zh-TW.json";
+import fieldGuideEn from "@/core-encyclopedia-kb/entities/career-planning/learn/work-style-conditions-field-guide.en.json";
+import fieldGuideZh from "@/core-encyclopedia-kb/entities/career-planning/learn/work-style-conditions-field-guide.zh.json";
+import fieldGuideTw from "@/core-encyclopedia-kb/entities/career-planning/learn/work-style-conditions-field-guide.zh-TW.json";
+
 export const localizedSeedFiles: Record<string, unknown> = {
+  "salary-and-working-conditions-comparison:en": salaryEn,
+  "salary-and-working-conditions-comparison:zh": salaryZh,
+  "salary-and-working-conditions-comparison:zh-TW": salaryTw,
+  "work-style-conditions-field-guide:en": fieldGuideEn,
+  "work-style-conditions-field-guide:zh": fieldGuideZh,
+  "work-style-conditions-field-guide:zh-TW": fieldGuideTw,
   "career-change-risk-ladder:en": page0,
   "career-change-risk-ladder:zh-TW": page1,
   "career-change-risk-ladder:zh": page2,

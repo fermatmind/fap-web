@@ -3,6 +3,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { careerPlanningExample } from "@/lib/career/planningExample";
 import { getHeaderDropdownMenus } from "@/lib/navigation/headerDropdownMenus";
+import { getSiteUrlOrThrow } from "@/lib/site";
 
 const cms = vi.hoisted(() => ({ list: vi.fn(), detail: vi.fn() }));
 vi.mock("@/lib/cms/career-guides", () => ({
@@ -41,10 +42,24 @@ describe("career planning hub", () => {
     expect(html).not.toContain("範例外的內容。");
     expect(html).toContain(`href="${href}"`);
     expect(html).not.toContain('href="/zh-TW/career/guides/career-transition-playbook"');
-    expect(html).toContain('href="/zh/career/interest-worksheet"');
+    expect(html).toContain('href="/zh-TW/career/interest-worksheet"');
     expect(html).not.toContain('aria-label="頁面語言"');
     const metadata = await route.generateMetadata();
-    expect(metadata.robots).toMatchObject({ index: false });
+    expect(metadata.robots).toMatchObject({ index: true });
+    const origin = getSiteUrlOrThrow();
+    expect(metadata.alternates?.languages).toEqual({
+      "zh-CN": `${origin}/zh/career/guides`,
+      "zh-TW": `${origin}/zh-TW/career/guides`,
+      en: `${origin}/en/career/guides`,
+      "x-default": `${origin}/en/career/guides`,
+    });
+    const dom = new DOMParser().parseFromString(html, "text/html");
+    const scripts = dom.querySelectorAll('script[type="application/ld+json"]');
+    expect(scripts).toHaveLength(1);
+    const graph = JSON.parse(scripts[0].textContent!)["@graph"];
+    expect(graph.find((node: { "@type": string }) => node["@type"] === "BreadcrumbList").itemListElement
+      .map((item: { name: string }) => item.name)).toEqual(["首頁", "職涯", "職涯規劃"]);
+    expect(dom.querySelectorAll('#career-planning-reading a[href^="/zh-TW/learn/career-planning/"]')).toHaveLength(3);
     expect(metadata.alternates?.canonical).toMatch(/\/zh-TW\/career\/guides$/u);
   });
 

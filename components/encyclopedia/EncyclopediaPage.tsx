@@ -36,6 +36,8 @@ const text = {
   },
 };
 
+const salaryMarketAnchors: Record<string, string> = { "CB-C5": "us", "CB-C6": "tw", "CB-C7": "cn" };
+
 export function loadSeed(locale: string, suffix: string) {
   if (!isEncyclopediaLocale(locale)) notFound();
   const data = readEncyclopedia(locale, "/" + locale + suffix);
@@ -48,21 +50,23 @@ export function encyclopediaMetadata(locale: string, suffix: string) {
   return seedMetadata(entry.data, entry.locale);
 }
 
-function Table({ table, locale }: { table: SeedPage["tables"][number]; locale: EncyclopediaLocale }) {
+function Table({ table, locale, mobileColumns }: { table: SeedPage["tables"][number]; locale: EncyclopediaLocale; mobileColumns: boolean }) {
+  const headingClass = mobileColumns ? "min-w-28 whitespace-nowrap" : "";
+  const valueClass = mobileColumns ? "min-w-44 max-w-72" : "";
   return (
     <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
       <table className="w-full border-collapse text-left text-sm">
         <caption className="bg-slate-100 px-4 py-4 text-left text-base font-bold text-slate-950">{table.caption}{table.note && <span className="mt-2 block text-sm font-normal text-slate-700">{table.note}</span>}</caption>
         <thead className="border-b border-slate-200 bg-slate-50">
-          <tr>{table.columns.map(column => <th key={column} scope="col" className="px-3 py-3 align-top font-semibold">{column}</th>)}</tr>
+          <tr>{table.columns.map(column => <th key={column} scope="col" className={`px-3 py-3 align-top font-semibold ${headingClass}`}>{column}</th>)}</tr>
         </thead>
         <tbody>
           {table.rows.map((row, i) => (
             <tr key={row[0]} className={i % 2 === 0 ? "border-b border-slate-100" : "border-b border-slate-100 bg-slate-50"}>
-              <th scope="row" className="px-3 py-3 align-top font-semibold">
+              <th scope="row" className={`px-3 py-3 align-top font-semibold ${mobileColumns ? "min-w-28" : ""}`}>
                 {table.destinations?.[row[0]] ? <a className="underline" href={"/" + locale + table.destinations[row[0]]}>{row[0]}</a> : row[0]}
               </th>
-              {row.slice(1).map((cell, cellIndex) => <td key={table.columns[cellIndex + 1]} className="px-3 py-3 align-top">{cell}</td>)}
+              {row.slice(1).map((cell, cellIndex) => <td key={table.columns[cellIndex + 1]} className={`px-3 py-3 align-top ${valueClass}`}>{cell}</td>)}
             </tr>
           ))}
         </tbody>
@@ -93,7 +97,10 @@ function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
     link(seed.id === "s" ? "/career/interests/sia" : "/career/interests/s",
       seed.id === "s" ? "SIA" : locale === "en" ? "Social (S)" : locale === "zh-TW" ? "社會型 S" : "社会型 S"),
   ];
-  if (seed.family === "career-planning") return [career, holland, worksheet];
+  if (seed.family === "career-planning") return [
+    career, holland, worksheet,
+    link("/career/compare", locale === "zh-TW" ? "比較兩個職業" : locale === "zh" ? "对比两种职业" : "Compare two occupations"),
+  ];
   if (seed.family === "jung-archetypes") return [
     link("/tests/jung-test", labels.jungTest),
     ...(seed.motive ? [
@@ -136,8 +143,17 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
     ? { title: labels.jungTest, url: prefix + "/tests/jung-test" }
     : id === "riasec60"
     ? { title: labels.holland, url: prefix + "/tests/holland-career-interest-test-riasec" }
+    : id === "career94"
+    ? { title: labels.careerTest, url: prefix + "/tests/career-planning-and-work-style-test" }
+    : locale === "zh-TW" && id === "nbs"
+    ? { ...sourceList[id], title: "中國大陸國家統計局：國家數據" }
+    : locale === "zh-TW" && id === "nbs2025UrbanWages"
+    ? { ...sourceList[id], title: "中國大陸國家統計局：2025 年城鎮單位就業人員年平均工資" }
+    : locale === "zh-TW" && id === "mohrssRobotMaintenance"
+    ? { ...sourceList[id], title: "中國大陸人力資源和社會保障部：工業機器人系統維運職業技能標準" }
     : sourceList[id];
   const sources = seed.citations.map(citation);
+  const mobileColumns = seed.id === "salary-methodology" || seed.id === "work-style-field-guide";
   const editorialNote = locale === "zh-TW" ? "情境與練習由費馬編輯設計。" :
     locale === "zh" ? "情境与练习由费马编辑设计。" :
     "FermatMind developed these examples and exercises.";
@@ -170,11 +186,12 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
         </header>
         <div className="space-y-7">
           <section id="evidence" className="scroll-mt-20 space-y-4">
-            {page.tables.map(table => <Table key={table.caption} table={table} locale={locale} />)}
+            {page.tables.map(table => <Table key={table.caption} table={table} locale={locale} mobileColumns={mobileColumns} />)}
           </section>
           {page.blocks.map(block => (
             <section key={block.id} id={block.id} data-citeable-block={block.id} className="rounded-2xl border border-slate-200 bg-white p-5">
-              <h2 className="text-xl font-bold text-slate-950">{block.question}</h2>
+              <h2 id={seed.id === "salary-methodology" ? salaryMarketAnchors[block.id] : undefined}
+                className="scroll-mt-20 text-xl font-bold text-slate-950">{block.question}</h2>
               <p data-citeable-text className="mt-3 leading-7"><strong>{block.text}</strong></p>
               <ol className="mt-3 list-decimal space-y-2 pl-6">
                 {block.steps.map(step => <li key={step}>{step}</li>)}

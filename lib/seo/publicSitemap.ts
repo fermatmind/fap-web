@@ -321,8 +321,8 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
     ),
   );
   const byLocation = new Map(current.map(entry => [entry.loc, entry]));
-  for (const code of traditionalCombinationCodes) {
-    const suffix = "/career/interests/" + code;
+  const trilingualCareerPaths = ["/career/guides", ...traditionalCombinationCodes.map(code => "/career/interests/" + code)];
+  for (const suffix of trilingualCareerPaths) {
     const link = (locale: string) => CANONICAL_SITE_URL + "/" + locale + suffix;
     const alternates = { "zh-CN": link("zh"), "zh-TW": link("zh-TW"), en: link("en"), "x-default": link("en") };
     for (const loc of [alternates["zh-CN"], alternates["zh-TW"], alternates.en]) {

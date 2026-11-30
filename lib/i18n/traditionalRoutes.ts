@@ -3,7 +3,7 @@ import { supportDetailPath } from "@/lib/support/publicPaths";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { JUNG_TEST_PATH, jungAssessmentForSlug } from "@/lib/tests/freeAssessmentLanding";
-import { isBilingualInterestDirectoryPath, isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
+import { isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
 import { resolveCanonicalSlug } from "@/lib/assessmentSlugMap";
 import { HISTORY_DISPLAY_PATHS } from "./historyDisplayRoutes";
 import { isCoreSharePath } from "./coreShareDisplay";
@@ -74,7 +74,6 @@ export function traditionalPath(pathname: string): string | null {
   if (path === "/career/tests") return "/zh-TW/career/tests";
   if (path === "/learn/riasec" || /^\/career\/interests\/[riaec]$/u.test(path) ||
     isTraditionalCombinationInterestPath(path)) return `/zh-TW${path}`;
-  if (isBilingualInterestDirectoryPath(path)) return null;
   if (prefix === "zh-TW" && /^\/career\/interests\/[a-z]{1,3}$/u.test(path)) return `/zh-TW${path}`;
   if (CAREER_INTEREST_PILOTS.some(code => path === `/career/interests/${code}`)) return `/zh-TW${path}`;
   if (path === "/career/recommendations") return `/zh-TW${path}`;

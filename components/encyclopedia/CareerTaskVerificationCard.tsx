@@ -81,7 +81,7 @@ export function CareerTaskVerificationCard({ locale, family, slug, jobs, compari
         <a className="underline" href={marketSources[market]} onClick={() => track("method")}>{text[market === "us" ? 4 : market === "tw" ? 5 : 6]}</a>
       </p>
       <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-        <a className="underline" href={"/" + locale + "/career/guides"} onClick={() => track("method")}>{text[7]}</a>
+        <a className="underline" href={"/" + locale + "/learn/career-planning/salary-and-working-conditions-comparison#" + market} onClick={() => track("method")}>{text[7]}</a>
         {comparison && <a className="underline" href={"/" + locale + "/career-compare/" + comparison} onClick={() => track("compare")}>{text[8]}</a>}
         <a className="underline" href={"/" + locale + "/career/compare"} onClick={() => track("tool")}>{text[9]}</a>
         <a className="underline" href={"/" + locale + "/career/interest-worksheet"} onClick={() => track("worksheet")}>{text[10]}</a>

@@ -29,6 +29,17 @@ export function generateStaticParams() {
 type Props = { params: Promise<{ locale: string; code: string }> };
 
 const taiwanCombinationSummary: Record<string, string> = {
+  icr: "從分析問題開始，比較工作中依規格核對與動手操作的份量。目錄依美國 O*NET 興趣代碼分組。",
+  scr: "協助他人之後，有些職務還得照流程記錄，或親手操作設備。以下區分美國 O*NET 同碼與異序職業。",
+  cer: "先按規格處理資料，再看哪些職務需要協調人力或現場操作。以下是依美國 O*NET 興趣代碼分組的職業。",
+  cir: "從整理與查核資料出發，比較哪些工作還要追查異常或動手檢驗。下方職業依美國 O*NET 興趣代碼分列。",
+  cre: "比較依程序作業的職務，有些著重設備操作，有些還需協調人員和進度。目錄採美國 O*NET 興趣代碼。",
+  rac: "先看製作或操作任務，再比較構想設計與按規格記錄占多少工時。目錄採美國 O*NET 興趣代碼。",
+  rce: "從實作或設備操作開始，找出也要遵循檢查流程與安排進度的職務。目錄按美國 O*NET 興趣代碼整理。",
+  rcs: "比較需要動手處理、按步驟記錄、並與服務對象互動的工作。下方分列美國 O*NET 同碼及異序職業。",
+  cri: "從表單與查核流程開始，再看職務是否也要操作儀器或分析測量結果。目錄依美國 O*NET 興趣代碼分組。",
+  eci: "從協調決策與推進工作出發，找出也需追蹤流程、分析資料的職務。下方分列美國 O*NET 同碼及異序職業。",
+  sce: "先觀察服務他人的任務，再比較職務對紀錄、分工與決策的要求。目錄按美國 O*NET 興趣代碼整理。",
   ces: "從維護紀錄開始，比較需要協調安排與回應他人需求的工作。目錄分列美國 O*NET 同碼及異序職業。",
   cei: "先看登錄和查核，再比對推進流程與追查資料差異的任務。下方可分別比較美國 O*NET 同碼及異序職業。",
   sic: "先看協助他人的任務，再比較蒐集線索和追蹤紀錄的份量。目錄依美國 O*NET 興趣代碼分組。",
@@ -198,7 +209,7 @@ export default async function CareerInterestPage({ params }: Props) {
         ]} />
         <header className="space-y-3">
           <h1 className="text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">{title}</h1>
-          <p className="text-lg leading-8 text-slate-700">{directory?.intro ?? description}</p>
+          <p data-direct-answer={traditionalCombo || undefined} className="text-lg leading-8 text-slate-700">{directory?.intro ?? description}</p>
           {directory && code === "ric" ? (
             <Link href={`/${locale}/articles/${RIC_INTEREST_ARTICLE}`} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
               {zh ? "阅读完整 RIC 代码解读" : "Read the full RIC code guide"}

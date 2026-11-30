@@ -29,3 +29,9 @@ export function publishedJungArchetypes() {
     entry.family === "jung-archetypes" && entry.term === "term" && entry.status === "published",
   );
 }
+
+export function publishedCareerPlanningGuides() {
+  return manifest.entries.filter(entry =>
+    entry.family === "career-planning" && entry.status === "published",
+  );
+}

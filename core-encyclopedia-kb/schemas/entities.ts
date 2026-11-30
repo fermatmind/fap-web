@@ -24,7 +24,7 @@ export const pageSchema = z.object({
   testDisplayName: z.string().min(1).optional(),
   cues: z.array(z.string()).min(3).max(4),
   blocks: z.array(z.object({
-    id: z.string().regex(/^CB-[RCJE][1-5]$/),
+    id: z.string().regex(/^CB-(?:[RJE][1-5]|C(?:[1-9]|10))$/),
     question: z.string().min(1),
     text: z.string().min(1),
     steps: z.array(z.string()).min(3).max(5),

@@ -1,4 +1,3 @@
-import { traditionalCollectionAlternates } from "@/lib/cms/traditional-index-alternates";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -13,6 +12,7 @@ import {
 } from "lucide-react";
 import { TrackedCareerLink } from "@/components/analytics/TrackedCareerLink";
 import { CAREER_TRACKING_EVENTS } from "@/lib/career/attribution";
+import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { careerPlanningExample } from "@/lib/career/planningExample";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
@@ -33,7 +33,13 @@ import styles from "./career-paths.module.css";
 
 export const revalidate = 300;
 
-const PAGE_UPDATED_AT = "2026-10-22";
+const PAGE_UPDATED_AT = "2026-11-30";
+const GUIDE_INDEX_PATH = "/career/guides";
+const GUIDE_INDEX_ALTERNATES = {
+  en: `/en${GUIDE_INDEX_PATH}`,
+  zh: `/zh${GUIDE_INDEX_PATH}`,
+  xDefault: `/en${GUIDE_INDEX_PATH}`,
+};
 
 type GuideGroup = {
   key: string;
@@ -129,34 +135,35 @@ const FEATURED_GUIDE_SLUGS = [
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale: localeParam } = await params;
+  const staging = isConfiguredStagingSiteUrl();
+  const languages = {
+    "zh-CN": canonicalUrl(GUIDE_INDEX_ALTERNATES.zh),
+    "zh-TW": canonicalUrl(`/zh-TW${GUIDE_INDEX_PATH}`),
+    en: canonicalUrl(GUIDE_INDEX_ALTERNATES.en),
+    "x-default": canonicalUrl(GUIDE_INDEX_ALTERNATES.xDefault),
+  };
+
   if (localeParam === "zh-TW") {
-    const languages = await traditionalCollectionAlternates("/career/guides");
     return {
-      title: "職涯規劃：找方向、比較職業與行動回顧",
-      description: "從沒有方向、已有候選或已有目標開始，比較實際任務、核對門檻，用低成本驗證和工作表更新職涯計畫。",
-      alternates: { canonical: canonicalUrl("/zh-TW/career/guides"), languages },
-      robots: { index: Boolean(languages), follow: !isConfiguredStagingSiteUrl() },
+      title: "職涯規劃四步驟：找方向、查核工作任務、試做與回顧",
+      description: "先定目標，用兩個職缺查核任務與工作條件，安排 7 天試做，再用工作表決定繼續、調整或暫緩。",
+      alternates: { canonical: languages["zh-TW"], languages },
+      robots: { index: !staging, follow: !staging },
     };
   }
-  const locale = resolveLocale(localeParam);
 
+  const locale = resolveLocale(localeParam);
   const metadata = buildPageMetadata({
     locale,
-    pathname: locale === "zh" ? "/zh/career/guides" : "/en/career/guides",
-    title: locale === "zh" ? "职业规划：找方向、比较职业与行动复盘" : "Career Planning: Compare, Test, and Review",
+    pathname: localizedPath(GUIDE_INDEX_PATH, locale),
+    title: locale === "zh" ? "职业规划四步：定目标、查任务、试做与复盘" : "Career Planning in Four Steps: Define, Verify, Try, Review",
     description:
       locale === "zh"
-        ? "从没有方向、已有候选或已有目标开始，比较真实任务、核对门槛，用低成本验证和工作表更新职业计划。"
-        : "Start without a direction, with a shortlist, or with a target role. Compare real tasks, check entry barriers, and plan a low-cost test and review.",
-    alternatesByLocale: {
-      en: "/en/career/guides",
-      zh: "/zh/career/guides",
-      xDefault: "/",
-    },
+        ? "定目标，用两个岗位核对真实任务和工作条件，安排 7 天试做，再用工作表决定继续、调整或暂缓。"
+        : "Define a goal, compare the actual tasks and conditions of two roles, run a seven-day work trial, and record your decision in a worksheet.",
+    alternatesByLocale: GUIDE_INDEX_ALTERNATES,
   });
-  const languages = await traditionalCollectionAlternates("/career/guides");
-  if (languages) metadata.alternates = { ...metadata.alternates, languages: { ...metadata.alternates?.languages, ...languages } };
-  return metadata;
+  return { ...metadata, alternates: { ...metadata.alternates, languages } };
 }
 
 function pickLocale<T>(locale: DisplayLocale, value: Record<DisplayLocale, T>): T {
@@ -202,15 +209,22 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
   const traditional = localeParam === "zh-TW";
   const displayLocale = traditional ? "zh-TW" : locale;
   const t = (zh: string, en: string, zhTw: string) => traditional ? zhTw : isZh ? zh : en;
-  const canonicalPath = `/${displayLocale}/career/guides`;
+  const displayPath = (path: string) => traditional ? "/zh-TW" + path : localizedPath(path, locale);
+  const canonicalPath = displayPath(GUIDE_INDEX_PATH);
   const PageRoot = traditional ? "div" : "main";
-  const pageTitle = t("职业规划，从你的起点开始", "Career planning, from your starting point", "職涯規劃，從你的起點開始");
-  const pageDescription = t("没有方向、已有候选、已有目标：先比较真实工作，再做一次小验证，带着证据调整下一步。", "No direction, a shortlist, or a target: compare real work, try one small task, and use the evidence to choose your next step.", "沒有方向、已有候選、已有目標：先比較真實工作，再做一次小驗證，帶著證據調整下一步。");
-  const jobsPath = localizedPath("/career", locale);
-  const testsPath = localizedPath("/career/tests", locale);
+  const pageTitle = t("职业规划四步：定目标、查任务、试做与复盘", "Career planning in four steps", "職涯規劃四步驟");
+  const pageDescription = t("先定清楚一个目标，再比较两个岗位的工作任务与条件。用 7 天试做一个任务，最后把证据写进工作表，决定下一步。", "Define one goal and compare the tasks and conditions of two roles. Spend seven days trying one task, then record the evidence and decide what to do next.", "先定出一個目標，再比較兩個職缺的實際任務與工作條件。用 7 天試做一項任務，最後把證據填進工作表，決定下一步。");
+  const jobsPath = traditional ? "/zh-TW/career" : localizedPath("/career", locale);
+  const testsPath = displayPath("/career/tests");
   const directionPath = `${canonicalPath}/how-to-find-right-career-direction`;
   const transitionPath = `${canonicalPath}/career-transition-playbook`;
-  const worksheetPath = localizedPath("/career/interest-worksheet", locale);
+  const worksheetPath = displayPath("/career/interest-worksheet");
+  const comparePath = displayPath("/career/compare");
+  const breadcrumbs = [
+    { name: t("首页", "Home", "首頁"), path: traditional ? "/zh-TW" : localizedPath("/", locale) },
+    { name: t("职业", "Career", "職涯"), path: jobsPath },
+    { name: t("职业规划", "Career planning", "職涯規劃"), path: canonicalPath },
+  ];
   const [listRead, exampleRead] = await Promise.allSettled([
     listCareerGuidesFromCms(displayLocale, { fresh: true, throwOnUnavailable: true }),
     getCareerGuideFromCmsBySlug("how-to-find-right-career-direction", displayLocale),
@@ -219,9 +233,9 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
   const example = exampleRead.status === "fulfilled" && exampleRead.value
     ? careerPlanningExample(exampleRead.value.bodyMd, displayLocale) : null;
   const exampleUnavailable = exampleRead.status === "rejected";
-  const planningLink = (href: string, action: string, label: string, className?: string) => {
+  const planningLink = (href: string, action: string, label: string, className?: string, primary = false) => {
     if (traditional && href.startsWith(`${canonicalPath}/`) && !guides.some(guide => guide.href === href)) return null;
-    return <TrackedCareerLink href={href} className={className} eventName={CAREER_TRACKING_EVENTS.supportLinkClick}
+    return <TrackedCareerLink href={href} className={className} data-encyclopedia-cta={primary ? "" : undefined} eventName={CAREER_TRACKING_EVENTS.supportLinkClick}
       eventPayload={{ locale, entrySurface: "career_guides", sourcePageType: "landing",
         targetAction: action, landingPath: canonicalPath, routeFamily: "landing" }}>{label}<ArrowRight aria-hidden="true" /></TrackedCareerLink>;
   };
@@ -275,13 +289,10 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
     description: pageDescription,
     locale: displayLocale,
   });
-  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
-    { name: t("首页", "Home", "首頁"), path: t("/zh", "/en", "/zh-TW") },
-    { name: t("职业", "Career", "職業"), path: t("/zh/career", "/en/career", "/zh/career") },
-    { name: t("职业规划", "Career planning", "職涯規劃"), path: canonicalPath },
-  ]);
-  const faqJsonLd = buildFAQPageJsonLd(faqItems);
-  const itemListJsonLd = buildItemListJsonLd({
+  const { itemListElement } = buildBreadcrumbJsonLd(breadcrumbs);
+  const { mainEntity } = buildFAQPageJsonLd(faqItems);
+  const { "@context": context, ...webPage } = webPageJsonLd;
+  const itemList = buildItemListJsonLd({
     path: canonicalPath,
     title: t("职业路径指南", "Career path guides", "職涯路徑指南"),
     description: t("来自 CMS 的公开职业路径指南。", "Public career path guides supplied by the CMS.", "來自 CMS 的公開職涯路徑指南。"),
@@ -297,39 +308,61 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
     {
       number: "01",
       icon: Target,
-      title: t("确定目标方向", "Choose a target", "確定目標方向"),
-      description: t("先核对真实工作内容，再建立少量候选方向。", "Check real work first, then build a small shortlist.", "先核對真實工作內容，再建立少量候選方向。"),
+      title: t("界定目标", "Define your goal", "界定目標"),
+      description: t("写下要做的决定和不能让步的条件，圈出两个候选方向。", "Write down the decision and the conditions you cannot give up. Shortlist two roles.", "寫下要做的決定與不能退讓的條件，選出兩個候選方向。"),
       href: "#explore-work",
     },
     {
       number: "02",
       icon: ClipboardList,
-      title: t("盘点技能差距", "Map skill gaps", "盤點技能差距"),
-      description: t("区分可迁移能力、入门技能与长期能力。", "Separate transferable strengths, entry skills, and long-term capabilities.", "區分可遷移能力、入門技能與長期能力。"),
-      href: "#capability-building",
+      title: t("核对岗位任务", "Verify the work", "查核日常任務"),
+      description: t("并排核对两个岗位的日常任务、入门门槛、工时和收入条件。", "Compare daily tasks, entry requirements, hours and pay for both roles.", "並排查核兩個職缺的日常任務、入門門檻、工時與收入條件。"),
+      href: comparePath,
     },
     {
       number: "03",
       icon: SearchCheck,
-      title: t("完成低成本验证", "Run a low-cost test", "完成低成本驗證"),
-      description: t("用项目、访谈或短期协作验证日常工作。", "Use a project, conversation, or short collaboration to test the work.", "用專案、訪談或短期協作驗證日常工作。"),
+      title: t("安排 7 天试做", "Run a seven-day trial", "安排 7 天試做"),
+      description: t("从实际岗位中挑一件小任务，写好时间上限和可检查的产出。", "Pick one real task. Set a time limit and specify a result someone can inspect.", "從實際職務中挑一件小任務，先訂好時間上限與可供查核的成果。"),
       href: "#worked-example",
     },
     {
       number: "04",
       icon: BookOpenCheck,
-      title: t("准备求职证据", "Prepare job-search evidence", "準備求職證據"),
-      description: t("整理作品、案例和目标岗位清单，再开始投递。", "Prepare work samples, cases, and a target-role list before applying.", "整理作品、案例和目標職位清單，再開始投遞履歷。"),
-      href: "#target-plan",
+      title: t("用工作表复盘", "Review with the worksheet", "用工作表回顧"),
+      description: t("记录完成情况和证据缺口，再决定继续、调整或暂缓。", "Record what you finished and what you still need to verify. Then continue, adjust or pause.", "記下完成情況及還沒查明的問題，再決定繼續、調整或暫緩。"),
+      href: worksheetPath,
     },
   ];
 
+  const readingLinks = [
+    {
+      slug: "career-change-risk-ladder",
+      title: t("转行风险阶梯", "Career-change risk ladder", "轉職風險階梯"),
+      description: t("根据任务变化、资格门槛和可用储备，安排最小可行试做。", "Choose a trial sized to the change in duties, time to qualify and cash available.", "依任務差異、任職門檻與手頭預備金，安排做得完的小規模試做。"),
+    },
+    {
+      slug: "salary-and-working-conditions-comparison",
+      title: t("跨地区薪资与工作条件对比", "Compare pay and job conditions across markets", "跨地區薪資與工作條件比較"),
+      description: t("分别读美国年薪、中国台湾经常性月薪和中国大陆公开资料，再用同市场证据核对岗位。", "Read U.S., Taiwanese and mainland Chinese sources on their own terms before checking like-for-like roles.", "分開讀美國年薪分位數、臺灣經常性月薪與中國大陸公開資料，再用同一勞動市場的資料比較職務。"),
+    },
+    {
+      slug: "work-style-conditions-field-guide",
+      title: t("工作方式与工作条件：终面提问清单", "Work style and conditions: a final-interview field guide", "工作方式與工作條件：最後一輪面試提問清單"),
+      description: t("用 11 道反问拿到可核对的分工、排班、培养和收入信息。", "Use eleven questions to get verifiable examples of workload, scheduling, training and pay.", "用 11 道面試問題問出具體的分工、排班、訓練與收入資訊。"),
+    },
+  ];
   return (
     <PageRoot className={styles.page}>
-      <JsonLd id="career-path-webpage" data={webPageJsonLd} />
-      <JsonLd id="career-path-breadcrumb" data={breadcrumbJsonLd} />
-      <JsonLd id="career-path-faq" data={faqJsonLd} />
-      {guides.length > 0 ? <JsonLd id="career-path-item-list" data={traditional ? { ...itemListJsonLd, inLanguage: displayLocale } : itemListJsonLd} /> : null}
+      <JsonLd id="career-path-graph" data={{
+        "@context": context,
+        "@graph": [
+          webPage,
+          { "@type": "BreadcrumbList", itemListElement },
+          { "@type": "FAQPage", mainEntity },
+          ...(guides.length > 0 ? [{ ...itemList, "@context": undefined, inLanguage: webPage.inLanguage }] : []),
+        ],
+      }} />
 
       <section className={styles.hero}>
         <div className={styles.heroArtwork} aria-hidden="true">
@@ -344,18 +377,18 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
         </div>
         <Container as="div" className={styles.heroInner}>
           <Breadcrumb
-            items={[
-              { label: t("首页", "Home", "首頁"), href: traditional ? "/zh-TW" : localizedPath("/", locale) },
-              { label: t("职业", "Career", "職業"), href: jobsPath },
-              { label: t("职业规划", "Career planning", "職涯規劃") },
-            ]}
+            ariaLabel={t("面包屑导航", "Breadcrumb", "頁面路徑")}
+            items={breadcrumbs.map((item, index) => ({
+              label: item.name,
+              href: index < breadcrumbs.length - 1 ? item.path : undefined,
+            }))}
           />
           <div className={styles.heroCopy}>
             <h1>{pageTitle}</h1>
             <p>{pageDescription}</p>
           </div>
           <nav className={styles.heroStarts} aria-label={t("选择你的起点", "Choose your starting point", "選擇你的起點")}>
-            {planningLink("#explore-work", "select_start_no_direction", t("没有明确方向", "No clear direction", "沒有明確方向"), styles.startOption)}
+            {planningLink("#explore-work", "select_start_no_direction", t("没有明确方向", "No clear direction", "沒有明確方向"), styles.startOption, true)}
             {planningLink("#worked-example", "select_start_candidates", t("已有候选职业", "Have a shortlist", "已有候選職業"), styles.startOption)}
             {planningLink("#target-plan", "select_start_target", t("已有目标职业", "Have a target role", "已有目標職業"), styles.startOption)}
           </nav>
@@ -364,55 +397,18 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
 
       <Container as="div" className={styles.content}>
         <nav className={styles.contentsNav} aria-label={t("本页目录", "On this page", "本頁目錄")}>
+          <a href="#career-planning-steps">{t("四步总览", "Four-step plan", "四步驟總覽")}</a>
           <a href="#explore-work">{t("01 找方向", "01 Explore", "01 找方向")}</a>
-          <a href="#worked-example">{t("02 比较与验证示例", "02 Compare and test", "02 比較與驗證示例")}</a>
+          <a href="#worked-example">{t("02 比较与验证示例", "02 Compare and test", "02 比較與驗證範例")}</a>
           <a href="#target-plan">{t("03 行动与复盘", "03 Act and review", "03 行動與回顧")}</a>
           <a href="#guides">{t("04 全部指南", "04 All guides", "04 全部指南")}</a>
         </nav>
-        <section id="explore-work" className={styles.exploreSection} aria-labelledby="career-explore-title">
-          <p className={styles.sectionKicker}>{t("没有方向，也能开始", "You can start without a direction", "沒有方向，也能開始")}</p>
-          <h2 id="career-explore-title">{t("先找愿意重复的活动", "Start with activities you would repeat", "先找願意重複的活動")}</h2>
-          <p>{t("写下最近一次愿意投入、做出产出和不想重复的活动。把兴趣感受、能力证据和现实条件分开，再找两个职业核对日常任务。你可以不做测试。", "Write down an activity you wanted to repeat, one with a concrete output, and one you disliked. Separate interest, capability evidence and practical constraints, then investigate two roles. A test is optional.", "寫下最近一次願意投入、做出產出和不想重複的活動。把興趣感受、能力證據和現實條件分開，再找兩個職業核對日常任務。你可以不做測試。")}</p>
-          <div className={styles.actionRow}>
-            {planningLink(testsPath, "choose_exploration_tool", t("选择职业探索工具", "Choose an exploration tool", "選擇職業探索工具"), styles.outlineAction)}
-            {planningLink("#worked-example", "explore_without_test", t("不做测试，直接调查工作活动", "Explore work without taking a test", "不做測試，直接調查工作活動"), styles.outlineAction)}
-            {planningLink(directionPath, "continue_from_results", t("已有结果：填写候选比较表", "Have results? Build a comparison record", "已有結果：填寫候選比較表"), styles.outlineAction)}
-          </div>
-        </section>
-
-        <section id="worked-example" className={styles.exampleSection} aria-labelledby="career-example-title">
-          <p className={styles.sectionKicker}>{t("完整教学示例", "A complete teaching example", "完整教學示例")}</p>
-          <h2 id="career-example-title">{t("演员与电影视频编辑：比较、验证、复盘", "Actors and video editors: compare, test, review", "演員與電影影片編輯：比較、驗證、回顧")}</h2>
-          <p className={styles.sourceNote}>{t("以下为合成教学案例。正文复用已发布的找方向指南，职业任务参考链接档案及美国 O*NET；2026-10-22 核对。美国资料不能替代中国或其他地区的目标岗位、训练和资格核实。", "A synthetic teaching case from the published direction guide. Role facts refer to the linked dossiers and U.S. O*NET, checked on 22 October 2026; local entry conditions require separate verification.", "以下為合成教學案例。正文複用已發布的找方向指南，職業任務參考連結檔案及美國 O*NET；2026-10-22 核對。美國資料不能替代中國或其他地區的目標職位、訓練和資格核實。")}</p>
-          {example ? <div className={styles.exampleBody}>{renderSimpleMarkdown(example, { locale, minimumHeadingLevel: 3, headingIdPrefix: "career-hub-example", scrollableTables: true, ...(traditional ? { scrollableTableLabel: "可橫向捲動的表格" } : {}) })}</div> : <p role="status">{exampleUnavailable
-            ? (t("示例服务暂不可用。可稍后重试，或先查看工作表和下方行动步骤。", "The example is temporarily unavailable. Try again later, or use the worksheet and action steps below.", "示例服務暫不可用。可稍後重試，或先檢視工作表和下方行動步驟。"))
-            : (t("当前没有已发布的完整示例，请使用找方向指南的比较表。", "No complete example is currently published. Use the direction guide's comparison record.", "目前沒有已發布的完整示例，請使用找方向指南的比較表。"))}</p>}
-          <div className={styles.actionRow}>
-            {planningLink(directionPath, "open_direction_guide", t("打开指南与可复制比较表", "Open the guide and copyable record", "開啟指南與可複製比較表"), styles.outlineAction)}
-            {planningLink(worksheetPath, "open_planning_worksheet", t("使用现有 PDF 工作表", "Use the existing PDF worksheet", "使用現有 PDF 工作表"), styles.outlineAction)}
-          </div>
-        </section>
-
-        <section id="target-plan" className={styles.exploreSection} aria-labelledby="career-target-title">
-          <p className={styles.sectionKicker}>{t("已有目标，落实下一步", "Have a target? Make the next step concrete", "已有目標，落實下一步")}</p>
-          <h2 id="career-target-title">{t("核门槛，做验证，定复盘日期", "Check the barrier, test, set a review date", "核門檻，做驗證，定回顧日期")}</h2>
-          <ol className={styles.targetSteps}>
-            <li>{t("写清目标职业、地区与岗位层级，读目标岗位要求；把必备资格、可迁移证据和待补技能分开，注明来源和日期。", "Name the role, region and level. Read target requirements; separate required eligibility, transferable evidence and skill gaps. Record a source and date.", "寫清目標職業、地區與職位層級，讀目標職位要求；把必備資格、可遷移證據和待補技能分開，註明來源和日期。")}</li>
-            <li>{t("选择一个最影响决定的未知，写下试做输入、时间与成本上限、完成条件和产出。点击示例或下载不代表完成了验证。", "Choose one uncertainty that matters to the decision. Specify inputs, time and cost limits, a completion condition and an output. Opening an example or downloading a file does not complete a test.", "選擇一個最影響決定的未知，寫下試做輸入、時間與成本上限、完成條件和產出。點選示例或下載不代表完成了驗證。")}</li>
-            <li>{t("约定复盘日期，记录实际产出、反馈来源与约束变化，再决定继续、调整或暂缓，以及下一次行动。记录留在你的笔记或工作表中。", "Set a review date. Record the output, feedback source and changed constraints, then decide to continue, adjust or pause and name the next action. Keep the record in your own notes or worksheet.", "約定回顧日期，記錄實際產出、回饋來源與約束變化，再決定繼續、調整或暫緩，以及下一次行動。記錄留在你的筆記或工作表中。")}</li>
-          </ol>
-          <div className={styles.actionRow}>
-            {planningLink(transitionPath, "plan_target_validation", t("阅读转型手册，填写继续或暂停条件", "Plan a test and continue or pause conditions", "閱讀轉型手冊，填寫繼續或暫停條件"), styles.outlineAction)}
-            {planningLink(worksheetPath, "open_action_worksheet", t("用工作表记录行动与复盘", "Record your action and review", "用工作表記錄行動與回顧"), styles.outlineAction)}
-          </div>
-        </section>
-
-        <section className={styles.pathWorkspace} aria-labelledby="career-path-map-title">
+        <section id="career-planning-steps" className={styles.pathWorkspace} aria-labelledby="career-path-map-title">
           <article className={styles.timelineCard}>
             <div className={styles.cardHeading}>
               <p className={styles.sectionKicker}>{t("通用行动框架", "General action framework", "通用行動框架")}</p>
               <h2 id="career-path-map-title">{t("四步职业路径", "A four-step career path", "四步職涯路徑")}</h2>
-              <p>{t("每一步都连接到现有工具或 CMS 指南，先验证，再投入。", "Each step links to an existing tool or CMS guide so you can validate before investing.", "每一步都連線到現有工具或 CMS 指南，先驗證，再投入。")}</p>
+              <p>{t("先缩小范围，再用两个岗位和一次试做检验你的判断。", "Narrow the choice, then test it against two roles and one small trial.", "先縮小範圍，再用兩個職缺和一次試做查核你的判斷。")}</p>
             </div>
             <ol className={styles.timeline}>
               {pathSteps.map((step) => {
@@ -443,6 +439,74 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
           </aside>
         </section>
 
+        <section id="career-planning-reading" className={styles.exploreSection} aria-labelledby="career-planning-reading-title">
+          <h2 id="career-planning-reading-title">{t("三个常用规划专题", "Three ways to work through a decision", "三篇職涯規劃指南")}</h2>
+          <ul className={styles.planningReading}>
+            {readingLinks.map(({ slug, title, description }) => (
+              <li key={slug}>
+                <Link href={displayPath(`/learn/career-planning/${slug}`)} prefetch={false}>{title}</Link>
+                <p>{description}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section id="career94" className={styles.exploreSection} aria-labelledby="career94-guide-title">
+          <h2 id="career94-guide-title">{t("职业规划 94 题：结果该怎样用？", "How should I use the 94-question career assessment?", "職涯規劃 94 題：怎麼用測驗結果？")}</h2>
+          <ul className={styles.targetSteps}>
+            <li>{t("42 题职业兴趣：挑出愿意重复的工作活动。", "42 vocational interest items: identify work activities you would choose to repeat.", "42 題職業興趣：找出自己願意反覆投入的工作活動。")}</li>
+            <li>{t("20 题工作方式：找出偏好的协作方式、任务切换节奏和做事自主度等。", "20 work style items: consider preferences such as collaboration, task switching and discretion over methods.", "20 題工作方式：整理自己偏好的分工、任務切換節奏和做事的自主程度。")}</li>
+            <li>{t("24 题工作条件：列出值得现场核实的工时、收入稳定性和学习支持等。", "24 work condition items: identify job conditions to verify, such as hours, income stability and training.", "24 題工作條件：列出需要向雇主查核的工時、收入穩定性和學習資源。")}</li>
+            <li>{t("8 题当前处境：记录眼下的限制，不计入特质分。", "8 context items: record current constraints, with no contribution to trait scores.", "8 題當前處境：記下眼前的限制，不計入特質分。")}</li>
+          </ul>
+          <p>{t("用结果写出求职时要验证的问题，再查实际任务与任职要求。自评无法判断任职资格或工作表现。", "Turn the results into questions to investigate, then check real duties and entry requirements. Self-report cannot establish qualification or job performance.", "把結果寫成求職時要查核的問題，再比對實際任務與任職門檻。自評無法判定資格或工作表現。")}</p>
+          <div className={styles.actionRow}>
+            {planningLink(displayPath(CAREER_ASSESSMENT_LANDING_PATH), "open_career94", t("查看费马职业规划与工作方式测评", "View FermatMind Career94", "查看費馬職涯規劃與工作方式測驗"), styles.outlineAction)}
+            {planningLink(comparePath, "open_planning_compare", t("并排比较两个职业", "Compare two roles side by side", "並排比較兩個職務"), styles.outlineAction)}
+            {planningLink(worksheetPath, "open_planning_review", t("用工作表记录证据", "Record evidence in the worksheet", "用工作表記錄證據"), styles.outlineAction)}
+            {traditional ? planningLink(jobsPath, "open_career_directory", "瀏覽職涯資料庫", styles.outlineAction) : null}
+          </div>
+        </section>
+
+        <section id="explore-work" className={styles.exploreSection} aria-labelledby="career-explore-title">
+          <p className={styles.sectionKicker}>{t("没有方向，也能开始", "You can start without a direction", "沒有方向，也能開始")}</p>
+          <h2 id="career-explore-title">{t("先找愿意重复的活动", "Start with activities you would repeat", "先找願意重複的活動")}</h2>
+          <p>{t("写下最近一次愿意投入、做出产出和不想重复的活动。把兴趣感受、能力证据和现实条件分开，再找两个职业核对日常任务。你可以不做测试。", "Write down an activity you wanted to repeat, one with a concrete output, and one you disliked. Separate interest, capability evidence and practical constraints, then investigate two roles. A test is optional.", "寫下最近一次願意投入、做出產出和不想重複的活動。把興趣感受、能力證據和現實條件分開，再找兩個職業核對日常任務。你可以不做測試。")}</p>
+          <div className={styles.actionRow}>
+            {planningLink(testsPath, "choose_exploration_tool", t("选择职业探索工具", "Choose an exploration tool", "選擇職業探索工具"), styles.outlineAction)}
+            {planningLink("#worked-example", "explore_without_test", t("不做测试，直接调查工作活动", "Explore work without taking a test", "不做測試，直接調查工作活動"), styles.outlineAction)}
+            {planningLink(directionPath, "continue_from_results", t("已有结果：填写候选比较表", "Have results? Build a comparison record", "已有結果：填寫候選比較表"), styles.outlineAction)}
+          </div>
+        </section>
+
+        <section id="worked-example" className={styles.exampleSection} aria-labelledby="career-example-title">
+          <p className={styles.sectionKicker}>{t("完整教学示例", "A complete teaching example", "完整教學範例")}</p>
+          <h2 id="career-example-title">{t("演员与电影视频编辑：比较、验证、复盘", "Actors and video editors: compare, test, review", "演員與電影影片編輯：比較、驗證、回顧")}</h2>
+          <p className={styles.sourceNote}>{t("以下为合成教学案例。正文复用已发布的找方向指南，职业任务参考链接档案及美国 O*NET；2026-10-22 核对。美国资料不能替代中国或其他地区的目标岗位、训练和资格核实。", "A synthetic teaching case from the published direction guide. Role facts refer to the linked dossiers and U.S. O*NET, checked on 22 October 2026; local entry conditions require separate verification.", "這是綜合多種工作情境整理的教學案例，取自已發布的找方向指南。職務任務參考連結內的檔案及美國 O*NET，於 2026-10-22 查核。臺灣或其他地區的職位、訓練及任職資格須查閱當地資料。")}</p>
+          {example ? <div className={styles.exampleBody}>{renderSimpleMarkdown(example, { locale, minimumHeadingLevel: 3, headingIdPrefix: "career-hub-example", scrollableTables: true, ...(traditional ? { scrollableTableLabel: "可橫向捲動的表格" } : {}) })}</div> : <p role="status">{exampleUnavailable
+            ? (t("示例服务暂不可用。可稍后重试，或先查看工作表和下方行动步骤。", "The example is temporarily unavailable. Try again later, or use the worksheet and action steps below.", "目前無法載入範例。請稍後再試，或先查看工作表與下方的行動步驟。"))
+            : (t("当前没有已发布的完整示例，请使用找方向指南的比较表。", "No complete example is currently published. Use the direction guide's comparison record.", "目前沒有已發布的完整範例，請使用找方向指南的比較表。"))}</p>}
+          <div className={styles.actionRow}>
+            {planningLink(directionPath, "open_direction_guide", t("打开指南与可复制比较表", "Open the guide and copyable record", "開啟指南與可複製比較表"), styles.outlineAction)}
+            {planningLink(worksheetPath, "open_planning_worksheet", t("使用现有 PDF 工作表", "Use the existing PDF worksheet", "使用現有 PDF 工作表"), styles.outlineAction)}
+          </div>
+        </section>
+
+        <section id="target-plan" className={styles.exploreSection} aria-labelledby="career-target-title">
+          <p className={styles.sectionKicker}>{t("已有目标，落实下一步", "Have a target? Make the next step concrete", "已有目標，落實下一步")}</p>
+          <h2 id="career-target-title">{t("核门槛，做验证，定复盘日期", "Check the barrier, test, set a review date", "核門檻，做驗證，定回顧日期")}</h2>
+          <ol className={styles.targetSteps}>
+            <li>{t("写清目标职业、地区与岗位层级，读目标岗位要求；把必备资格、可迁移证据和待补技能分开，注明来源和日期。", "Name the role, region and level. Read target requirements; separate required eligibility, transferable evidence and skill gaps. Record a source and date.", "寫清目標職業、地區與職位層級，查閱目標職位要求；把必備資格、可遷移證據和待補技能分開，註明來源和日期。")}</li>
+            <li>{t("选择一个最影响决定的未知，写下试做输入、时间与成本上限、完成条件和产出。点击示例或下载不代表完成了验证。", "Choose one uncertainty that matters to the decision. Specify inputs, time and cost limits, a completion condition and an output. Opening an example or downloading a file does not complete a test.", "選擇一個最影響決定的未知，寫下試做輸入、時間與成本上限、完成條件和產出。點選範例或下載不代表完成了驗證。")}</li>
+            <li>{t("约定复盘日期，记录实际产出、反馈来源与约束变化，再决定继续、调整或暂缓，以及下一次行动。记录留在你的笔记或工作表中。", "Set a review date. Record the output, feedback source and changed constraints, then decide to continue, adjust or pause and name the next action. Keep the record in your own notes or worksheet.", "約定回顧日期，記錄實際產出、回饋來源與限制條件的變化，再決定繼續、調整或暫緩，以及下一次行動。記錄留在你的筆記或工作表中。")}</li>
+          </ol>
+          <div className={styles.actionRow}>
+            {planningLink(transitionPath, "plan_target_validation", t("阅读转型手册，填写继续或暂停条件", "Plan a test and continue or pause conditions", "閱讀轉型手冊，填寫繼續或暫停條件"), styles.outlineAction)}
+            {planningLink(worksheetPath, "open_action_worksheet", t("用工作表记录行动与复盘", "Record your action and review", "用工作表記錄行動與回顧"), styles.outlineAction)}
+          </div>
+        </section>
+
+
         {featuredGuides.length > 0 ? (
           <section className={styles.featuredSection} aria-labelledby="featured-career-paths-title">
             <div className={styles.listHeading}>
@@ -466,7 +530,7 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
               <p className={styles.sectionKicker}>{t("按任务查找", "Browse by task", "按任務查詢")}</p>
               <h2 id="career-path-guides-title">{t("职业路径指南", "Career path guides", "職涯路徑指南")}</h2>
             </div>
-            <p>{t("职业库负责解释“这个职业是什么”；这里专注“怎样走到那里”。", "The occupation library explains the role; this page focuses on how to move toward it.", "職業庫負責解釋“這個職業是什麼”；這裡專注“怎樣走到那裡”。")}</p>
+            <p>{t("职业库负责解释“这个职业是什么”；这里专注“怎样走到那里”。", "The occupation library explains the role; this page focuses on how to move toward it.", "職涯資料庫介紹各種職務的內容。這裡提供探索、試做與準備求職的方法。")}</p>
           </div>
           {guides.length === 0 ? <p role="status">{listRead.status === "rejected"
             ? (t("指南列表暂不可用，请稍后重试。", "The guide list is temporarily unavailable. Please try again later.", "指南列表暫不可用，請稍後重試。"))
@@ -507,7 +571,7 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
             <p className={styles.sectionKicker}>{t("答案与边界", "Answers and boundaries", "答案與邊界")}</p>
             <h2 id="career-path-faq-title">{t("职业路径常见问题", "Career path questions", "職涯路徑常見問題")}</h2>
             <p>
-              {t("页面更新于", "Updated", "頁面更新於")} <time dateTime={PAGE_UPDATED_AT}>{PAGE_UPDATED_AT}</time>{(isZh ? "。" : ".")}
+              {t("页面更新于", "Updated", "頁面更新於")} <time dateTime={PAGE_UPDATED_AT}>{PAGE_UPDATED_AT}</time>{t("。", ". ", "。")}
               {t("内容索引来自公开 CMS，目标职业事实以职业库为准。", " Guide indexing comes from the public CMS; role facts remain authoritative in the occupation library.", "內容索引來自公開 CMS，目標職業事實以職業庫為準。")}
             </p>
           </div>
