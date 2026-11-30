@@ -451,6 +451,30 @@ describe("ResultClient view-state contract", () => {
     expect(hoisted.fetchAttemptInviteUnlockProgress).not.toHaveBeenCalled();
   });
 
+  it.each([true, false])("only opens shared MBTI checkout when free-full is explicitly off (%s)", async freeFull => {
+    const purchase = {
+      attempt_id: "attempt-123", unlocked: false, order_no: null, payment_state: null,
+      offers: [{ provider: "alipay", sku: "MBTI_WEB_REPORT_CNY_299", currency: "CNY", amount_cents: 299 }],
+    };
+    hoisted.fetchAttemptReportAccess.mockResolvedValue({
+      ok: true, attempt_id: "attempt-123", scale_code: "MBTI", access_state: "locked", report_state: "ready", pdf_state: "missing",
+      actions: { page_href: "/result/attempt-123" }, report_purchase: purchase,
+    });
+    hoisted.fetchAttemptReport.mockResolvedValue({
+      ok: true, attempt_id: "attempt-123", scale_code: "MBTI", meta: { scale_code: "MBTI" },
+      result: { type_code: "INTJ", scores_pct: {} }, locked: true, report_purchase: purchase,
+      free_full_report_mode: freeFull, paywall_suppressed: freeFull,
+    });
+    render(<ResultClient attemptId="attempt-123" rolloutEnv={{} as never} />);
+    if (freeFull) {
+      await waitFor(() => expect(hoisted.fetchAttemptResult).toHaveBeenCalled());
+      expect(screen.queryByTestId("mainstream-payment-boundary")).not.toBeInTheDocument();
+    } else {
+      expect(await screen.findByTestId("mainstream-payment-boundary")).toBeVisible();
+      expect(hoisted.fetchAttemptResult).not.toHaveBeenCalled();
+    }
+  });
+
   it("keeps a valid finished Enneagram V2 report on the rich report path", async () => {
     hoisted.fetchAttemptReport.mockResolvedValue(createEnneagramReport());
 

@@ -542,6 +542,13 @@ function resolveGuestTokenTelemetry(error: unknown): {
   };
 }
 
+function isMbtiPaidCheckout(data: ReportResponse | ResultResponse | null): boolean {
+  const policy = asRecord(data);
+  return data?.report_purchase?.unlocked === false
+    && policy?.free_full_report_mode === false
+    && policy.paywall_suppressed === false;
+}
+
 function resolveScaleCodeForTelemetry(reportData: ReportResponse | null, resultData: ResultResponse | null): string {
   const reportScaleCode = resolveReportScaleCode(reportData);
   if (reportScaleCode) {
@@ -1348,7 +1355,8 @@ export default function ResultClient({
         const reportScaleCode = resolveScaleCodeForTelemetry(reportResponse, null);
         routeScaleCodeRef.current = reportScaleCode;
 
-        if (reportScaleCode !== "MBTI" && reportResponse.report_purchase && !reportResponse.report_purchase.unlocked) {
+        if (reportResponse.report_purchase && !reportResponse.report_purchase.unlocked
+          && (reportScaleCode !== "MBTI" || isMbtiPaidCheckout(reportResponse))) {
           setReportData(reportResponse);
           setResultData(null);
           markReady();
@@ -1927,7 +1935,8 @@ export default function ResultClient({
       />
     : null;
 
-  const webReport = resolvedScaleCode === "MBTI" ? null : reportData?.report_purchase ? reportData : resultData?.report_purchase ? resultData : null;
+  const purchaseReport = reportData?.report_purchase ? reportData : resultData?.report_purchase ? resultData : null;
+  const webReport = resolvedScaleCode !== "MBTI" || isMbtiPaidCheckout(purchaseReport) ? purchaseReport : null;
   const withPurchase = (children: React.ReactNode) => !printMode && webReport?.report_purchase
     ? <MainstreamPaidResult data={webReport} purchase={webReport.report_purchase} locale={displayLocale}>{children}</MainstreamPaidResult>
     : children;

@@ -24,7 +24,7 @@ const device = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, is
 type Provider = keyof typeof cashier;
 type State = {
   provider: Provider; created: number; hosted: number; paid: boolean; observations: string[];
-  usedHeader: boolean; resultHeader: boolean; launchAttempts: number; failFirstLaunch?: boolean; ingressProtected?: boolean; scale?: "BIG5_OCEAN";
+  usedHeader: boolean; resultHeader: boolean; launchAttempts: number; failFirstLaunch?: boolean; ingressProtected?: boolean; scale?: "BIG5_OCEAN" | "MBTI";
 };
 
 function fixture(provider: Provider, failFirstLaunch = false): State {
@@ -87,6 +87,7 @@ async function routePayment(context: BrowserContext, state: State) {
       }
       return route.fulfill({ json: {
         ...projection, meta: { scale_code: state.scale }, locked: !unlocked, access_level: unlocked ? "premium" : "free",
+        free_full_report_mode: false, paywall_suppressed: false,
         result: { scale_code: state.scale, type_code: "OCEAN", scores_pct: { O: 80, C: 70, E: 60, A: 55, N: 50 } },
       } });
     }
@@ -288,9 +289,11 @@ test("390 × 844 an unprotected ingress keeps the credential in the fragment", a
 });
 
 
-for (const provider of ["alipay", "waffo"] as const) {
-  test("390 × 844 Big Five uses the shared checkout for " + provider, async ({ browser }) => {
-    const state = { ...fixture(provider), scale: "BIG5_OCEAN" as const };
+for (const [scale, provider] of [
+  ["BIG5_OCEAN", "alipay"], ["BIG5_OCEAN", "waffo"], ["MBTI", "alipay"], ["MBTI", "waffo"],
+] as const) {
+  test(`390 × 844 ${scale} uses the shared checkout for ${provider}`, async ({ browser }) => {
+    const state = { ...fixture(provider), scale };
     const context = await browser.newContext({ ...device, userAgent: userAgents.wechat });
     await routePayment(context, state);
     const page = await context.newPage();
@@ -302,7 +305,7 @@ for (const provider of ["alipay", "waffo"] as const) {
     await expect(page.getByRole("dialog")).toHaveCount(0);
     expect(state.created).toBe(0);
     await deny(page);
-    if (provider === "alipay" && process.env.WAFFO_EVIDENCE_DIR) {
+    if (scale === "BIG5_OCEAN" && provider === "alipay" && process.env.WAFFO_EVIDENCE_DIR) {
       await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
       await result.getByText(/接收收据的邮箱/).scrollIntoViewIfNeeded();
       await page.screenshot({ path: process.env.WAFFO_EVIDENCE_DIR + "/大五支付选项-390x844.png" });
