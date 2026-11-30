@@ -1,5 +1,5 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Career94SaveResult } from "@/app/(localized)/[locale]/career/assessment/Career94Purchase";
 import type { Career94Offer, Career94Result } from "@/app/(localized)/[locale]/career/assessment/career94-api";
 
@@ -39,6 +39,23 @@ describe("Career94 single-click purchase", () => {
     await waitFor(() => expect(mocks.checkout).toHaveBeenCalled());
     expect(save).toHaveBeenCalledWith("CN_MAINLAND");
     expect(screen.queryByRole("link", { name: "登录账户" })).not.toBeInTheDocument();
+  });
+
+  afterEach(() => vi.restoreAllMocks());
+
+  it("puts eligible Alipay first in the mobile save flow and continues the existing order", async () => {
+    vi.spyOn(window.navigator, "userAgent", "get").mockReturnValue("iPhone Mobile MicroMessenger/8.0");
+    const alipay = { ...offer, provider: "alipay" } satisfies Career94Offer;
+    const card = { ...offer, sku: "CAREER94_REPORT_USD_299", currency: "USD" } satisfies Career94Offer;
+    const save = vi.fn().mockResolvedValue({ ...saved, order_no: "ord_original", payment_state: "pending" });
+    render(<Career94SaveResult locale="zh" offers={[card, offer, alipay]} onSave={save} />);
+    expect(screen.getAllByRole("button").map(button => button.textContent)).toEqual([
+      "支付宝 · ¥2.99", "微信支付 · ¥2.99", "海外银行卡 · US$2.99",
+    ]);
+    expect(screen.getByText(/接收收据的邮箱/)).toBeVisible();
+    fireEvent.click(screen.getByRole("button", { name: "支付宝 · ¥2.99" }));
+    await waitFor(() => expect(mocks.push).toHaveBeenCalledWith("/zh/pay/resume?order_no=ord_original"));
+    expect(mocks.checkout).not.toHaveBeenCalled();
   });
 
   it("opens an existing report without creating another checkout", async () => {

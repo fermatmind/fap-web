@@ -24,7 +24,7 @@ const device = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, is
 type Provider = keyof typeof cashier;
 type State = {
   provider: Provider; created: number; hosted: number; paid: boolean; observations: string[];
-  usedHeader: boolean; resultHeader: boolean; launchAttempts: number; failFirstLaunch?: boolean; ingressProtected?: boolean;
+  usedHeader: boolean; resultHeader: boolean; launchAttempts: number; failFirstLaunch?: boolean; ingressProtected?: boolean; scale?: "BIG5_OCEAN";
 };
 
 function fixture(provider: Provider, failFirstLaunch = false): State {
@@ -33,6 +33,8 @@ function fixture(provider: Provider, failFirstLaunch = false): State {
 }
 
 async function routePayment(context: BrowserContext, state: State) {
+  const reportPath = state.scale ? "/zh/result/" + attempt : resultPath;
+  const reportOffers = state.scale ? options.map(offer => ({ ...offer, sku: state.scale + "_WEB_REPORT_" + offer.currency + "_299" })) : options;
   await context.route("**/*", route => {
     const url = new URL(route.request().url());
     if (url.origin === origin && url.pathname.endsWith("/pay/resume") && route.request().method() === "HEAD") {
@@ -68,6 +70,26 @@ async function routePayment(context: BrowserContext, state: State) {
         unlocked, ...(unlocked ? { premium: { dimensions: [], preferences: [], actions: [], condition_note: "本地续付完成", ai_prompt: "" } } : {}),
       } });
     }
+    if (state.scale && url.pathname.startsWith("/api/v0.3/attempts/" + attempt + "/")) {
+      const unlocked = state.paid && headers["x-result-access-token"] === token;
+      state.resultHeader ||= unlocked;
+      const purchase = {
+        attempt_id: attempt, unlocked, offers: state.created ? [] : reportOffers,
+        order_no: state.created ? order : null, payment_state: unlocked ? "paid" : state.created ? "pending" : null,
+      };
+      const projection = { ok: true, attempt_id: attempt, scale_code: state.scale, report_purchase: purchase };
+      if (url.pathname.endsWith("/report-access")) {
+        return route.fulfill({ json: {
+          ...projection, access_state: unlocked ? "ready" : "locked", report_state: "ready", pdf_state: "missing",
+          reason_code: unlocked ? "payment_verified" : "payment_required",
+          actions: { page_href: "/result/" + attempt }, payload: { locked: !unlocked },
+        } });
+      }
+      return route.fulfill({ json: {
+        ...projection, meta: { scale_code: state.scale }, locked: !unlocked, access_level: unlocked ? "premium" : "free",
+        result: { scale_code: state.scale, type_code: "OCEAN", scores_pct: { O: 80, C: 70, E: 60, A: 55, N: 50 } },
+      } });
+    }
     const internalLaunch = "/api/v0.3/orders/" + order + "/pay/alipay";
     const pay = state.provider === "alipay"
       ? { type: "html", value: internalLaunch + "?scene=mobile", provider: "alipay" }
@@ -85,13 +107,13 @@ async function routePayment(context: BrowserContext, state: State) {
     }
     if (url.pathname.endsWith("/orders/" + order)) {
       if (headers["x-payment-recovery-token"] !== token) {
-        return route.fulfill({ json: { ok: true, status: "pending", provider: state.provider, result_url: resultPath, payment_resume_token: token, pay } });
+        return route.fulfill({ json: { ok: true, status: "pending", provider: state.provider, result_url: reportPath, payment_resume_token: token, pay } });
       }
       state.usedHeader = true;
       return route.fulfill({ json: {
         ok: true, order_no: order, provider: state.provider, status: state.paid ? "paid" : "pending",
-        attempt_id: attempt, result_url: resultPath,
-        ...(state.paid ? { exact_result_entry: { attempt_id: attempt, access_state: "ready", report_state: "ready", actions: { page_href: resultPath } } } : { pay }),
+        attempt_id: attempt, result_url: reportPath,
+        ...(state.paid ? { exact_result_entry: { attempt_id: attempt, access_state: "ready", report_state: "ready", actions: { page_href: reportPath } } } : { pay }),
       } });
     }
     return route.fulfill({ json: { ok: true } });
@@ -264,3 +286,48 @@ test("390 × 844 an unprotected ingress keeps the credential in the fragment", a
   expect(new URL(page.url()).hash).toBe("#checkout_resume=" + token);
   expect(state.hosted).toBe(0);
 });
+
+
+for (const provider of ["alipay", "waffo"] as const) {
+  test("390 × 844 Big Five uses the shared checkout for " + provider, async ({ browser }) => {
+    const state = { ...fixture(provider), scale: "BIG5_OCEAN" as const };
+    const context = await browser.newContext({ ...device, userAgent: userAgents.wechat });
+    await routePayment(context, state);
+    const page = await context.newPage();
+    await page.goto(origin + "/zh/result/" + attempt);
+    const result = page.getByTestId("mainstream-paid-result");
+    const paymentButtons = result.getByRole("button", { name: /^(支付宝|微信支付|海外银行卡) ·/ });
+    await expect(paymentButtons).toHaveText(["支付宝 · ¥2.99", "微信支付 · ¥2.99", "海外银行卡 · US$2.99"]);
+    await expect(result.getByText(/接收收据的邮箱/)).toBeVisible();
+    await expect(page.getByRole("dialog")).toHaveCount(0);
+    expect(state.created).toBe(0);
+    await deny(page);
+    if (provider === "alipay" && process.env.WAFFO_EVIDENCE_DIR) {
+      await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
+      await result.getByText(/接收收据的邮箱/).scrollIntoViewIfNeeded();
+      await page.screenshot({ path: process.env.WAFFO_EVIDENCE_DIR + "/大五支付选项-390x844.png" });
+    }
+    await buy(page, provider).click();
+    await expect(page).toHaveURL(/\/pay\/resume\?.*resume_token=/);
+    const guide = page.getByRole("dialog", { name: "去浏览器完成支付，自动解锁报告" });
+    await expect(guide).toBeVisible();
+    expect(await guide.boundingBox()).toMatchObject({ x: 0, y: 0, width: 390, height: 844 });
+    expect(state.hosted).toBe(0);
+
+    const outside = await browser.newContext({ ...device, userAgent: userAgents.safari });
+    expect((await outside.storageState()).origins).toEqual([]);
+    await routePayment(outside, state);
+    const external = await outside.newPage();
+    const cleanUrl = external.waitForURL(url => url.pathname.endsWith("/pay/resume") && !url.searchParams.has("resume_token"), { waitUntil: "commit" });
+    await external.goto(page.url());
+    await cleanUrl;
+    await expect(external).toHaveURL(origin + "/zh/result/" + attempt, { timeout: 15000 });
+    await expect.poll(() => state.resultHeader, { timeout: 15000 }).toBe(true);
+    expect(state.created).toBe(1);
+    expect(state.hosted).toBe(1);
+    if (provider === "alipay") expect(state.launchAttempts).toBe(1);
+    expect(state.observations).toEqual([]);
+    await outside.close();
+    await context.close();
+  });
+}

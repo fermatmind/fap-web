@@ -20,6 +20,23 @@ const subscribeToBrowser = () => () => {};
 const readMobile = () => isMobileCheckout(navigator.userAgent);
 const readServerMobile = () => false;
 
+function useDisplayedOffers(offers: Career94Offer[], locale: DisplayLocale) {
+  const mobile = useSyncExternalStore(subscribeToBrowser, readMobile, readServerMobile);
+  if (locale !== "zh" || !mobile) return offers;
+  const position = (offer: Career94Offer) => offer.currency !== "CNY" ? 2 : offer.provider === "alipay" ? 0 : 1;
+  return [...offers].sort((a, b) => position(a) - position(b));
+}
+
+function WaffoReceiptNotice({ offers, locale }: { offers: Career94Offer[]; locale: DisplayLocale }) {
+  if (!offers.some(offer => offer.provider === "waffo")) return null;
+  const copy = {
+    zh: "使用 Waffo 支付时，收银台可能会请你填写接收收据的邮箱。",
+    "zh-TW": "使用 Waffo 付款時，收銀台可能會請你填寫接收收據的電子郵件。",
+    en: "Waffo may ask for an email address to send your receipt.",
+  };
+  return <p>{copy[locale]}</p>;
+}
+
 function offerLabel(offer: Career94Offer, zh: boolean): string {
   const channel = offer.provider === "alipay" ? (zh ? "支付宝" : "Alipay")
     : offer.currency === "CNY" ? (zh ? "微信支付" : "WeChat Pay") : (zh ? "海外银行卡" : "International card");
@@ -64,6 +81,7 @@ export function Career94SaveResult({ locale, offers, onSave }: {
   const zh = locale === "zh";
   const router = useRouter();
   const [state, setState] = useState<"idle" | "busy" | "failed">("idle");
+  const displayedOffers = useDisplayedOffers(offers, locale);
 
   async function pay(offer: Career94Offer) {
     setState("busy");
@@ -74,7 +92,8 @@ export function Career94SaveResult({ locale, offers, onSave }: {
         return;
       }
       if (saved.order_no && saved.payment_state !== "canceled") {
-        router.push(`/${locale}/pay/wait?order_no=${encodeURIComponent(saved.order_no)}`);
+        const pending = ["created", "pending"].includes(saved.payment_state ?? "");
+        router.push(`/${locale}/pay/${pending ? "resume" : "wait"}?order_no=${encodeURIComponent(saved.order_no)}`);
         return;
       }
       const available = saved.offers.find(item => item.sku === offer.sku && item.provider === offer.provider);
@@ -86,13 +105,14 @@ export function Career94SaveResult({ locale, offers, onSave }: {
   }
 
   return <div className={styles.purchase}>
-    {offers.map(offer => <button key={`${offer.sku}:${offer.provider}`} type="button" className={styles.cta}
+    {displayedOffers.map(offer => <button key={`${offer.sku}:${offer.provider}`} type="button" className={styles.cta}
       onClick={() => void pay(offer)} disabled={state === "busy"}>
       {state === "busy" ? (zh ? "正在打开收银台…" : "Opening checkout…") : offerLabel(offer, zh)}
     </button>)}
     <p>{zh ? "一次付款，解锁本次完整报告。" : "One payment unlocks this full report."}{" "}
       <Link href={`/${locale}/refund`}>{zh ? "退款政策" : "Refund policy"}</Link>
     </p>
+    <WaffoReceiptNotice offers={offers} locale={locale} />
     {state === "failed" && <p role="alert">{zh ? "暂时无法打开支付，请重试。" : "Checkout is unavailable. Please try again."}</p>}
   </div>;
 }
@@ -110,10 +130,7 @@ export function Career94Checkout({ locale, attemptId, offers, displayLocale = lo
   const failure = zh ? copy("暂时无法发起支付。请重试或查看已有订单。", "暫時無法發起付款。請重試或查看現有訂單。") : "Checkout is unavailable. Try again or check your existing order.";
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
-  const mobile = useSyncExternalStore(subscribeToBrowser, readMobile, readServerMobile);
-  const displayedOffers = displayLocale === "zh" && mobile
-    ? [...offers].sort((a, b) => Number(b.provider === "alipay" && b.currency === "CNY") - Number(a.provider === "alipay" && a.currency === "CNY"))
-    : offers;
+  const displayedOffers = useDisplayedOffers(offers, displayLocale);
 
   async function checkout(offer: Career94Offer) {
     setBusy(true);
@@ -136,7 +153,7 @@ export function Career94Checkout({ locale, attemptId, offers, displayLocale = lo
       <Link href={`/${displayLocale}/support/payment-refund`}>{zh ? "退款政策" : "refund policy"}</Link>
       {zh ? "。" : "."}
     </p>
-    {offers.some(offer => offer.provider === "waffo") && <p>{zh ? copy("使用 Waffo 支付时，收银台可能会请你填写接收收据的邮箱。", "使用 Waffo 付款時，收銀台可能會請你填寫接收收據的電子郵件。") : "Waffo may ask for an email address to send your receipt."}</p>}
+    <WaffoReceiptNotice offers={offers} locale={displayLocale} />
     {offers.some(offer => offer.currency === "USD") && <p>{zh ? copy("发卡机构可能按本币结算。", "發卡機構可能按本幣結算。") : "Your card issuer may convert the charge to your local currency."}</p>}
     {failed && <p role="alert">{failure}{" "}<Link href={`/${displayLocale}/account?section=orders`}>{zh ? copy("我的订单", "我的訂單") : "My orders"}</Link></p>}
   </div>;
