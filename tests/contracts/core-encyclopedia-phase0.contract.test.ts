@@ -9,12 +9,15 @@ import { encyclopediaEntry, encyclopediaLocales, publishedJungArchetypes } from 
 import { learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
 import { staticEvidenceShards } from "@/lib/encyclopedia/staticAssets";
 import { hasReleasedCareerInterestCode, traditionalInterestReleaseCodes } from "@/lib/career/interestReleaseCodes";
+import { traditionalCombinationCodes, BILINGUAL_INTEREST_DIRECTORY_CODES } from "@/lib/career/interestDirectoryRoutes";
+import { buildCompletePublicSitemapEntries } from "@/lib/seo/publicSitemap";
+import { traditionalPath } from "@/lib/i18n/traditionalRoutes";
 import legacyInterest from "@/lib/career/interestRelease.json";
 
 describe("Core encyclopedia manifest and Phase 0 preservation", () => {
-  it("binds exactly 18 canonical trilingual page groups to complete authored data", () => {
+  it("binds exactly 24 canonical trilingual page groups to complete authored data", () => {
     const paths = new Set<string>();
-    expect(manifest.entries).toHaveLength(18);
+    expect(manifest.entries).toHaveLength(24);
     for (const entry of manifest.entries) {
       for (const locale of encyclopediaLocales) {
         const path = entry.canonicalPaths[locale];
@@ -69,12 +72,12 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
             jobs: careerEvidence(locale, data.seed.jobs), comparison: data.seed.comparison,
           };
           expect(Buffer.byteLength(JSON.stringify(payload))).toBeLessThanOrEqual(2560);
-        } else {
+        } else if (entry.family === "jung-archetypes" || entry.family === "enneagram") {
           expect(data.page.reflection).toHaveLength(3);
         }
       }
     }
-    expect(paths.size).toBe(54);
+    expect(paths.size).toBe(72);
   });
 
   it("keeps all market shards source-bound, below 650 bytes and free of cross-market salaries", () => {
@@ -93,7 +96,9 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
             if (market === "us") expect(item.marketFact.valueText).toMatch(/^\$[\d,]+ \/ \$[\d,]+ \/ \$[\d,]+$/u);
             if (market === "tw") {
               expect(item.marketFact.scope).toBeTruthy();
-              if (slug !== "educational-guidance-and-career-counselors-and-advisors") {
+              if (["educational-guidance-and-career-counselors-and-advisors", "chemists", "purchasing-managers", "supply-chain-managers"].includes(slug)) {
+                expect(item.marketFact.valueText).toBe("Unknown");
+              } else {
                 expect(item.marketFact.valueText).toMatch(/^NT\$[\d,]+$/u);
               }
             }
@@ -116,15 +121,16 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
       expect(row.target).toBe(row.source.replace("/tests/explore/jungian-archetype/results/", "/learn/jung-archetypes/"));
       expect(encyclopediaEntry(row.target.split("/")[1], row.target)).toBeDefined();
     }
-    expect(Object.keys(legacyInterest.topics).sort()).toEqual([...traditionalInterestReleaseCodes].sort());
+    expect(Object.keys(legacyInterest.topics).sort()).toEqual(traditionalInterestReleaseCodes.filter(code => !traditionalCombinationCodes.some(item => item === code)).sort());
     for (const candidate of ["sai", "xyz", "ias", "ais", "ase"]) expect(hasReleasedCareerInterestCode("zh-TW", candidate)).toBe(false);
     expect(hasReleasedCareerInterestCode("zh-TW", "sia")).toBe(true);
     expect(legacyInterest.topics.s.exact).toHaveLength(90);
     expect(legacyInterest.topics.s.related).toHaveLength(115);
     expect(provenance.siaPermutationSlugs.ISA).toEqual(["sociologists"]);
     for (const locale of encyclopediaLocales) {
-      const evidence = careerEvidence(locale, provenance.jobs);
-      expect(new Set(evidence.map(item => item.verificationAction)).size).toBe(7);
+      const jobs = manifest.entries.flatMap(entry => entry.jobs);
+      const evidence = careerEvidence(locale, [...new Set(jobs)]);
+      expect(new Set(evidence.map(item => item.verificationAction)).size).toBe(15);
       expect(evidence.find(item => item.jobSlug === "tutors")?.jobZone).toBe(3);
       expect(evidence.find(item => item.jobSlug === "educational-guidance-and-career-counselors-and-advisors")?.jobZone).toBe(5);
     }
@@ -132,7 +138,7 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
     expect(glossary.riasec.R["zh-TW"]).toBe("現實型（又稱實作型）");
     expect(glossary.riasec.S["zh-TW"]).toContain("社交型");
     expect(glossary.riasec.C["zh-TW"]).toContain("事務型");
-    expect(learnSitemapEntries()).toHaveLength(42);
+    expect(learnSitemapEntries()).toHaveLength(45);
   });
   it("closes each three-member Jung motive group and every overview destination", () => {
     const archetypes = publishedJungArchetypes();
@@ -146,6 +152,35 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
       const overview = readEncyclopedia(locale, "/" + locale + "/learn/jung-archetypes")!;
       expect(Object.values(overview.page.tables[0].destinations ?? {}).sort())
         .toEqual(slugs.map(slug => "/learn/jung-archetypes/" + slug));
+    }
+  });
+
+  it("opens exactly the seven Traditional combinations and gives all languages reciprocal sitemap alternates", () => {
+    const entries = buildCompletePublicSitemapEntries([]);
+    expect(traditionalCombinationCodes).toHaveLength(7);
+    expect(BILINGUAL_INTEREST_DIRECTORY_CODES).toHaveLength(11);
+    for (const code of traditionalCombinationCodes) {
+      const suffix = "/career/interests/" + code;
+      const expected = { "zh-CN": `https://fermatmind.com/zh${suffix}`, "zh-TW": `https://fermatmind.com/zh-TW${suffix}`,
+        en: `https://fermatmind.com/en${suffix}`, "x-default": `https://fermatmind.com/en${suffix}` };
+      for (const locale of encyclopediaLocales) {
+        expect(hasReleasedCareerInterestCode(locale, code)).toBe(true);
+        expect(entries.find(row => row.loc === `https://fermatmind.com/${locale}${suffix}`)?.alternates).toEqual(expected);
+      }
+    }
+    for (const code of BILINGUAL_INTEREST_DIRECTORY_CODES) {
+      expect(hasReleasedCareerInterestCode("zh-TW", code)).toBe(false);
+      expect(entries.some(row => row.loc.endsWith(`/zh-TW/career/interests/${code}`))).toBe(false);
+    }
+    for (const locale of ["zh", "en"]) {
+      for (const suffix of ["/learn/riasec", ...["r", "i", "a", "e", "c"].map(code => "/career/interests/" + code)]) {
+        expect(traditionalPath("/" + locale + suffix)).toBe("/zh-TW" + suffix);
+      }
+    }
+    for (const locale of encyclopediaLocales) {
+      const overview = readEncyclopedia(locale, `/${locale}/learn/riasec`)!;
+      expect(Object.values(overview.page.tables[0].destinations ?? {}).sort())
+        .toEqual(["a", "c", "e", "i", "r", "s"].map(code => "/career/interests/" + code));
     }
   });
 

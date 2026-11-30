@@ -9,12 +9,13 @@ import { localizedSeedFiles, staticEvidenceShards } from "./staticAssets";
 export const editorialDate = manifest.modified;
 export const sourceList: Record<string, { title: string; url: string }> = citations;
 export const archetypeTerms = glossary.jung;
+export const riasecTerms = glossary.riasec;
 
 export function readEncyclopedia(locale: EncyclopediaLocale, path: string) {
   const registered = encyclopediaEntry(locale, path);
   if (!registered) return;
   const seed = seedSchema.parse(registered);
-  const lookup = seed.id === "overview" ? seed.id : seed.slug;
+  const lookup = seed.term === "set" ? seed.id : seed.slug;
   const page = pageSchema.parse(localizedSeedFiles[[lookup, locale].join(":")]);
   return { seed, page, alternates: encyclopediaAlternates(registered) };
 }

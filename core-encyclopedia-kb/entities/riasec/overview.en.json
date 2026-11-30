@@ -1,0 +1,158 @@
+{
+  "title": "Holland's RIASEC hexagon and how to read your scores",
+  "intro": "The hexagon shows how six interests relate. Use the first two letters to see their distance and all six scores to see the spread. If your FermatMind 60-item report flags a close score or tie, keep more than one reading.",
+  "cues": [
+    "Neighbors and opposites",
+    "Consistency and spread",
+    "Close scores in the top three"
+  ],
+  "blocks": [
+    {
+      "id": "CB-R1",
+      "question": "How are the six Holland interests arranged?",
+      "text": "The Holland hexagon runs from Realistic to Investigative, Artistic, Social, Enterprising and Conventional, then back to Realistic. Neighboring corners describe more closely related activities. From Realistic, Investigative and Conventional are one edge away, Artistic and Enterprising are two edges away, and Social is across the hexagon. The distance describes how interests relate, even when one person enjoys both.",
+      "steps": [
+        "Complete the hexagon with the C–R edge",
+        "Find both neighbors and the opposite for one letter",
+        "Look for several kinds of activity within one job"
+      ],
+      "source": "holland"
+    },
+    {
+      "id": "CB-R2",
+      "question": "Which numbers help you read consistency and differentiation?",
+      "text": "In Holland's classic approach, consistency compares the two highest interests by their locations: adjacent corners are closest, a one-corner gap is intermediate, and opposite corners are farthest. One common differentiation index subtracts the lowest score from the highest across all six scales. Two profiles can share adjacent top letters but have different spreads. Neither measure establishes ability or job fit.",
+      "steps": [
+        "Put the top two interests on the hexagon",
+        "Find the range across the same six scores",
+        "Write the corner relationship and score spread in separate notes"
+      ],
+      "source": "hollandProfile1973"
+    },
+    {
+      "id": "CB-R3",
+      "question": "How should you read close scores in the FermatMind 60-item report?",
+      "text": "Start with the response-quality guidance and read all six scores. When first and second are close, compare both starting letters. When second and third are close, keep the first letter and explore either order for the last two. Keep several readings when all three are close. Exact ties belong together. Keep the original report order and use alternatives as prompts for trying activities.",
+      "steps": [
+        "Find which positions your report flags",
+        "Mark which readings keep the same first letter",
+        "Try one small task for each interest you keep open"
+      ],
+      "source": "riasec60"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Six interests and the work you can try",
+      "columns": [
+        "Interest",
+        "Activities people may enjoy",
+        "A task to try",
+        "Neighbors",
+        "Opposite"
+      ],
+      "rows": [
+        [
+          "R Realistic",
+          "Handle tools, materials, or equipment",
+          "Assemble and test a simple device",
+          "I, C",
+          "S"
+        ],
+        [
+          "I Investigative",
+          "Check explanations and evidence",
+          "Investigate a discrepancy in sample data",
+          "R, A",
+          "E"
+        ],
+        [
+          "A Artistic",
+          "Create, design, or find ways to express an idea",
+          "Sketch two layouts for the same short text",
+          "I, S",
+          "C"
+        ],
+        [
+          "S Social",
+          "Teach, guide, or support people",
+          "Show a newcomer a task and ask for a teach-back",
+          "A, E",
+          "R"
+        ],
+        [
+          "E Enterprising",
+          "Win support, organize participants, or negotiate",
+          "Write an invitation seeking support for a small project",
+          "S, C",
+          "I"
+        ],
+        [
+          "C Conventional",
+          "Check information and maintain reliable processes",
+          "Trace a mismatch in a set of sample records",
+          "E, R",
+          "A"
+        ]
+      ],
+      "destinations": {
+        "R Realistic": "/career/interests/r",
+        "I Investigative": "/career/interests/i",
+        "A Artistic": "/career/interests/a",
+        "S Social": "/career/interests/s",
+        "E Enterprising": "/career/interests/e",
+        "C Conventional": "/career/interests/c"
+      },
+      "note": "One job can combine several activity types. Check which activities it involves and how often people actually do them."
+    },
+    {
+      "caption": "SIA as a worked example of close and tied scores",
+      "columns": [
+        "Report cue",
+        "Read together",
+        "What to explore"
+      ],
+      "rows": [
+        [
+          "S and I are close",
+          "SIA and ISA",
+          "Try starting with helping and with research"
+        ],
+        [
+          "I and A are close",
+          "SIA and SAI",
+          "Keep helping first and try research and expression in both orders"
+        ],
+        [
+          "All three are close",
+          "Keep several readings from the report",
+          "Give all three activities a trial"
+        ],
+        [
+          "Two exact scores match",
+          "Keep the tied interests together",
+          "Follow the tie group shown in your report"
+        ]
+      ],
+      "note": "SIA is a teaching example. Read the letters, order and response-quality guidance in your own report."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How can C and R be neighbors if they start and end the acronym?",
+      "answer": "The six edges form a loop. Conventional and Realistic meet on the final edge, so they are as close as any other neighboring pair."
+    },
+    {
+      "question": "Can two people share the same first two letters and still have different profiles?",
+      "answer": "Yes. One person might have several other interests within a few points of the first two. The other might have a steep drop after them."
+    },
+    {
+      "question": "Should I search for a job title with exactly my three letters?",
+      "answer": "Use the letters to think of activities worth testing. Read duties from several openings and ask a worker which duties take up a typical week."
+    },
+    {
+      "question": "What should I do if my six scores look flat?",
+      "answer": "Take two small tasks you can try without much time or cost. After you finish, compare which parts held your attention and what you would repeat."
+    }
+  ]
+}

@@ -53,7 +53,7 @@ for (const file of readdirSync(pageRoot, { recursive: true }).filter(path => pat
   const match = /^(.*)\.(zh-TW|zh|en)\.json$/.exec(parts.at(-1));
   if (!match) { check(false, path, "invalid locale filename"); continue; }
   const [, name, locale] = match;
-  const entity = entries.find(entry => entry.family === parts[0] && (name === "overview" ? entry.id === name : entry.slug === name));
+  const entity = entries.find(entry => entry.family === parts[0] && (name === "overview" ? entry.term === "set" : entry.slug === name));
   check(entity, path, "undeclared entity");
   if (!entity) continue;
   const key = entity.id + ":" + locale;
@@ -64,10 +64,15 @@ for (const file of readdirSync(pageRoot, { recursive: true }).filter(path => pat
   if (!parsed.success) continue;
   const page = parsed.data;
   const previous = baseJson(path);
-  const content = ({ blocks, faq, reflection, tables }) => ({ blocks, faq, reflection, captions: tables.map(table => [table.caption, table.note]) });
+  const content = ({ blocks, faq, reflection, tables }) => [
+    ...blocks.flatMap(block => [block.question, block.text, ...block.steps]),
+    ...faq.flatMap(item => [item.question, item.answer]),
+    ...(reflection ?? []),
+    ...tables.flatMap(table => [table.caption, table.note ?? ""]),
+  ].map(normalize);
   const changed = JSON.stringify(content(page)) !== (previous ? JSON.stringify(content(pageSchema.parse(previous))) : undefined);
   if (entity.status === "published") {
-    check(staticAssets.includes("@/" + path) && staticAssets.includes(JSON.stringify(name + ":" + locale)), path, "published static import or locale binding missing");
+    check(staticAssets.includes("@/" + path) && staticAssets.includes(JSON.stringify((entity.term === "set" ? entity.id : name) + ":" + locale)), path, "published static import or locale binding missing");
   }
   // Rule 2: Same-page overlap windows and whole-batch duplicate phrasing for new work.
   const blocks = new Set(page.blocks.map(block => block.id));

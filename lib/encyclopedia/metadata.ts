@@ -1,7 +1,7 @@
 import { withEnneagramVisibleAuthorityJsonLd, type PersonalityPublicContentAsset } from "@/lib/cms/personality-public-content-assets";
 import type { Metadata } from "next";
 import { CANONICAL_SITE_URL, isConfiguredStagingSiteUrl } from "@/lib/site";
-import { readEncyclopedia, sourceList, editorialDate, archetypeTerms } from "./content";
+import { readEncyclopedia, sourceList, editorialDate, archetypeTerms, riasecTerms } from "./content";
 import type { EncyclopediaLocale } from "./registry";
 
 export type EncyclopediaPageData = NonNullable<ReturnType<typeof readEncyclopedia>>;
@@ -70,7 +70,7 @@ export function seedGraph(data: EncyclopediaPageData, locale: EncyclopediaLocale
   if (seed.term === "set") {
     graph.push({
       "@type": "DefinedTermSet", "@id": termId, name: page.title,
-      hasDefinedTerm: Object.entries(archetypeTerms).map(([termCode, names]) => ({
+      hasDefinedTerm: Object.entries(seed.family === "riasec" ? riasecTerms : archetypeTerms).map(([termCode, names]) => ({
         "@type": "DefinedTerm", name: names[locale], termCode,
       })),
     });
@@ -79,6 +79,8 @@ export function seedGraph(data: EncyclopediaPageData, locale: EncyclopediaLocale
       "@type": "DefinedTerm", "@id": termId, name: page.title, termCode: seed.slug,
       ...(seed.family === "jung-archetypes" ? {
         inDefinedTermSet: origin + "/" + locale + "/learn/jung-archetypes#termset",
+      } : seed.family === "riasec" && seed.id.length === 1 && seed.id !== "s" ? {
+        inDefinedTermSet: origin + "/" + locale + "/learn/riasec#termset",
       } : {}),
     });
   }

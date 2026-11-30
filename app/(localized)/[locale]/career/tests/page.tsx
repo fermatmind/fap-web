@@ -2,7 +2,7 @@ import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
 import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
 import { TrackedEntryCtaLink } from "@/components/analytics/TrackedEntryCtaLink";
-import { careerAssessmentEntry } from "@/lib/career/assessmentEntry";
+import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
@@ -10,7 +10,7 @@ import { CAREER_EXPLORATION_PILOT, CAREER_INTEREST_PILOTS, careerExplorationPilo
 import { releasedCareerInterestEntries } from "@/lib/career/interestRelease";
 import { Container } from "@/components/layout/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { buttonVariants } from "@/components/ui/button";
+import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { resolveLocale } from "@/lib/i18n/getDict";
 import { localizedPath, type Locale } from "@/lib/i18n/locales";
 import { buildBreadcrumbJsonLd, buildCollectionPageJsonLd } from "@/lib/seo/generateSchema";
@@ -23,15 +23,11 @@ type Copy = {
   description: string;
   h1: string;
   intro: string;
-  assessment: string;
-  versions: string;
-  cta: string;
   mapTitle: string;
-  mapColumns: string[];
-  assessmentMap: Array<{ goal: string; test: string; output: string; path: string }>;
+  assessmentMap: Array<{ goal: string; test: string; path: string }>;
   comparisonTitle: string;
   comparisonColumns: string[];
-  comparison: Array<{ subject: string; holland: string; mbti: string; bigFive: string }>;
+  comparison: Array<{ subject: string; holland: string; career: string; mbti: string; bigFive: string }>;
   comparisonNote: string;
   comparisonReading: Array<{ title: string; href: string }>;
   scopeTitle: string;
@@ -44,29 +40,26 @@ type Copy = {
 
 const COPY = {
   zh: {
-    title: "职业测试怎么选：霍兰德、MBTI 与大五",
-    description: "比较霍兰德 RIASEC、MBTI 与大五人格测试的用途、结果和边界。免费完成 60 题职业兴趣测试，读懂六维兴趣与三字代码，再探索职业方向。",
-    h1: "职业测试怎么选",
-    intro: "先选你想了解的问题。测评结果可以提供探索线索，岗位能力、资格和入行条件需要另外核对。",
-    assessment: "霍兰德职业兴趣测试（RIASEC）",
-    versions: "60 题，约 8 分钟。可免费完成并查看六维兴趣分布与三字代码。",
-    cta: "开始霍兰德职业兴趣免费测试",
-    mapTitle: "测评分类选型地图：先看你要解决什么问题",
-    mapColumns: ["你的问题", "可了解的测评", "能得到什么"],
+    title: "职业测试怎么选：霍兰德 60 题、职业规划 94 题、MBTI 与大五的适用边界",
+    description: "按需求比较四种工具的结果和边界。探索喜欢的任务、梳理转行条件、回看协作偏好，或观察连续行为特质。",
+    h1: "职业测试怎么选：霍兰德 60 题、职业规划 94 题、MBTI 与大五的适用边界",
+    intro: "先想清楚你要做什么决定。下表按问题给出入口，再用真实任务和岗位条件核对结果。",
+    mapTitle: "按问题选择测评",
     assessmentMap: [
-      { goal: "探索工作活动", test: "霍兰德职业兴趣测试（RIASEC）", output: "看六维兴趣与三字代码，找值得尝试的工作活动。兴趣分数不能判断能力。", path: "/tests/holland-career-interest-test-riasec" },
-      { goal: "理解做事偏好", test: "MBTI 偏好测试", output: "偏好维度与类型解释，不能替代职业兴趣或能力评估。", path: "/tests/mbti-personality-test-16-personality-types" },
-      { goal: "观察行为特质", test: "大五人格测试", output: "看五个连续人格维度，观察做事、协作和应对压力的倾向。结果不能决定职业。", path: "/tests/big-five-personality-test-ocean-model" },
+      { goal: "想看喜欢的工作活动", test: "霍兰德职业兴趣测试（60 题）", path: "/tests/holland-career-interest-test-riasec" },
+      { goal: "转行或选岗，要核对工时、收入和工作方式", test: "职业规划与工作方式测评（94 题）", path: CAREER_ASSESSMENT_LANDING_PATH },
+      { goal: "想反思如何沟通与协作", test: "MBTI 偏好测试", path: "/tests/mbti-personality-test-16-personality-types" },
+      { goal: "想观察连续行为特质", test: "大五人格测试", path: "/tests/big-five-personality-test-ocean-model" },
     ],
-    comparisonTitle: "霍兰德、MBTI 与大五：分别帮助你观察什么？",
-    comparisonColumns: ["比较项目", "霍兰德 RIASEC", "MBTI 风格偏好", "大五连续特质"],
+    comparisonTitle: "四种测试的结果与边界",
+    comparisonColumns: ["比较项目", "霍兰德 60 题", "职业规划 94 题", "MBTI 风格偏好", "大五连续特质"],
     comparison: [
-      { subject: "主要问题", holland: "更愿意投入哪些工作活动和环境？", mbti: "如何描述自己的偏好与互动方式？", bigFive: "通常如何行动、协作及应对压力？" },
-      { subject: "结果形式", holland: "六维兴趣分布与三字代码。", mbti: "偏好维度与类型解释。", bigFive: "五个连续维度及其解释。" },
-      { subject: "职业探索用途", holland: "提出活动与职业方向，再核对真实任务。", mbti: "反思工作方式与协作情境，再与实际经历比较。", bigFive: "观察一般行为倾向，再核对具体情境与反例。" },
-      { subject: "共同边界", holland: "兴趣不等于技能、资格或职业成功率。", mbti: "类型不等于技能、资格或职业成功率。", bigFive: "特质不能换成兴趣代码，也不能决定岗位胜任力。" },
+      { subject: "主要问题", holland: "更愿意投入哪些日常工作活动？", career: "转行或选岗时，我如何取舍工作方式、工时和收入稳定性？", mbti: "我倾向怎样沟通和协作？", bigFive: "我的行为倾向在五个维度上如何分布？" },
+      { subject: "结果形式", holland: "六维兴趣分布与有序三字代码。", career: "42 题职业兴趣、20 题工作方式、24 题工作条件、8 题当前处境。当前处境题不计入特质分。", mbti: "偏好维度与类型解释。", bigFive: "五个连续维度及其解释。" },
+      { subject: "实际核对", holland: "从喜欢的活动里选一个可以试做的真实任务。", career: "访谈核实岗位分工、班次、收入构成和通勤范围。", mbti: "回看一次沟通或分工失灵，找一条可调整的做法。", bigFive: "比较不同情境中的具体行为和反例。" },
+      { subject: "不能回答", holland: "不能证明技能、资格或职业成功率。", career: "不能预报实际工时或薪酬，也不能证明岗位胜任力。", mbti: "不能代替职业兴趣和能力评估。", bigFive: "不能换算成兴趣代码或用来判定录用。" },
     ],
-    comparisonNote: "先按问题选择工具：工作活动看兴趣，沟通方式可参考偏好，一般行为倾向可参考连续特质。后两者按需补充，不必全部做完；费马 MBTI 风格题本为本站自有偏好工具，不代表官方 MBTI 认证。用真实任务、技能和条件继续核对。",
+    comparisonNote: "按当前问题选一项即可。费马 MBTI 风格题本用于偏好反思，属于本站自编工具。职业决策要回到实际岗位证据。",
     comparisonReading: [
       { title: "MBTI 和霍兰德结果不一致时，怎样继续探索", href: "/articles/mbti-vs-holland-career-choice" },
       { title: "为什么大五特质不能换成 RIASEC 兴趣代码", href: "/articles/big-five-vs-riasec-personality-traits-and-career-interests" },
@@ -92,29 +85,26 @@ const COPY = {
     ],
   },
   en: {
-    title: "Career Tests & Career Interest Tests: Holland vs. MBTI",
-    description: "Compare Holland Code, MBTI-style and Big Five tests. Take a free 60-question career interest test, understand your RIASEC profile and explore careers.",
-    h1: "Career tests: start with a career interest test",
-    intro: "Explore the work activities you enjoy, then consider skills, values and practical constraints when comparing career directions.",
-    assessment: "Holland Career Interest Test (RIASEC)",
-    versions: "60 questions, about 8 minutes. Complete the test for free and review your six interest areas and three-letter code.",
-    cta: "Start the free Holland Code test",
-    mapTitle: "Assessment selection map: start with your question",
-    mapColumns: ["Your question", "Assessment to explore", "What it offers"],
+    title: "Which career test should I take? Holland, Career 94, MBTI and Big Five",
+    description: "Compare four tools for exploring work interests, planning a career change, reflecting on collaboration preferences or reading continuous traits.",
+    h1: "Which career test should you take? Holland, Career 94, MBTI and Big Five",
+    intro: "Pick the question that matters for your next decision. Then check what the result suggests against actual tasks and job conditions.",
+    mapTitle: "Choose by the question you want to answer",
     assessmentMap: [
-      { goal: "Which work activities interest me?", test: "Holland Code career interest test (RIASEC)", output: "Six interest areas and a three-letter code to explore work activities.", path: "/tests/holland-career-interest-test-riasec" },
-      { goal: "How can I reflect on preferences and communication?", test: "MBTI-style preference test", output: "Preference dimensions and type explanations, not an interest or ability assessment.", path: "/tests/mbti-personality-test-16-personality-types" },
-      { goal: "What are my continuous personality traits?", test: "Big Five personality test", output: "Five continuous trait dimensions and explanations, not a career decision on their own.", path: "/tests/big-five-personality-test-ocean-model" },
+      { goal: "Which daily tasks do I enjoy?", test: "Holland Code interest assessment (60 questions)", path: "/tests/holland-career-interest-test-riasec" },
+      { goal: "Changing jobs? Check work style, hours and income needs", test: "Career Planning & Work Style (94 questions)", path: CAREER_ASSESSMENT_LANDING_PATH },
+      { goal: "How do I prefer to communicate and collaborate?", test: "MBTI-style preference test", path: "/tests/mbti-personality-test-16-personality-types" },
+      { goal: "How do my traits vary across five dimensions?", test: "Big Five personality test", path: "/tests/big-five-personality-test-ocean-model" },
     ],
-    comparisonTitle: "Holland Code, MBTI, and Big Five: what does each help you observe?",
-    comparisonColumns: ["Comparison", "Holland Code / RIASEC", "MBTI-style preferences", "Big Five traits"],
+    comparisonTitle: "What the four tools can tell you",
+    comparisonColumns: ["Comparison", "Holland Code (60)", "Career Planning (94)", "MBTI-style preferences", "Big Five traits"],
     comparison: [
-      { subject: "Main question", holland: "Which work activities and environments would I enjoy?", mbti: "How do I describe my preferences and interactions?", bigFive: "How do I usually act, collaborate, and respond to pressure?" },
-      { subject: "Results", holland: "Six interest areas and a three-letter code.", mbti: "Preference dimensions and type explanations.", bigFive: "Five continuous dimensions and explanations." },
-      { subject: "Career use", holland: "Suggest activities and directions, then check real work tasks.", mbti: "Reflect on work styles and collaboration, then compare real experiences.", bigFive: "Observe general tendencies, then check situations and counterexamples." },
-      { subject: "Shared limits", holland: "Interests do not establish skills, qualifications or career success rates.", mbti: "Types do not establish skills, qualifications or career success rates.", bigFive: "Traits cannot become interest codes or establish job competence." },
+      { subject: "Main question", holland: "Which daily work activities would I enjoy?", career: "What trade-offs matter when I compare new roles, hours and income needs?", mbti: "How do I prefer to communicate and collaborate?", bigFive: "How do my tendencies vary across five dimensions?" },
+      { subject: "Results", holland: "Six interest scores and an ordered three-letter code.", career: "42 vocational interests, 20 work style, 24 work conditions and 8 current context questions. Current context responses do not contribute to trait scores.", mbti: "Preference dimensions and type explanations.", bigFive: "Five continuous trait dimensions and explanations." },
+      { subject: "Check against experience", holland: "Try a task from a role you want to explore.", career: "Ask employers or jobholders about shifts, income structure, responsibilities and commute.", mbti: "Review a communication breakdown and try a different approach.", bigFive: "Compare your specific actions across situations and look for exceptions." },
+      { subject: "Limits", holland: "Cannot establish skills, qualifications or career success rates.", career: "Cannot forecast your hours or salary, or determine job competence.", mbti: "Does not measure occupational interests or skills.", bigFive: "Scores do not convert to interest codes or support hiring decisions." },
     ],
-    comparisonNote: "Choose by your question: interests for work activities, optional preference reflection for communication, and optional continuous traits for general tendencies. You do not need all three tests. FermatMind uses its own MBTI-style preference questionnaires, not official MBTI certification instruments. Continue with evidence about tasks, skills, and conditions.",
+    comparisonNote: "Choose one tool for your current question. FermatMind’s MBTI-style questionnaire is an independent tool for preference reflection. Check real job evidence before making a career decision.",
     comparisonReading: [
       { title: "How to explore different MBTI and Holland results", href: "/articles/mbti-vs-holland-code-career-choice" },
       { title: "Why Big Five traits cannot become a RIASEC code", href: "/articles/big-five-vs-riasec-personality-traits-and-career-interests" },
@@ -152,12 +142,35 @@ function translateCareerTestsCopy<T>(value: T, translate: (text: string) => stri
   return value;
 }
 
+const TAIWAN_SELECTION = {
+  title: "職涯測驗怎麼選？何倫 60 題、職涯規劃 94 題、MBTI 與大五比較",
+  description: "從想做的工作、轉職條件、溝通習慣與行為傾向，選擇適合當下問題的職涯測驗。掌握四種工具的結果和限制。",
+  h1: "職涯測驗怎麼選？何倫 60 題、職涯規劃 94 題、MBTI 與大五比較",
+  intro: "先想清楚現在要作什麼決定，再用實際工作和職缺條件查核測驗結果。",
+  mapTitle: "依你的問題選測驗",
+  assessmentMap: [
+    { goal: "想知道喜歡哪些日常工作", test: "何倫職業興趣測驗（60 題）", path: "/tests/holland-career-interest-test-riasec" },
+    { goal: "正在轉職，想看工作方式、工時與收入條件", test: "職涯規劃與工作方式測驗（94 題）", path: CAREER_ASSESSMENT_LANDING_PATH },
+    { goal: "想回看自己怎麼溝通和合作", test: "MBTI 偏好測驗", path: "/tests/mbti-personality-test-16-personality-types" },
+    { goal: "想看五項連續行為特質", test: "大五人格測驗", path: "/tests/big-five-personality-test-ocean-model" },
+  ],
+  comparisonTitle: "四種測驗的結果、用法與限制",
+  comparisonColumns: ["比較項目", "何倫 60 題", "職涯規劃 94 題", "MBTI 風格偏好", "大五連續特質"],
+  comparison: [
+    { subject: "主要問題", holland: "我想投入哪些日常工作？", career: "轉職或挑職缺時，怎麼衡量工作方式、工時與收入穩定性？", mbti: "我平常傾向怎麼溝通和合作？", bigFive: "我的行為傾向在五項特質上如何分布？" },
+    { subject: "結果形式", holland: "六項興趣分數與依序排列的三碼。", career: "42 題職業興趣、20 題工作方式、24 題工作條件、8 題當前處境。處境題不計入特質分。", mbti: "偏好向度與類型說明。", bigFive: "五項連續特質及各項說明。" },
+    { subject: "實際查核", holland: "選一件你想做的日常任務，找機會試做。", career: "向在職者確認分工、排班、收入結構與通勤範圍。", mbti: "回想一次合作卡住的情況，挑一種做法調整。", bigFive: "比較不同場合的行為，找出例外。" },
+    { subject: "使用限制", holland: "無法證明技能、資格或職涯成功率。", career: "無法預測實際工時或薪資，也不能判定職務勝任能力。", mbti: "無法取代職業興趣或能力評估。", bigFive: "無法換算成興趣代碼，也不能用來決定錄取。" },
+  ],
+  comparisonNote: "依眼前的問題選一種即可。費馬自編的 MBTI 風格題本用於偏好反思。作職涯決定前，還要查核職缺資訊與實際任務。",
+} satisfies Partial<Copy>;
+
 async function readCareerTestsCopy(params: PageProps["params"]) {
   const displayLocale = (await params).locale;
   const traditional = displayLocale === "zh-TW";
   const locale = traditional ? "zh" : resolveLocale(displayLocale);
   const translate = traditional ? await loadTraditionalAssessmentText() : (text: string) => text;
-  const copy = traditional ? translateCareerTestsCopy(COPY[locale], translate) : COPY[locale];
+  const copy = traditional ? { ...translateCareerTestsCopy(COPY[locale], translate), ...TAIWAN_SELECTION } : COPY[locale];
   return { locale, traditional, translate, copy };
 }
 
@@ -175,7 +188,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     alternatesByLocale: {
       en: "/en/career/tests",
       zh: "/zh/career/tests",
-      xDefault: "/",
+      xDefault: "/en/career/tests",
     },
   });
 }
@@ -184,88 +197,57 @@ export default async function CareerTestsPage({ params }: PageProps) {
   const { locale, traditional, translate, copy } = await readCareerTestsCopy(params);
   const withLocale = (path: string) => traditional ? displayNavigationPath(path, "zh-TW") : localizedPath(path, locale);
   const canonicalPath = withLocale("/career/tests");
-  const careerEntry = careerAssessmentEntry(traditional ? "zh-TW" : locale);
-  const testPath = withLocale("/tests/holland-career-interest-test-riasec");
   const breadcrumbs = [
     { name: locale === "zh" ? "首页" : "Home", path: withLocale("/") },
     { name: locale === "zh" ? "职业" : "Career", path: withLocale("/career") },
     { name: locale === "zh" ? "职业测试" : "Career tests", path: canonicalPath },
   ];
 
+  const { "@context": context, ...collection } = buildCollectionPageJsonLd({
+    path: canonicalPath, title: copy.title, description: copy.description, locale,
+  });
+  const breadcrumb = buildBreadcrumbJsonLd(breadcrumbs);
+
   return (
-    <Container as="main" className="space-y-8 py-12 md:py-20">
-      <JsonLd id="career-tests-collection" data={buildCollectionPageJsonLd({
-        path: canonicalPath, title: copy.title, description: copy.description, locale,
-      })} />
-      <JsonLd id="career-tests-breadcrumb" data={buildBreadcrumbJsonLd(breadcrumbs)} />
+    <>
+    <Container as="main" className="space-y-5 py-5 md:space-y-8 md:py-12">
+      <JsonLd id="career-tests-graph" data={{
+        "@context": context,
+        "@graph": [{ ...collection, inLanguage: traditional ? "zh-TW" : collection.inLanguage }, {
+          "@type": breadcrumb["@type"], itemListElement: breadcrumb.itemListElement,
+        }],
+      }} />
       <Breadcrumb items={breadcrumbs.map((item, index) => ({
         label: item.name, href: index < breadcrumbs.length - 1 ? item.path : undefined,
       }))} />
 
-      <section className="mx-auto max-w-4xl space-y-4 text-center" data-testid="career-tests-hero">
-        <h1 className="m-0 text-4xl font-semibold tracking-tight text-slate-950 md:text-5xl">{copy.h1}</h1>
-        <p className="mx-auto m-0 max-w-2xl text-base leading-7 text-slate-600">{copy.intro}</p>
-      </section>
+      <header className="mx-auto max-w-4xl space-y-3" data-testid="career-tests-hero">
+        <h1 className="m-0 text-[26px] font-semibold leading-tight tracking-tight text-slate-950 md:text-5xl">{copy.h1}</h1>
+        <p className="m-0 max-w-2xl text-sm leading-6 text-slate-600 md:text-base">{copy.intro}</p>
+        <a href="#career-tests-comparison" data-first-cta className="inline-flex min-h-11 items-center font-medium underline underline-offset-4">
+          {traditional ? "查看四種測驗比較" : locale === "zh" ? "查看四种测试的对比" : "Compare all four tests"}
+        </a>
+      </header>
 
-      <section aria-labelledby="fermat-career-assessment" className="mx-auto max-w-4xl rounded-3xl border border-slate-200 bg-white p-6 md:p-8">
-        <h2 id="fermat-career-assessment" className="m-0 text-2xl font-semibold tracking-tight text-slate-950">
-          {traditional ? "費馬職業測驗（94 題）" : locale === "zh" ? "费马职业测试（94 题）" : "FermatMind Career Assessment (94 questions)"}
-        </h2>
-        <p className="m-0 mt-3 text-sm leading-6 text-slate-600">
-          {careerEntry.summary}
-        </p>
-        <div className="mt-5">
-          <Link href={careerEntry.href} className={buttonVariants({ variant: "default" })}>
-            {careerEntry.label}
-          </Link>
-        </div>
-      </section>
-
-      {locale === "en" ? (
-        <section aria-labelledby="career-interest-test" className="mx-auto max-w-4xl rounded-3xl border border-slate-200 bg-white p-6 md:p-8" data-testid="career-tests-single-entry">
-          <h2 id="career-interest-test" className="m-0 text-2xl font-semibold tracking-tight text-slate-950">{copy.assessment}</h2>
-          <p className="m-0 mt-3 text-sm leading-6 text-slate-600">{copy.versions}</p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link href={testPath} className={buttonVariants({ variant: "default" })} data-testid="career-tests-primary-cta">{copy.cta}</Link>
+      <section aria-label={copy.mapTitle} className="mx-auto grid max-w-4xl grid-cols-2 gap-2 lg:grid-cols-4" data-testid="career-tests-selection-map">
+        {copy.assessmentMap.map((item) => (
+          <div key={item.path} className="space-y-1 rounded-xl border border-slate-200 bg-white p-2.5 sm:p-4">
+            <h2 className="m-0 text-sm font-semibold leading-snug">{item.goal}</h2>
+            {item.path === "/tests/holland-career-interest-test-riasec" && locale === "zh" ? (
+              <TrackedEntryCtaLink href={withLocale(item.path)} eventName="continue_exploration"
+                eventProperties={{ locale, entry_surface: "career_tests", source_page_type: "career_tests", target_action: "open_riasec_test", test_slug: "holland-career-interest-test-riasec" }}
+                className="inline-flex min-h-11 items-center text-sm font-medium underline underline-offset-4" data-testid="career-tests-primary-cta">{item.test}</TrackedEntryCtaLink>
+            ) : <Link href={withLocale(item.path)}
+              data-testid={item.path === "/tests/holland-career-interest-test-riasec" ? "career-tests-primary-cta" : undefined}
+              className="inline-flex min-h-11 items-center text-sm font-medium underline underline-offset-4">{item.test}</Link>}
           </div>
-        </section>
-      ) : null}
-
-      {locale === "zh" ? (
-        <section aria-label="按问题选择测评" className="mx-auto grid max-w-4xl gap-3 sm:grid-cols-3" data-testid="career-tests-selection-map">
-          {copy.assessmentMap.map((item) => (
-            <div key={item.path} className="space-y-2 rounded-2xl border border-slate-200 bg-white p-4">
-              <h2 className="m-0 text-lg font-semibold">{item.goal}</h2>
-              {item.path === "/tests/holland-career-interest-test-riasec" ? (
-                <TrackedEntryCtaLink href={testPath} eventName="continue_exploration"
-                  eventProperties={{ locale, entry_surface: "career_tests", source_page_type: "career_tests", target_action: "open_riasec_test", test_slug: "holland-career-interest-test-riasec" }}
-                  className="font-medium underline underline-offset-4" data-testid="career-tests-primary-cta">{item.test}</TrackedEntryCtaLink>
-              ) : <Link href={withLocale(item.path)} className="font-medium underline underline-offset-4">{item.test}</Link>}
-              <p className="m-0 text-sm leading-6 text-slate-600">{item.output}</p>
-            </div>
-          ))}
-        </section>
-      ) : (
-        <section aria-labelledby="career-tests-map" className="mx-auto max-w-4xl space-y-4">
-          <h2 id="career-tests-map" className="m-0 text-2xl font-semibold">{copy.mapTitle}</h2>
-          <div role="region" aria-label={copy.mapTitle} tabIndex={0} className="overflow-x-auto focus-visible:outline focus-visible:outline-2">
-            <table className="w-full min-w-[640px] border-collapse text-left text-sm" data-testid="career-tests-selection-map">
-              <caption className="sr-only">{copy.mapTitle}</caption>
-              <thead><tr>{copy.mapColumns.map(column => <th key={column} scope="col" className="border-b border-slate-300 p-3 font-semibold">{column}</th>)}</tr></thead>
-              <tbody>{copy.assessmentMap.map(item => <tr key={item.path}>
-                <th scope="row" className="border-b border-slate-200 p-3 align-top font-medium">{item.goal}</th>
-                <td className="border-b border-slate-200 p-3 align-top"><Link href={withLocale(item.path)} className="underline underline-offset-4">{item.test}</Link></td>
-                <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.output}</td>
-              </tr>)}</tbody>
-            </table>
-          </div>
-        </section>
-      )}
+        ))}
+      </section>
 
       {locale === "zh" ? (
         <p className="mx-auto max-w-4xl text-sm leading-6 text-slate-700">
           {translate("已经有候选方向？")}<Link href={withLocale("/career")} className="underline underline-offset-4">{translate("到职业库查工作职责和入行条件")}</Link>{translate("，也可以先看")}
-          <Link href={withLocale("/career/jobs/accountants-and-auditors")} className="underline underline-offset-4">{translate("会计与审计的实际任务")}</Link>。
+          <Link prefetch={false} href={withLocale("/career/jobs/accountants-and-auditors")} className="underline underline-offset-4">{translate("会计与审计的实际任务")}</Link>。
         </p>
       ) : null}
 
@@ -278,6 +260,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
             <tbody>{copy.comparison.map(item => <tr key={item.subject}>
               <th scope="row" className="border-b border-slate-200 p-3 align-top font-medium">{item.subject}</th>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.holland}</td>
+              <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.career}</td>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.mbti}</td>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.bigFive}</td>
             </tr>)}</tbody>
@@ -400,5 +383,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
         ))}
       </section>
     </Container>
+    {traditional && <DeferredCookieBanner locale="zh" traditional />}
+    </>
   );
 }

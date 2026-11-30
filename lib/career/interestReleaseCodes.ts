@@ -1,10 +1,10 @@
-import { BILINGUAL_INTEREST_DIRECTORY_CODES } from "./interestDirectoryRoutes";
+import { BILINGUAL_INTEREST_DIRECTORY_CODES, traditionalCombinationCodes } from "./interestDirectoryRoutes";
 import { encyclopediaEntry } from "@/lib/encyclopedia/registry";
 
 // The original Traditional reader has these localized release identities. Keep the list
 // independent of the full career projection so the HTTP boundary inherits no large payload.
 export const traditionalInterestReleaseCodes = [
-  "r", "i", "a", "s", "e", "c", "ari", "rc", "rci", "ric", "irc", "ecs", "ce", "ac", "si",
+  "r", "i", "a", "s", "e", "c", "ari", "rc", "rci", "ric", "irc", "ecs", "ce", "ac", "si", ...traditionalCombinationCodes,
 ] as const;
 
 export function hasReleasedCareerInterestCode(locale: string, code: string) {

@@ -1,7 +1,7 @@
 import { hasReleasedCareerInterestCode } from "./interestReleaseCodes";
 import data from "./interestRelease.json";
 import directory from "./interestDirectory.json";
-import { BILINGUAL_INTEREST_DIRECTORY_CODES } from "./interestDirectoryRoutes";
+import { combinationInterestDirectoryCodes } from "./interestDirectoryRoutes";
 import type { Locale } from "@/lib/i18n/locales";
 
 type InterestCareer = {
@@ -27,7 +27,7 @@ export function getReleasedCareerInterestEvidence(slug: string) {
 
 const permutationKey = (code: string) => [...code.toUpperCase()].sort().join("");
 const directoryGroups = Map.groupBy(Object.keys(directory.careers), (slug) => permutationKey(careers[slug].interest));
-const directoryTopics = Object.fromEntries(BILINGUAL_INTEREST_DIRECTORY_CODES.map((code) => {
+const directoryTopics = Object.fromEntries(combinationInterestDirectoryCodes.map((code) => {
   const slugs = directoryGroups.get(permutationKey(code)) ?? [];
   const exact = slugs.filter((slug) => careers[slug].interest === code.toUpperCase());
   const related = slugs.filter((slug) => careers[slug].interest !== code.toUpperCase());

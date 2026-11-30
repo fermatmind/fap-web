@@ -1,4 +1,5 @@
 import { encyclopediaSitemapEntries, learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
+import { traditionalCombinationCodes } from "@/lib/career/interestDirectoryRoutes";
 import { supportDetailPath } from "@/lib/support/publicPaths";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
@@ -320,7 +321,15 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
     ),
   );
   const byLocation = new Map(current.map(entry => [entry.loc, entry]));
-  for (const entry of encyclopediaSitemapEntries()) byLocation.set(entry.loc, entry);
+  for (const code of traditionalCombinationCodes) {
+    const suffix = "/career/interests/" + code;
+    const link = (locale: string) => CANONICAL_SITE_URL + "/" + locale + suffix;
+    const alternates = { "zh-CN": link("zh"), "zh-TW": link("zh-TW"), en: link("en"), "x-default": link("en") };
+    for (const loc of [alternates["zh-CN"], alternates["zh-TW"], alternates.en]) {
+      byLocation.set(loc, { ...byLocation.get(loc), loc, alternates });
+    }
+  }
+  for (const entry of encyclopediaSitemapEntries()) byLocation.set(entry.loc, { ...byLocation.get(entry.loc), ...entry });
   const completed = [...byLocation.values()].sort((left, right) => left.loc.localeCompare(right.loc));
   if (!isFixedComparisonPreviewEnabled()) return completed;
 

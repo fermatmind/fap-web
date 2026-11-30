@@ -4,7 +4,7 @@ import { PublicContentAssetRenderer } from "@/components/personality/PublicConte
 import { notFound } from "next/navigation";
 import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { archetypeTerms, careerEvidence, readEncyclopedia, sourceList } from "@/lib/encyclopedia/content";
+import { archetypeTerms, careerEvidence, readEncyclopedia, riasecTerms, sourceList } from "@/lib/encyclopedia/content";
 import { seedGraph, seedMetadata, type Crumb } from "@/lib/encyclopedia/metadata";
 import { isEncyclopediaLocale, publishedJungArchetypes, type EncyclopediaLocale } from "@/lib/encyclopedia/registry";
 import type { Seed, SeedPage } from "@/core-encyclopedia-kb/schemas/entities";
@@ -78,6 +78,16 @@ function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
   const holland = link("/tests/holland-career-interest-test-riasec", labels.holland);
   const career = link("/tests/career-planning-and-work-style-test", labels.careerTest);
   const worksheet = link("/career/interest-worksheet", labels.worksheet);
+  if (seed.id === "riasec-overview") return [holland, link("/career/interests/sia", "SIA"), worksheet];
+  if (seed.family === "riasec" && /^[riaec]$/.test(seed.id)) {
+    const next = { r: "I", i: "A", a: "S", e: "C", c: "R" } as const;
+    const axis = next[seed.id as keyof typeof next];
+    return [
+      holland, worksheet,
+      link("/learn/riasec", locale === "zh" ? "霍兰德六型总览" : locale === "zh-TW" ? "何倫六型總覽" : "Holland Code overview"),
+      link("/career/interests/" + axis.toLowerCase(), riasecTerms[axis][locale]),
+    ];
+  }
   if (seed.family === "riasec") return [
     holland, career, worksheet,
     link(seed.id === "s" ? "/career/interests/sia" : "/career/interests/s",
@@ -124,6 +134,8 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
   const evidenceProps = { locale, family: seed.family, slug: seed.slug, jobs, comparison: seed.comparison };
   const citation = (id: string) => id === "jung48"
     ? { title: labels.jungTest, url: prefix + "/tests/jung-test" }
+    : id === "riasec60"
+    ? { title: labels.holland, url: prefix + "/tests/holland-career-interest-test-riasec" }
     : sourceList[id];
   const sources = seed.citations.map(citation);
   const editorialNote = locale === "zh-TW" ? "情境與練習由費馬編輯設計。" :

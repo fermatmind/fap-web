@@ -4,7 +4,8 @@ import { encyclopediaAlternates, encyclopediaLocales } from "./registry";
 
 export function encyclopediaSitemapEntries() {
   return manifest.entries.filter(entry => entry.status === "published" && (
-    entry.path.startsWith("/learn/") || entry.id === "sia"
+    entry.path.startsWith("/learn/") || entry.id === "sia" ||
+    (entry.family === "riasec" && /^[riaec]$/.test(entry.id))
   )).flatMap(entry => {
     const alternates = Object.fromEntries(Object.entries(encyclopediaAlternates(entry)).map(([lang, path]) => [
       lang, CANONICAL_SITE_URL + path,

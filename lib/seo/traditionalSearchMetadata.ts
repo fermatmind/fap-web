@@ -1,5 +1,5 @@
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
-import { isBilingualInterestDirectoryPath } from "@/lib/career/interestDirectoryRoutes";
+import { isBilingualInterestDirectoryPath, isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
 import { indexableCareerInterestPilots } from "@/lib/career/explorationPilot";
 import { entertainmentSearchPaths } from "@/lib/entertainment/searchEntries";
 import { isArchivedEntertainmentPath } from "@/lib/seo/discoverabilityExposurePolicy";
@@ -12,7 +12,7 @@ const publicCareerInterestPaths = new Set(indexableCareerInterestPilots().map(({
 ));
 
 export function hasTraditionalCareerInterestSearchPath(path: string): boolean {
-  return !isBilingualInterestDirectoryPath(path) && publicCareerInterestPaths.has(path);
+  return isTraditionalCombinationInterestPath(path) || (!isBilingualInterestDirectoryPath(path) && publicCareerInterestPaths.has(path));
 }
 
 const publicCareerEntryPaths = new Set(["/career", "/career/tests", CAREER_ASSESSMENT_LANDING_PATH, "/career/recommendations"]);

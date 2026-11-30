@@ -22,6 +22,24 @@ import page20 from "@/core-encyclopedia-kb/entities/riasec/combos/sia.zh.json";
 import page21 from "@/core-encyclopedia-kb/entities/riasec/singles/s.en.json";
 import page22 from "@/core-encyclopedia-kb/entities/riasec/singles/s.zh-TW.json";
 import page23 from "@/core-encyclopedia-kb/entities/riasec/singles/s.zh.json";
+import wave2a17 from "@/core-encyclopedia-kb/entities/riasec/singles/c.zh.json";
+import wave2a16 from "@/core-encyclopedia-kb/entities/riasec/singles/c.zh-TW.json";
+import wave2a15 from "@/core-encyclopedia-kb/entities/riasec/singles/c.en.json";
+import wave2a14 from "@/core-encyclopedia-kb/entities/riasec/singles/e.zh.json";
+import wave2a13 from "@/core-encyclopedia-kb/entities/riasec/singles/e.zh-TW.json";
+import wave2a12 from "@/core-encyclopedia-kb/entities/riasec/singles/e.en.json";
+import wave2a11 from "@/core-encyclopedia-kb/entities/riasec/singles/a.zh.json";
+import wave2a10 from "@/core-encyclopedia-kb/entities/riasec/singles/a.zh-TW.json";
+import wave2a9 from "@/core-encyclopedia-kb/entities/riasec/singles/a.en.json";
+import wave2a8 from "@/core-encyclopedia-kb/entities/riasec/singles/i.zh.json";
+import wave2a7 from "@/core-encyclopedia-kb/entities/riasec/singles/i.zh-TW.json";
+import wave2a6 from "@/core-encyclopedia-kb/entities/riasec/singles/i.en.json";
+import wave2a5 from "@/core-encyclopedia-kb/entities/riasec/singles/r.zh.json";
+import wave2a4 from "@/core-encyclopedia-kb/entities/riasec/singles/r.zh-TW.json";
+import wave2a3 from "@/core-encyclopedia-kb/entities/riasec/singles/r.en.json";
+import wave2a2 from "@/core-encyclopedia-kb/entities/riasec/overview.zh.json";
+import wave2a1 from "@/core-encyclopedia-kb/entities/riasec/overview.zh-TW.json";
+import wave2a0 from "@/core-encyclopedia-kb/entities/riasec/overview.en.json";
 import creatorZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/creator.zh.json";
 import creatorTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/creator.zh-TW.json";
 import creatorEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/creator.en.json";
@@ -85,6 +103,24 @@ export const localizedSeedFiles: Record<string, unknown> = {
   "sia:zh-TW": page19,
   "sia:zh": page20,
   "s:en": page21,
+  "riasec-overview:en": wave2a0,
+  "riasec-overview:zh-TW": wave2a1,
+  "riasec-overview:zh": wave2a2,
+  "r:en": wave2a3,
+  "r:zh-TW": wave2a4,
+  "r:zh": wave2a5,
+  "i:en": wave2a6,
+  "i:zh-TW": wave2a7,
+  "i:zh": wave2a8,
+  "a:en": wave2a9,
+  "a:zh-TW": wave2a10,
+  "a:zh": wave2a11,
+  "e:en": wave2a12,
+  "e:zh-TW": wave2a13,
+  "e:zh": wave2a14,
+  "c:en": wave2a15,
+  "c:zh-TW": wave2a16,
+  "c:zh": wave2a17,
   "s:zh-TW": page22,
   "s:zh": page23,
   "creator:zh": creatorZh,
