@@ -462,7 +462,7 @@ export default function OrdersClient({
 
       try {
         const browserOrder = waitRoute && resume?.wechat === false && !effectivePaymentRecoveryToken
-          ? await getWaffoBrowserOrder(orderNo, isTraditional ? "zh-TW" : locale)
+          ? await getWaffoBrowserOrder(orderNo, isTraditional ? "zh-TW" : locale).catch(() => null)
           : null;
         const response = browserOrder ?? await getOrderStatus({
           orderNo,
