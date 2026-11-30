@@ -464,7 +464,7 @@ export default function OrdersClient({
           orderNo,
           includePaymentAction,
           paymentRecoveryToken: effectivePaymentRecoveryToken ?? undefined,
-          recoveryHeaderOnly: resumeToken !== null,
+          ...(resumeToken !== null ? { recoveryHeaderOnly: true } : {}),
           locale,
         });
         if (!active) return;
