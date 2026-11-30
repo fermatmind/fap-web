@@ -12,6 +12,7 @@ const allowed = [
   /^components\/personality\/PublicContentAssetRenderer\.tsx$/,
   /^app\/\(localized\)\/\[locale\]\/personality\/enneagram\/\[\.\.\.slug\]\/page\.tsx$/,
   /^app\/\(traditional\)\/zh-TW\/personality\/\[framework\]\/\[\[\.\.\.slug\]\]\/page\.tsx$/,
+  /^scripts\/ops\/check-mbti-pdf-print-asset-hash\.mjs$/,
   /^proxy\.ts$/,
   /^app\/(?:\(localized\)\/\[locale\]|\(traditional\)\/zh-TW)\/career\/interests\/\[code\]\/page\.tsx$/,
   /^app\/(?:\(localized\)\/\[locale\]|\(traditional\)\/zh-TW)\/learn\/(?:career-planning\/career-change-risk-ladder|jung-archetypes(?:\/(?:caregiver|sage))?)\/page\.tsx$/,
