@@ -189,6 +189,8 @@ const nextConfig = {
       "./README.md",
       "./app/**/*",
       "./components/**/*",
+      // Encyclopedia sources are bundled by static imports. Keep the raw tree out of standalone.
+      "./core-encyclopedia-kb/**/*",
       "./deploy/**/*",
       "./docs/**/*",
       "./ecosystem.config.cjs",
