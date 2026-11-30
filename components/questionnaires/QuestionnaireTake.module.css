@@ -118,11 +118,20 @@
   .engine :global(#take-test):has(> :global([data-seven-sins-board])) { width: 100%; }
 }
 
-/* Keep the last questionnaire control scrollable above the fixed consent card. */
-:global(html):has(:global([data-cookie-banner])):has(.main) {
-  --questionnaire-consent-clearance: calc(12rem + env(safe-area-inset-bottom, 0px));
-  scroll-padding-block-end: var(--questionnaire-consent-clearance);
-}
-:global(html):has(:global([data-cookie-banner])) .main {
-  padding-block-end: var(--questionnaire-consent-clearance);
+@media (max-width: 480px) {
+  :global(html):has(:global([data-assessment-cookie-banner="true"])) .engine :global([data-stage="answer"]) > h2 {
+    min-height: 0;
+    margin-block: 14px;
+  }
+  :global(html):has(:global([data-assessment-cookie-banner="true"])) .engine fieldset.options[data-take-template="scale"] {
+    gap: 6px;
+  }
+  :global(html):has(:global([data-assessment-cookie-banner="true"])) .engine fieldset.options[data-take-template="scale"] > label {
+    min-height: 44px;
+    padding-block: 2px;
+  }
+  :global(html):has(:global([data-assessment-cookie-banner="true"])) .actions {
+    margin-top: 12px;
+    padding-top: 8px;
+  }
 }

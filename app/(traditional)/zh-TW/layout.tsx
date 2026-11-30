@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LocaleProvider } from "@/components/i18n/LocaleContext";
+import { TraditionalAssessmentCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { siteFontClassName } from "@/components/layout/siteFonts";
 import { createProductPriorityEnvSnapshot } from "@/lib/rollout/scaleRollout";
@@ -20,6 +21,7 @@ export default function TraditionalLayout({ children }: { children: React.ReactN
           <SiteChrome locale="zh-TW" productPriority={createProductPriorityEnvSnapshot()}>
             {children}
           </SiteChrome>
+          <TraditionalAssessmentCookieBanner />
         </LocaleProvider>
       </body>
     </html>

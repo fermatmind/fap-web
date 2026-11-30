@@ -266,7 +266,7 @@ export async function POST(request: NextRequest) {
     const definition = entertainmentActivityCatalog.find(item => item.slug === payload.slug);
     const validMethod = normalizedEventName === "fun_share" ? ["copy", "system", "image", "link_open"].includes(String(payload.target_action)) : payload.target_action === "none";
     if (!definition || !definition.roles.includes(String(payload.entry_surface))
-      || !["en", "zh"].includes(String(payload.locale)) || !validMethod
+      || !["en", "zh", "zh-TW"].includes(String(payload.locale)) || !validMethod
       || typeof payload.form_code !== "string" || !/^[A-Za-z0-9._-]{1,64}$/.test(payload.form_code)
       || !["analytics_granted", "activity_opt_in"].includes(String(payload.consent_state))
       || (definition.privacy === "explicit_opt_in" && payload.consent_state !== "activity_opt_in")) {

@@ -75,6 +75,50 @@ describe("anonymous entertainment activity", () => {
     expect(body.payload.entry_surface).toBe("friend");
   });
 
+  it("uses the displayed Taiwan locale for consented activity from a shared reader", () => {
+    const fetch = vi.fn().mockResolvedValue({ ok: true });
+    vi.stubGlobal("fetch", fetch);
+    const previous = window.location.pathname;
+    window.history.replaceState(null, "", "/zh-TW/tests/explore/seven-sins-virtues-test/take");
+    try {
+      window.localStorage.removeItem("fm_consent_v1");
+      recordEntertainmentActivity("seven-sins-virtues-test", "2.0.1", "zh", "start");
+      window.localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "denied" }));
+      recordEntertainmentActivity("seven-sins-virtues-test", "2.0.1", "zh", "complete");
+      expect(fetch).not.toHaveBeenCalled();
+      window.localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "granted" }));
+      recordEntertainmentActivity("seven-sins-virtues-test", "2.0.1", "zh", "complete");
+      expect(fetch).toHaveBeenCalledOnce();
+      expect(JSON.parse(fetch.mock.calls[0][1].body)).toMatchObject({
+        eventName: "fun_complete",
+        path: "/zh-TW/tests/explore/seven-sins-virtues-test",
+        payload: { locale: "zh-TW", consent_state: "analytics_granted" },
+      });
+    } finally {
+      window.history.replaceState(null, "", previous);
+    }
+  });
+
+  it("forwards an exact Traditional Chinese activity locale and rejects aliases", async () => {
+    const fetch = vi.fn().mockResolvedValue({ ok: true });
+    vi.stubGlobal("fetch", fetch);
+    const path = "/zh-TW/tests/explore/seven-sins-virtues-test";
+    const send = (locale: string) => POST(new NextRequest("https://fermatmind.com/api/track", {
+      method: "POST",
+      body: JSON.stringify({
+        eventName: "fun_share", path, anonymousId: "", payload: {
+          slug: "seven-sins-virtues-test", form_code: "virtues_dual_likert_28", locale,
+          entry_surface: "single", target_action: "image", consent_state: "analytics_granted",
+        },
+      }),
+    }));
+    expect((await send("zh-Hant")).status).toBe(400);
+    expect(fetch).not.toHaveBeenCalled();
+    expect((await send("zh-TW")).status).toBe(200);
+    expect(fetch).toHaveBeenCalledOnce();
+    expect(JSON.parse(fetch.mock.calls[0][1].body).payload.locale).toBe("zh-TW");
+  });
+
   it("requires per-page opt-in, revokes immediately, and never retroactively counts a visible result", () => {
     const fetch = vi.fn().mockResolvedValue({ ok: true }); vi.stubGlobal("fetch", fetch);
     const view = render(<StrictMode><PrivateActivity visible /></StrictMode>);

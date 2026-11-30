@@ -266,7 +266,9 @@
 .scoreDetails td strong { float: inline-end; font-variant-numeric: tabular-nums; margin-inline-start: .3rem; }
 .assessmentBridge p { margin-block: .6rem; }
 .assessmentBridge ul { list-style: none; padding: 0; display: grid; gap: .4rem; }
-.assessmentBridge a { display: flex; align-items: center; min-height: 44px; border: 1px solid #c1d2c8; border-radius: .5rem; padding: .4rem .7rem; color: #184d3b; font-weight: 680; }
+.assessmentBridge a, .bigFiveBridge a { display: flex; align-items: center; min-height: 44px; border: 1px solid #c1d2c8; border-radius: .5rem; padding: .4rem .7rem; color: #184d3b; font-weight: 680; }
+.bigFiveBridge { max-inline-size: 32rem; margin: .65rem auto 1.25rem; padding-inline: .75rem; }
+.bigFiveBridge a { color: #715023; background: #f9efd8; }
 @media print { .honor { break-inside: avoid; print-color-adjust: exact; } }
 
 .shareTools { max-inline-size: 32rem; margin: .7rem auto 1.4rem; text-align: center; }
@@ -276,6 +278,14 @@
 .shareGrid button { min-height: 44px; border: 1px solid #aa8b62; border-radius: .65rem; padding: .4rem; font-size: .88rem; font-weight: 700; cursor: pointer; }
 .shareGrid button:first-child { color: #241b1a; background: #f1cd92; }
 .shareGrid button:disabled { opacity: .55; cursor: wait; }
+@media (max-width: 480px) {
+  .honor:lang(en) { gap: .35rem; padding: .6rem; }
+  .honor:lang(en) .honorHeader h2 { margin-block: 0; }
+  .honor:lang(en) .honorRadar { inline-size: min(100%, 15rem); }
+  .shareTools:lang(en) { margin-block: .45rem .8rem; }
+  .shareTools:lang(en) .shareGrid { gap: .3rem; }
+  .shareTools:lang(en) .shareGrid button { padding: .23rem .4rem; line-height: 1.2; }
+}
 .cardLightbox { position: fixed; inset: 0; width: fit-content; max-width: calc(100% - 1.5rem); max-height: calc(100dvh - 1.5rem); margin: auto; padding: 0; border: 1px solid #9b7a50; border-radius: .9rem; background: #1c1b21; color: #fbebd4; overflow: auto; }
 .cardLightbox::backdrop { background: #100e15e8; }
 .cardLightboxBody { display: grid; justify-items: center; gap: .35rem; padding: .65rem 1rem .85rem; }

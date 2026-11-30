@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
+import { usePathname } from "next/navigation";
 import { useLocale } from "@/components/i18n/LocaleContext";
 import { COOKIE_BANNER_ENABLED } from "@/components/layout/siteChromeRules";
 import { getConsent, setAnalyticsConsent, type AnalyticsConsent } from "@/lib/consent/store";
@@ -31,6 +32,9 @@ function getServerConsentSnapshot(): BannerSnapshot {
 
 export function CookieBanner({ traditional = false }: { traditional?: boolean } = {}) {
   const locale = useLocale();
+  const pathname = usePathname() ?? "";
+  const assessmentPath = /^\/(?:en|zh|zh-TW)\/(?:tests|results?|career\/(?:assessment|tests)|share\/friendship)(?:\/|$)/.test(pathname);
+  const banner = useRef<HTMLDivElement>(null);
   const dict = getDictSync(locale);
   const copy = traditional ? {
     message: "我們會使用必要的 Cookie 維持網站運作。你可以選擇是否同意使用分析 Cookie，幫助我們改善網站。",
@@ -49,6 +53,25 @@ export function CookieBanner({ traditional = false }: { traditional?: boolean } 
     }
   }, [consent]);
 
+  useEffect(() => {
+    const card = banner.current;
+    if (!card || !assessmentPath || consent !== "unknown") return;
+    const root = document.documentElement;
+    const update = () => {
+      const clearance = Math.ceil(window.innerHeight - card.getBoundingClientRect().top) + 8;
+      root.style.setProperty("--fm-assessment-cookie-clearance", `${clearance}px`);
+    };
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(update);
+    observer?.observe(card);
+    window.addEventListener("resize", update);
+    update();
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener("resize", update);
+      root.style.removeProperty("--fm-assessment-cookie-clearance");
+    };
+  }, [assessmentPath, consent]);
+
   const updateConsent = (next: Extract<BannerConsent, "granted" | "denied">) => {
     setAnalyticsConsent(next);
     window.dispatchEvent(
@@ -62,6 +85,8 @@ export function CookieBanner({ traditional = false }: { traditional?: boolean } 
 
   return (
     <div
+      ref={banner}
+      data-assessment-cookie-banner={assessmentPath ? "true" : undefined}
       data-visual-volatile="true"
       data-cookie-banner="true"
       className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom,0px))] z-40 mx-auto max-w-[340px] rounded-xl border border-[var(--fm-border)] bg-white/95 p-3 shadow-md print:hidden min-[1280px]:right-5 min-[1280px]:bottom-[calc(1.25rem+env(safe-area-inset-bottom,0px))] min-[1280px]:left-auto min-[1280px]:m-0 min-[1280px]:w-[min(340px,calc((100vw_-_680px)/2_-_20px))] min-[1280px]:p-4 min-[1280px]:backdrop-blur"

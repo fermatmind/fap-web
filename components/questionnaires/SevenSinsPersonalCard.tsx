@@ -36,7 +36,7 @@ export function SevenSinsPersonalCard({ result, locale, formCode, onRetake }: Se
   if (!rows) return null;
 
   function record(channel: "image" | "system" | "copy") {
-    if (locale !== "zh-TW") recordEntertainmentActivity("seven-sins-virtues-test", formCode, locale, "share", "single", channel);
+    recordEntertainmentActivity("seven-sins-virtues-test", formCode, locale, "share", "single", channel);
   }
 
   async function prepareImage(open: boolean) {
@@ -89,7 +89,7 @@ export function SevenSinsPersonalCard({ result, locale, formCode, onRetake }: Se
     }
   }
 
-  return <section className={styles.shareTools} aria-label={copy.imageAlt}>
+  return <section className={styles.shareTools} lang={locale} aria-label={copy.imageAlt}>
     <div className={styles.shareGrid} data-mini-virtues-actions>
       <button type="button" disabled={busy} onClick={() => void prepareImage(false)}>{copy.buttons[0]}</button>
       <button type="button" ref={opener} disabled={busy} onClick={() => void prepareImage(true)}>{copy.buttons[1]}</button>

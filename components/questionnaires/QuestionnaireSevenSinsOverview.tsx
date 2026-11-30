@@ -5,6 +5,7 @@ import { sevenSinsShareCopy, sevenSinsTrackLabel } from "@/lib/questionnaires/se
 import { sevenSinsDisplay } from "@/lib/i18n/zh-TW/sevenSinsUi";
 import type { DisplayLocale as Locale } from "@/lib/i18n/locales";
 import { miniVirtuesDefinitions, scoreMiniVirtuesQuestionnaire, type MiniVirtuesDualResult } from "@/lib/questionnaires/miniVirtues";
+import { trackPublicResultCta } from "@/lib/tracking/publicResultCta";
 import styles from "./SevenSinsOverview.module.css";
 
 type Track = "sin" | "virtue";
@@ -98,7 +99,6 @@ export function QuestionnaireSevenSinsSample({ result, locale }: { result: MiniV
 }
 
 const assessmentPaths = [
-  "/tests/big-five-personality-test-ocean-model",
   "/tests/eq-test-emotional-intelligence-assessment",
   "/tests/mbti-personality-test-16-personality-types",
 ];
@@ -117,7 +117,7 @@ export function QuestionnaireSevenSinsOverview({ result, locale, headingRef }: {
     const { x, y } = coordinates(index, score);
     return `${x},${y}`;
   }).join(" ");
-  return <section className={styles.honor} data-seven-sins-board aria-label={copy.name}>
+  return <section className={styles.honor} lang={locale} data-seven-sins-board aria-label={copy.name}>
     <header className={styles.honorHeader}><h2 ref={headingRef} tabIndex={-1}>{copy.name}</h2><span>{copy.time}</span></header>
     <div className={styles.peakGrid}>
       {tracks.map(track => {
@@ -175,10 +175,20 @@ export function SevenSinsScoreDetails({ result, locale }: { result: MiniVirtuesD
   </section>;
 }
 
+export function SevenSinsBigFiveCta({ locale }: { locale: Locale }) {
+  const href = `/${locale}/tests/big-five-personality-test-ocean-model`;
+  return <div className={styles.bigFiveBridge} data-seven-sins-big-five>
+    <Link prefetch={false} referrerPolicy="no-referrer" href={href}
+      onClick={() => trackPublicResultCta(locale, href, "questionnaire_result_bigfive", "BIG5_OCEAN")}>
+      {sevenSinsShareCopy[locale].options[0]} →
+    </Link>
+  </div>;
+}
+
 export function SevenSinsNextAssessments({ locale }: { locale: Locale }) {
   const copy = sevenSinsShareCopy[locale];
   return <section className={styles.assessmentBridge} aria-labelledby="seven-sins-next">
     <h3 id="seven-sins-next">{copy.next}</h3><p>{copy.nextLead}</p>
-    <ul>{assessmentPaths.map((path, index) => <li key={path}><Link prefetch={false} referrerPolicy="no-referrer" href={`/${locale}${path}`}>{copy.options[index]} →</Link></li>)}</ul>
+    <ul>{assessmentPaths.map((path, index) => <li key={path}><Link prefetch={false} referrerPolicy="no-referrer" href={`/${locale}${path}`}>{copy.options[index + 1]} →</Link></li>)}</ul>
   </section>;
 }

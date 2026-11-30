@@ -107,7 +107,7 @@ export function MbtiMobileChrome({
         </details>
       </div>
 
-      <div className="fixed bottom-0 left-0 right-0 z-40 bg-black/80 backdrop-blur-md">
+      <div data-assessment-cookie-dock className="fixed bottom-0 left-0 right-0 z-40 bg-black/80 backdrop-blur-md">
         <div className="mx-auto max-w-6xl rounded-[20px] border border-white/20 bg-black/80 p-2 shadow-[0_-16px_36px_rgba(15,23,42,0.12)] backdrop-blur">
           {primaryCtaIsInternal ? (
             <Link

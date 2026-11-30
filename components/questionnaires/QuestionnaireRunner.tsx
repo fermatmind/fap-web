@@ -10,7 +10,7 @@ import { hasTraditionalOfficeTool, hasTraditionalRelationshipSix, hasTraditional
 import { hasTraditionalDirectional } from "@/lib/i18n/traditionalDirectionalPaths";
 import { hasTraditionalArchetype } from "@/lib/i18n/traditionalArchetypePaths";
 import { useQuestionnaireDisplayCopy } from "./TraditionalQuestionnaireCopy";
-import { QuestionnaireSevenSinsOverview, SevenSinsNextAssessments, SevenSinsScoreDetails } from "./QuestionnaireSevenSinsOverview";
+import { QuestionnaireSevenSinsOverview, SevenSinsBigFiveCta, SevenSinsNextAssessments, SevenSinsScoreDetails } from "./QuestionnaireSevenSinsOverview";
 import { useQuestionnaireTake, QuestionnaireLegacyControl } from "./QuestionnaireTakeContext";
 import { QuestionnaireTakeOptions } from "./QuestionnaireTakeOptions";
 import { QuestionnaireChoiceInteraction } from "./QuestionnaireChoiceInteraction";
@@ -283,6 +283,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
       {miniVirtues?.model === "dual" ? <>
         <QuestionnaireSevenSinsOverview result={miniVirtues} locale={locale} headingRef={heading} />
         <SevenSinsPersonalCard result={miniVirtues} locale={locale} formCode={quiz.source.formCode} onRetake={() => start()} />
+        <SevenSinsBigFiveCta locale={locale} />
         <SevenSinsScoreDetails result={miniVirtues} locale={locale} />
       </> :
       <h2 ref={heading} tabIndex={-1} className={honor ? "sr-only" : "text-3xl font-semibold leading-tight outline-none [overflow-wrap:anywhere] scroll-mt-24"}>{miniVirtues ? (zh ? "七宗罪与七美德测试结果" : "Seven Sins and Virtues: Your Results") : profile?.title[locale] ?? quiz.resultHeading?.[locale] ?? (zh ? displayText(`${quiz.title.zh}：完整结果`) : `${quiz.title.en}: your complete result`)}</h2>}

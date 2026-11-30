@@ -76,6 +76,21 @@ describe("analytics consent page view replay contract", () => {
     expect(hoisted.initAnalytics).toHaveBeenCalledTimes(3);
   });
 
+  it("reserves the measured assessment banner space and releases it after a choice", async () => {
+    const box = vi.spyOn(HTMLElement.prototype, "getBoundingClientRect")
+      .mockReturnValue(new DOMRect(25, window.innerHeight - 154, 340, 142));
+    const property = "--fm-assessment-cookie-clearance";
+    try {
+      render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
+      const root = document.documentElement;
+      expect(root.style.getPropertyValue(property)).toBe("162px");
+      fireEvent.click(screen.getByTestId("cookie-banner-decline"));
+      await waitFor(() => expect(root.style.getPropertyValue(property)).toBe(""));
+    } finally {
+      box.mockRestore();
+    }
+  });
+
   it("does not replay page view after denied consent", async () => {
     const cookie = vi.spyOn(document, "cookie", "set");
     vi.spyOn(document, "cookie", "get").mockReturnValue("fm_uv_consent=1");

@@ -9,10 +9,15 @@ import { TRADITIONAL_QUIZ_PATH } from "@/lib/i18n/traditionalRoutes";
 import { Wave2aHonorCard } from "@/components/questionnaires/Wave2aHonorCard";
 import { ResultCoreBridge } from "@/components/questionnaires/ResultCoreBridge";
 import { archetypeRunnerUp } from "@/lib/questionnaires/archetypeResultCard";
+import { recordEntertainmentActivity, type ActivityAction } from "@/lib/entertainment/activity";
 import { ChiikawaReading } from "./ChiikawaReading";
 
 const entry = `/zh-TW${TRADITIONAL_QUIZ_PATH}`;
 const button = "min-h-11 rounded-full bg-slate-900 px-6 py-3 font-semibold text-white disabled:opacity-40";
+function record(action: ActivityAction) {
+  recordEntertainmentActivity(quiz.slug, quiz.version, "zh-TW", action);
+}
+
 export function ChiikawaTake() {
   const [answers, setAnswers] = useState<QuestionnaireAnswers>({});
   const [position, setPosition] = useState(0), [submitted, setSubmitted] = useState(false);
@@ -21,13 +26,39 @@ export function ChiikawaTake() {
   const score = scoreArchetypeQuestionnaire(quiz, answers);
   const question = quiz.questions[position];
   useEffect(() => { heading.current?.focus(); }, [position, submitted]);
+  const entered = useRef(false);
+  const finished = useRef(false);
+  const viewed = useRef(false);
+  useEffect(() => {
+    if (entered.current) return;
+    entered.current = true;
+    record("start");
+  }, []);
+  useEffect(() => {
+    if (!submitted || viewed.current) return;
+    viewed.current = true;
+    record("result_view");
+  }, [submitted]);
   function next() {
+    if (finished.current) return;
     if (!answers[question.id]) { setMessage(ui.choose["zh-TW"]); return; }
     setMessage("");
-    if (position === quiz.questions.length - 1) setSubmitted(true);
-    else setPosition(position + 1);
+    if (position === quiz.questions.length - 1) {
+      if (score.status !== "complete") return;
+      finished.current = true;
+      record("complete");
+      setSubmitted(true);
+    } else setPosition(position + 1);
   }
-  function retake() { setAnswers({}); setPosition(0); setSubmitted(false); setMessage(""); }
+  function retake() {
+    finished.current = false;
+    viewed.current = false;
+    setAnswers({});
+    setPosition(0);
+    setSubmitted(false);
+    setMessage("");
+    record("start");
+  }
   const matched = score.status === "complete" ? quiz.profiles.filter(profile => score.profileIds.includes(profile.id)) : [];
   const runner = score.status === "complete" ? archetypeRunnerUp(quiz, score) : undefined;
   if (score.status === "unavailable" || score.status === "invalid") return <p role="alert">{ui.unavailable["zh-TW"]}</p>;
@@ -36,6 +67,7 @@ export function ChiikawaTake() {
     {submitted && score.status === "complete" ? <>
       <h1 ref={heading} tabIndex={-1} className="sr-only">{quiz.resultHeading!["zh-TW"]}</h1>
       <Wave2aHonorCard slug="chiikawa" locale="zh-TW" onRetake={retake}
+        onShare={method => recordEntertainmentActivity(quiz.slug, quiz.version, "zh-TW", "share", "single", method)}
         matches={matched.map(profile => ({ id: profile.id, name: profile.title["zh-TW"].split("：")[0] }))}
         runnerUp={quiz.profiles.find(profile => profile.id === runner?.id)?.title["zh-TW"].split("：")[0]} />
       <p className="leading-8">{ui.resultNote["zh-TW"]}</p>
