@@ -23,3 +23,9 @@ export function encyclopediaAlternates(entry: (typeof manifest.entries)[number])
 export function jungLegacyRedirect(pathname: string) {
   return redirects.find(row => row.source === pathname.replace(/\/$/, ""));
 }
+
+export function publishedJungArchetypes() {
+  return manifest.entries.filter(entry =>
+    entry.family === "jung-archetypes" && entry.term === "term" && entry.status === "published",
+  );
+}

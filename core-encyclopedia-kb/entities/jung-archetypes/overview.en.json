@@ -5,46 +5,52 @@
     {
       "id": "CB-J1",
       "source": "jung",
-      "question": "Where did the modern twelve-archetype framework come from?",
+      "question": "How did FermatMind organize the twelve archetypes for this guide?",
       "text": "Jung’s Collected Works, volume 9i, describes archetypes and the collective unconscious. Carol S. Pearson organized a modern twelve-archetype framework for personal development in 1991. Margaret Mark and Pearson applied it to branding in 2001. FermatMind’s 48 questions use a reflection framework for recent roles. Scores apply to this questionnaire alone.",
       "steps": [
-        "Read Jung for the collective unconscious",
-        "Read Pearson for the developmental framework",
-        "Read Mark and Pearson for branding"
+        "Locate Jung’s vocabulary in CW 9i",
+        "Trace the twelve-role model to Pearson’s personal development book",
+        "Use the branding book’s grouping to read the table above"
+      ],
+      "supportingSources": [
+        "pearson",
+        "mark",
+        "jung48"
       ]
     },
     {
       "id": "CB-J2",
-      "source": "pearson",
-      "question": "What separates caring from anxious appeasement?",
-      "text": "In the modern twelve-archetype framework, the Caregiver story describes support that responds to a real need while leaving room to decline or renegotiate. Anxious appeasement can look identical when someone accepts a request out of fear of rejection. To tell the two apart, look at freedom before agreeing, the scope of the help, and how the person feels afterward.",
+      "question": "How do I choose where to start in the table?",
+      "text": "Begin with the problem in a situation you remember. Caregiver and Hero might both stay late for the same project. One may be responding to a teammate who needs support. The other may be taking charge of a difficult task so the group can meet a deadline. Use the table to open both pages and compare the choices that followed.",
       "steps": [
-        "Ask what kind of help is wanted",
-        "Name the limit of your offer",
-        "Record pressure or expectations afterward"
-      ]
+        "Describe what needed to happen before anyone stayed late",
+        "Read the two archetypes that might explain the decision",
+        "Note the detail that would make you pick the other page"
+      ],
+      "editorialExample": true
     },
     {
       "id": "CB-J3",
-      "source": "pearson",
-      "question": "When does caring turn into overcommitment?",
-      "text": "In the Caregiver framework, well-bounded help starts with a clear request and ends at an agreed point. Under tighter shifts or a sudden request, overcommitment can look like taking responsibility without checking, skipping your own break, or keeping a silent score. Make one time-limited offer, handle the most urgent step, and return the decision to the other person.",
+      "question": "How do paired archetypes help me read a second example?",
+      "text": "Take a familiar activity that you do with other people, such as rehearsing for a concert. Listen for the motive behind shifting the plan. A Creator can suggest trying a new arrangement to improve the piece. A Ruler can change the schedule to give everyone the same chance to practise. The suggestion itself tells you less than what each person checks afterward.",
       "steps": [
-        "Notice repeated takeovers or skipped breaks",
-        "Agree to one bounded step",
-        "Hand back the decision when time is up"
-      ]
+        "Write down what the suggestion would change",
+        "Compare how an arrangement sounds with who gets rehearsal time",
+        "Read a second archetype when both motives might fit"
+      ],
+      "editorialExample": true
     },
     {
       "id": "CB-J4",
-      "source": "pearson",
-      "question": "What can the 48-question result tell you?",
-      "text": "FermatMind’s 48-question archetype result helps you reflect on stories you use to make sense of recent situations. Changes in roles, experience or stress can shift your answers. Keep close scores side by side. The result does not support clinical diagnosis, hiring, occupational competence judgments or personal salary forecasts. Compare two concrete episodes before treating a score as meaningful.",
+      "source": "jung48",
+      "question": "How should I use the 48-question result with this guide?",
+      "text": "Choose one role from your FermatMind 48-question result and find the related entry. Think of a specific situation where the motivation fits, then recall a moment that points in a different direction. Keep both in your notes. The questionnaire is for personal reflection. It cannot diagnose a condition, assess someone for hiring, establish job competence or predict an individual salary.",
       "steps": [
-        "Record the situation you had in mind",
-        "Keep close scores side by side",
-        "Look for a counterexample on another day"
-      ]
+        "Open one entry from your personal result",
+        "Compare decisions from two different settings",
+        "Bring the questions you still have to your personal notes"
+      ],
+      "editorialExample": true
     }
   ],
   "cues": [
@@ -88,7 +94,7 @@
         [
           "Discovery · Innocent",
           "Hope",
-          "Ignore risks",
+          "Doing something wrong",
           "Make the next step manageable",
           "Avoid bad news"
         ],
@@ -151,8 +157,19 @@
       ],
       "destinations": {
         "Stability · Caregiver": "/learn/jung-archetypes/caregiver",
-        "Discovery · Sage": "/learn/jung-archetypes/sage"
-      }
+        "Stability · Creator": "/learn/jung-archetypes/creator",
+        "Stability · Ruler": "/learn/jung-archetypes/ruler",
+        "Discovery · Innocent": "/learn/jung-archetypes/innocent",
+        "Discovery · Explorer": "/learn/jung-archetypes/explorer",
+        "Discovery · Sage": "/learn/jung-archetypes/sage",
+        "Change · Hero": "/learn/jung-archetypes/hero",
+        "Change · Rebel": "/learn/jung-archetypes/rebel",
+        "Change · Magician": "/learn/jung-archetypes/magician",
+        "Belonging · Everyperson": "/learn/jung-archetypes/everyperson",
+        "Belonging · Lover": "/learn/jung-archetypes/lover",
+        "Belonging · Jester": "/learn/jung-archetypes/jester"
+      },
+      "note": "FermatMind uses these four groups to organize the guide. Group membership follows Mark and Pearson’s 2001 branding book. The group labels and some archetype names follow this site’s glossary. The descriptions of motives and behavior are FermatMind’s editorial interpretations."
     }
   ],
   "faq": [
@@ -166,7 +183,7 @@
     },
     {
       "question": "What should I do with close scores?",
-      "answer": "Keep both as leads and compare events from different contexts before naming a primary pattern."
+      "answer": "Read every archetype within 6.25 points of the highest score together. All tied leaders are kept. If the highest and lowest scores are at most 6.25 points apart, the report shows no primary archetype."
     },
     {
       "question": "Can I use archetypes to screen for careers?",

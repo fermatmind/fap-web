@@ -4,9 +4,9 @@ import { PublicContentAssetRenderer } from "@/components/personality/PublicConte
 import { notFound } from "next/navigation";
 import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { careerEvidence, readEncyclopedia, sourceList } from "@/lib/encyclopedia/content";
+import { archetypeTerms, careerEvidence, readEncyclopedia, sourceList } from "@/lib/encyclopedia/content";
 import { seedGraph, seedMetadata, type Crumb } from "@/lib/encyclopedia/metadata";
-import { isEncyclopediaLocale, type EncyclopediaLocale } from "@/lib/encyclopedia/registry";
+import { isEncyclopediaLocale, publishedJungArchetypes, type EncyclopediaLocale } from "@/lib/encyclopedia/registry";
 import type { Seed, SeedPage } from "@/core-encyclopedia-kb/schemas/entities";
 import { CareerTaskVerificationCard } from "./CareerTaskVerificationCard";
 import { ScenarioReflectionBox } from "./ScenarioReflectionBox";
@@ -52,7 +52,7 @@ function Table({ table, locale }: { table: SeedPage["tables"][number]; locale: E
   return (
     <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
       <table className="w-full border-collapse text-left text-sm">
-        <caption className="bg-slate-100 px-4 py-4 text-left text-base font-bold text-slate-950">{table.caption}</caption>
+        <caption className="bg-slate-100 px-4 py-4 text-left text-base font-bold text-slate-950">{table.caption}{table.note && <span className="mt-2 block text-sm font-normal text-slate-700">{table.note}</span>}</caption>
         <thead className="border-b border-slate-200 bg-slate-50">
           <tr>{table.columns.map(column => <th key={column} scope="col" className="px-3 py-3 align-top font-semibold">{column}</th>)}</tr>
         </thead>
@@ -86,7 +86,12 @@ function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
   if (seed.family === "career-planning") return [career, holland, worksheet];
   if (seed.family === "jung-archetypes") return [
     link("/tests/jung-test", labels.jungTest),
-    ...(seed.id !== "overview" ? [link("/learn/jung-archetypes", labels.jung)] : []),
+    ...(seed.motive ? [
+      link("/learn/jung-archetypes", labels.jung),
+      ...publishedJungArchetypes()
+        .filter(entry => entry.motive === seed.motive && entry.slug !== seed.slug)
+        .map(entry => link(entry.path, archetypeTerms[entry.slug as keyof typeof archetypeTerms][locale])),
+    ] : []),
   ];
   return [
     link("/tests/enneagram-personality-test-nine-types", labels.enneaTest),
@@ -117,7 +122,13 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
   crumbs.push({ text: asset?.title ?? page.title, path: prefix + suffix });
   const jobs = careerEvidence(locale, seed.jobs);
   const evidenceProps = { locale, family: seed.family, slug: seed.slug, jobs, comparison: seed.comparison };
-  const sources = seed.citations.map(id => sourceList[id]);
+  const citation = (id: string) => id === "jung48"
+    ? { title: labels.jungTest, url: prefix + "/tests/jung-test" }
+    : sourceList[id];
+  const sources = seed.citations.map(citation);
+  const editorialNote = locale === "zh-TW" ? "情境與練習由費馬編輯設計。" :
+    locale === "zh" ? "情境与练习由费马编辑设计。" :
+    "FermatMind developed these examples and exercises.";
   const faq = [...(asset?.faq.filter(item => item.question && item.answer) ?? []), ...page.faq]
     .filter((item, index, items) => items.findIndex(candidate =>
       candidate.question.trim().toLowerCase() === item.question.trim().toLowerCase()) === index);
@@ -156,7 +167,15 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
               <ol className="mt-3 list-decimal space-y-2 pl-6">
                 {block.steps.map(step => <li key={step}>{step}</li>)}
               </ol>
-              <a className="mt-3 inline-block text-sm text-sky-800 underline" href={sourceList[block.source].url}>{sourceList[block.source].title}</a>
+              {block.editorialExample && <p className="mt-3 text-sm text-slate-600" data-editorial-example>{editorialNote}</p>}
+              {block.source && (block.supportingSources
+                ? <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+                    {[block.source, ...block.supportingSources].map(id => {
+                      const source = citation(id);
+                      return <a key={id} className="text-sm text-sky-800 underline" href={source.url}>{source.title}</a>;
+                    })}
+                  </div>
+                : <a className="mt-3 inline-block text-sm text-sky-800 underline" href={citation(block.source).url}>{citation(block.source).title}</a>)}
             </section>
           ))}
           {jobs.length > 0 && <CareerTaskVerificationCard {...evidenceProps} />}
@@ -164,6 +183,8 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
           <section className="rounded-2xl bg-slate-50 p-5">
             <h2 className="text-xl font-bold">{labels.tests}</h2>
             <p className="mt-2 leading-7">{labels.neutral}</p>
+            {page.testDisplayName && locale === "zh-TW" &&
+              <p className="mt-2 text-sm leading-6">在費馬繁體中文測驗頁上，這個原型顯示為「{page.testDisplayName}」。</p>}
             <ul className="mt-3 grid gap-1 sm:grid-cols-2">
               {referenceLinks(seed, locale).map(link => <li key={link.href}><a className="inline-flex min-h-11 items-center underline" href={link.href}>{link.label}</a></li>)}
             </ul>

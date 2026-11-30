@@ -15,10 +15,14 @@ const glossary = JSON.parse(await readFile(new URL("../terminology/trilingual-gl
 const legacyInterest = JSON.parse(await readFile(new URL("../../lib/career/interestRelease.json", import.meta.url), "utf8"));
 const traditionalInterest = JSON.parse(await readFile(new URL("../../lib/career/interestRelease.zh-TW.json", import.meta.url), "utf8"));
 const provenance = JSON.parse(await readFile(new URL("../evidence-shards/seed-provenance.json", import.meta.url), "utf8"));
-const states = ["zh-TW/career/interests/s", "zh/career/interests/sia",
-  "en/learn/career-planning/career-change-risk-ladder", "zh/learn/jung-archetypes",
-  "zh/learn/jung-archetypes/caregiver", "en/learn/jung-archetypes/sage",
-  "zh-TW/personality/enneagram/type-4", "en/personality/enneagram/wings/4w5"];
+const states = [
+  "zh/learn/jung-archetypes/everyperson",
+  "zh-TW/learn/jung-archetypes/hero",
+  "zh-TW/learn/jung-archetypes/creator",
+  "en/learn/jung-archetypes/rebel",
+  "en/learn/jung-archetypes/ruler",
+  "zh-TW/learn/jung-archetypes",
+];
 const taken = new Set(states.map(path => "/" + path));
 const canonicalOrigin = "https://fermatmind.com";
 const browser = await chromium.launch();
@@ -27,6 +31,7 @@ const results = [];
 const routes = new Map();
 const redirects = [];
 const absences = [];
+let learnSitemap;
 const fail = (path, label, details) => errors.push({ path, label, details });
 const expect = (assertion, path, label, details) => { if (!assertion) fail(path, label, details); };
 const request = path => fetch(new URL(path, origin), { redirect: "manual", signal: AbortSignal.timeout(45000) });
@@ -69,6 +74,7 @@ function collect() {
         job.dataset.interestJob, job.querySelector("h3 a").getAttribute("href"), job.querySelector("h3 a").textContent,
       ]),
     ])),
+    archetypeTableLinks: [...main.querySelectorAll("#evidence table a")].map(a => a.getAttribute("href")),
     cmsSections: [...main.querySelectorAll('[data-testid="public-content-section"]')].map(section => section.id),
     cmsLinks: [...main.querySelectorAll('[data-testid="enneagram-public-content-page"] a[href]')].map(a => [a.getAttribute("href"), a.textContent.trim()]),
     reviewVisible: !!main.querySelector('[data-testid="personality-public-review"]'),
@@ -100,8 +106,9 @@ try {
         const observed = await page.evaluate(collect);
         const result = { path, status: response?.status(), bytes: observed.bytes, api, graphCount: observed.graphCount,
           canonical: observed.canonical, robots: observed.robots, links: observed.links,
+          browserWidth: observed.screen[0], browserHeight: observed.screen[1], dpr: observed.screen[2],
           alternates: observed.alternates, faqCount: observed.faq.length, tables: observed.tables,
-          cueGap: observed.cueGap, directory: observed.directory, cmsSections: observed.cmsSections, reviewVisible: observed.reviewVisible,
+          cueGap: observed.cueGap, archetypeTableLinks: observed.archetypeTableLinks, directory: observed.directory, cmsSections: observed.cmsSections, reviewVisible: observed.reviewVisible,
           cookieTop: observed.cta.top, cookieBottom: observed.cta.bottom, bannerTop: observed.banner.top, noCookieTop: null, noCookieBottom: null };
         results.push(result);
         expect(response?.status() === 200, path, "HTTP 200", response?.status());
@@ -138,6 +145,7 @@ try {
               path, "market switch keeps canonical URL", market);
           }
         }
+        result.api = api;
         expect(api === 0 && observed.bytes <= 2560 && (entry.jobs.length === 0 ? observed.bytes === 0 : observed.bytes > 0), path, "evidence budget and requests", { api, bytes: observed.bytes });
         expect(observed.canonical === canonicalOrigin + path, path, "canonical", observed.canonical);
         expect(observed.robots?.includes("index") && observed.robots?.includes("follow") && !observed.robots.includes("noindex"),
@@ -150,6 +158,7 @@ try {
           path, "hreflang self and reciprocal targets", observed.alternates);
         const graph = observed.graph ?? [];
         const types = graph.map(n => n["@type"]);
+        result.datasetEmitted = types.includes("Dataset");
         expect(observed.graphCount === 1 && ["Organization", "WebSite", "WebPage", "BreadcrumbList", "Article", "FAQPage", entry.term === "set" ? "DefinedTermSet" : "DefinedTerm"].every(type => types.includes(type)) &&
           !types.includes("Dataset") && observed.tables >= 1, path, "SSR graph node counts", types);
         const ids = graph.map(n => n["@id"]);
@@ -157,8 +166,9 @@ try {
         const article = graph.find(n => n["@type"] === "Article");
         expect(article?.citation?.length >= 1, path, "Article citation", article?.citation);
         const faq = graph.find(n => n["@type"] === "FAQPage")?.mainEntity?.map(n => [n.name, n.acceptedAnswer.text]);
-        expect(types.filter(type => type === "FAQPage").length === 1 &&
-          observed.faq.length >= 4 && JSON.stringify(faq) === JSON.stringify(observed.faq), path, "FAQ parity", observed.faq.length);
+        result.faqSchemaAligned = types.filter(type => type === "FAQPage").length === 1 &&
+          observed.faq.length >= 4 && JSON.stringify(faq) === JSON.stringify(observed.faq);
+        expect(result.faqSchemaAligned, path, "FAQ parity", observed.faq.length);
         if (entry.family === "enneagram") {
           expect(observed.cmsSections.length === (entry.id === "type4" ? 9 : 6), path, "CMS chapter retention", observed.cmsSections);
           expect(observed.cmsLinks.some(([url]) => url === "/" + locale + "/tests/enneagram-personality-test-nine-types"),
@@ -166,6 +176,18 @@ try {
           if (locale !== "en") {
             expect(!observed.cmsLinks.some(([, label]) => label === "Type 5") &&
               observed.links.includes("/" + locale + "/personality/enneagram/type-5"), path, "localized Type 5 link");
+          }
+        }
+        if (entry.family === "jung-archetypes") {
+          const peers = manifest.entries.filter(other => other.family === entry.family && other.term === "term");
+          if (entry.term === "set") {
+            expect(observed.archetypeTableLinks.length === 12 && peers.every(peer => observed.archetypeTableLinks.includes(peer.canonicalPaths[locale])),
+              path, "all 12 archetypes linked from overview", observed.archetypeTableLinks);
+          } else {
+            const adjacent = peers.filter(peer => peer.motive === entry.motive && peer.id !== entry.id);
+            expect(adjacent.length === 2 && adjacent.every(peer => observed.links.includes(peer.canonicalPaths[locale])),
+              path, "two same-motive links", observed.links);
+            expect(entry.jobs.length === 0 && observed.bytes === 0, path, "reflection without career cards", observed.bytes);
           }
         }
         const expectedDirectory = entry.id === "s" ? { exact: legacyInterest.topics.s.exact, related: legacyInterest.topics.s.related } : entry.id === "sia" ? provenance.siaPermutationSlugs : {};
@@ -185,6 +207,9 @@ try {
           }
           expect(locale === "en" ? size >= 48 && size <= 75 : size >= 95 && size <= 145, path, block, size);
         }
+        for (const group of Object.values(observed.directory)) {
+          for (const [, href] of group) routes.set(href, null);
+        }
         for (const link of observed.links) routes.set(link, null);
         expect(observed.anchorsOk, path, "internal fragments");
       } catch (e) {
@@ -193,7 +218,8 @@ try {
     }
   }
 
-  for (const path of ["/zh-TW/career/interests/sai", "/zh-TW/career/interests/xyz"]) {
+  for (const path of ["/zh-TW/career/interests/sai", "/zh-TW/career/interests/xyz",
+    "/zh/learn/jung-archetypes/everyman", "/zh-TW/learn/jung-archetypes/unknown"]) {
     const response = await request(path);
     const noGenericShell = !(await response.text()).includes("繁體中文測評");
     absences.push({ path, status: response.status, noGenericShell });
@@ -215,8 +241,8 @@ try {
     }
   }
   const all = [...routes.keys()];
-  for (let i = 0; i < all.length; i += 4) {
-    await Promise.all(all.slice(i, i + 4).map(async path => {
+  for (let i = 0; i < all.length; i += 6) {
+    await Promise.all(all.slice(i, i + 6).map(async path => {
       try {
         const status = await requestStatus(path);
         routes.set(path, status);
@@ -227,15 +253,18 @@ try {
   const sitemap = await request("/sitemaps/learn.xml");
   const xml = await sitemap.text();
   const learn = manifest.entries.filter(entry => entry.path.startsWith("/learn/")).flatMap(entry => Object.values(entry.canonicalPaths));
-  expect(sitemap.status === 200 && (xml.match(/<loc>/g) ?? []).length === 12 && (xml.match(/<xhtml:link /g) ?? []).length === 48 &&
-    (xml.match(/hreflang="zh-TW"/g) ?? []).length === 12 &&
-    learn.every(path => xml.includes("<loc>" + canonicalOrigin + path + "</loc>")), "/sitemaps/learn.xml", "12 accepted trilingual URLs", sitemap.status);
+  learnSitemap = { status: sitemap.status, count: (xml.match(/<loc>/g) ?? []).length, paths: learn };
+  expect(sitemap.status === 200 && (xml.match(/<loc>/g) ?? []).length === 42 && (xml.match(/<xhtml:link /g) ?? []).length === 168 &&
+    (xml.match(/hreflang="zh-TW"/g) ?? []).length === 42 &&
+    learn.every(path => xml.includes("<loc>" + canonicalOrigin + path + "</loc>")), "/sitemaps/learn.xml", "42 accepted trilingual URLs", sitemap.status);
   expect(await requestStatus("/sitemap-learn.xml") === 404, "/sitemap-learn.xml", "former top-level sitemap removed");
-  expect(results.length === 24, "portfolio", "all 24 rendered", results.length);
+  expect(results.length === 54 && results.filter(row => row.path.includes("/learn/jung-archetypes")).length === 39,
+    "portfolio", "all 54 rendered including 39 Jung pages", results.length);
+  expect(redirects.length === 37, "Jung redirects", "all 37 ready targets checked", redirects.length);
   for (const result of results) result.links = result.links.map(path => ({ path, status: routes.get(path) }));
 } finally {
   await browser.close();
-  await writeFile(join(out, "browser-verification.json"), JSON.stringify({ origin, results, redirects, absences, links: Object.fromEntries(routes), errors }, null, 2) + "\n");
+  await writeFile(join(out, "browser-verification.json"), JSON.stringify({ origin, results, redirects, absences, learn: learnSitemap, links: Object.fromEntries(routes), errors }, null, 2) + "\n");
 }
 assert.deepEqual(errors, []);
 console.log("All", results.length, "pages, both consent states and", routes.size, "unique internal links passed.");

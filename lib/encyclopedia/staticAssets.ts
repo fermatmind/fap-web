@@ -22,6 +22,36 @@ import page20 from "@/core-encyclopedia-kb/entities/riasec/combos/sia.zh.json";
 import page21 from "@/core-encyclopedia-kb/entities/riasec/singles/s.en.json";
 import page22 from "@/core-encyclopedia-kb/entities/riasec/singles/s.zh-TW.json";
 import page23 from "@/core-encyclopedia-kb/entities/riasec/singles/s.zh.json";
+import creatorZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/creator.zh.json";
+import creatorTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/creator.zh-TW.json";
+import creatorEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/creator.en.json";
+import rulerZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/ruler.zh.json";
+import rulerTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/ruler.zh-TW.json";
+import rulerEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/ruler.en.json";
+import innocentZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/innocent.zh.json";
+import innocentTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/innocent.zh-TW.json";
+import innocentEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/innocent.en.json";
+import explorerZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/explorer.zh.json";
+import explorerTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/explorer.zh-TW.json";
+import explorerEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/explorer.en.json";
+import heroZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/hero.zh.json";
+import heroTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/hero.zh-TW.json";
+import heroEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/hero.en.json";
+import rebelZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/rebel.zh.json";
+import rebelTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/rebel.zh-TW.json";
+import rebelEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/rebel.en.json";
+import magicianZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/magician.zh.json";
+import magicianTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/magician.zh-TW.json";
+import magicianEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/magician.en.json";
+import everypersonZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/everyperson.zh.json";
+import everypersonTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/everyperson.zh-TW.json";
+import everypersonEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/everyperson.en.json";
+import loverZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/lover.zh.json";
+import loverTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/lover.zh-TW.json";
+import loverEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/lover.en.json";
+import jesterZh from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/jester.zh.json";
+import jesterTw from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/jester.zh-TW.json";
+import jesterEn from "@/core-encyclopedia-kb/entities/jung-archetypes/archetypes/jester.en.json";
 import zhus from "@/core-encyclopedia-kb/evidence-shards/zh/us.2026-11.json";
 import zhtw from "@/core-encyclopedia-kb/evidence-shards/zh/tw.2026-11.json";
 import zhcn from "@/core-encyclopedia-kb/evidence-shards/zh/cn.2026-11.json";
@@ -57,6 +87,36 @@ export const localizedSeedFiles: Record<string, unknown> = {
   "s:en": page21,
   "s:zh-TW": page22,
   "s:zh": page23,
+  "creator:zh": creatorZh,
+  "creator:zh-TW": creatorTw,
+  "creator:en": creatorEn,
+  "ruler:zh": rulerZh,
+  "ruler:zh-TW": rulerTw,
+  "ruler:en": rulerEn,
+  "innocent:zh": innocentZh,
+  "innocent:zh-TW": innocentTw,
+  "innocent:en": innocentEn,
+  "explorer:zh": explorerZh,
+  "explorer:zh-TW": explorerTw,
+  "explorer:en": explorerEn,
+  "hero:zh": heroZh,
+  "hero:zh-TW": heroTw,
+  "hero:en": heroEn,
+  "rebel:zh": rebelZh,
+  "rebel:zh-TW": rebelTw,
+  "rebel:en": rebelEn,
+  "magician:zh": magicianZh,
+  "magician:zh-TW": magicianTw,
+  "magician:en": magicianEn,
+  "everyperson:zh": everypersonZh,
+  "everyperson:zh-TW": everypersonTw,
+  "everyperson:en": everypersonEn,
+  "lover:zh": loverZh,
+  "lover:zh-TW": loverTw,
+  "lover:en": loverEn,
+  "jester:zh": jesterZh,
+  "jester:zh-TW": jesterTw,
+  "jester:en": jesterEn,
 };
 
 export const staticEvidenceShards = {
