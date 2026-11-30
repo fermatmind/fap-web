@@ -56,7 +56,8 @@ describe("career three-surface navigation contract", () => {
     expect(source).toContain("buildFAQPageJsonLd");
     expect(source).toContain("buildItemListJsonLd");
     expect(source).toContain('id="faq"');
-    expect(source).toContain("职业规划：找方向、比较职业与行动复盘");
+    expect(source).toContain('id="career-planning-steps"');
+    expect(source).toContain("职业规划四步：定目标、查任务、试做与复盘");
     expect(source).not.toContain("listCareerJobs");
     expect(source).not.toContain("92% 匹配");
   });
