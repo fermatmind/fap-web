@@ -231,7 +231,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
 
       <section aria-label={copy.mapTitle} className="mx-auto grid max-w-4xl grid-cols-2 gap-2 lg:grid-cols-4" data-testid="career-tests-selection-map">
         {copy.assessmentMap.map((item) => (
-          <div key={item.path} className="space-y-1 rounded-xl border border-slate-200 bg-white p-2.5 sm:p-4">
+          <div key={item.path} className="space-y-1 rounded-xl border border-slate-200 bg-white p-2 sm:p-4">
             <h2 className="m-0 text-sm font-semibold leading-snug">{item.goal}</h2>
             {item.path === "/tests/holland-career-interest-test-riasec" && locale === "zh" ? (
               <TrackedEntryCtaLink href={withLocale(item.path)} eventName="continue_exploration"

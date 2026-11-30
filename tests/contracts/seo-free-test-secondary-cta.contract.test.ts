@@ -32,7 +32,10 @@ describe("SEO-FREE-TEST-SECONDARY-CTA-04 contract", () => {
   });
 
   it("updates natural career and personality entry CTAs without touching result-page report semantics", () => {
-    expect(read("app/(localized)/[locale]/career/tests/page.tsx")).toContain("开始霍兰德职业兴趣免费测试");
+    const careerTests = read("app/(localized)/[locale]/career/tests/page.tsx");
+    expect(careerTests).toContain('test: "霍兰德职业兴趣测试（60 题）", path: "/tests/holland-career-interest-test-riasec"');
+    expect(careerTests).toContain('test: "霍蘭德職業興趣測驗（60 題）", path: "/tests/holland-career-interest-test-riasec"');
+    expect(careerTests).toContain("费马霍兰德 60 题可免费完成");
     expect(read("app/(localized)/[locale]/personality/page.tsx")).toContain("开始 MBTI 免费测试");
     expect(read("components/personality/PersonalityMobileDecisionBar.tsx")).toContain("开始 MBTI 免费测试");
     expect(read("app/(localized)/[locale]/topics/[slug]/page.tsx")).toContain("开始 MBTI 免费测试");
