@@ -1,0 +1,642 @@
+{
+  "pairId": "facilities-managers-vs-receptionists-and-information-clerks",
+  "locale": "zh",
+  "title": "设施经理 vs 前台接待与信息文员：入口临时停用，谁核改道，谁通知来访人？",
+  "shortTitle": "设施经理 vs 前台接待与信息文员",
+  "description": "比较设施经理确认入口状态与企业前台维护预约、访客指引及个人信息的职责。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "访客按旧邮件来到西门，门口却已经围起来。设施经理要确认可用入口和生效时段，前台要在核获批指引后更新预约，并把访客遇到的例外传回。喜欢处理资产状态和维修进度，先看设施；喜欢当面解释、协调来访与留接收回执，先看前台。查谁能更新通道，谁可收集哪些个人信息。",
+    "roleA": {
+      "badgeTitle": "设施经理",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "企业设施运营、楼宇设施经理、设施工程管理",
+      "keywords": "工单、巡检、维保"
+    },
+    "roleB": {
+      "badgeTitle": "前台接待与信息文员",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "行政前台、园区接待、服务台信息文员",
+      "keywords": "预约、指引、接收"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "设施岗有权核开放时段或只发工程意见？施工围挡、替代入口和复验结果在哪个系统？",
+      "前台实际兼哪些任务？遇身份核验、访问权限或需要协助的访客，按哪个角色和渠道升级？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "从施工工单到预约变更",
+    "summary": "设施给可用场地和生效时段。前台用两条预约的时间核适用入口，并收回执。",
+    "ariaLabel": "设施经理与前台接待与信息文员职责流程",
+    "leftZoneTitle": "设施经理",
+    "leftSteps": [
+      {
+        "title": "开工前核",
+        "detail": "明确编号、施工与停用"
+      },
+      {
+        "title": "查替代",
+        "detail": "把路口和可用起始记录清楚"
+      },
+      {
+        "title": "复验后报",
+        "detail": "经授权更新恢复状态"
+      }
+    ],
+    "centerZoneTitle": "西门临时停用",
+    "upperBridge": {
+      "title": "设施发布状态",
+      "line1": "查正式维保和复验",
+      "line2": "留有效的替代入口"
+    },
+    "lowerBridge": {
+      "title": "前台对照预约",
+      "line1": "按时间和人群给指引",
+      "line2": "最小字段并保留回执"
+    },
+    "rightZoneTitle": "前台接待与信息文员",
+    "rightSteps": [
+      {
+        "title": "查预约",
+        "detail": "核时点和现场接待范围"
+      },
+      {
+        "title": "给指引",
+        "detail": "按批准内容向预约方发送"
+      },
+      {
+        "title": "回异常",
+        "detail": "留回执并升级新的问题"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看场地状态和访客接待",
+    "summary": "本页比较普通商务楼或园区里的两岗。医院导诊、酒店接待和实际保安职责都应按对应单位和角色另核。",
+    "roleAColumn": "设施经理",
+    "roleBColumn": "前台接待与信息文员",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "核心交付",
+        "roleA": "施工工单、现场位置及围挡、替代入口与生效窗口、复验和恢复记录。结果要能跟随现场更改回到哪一版和谁确认。",
+        "roleB": "来访预约、最终指引、接待记录和交接班待办。新旧通知不一致时保留确认和回执，超过授权的访问、交通或无障碍请求报负责人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具",
+        "roleA": "设施台账、工单系统、使用方通知清单、场地登记及维保复验单。问题可先定位到入口编号与施工状态。",
+        "roleB": "日历、公司电话、接待或访客系统、问答及交接班名单。实际该看哪些个人信息和怎样保管由制度确定。改道前确认当前通知在哪些渠道仍有同一旧版，例如邮件、短信或前台桌面话术，发新版本后补记谁还未收到。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "维保和装修可能排在非营业窗口，点位多会提高临时响应成本。门口提示已经挂出也可能要撤回重发，先查签认与现场处理人。",
+        "roleB": "多批预约撞在一起时，要接电话、当面答疑、通知接待部门，同时守保密和信息准确要求。问替班、长期站立、骚扰和投诉升级。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "路线和信息权限",
+        "roleA": "设施负责人按单位规则核可用通道、适用条件与复验，授权人员维护状态。对开放时段存在疑问要报，不能以口头代替确认。变更需要给前台一份无需看施工细节也能转述的说明，列入口、时段、有效日期及无法通行时找谁。",
+        "roleB": "前台在获准范围里传达指引、核预约和转接。入口恢复、通行例外及更大范围个人信息采集另由有权人核，前台不自行授权。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分界",
+        "roleA": "物业工程管培样本列全日制大专及以上、工程或机电方向。实际设施岗另看工单、设施范围及设备责任。",
+        "roleB": "高校公开前台接待岗位可见大专样本，会务见习也有大专和检查报修工作。岗位会面向企业、产业园、医疗或酒店，实际资格按雇主。拿已有获批的模拟说明做实操时，能写给访客的版本与写给接待班的版本应分开。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "雇主和服务时段",
+        "roleA": "企业自持楼、园区物业、机构后勤及第三方服务商均可能设设施岗位。集中施工时会跨部门协调。",
+        "roleB": "写字楼、企业大堂、展厅、客户中心或外包接待团队。看固定班、综合班与节假日接待，核工作语言及职责范围。企业礼宾可能兼会务和呼叫转接，设施维修安排则依场地服务负责，实际两组联系方式可能不同。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "转岗可沿用哪件事",
+        "roleA": "接待转设施可带访客动线反馈、沟通和交接经验，再补工单、资产、通过条件及安全边界。",
+        "roleB": "设施转前台可带场地熟悉和应急报告，练口头解释、预约变更、字段最少及例外升级。不必在前台承担设备操作。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "入口可用与预约通知各有一个状态",
+    "summary": "设施侧需要拿到正式复验，接待侧须在旧邮件失效后发可以使用的指引。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "施工处有完工草案但无正式复验，前台已接到两笔预约，现行公告仍以乙为准。",
+    "triggerCaveat": "模拟中设施负责人决定恢复并由工单员更状态，接待主管批改道指引并由授权前台发送。",
+    "rows": [
+      {
+        "stage": "填状态",
+        "roleLabel": "设施经理",
+        "tone": "roleA",
+        "verifiedFacts": "批准入口状态有效。",
+        "openGaps": "正式维修回执及签复验。",
+        "actionAndApproval": "按设施权限核对，使前台能拿到可用信息。"
+      },
+      {
+        "stage": "核预约",
+        "roleLabel": "前台接待与信息文员",
+        "tone": "roleB",
+        "verifiedFacts": "两项预约时点可查。",
+        "openGaps": "通知待接待主管审核。",
+        "actionAndApproval": "按授权给适用指引。"
+      },
+      {
+        "stage": "查回执",
+        "roleLabel": "前台接待与信息文员",
+        "tone": "roleB",
+        "verifiedFacts": "按代号记录状态。",
+        "openGaps": "西门恢复尚未批准。",
+        "actionAndApproval": "不要提前改动入口状态，后续由设施更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "入口表注明有效起止时段和限制，预约记录能查何时给了哪一版；西门继续停用直到程序办完。",
+    "defenseLayerNote": "发现候选入口有新变化，前台先追源头并按程序报，现场是否开放只由对应权限人员确认。"
+  },
+  "payAndCerts": {
+    "title": "设施项目与接待排班怎么比报酬",
+    "summary": "先查雇主是不是设施服务外包，还是公司内部前台。雇主行业和服务范围不同，不能只看工作地点相同。",
+    "salaryHeading": "行业参照随雇主归类",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，房地产业非私营单位89,679元，私营单位53,338元；租赁和商务服务业110,162元、68,919元。表2与表5，同期全国人民币元每年，只用于雇主门类相符时的行业参照，不能计算两岗工资差。\n\n设施岗可拆固定、驻场或工程补贴、夜间维护和服务绩效；前台拆固定、班次与节假日、外语或服务绩效、通勤等。固浮比及项目换岗后的薪资看书面合同，不把派驻地点当实际雇主。接待服务可由企业自有行政提供，也可能作为物业服务的一项，问所在公司是否要求补位、按多岗计算绩效。\n\n同城同级统一试用、保底与工时。核设施的夜间到场、跨楼支援及应急总量，也核前台站岗时间、午休替班、临时会务及晚班交通。接待多任务时问哪些有明确考核及相应补偿。",
+    "certs": [
+      {
+        "name": "接待授权与隐私责任",
+        "officialScope": "个人信息处理有明确目的、最小必要范围和适用的合法处理条件。",
+        "workplaceBoundary": "前台受机构委托或授权，访客路线和时间可向相应人员传达，不随意把来访名单发给所有员工。",
+        "verificationTips": "查字段、通知口径、访问权限和接班材料保管。",
+        "officialLinks": [
+          {
+            "label": "中华人民共和国个人信息保护法",
+            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "note": "目的、最小必要、处理条件与保管"
+          }
+        ]
+      },
+      {
+        "name": "设施和作业权限",
+        "officialScope": "国家现行目录按工种与实际作业核考核持证。",
+        "workplaceBoundary": "看工单、发入口通知与执行设施作业是不同任务。施工和恢复分别查组织许可。",
+        "verificationTips": "核设施经理本人是否被要求操作，是否另委托有资格者。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发现行特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "2026-06-01施行，目录含电工作业与高处作业"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "培训考核与持证边界"
+          }
+        ]
+      },
+      {
+        "name": "组织服务与合同",
+        "officialScope": "采购文件对场地、会务和服务方有不同安排，各雇主是否混编要看合同。",
+        "workplaceBoundary": "普通企业接待、场地管理和实际保安服务分开核，额外职责如授权与登记必须明确。",
+        "verificationTips": "核岗位责任表、接受反馈后的升级人、复验与审批节点。",
+        "officialLinks": [
+          {
+            "label": "国家税务总局太仓市税务局机关物业采购需求",
+            "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+            "note": "合同服务范围、台账交接与使用方验收实例"
+          },
+          {
+            "label": "财政部办公厅办公物业采购标准",
+            "href": "https://www.mof.gov.cn/jrttts/202406/t20240607_3936777.htm",
+            "note": "财办库〔2024〕113号规范需求文件参考"
+          },
+          {
+            "label": "武汉财政局办公物业采购需求标准全文",
+            "href": "https://czj.wuhan.gov.cn/ZTZL/CZPFZL/202408/t20240821_2444402.html",
+            "note": "同文网页定位履约、设备运行和验收"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "班表",
+        "question": "前台午休交接、晚间来访和节假日会务怎么计？"
+      },
+      {
+        "label": "点位",
+        "question": "设施需要支援几个楼，临时到场及通勤如何算？"
+      },
+      {
+        "label": "职级",
+        "question": "独立交前台服务与独立提设施变更各凭什么定级？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周各留一份入口状态包和访客接待资料",
+    "summary": "用虚设方向、时段、预约编号与联系方式。只做文件判断，不收集真实身份、到访数据或实际楼层图。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "设施经理",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "对照公开办公物业需求，用简单位置编号做设施台账，给三个入口推送各自可用时间。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "做两张施工工单，保留范围、版本、期限和可用替选，写谁确认及状态为何待查。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "按公开验收示例做现场检查字段，给一个未签复验做挂起。让同伴用纸面资料定位生效时间。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交入口状态、复验链、通知发布和旧记录撤回方案，保留部分未知供下一班确认。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "前台接待与信息文员",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "读隐私条款及公开前台职责，写无真实个人资料的预约和接待一览，逐个标必须字段。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "给同一个入口变更做两份指引，分别给已预约和现场到访的虚拟人群，找出一处旧版本。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "模拟一名需要协助的虚拟访客，写服务请求、权限和升级回执，只用泛化编号。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交预约状态、通知生效时点、两份交接班记录，有条件的新指引由同伴核后改稿。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能栏看能否留可追的设施证据或接待回执，条件栏看能否接受临时改道、排班及信息责任。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "asset",
+        "track": "roleA",
+        "label": "能把入口状态追到工单",
+        "summary": "给题面编号和停止或恢复证据。",
+        "interviewQuestions": [
+          "谁发场地状态？"
+        ]
+      },
+      {
+        "id": "rerun",
+        "track": "roleA",
+        "label": "能解释复验缺口",
+        "summary": "对照施工回执和负责人签认。",
+        "interviewQuestions": [
+          "哪种施工需要第三方？"
+        ]
+      },
+      {
+        "id": "route",
+        "track": "roleB",
+        "label": "会把获批路线说清",
+        "summary": "按不同预约时间生成最小通知。",
+        "interviewQuestions": [
+          "谁批准临时告知？"
+        ]
+      },
+      {
+        "id": "visit",
+        "track": "roleB",
+        "label": "能给班组交接待办",
+        "summary": "用脱敏代号标已通知和待核。",
+        "interviewQuestions": [
+          "临时来访时找谁？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "night",
+        "track": "roleA",
+        "label": "能接受施工窗口",
+        "summary": "晚间或周末场地维修可能需要交接。",
+        "interviewQuestions": [
+          "是否要连续到场？"
+        ]
+      },
+      {
+        "id": "risk",
+        "track": "roleA",
+        "label": "接受证据不全保留停用",
+        "summary": "同时间可能多个入口待查。",
+        "interviewQuestions": [
+          "谁核应急替选？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "能处理排班及人流波动",
+        "summary": "核站岗、电话、会务和换班。",
+        "interviewQuestions": [
+          "忙时由谁分流？"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleB",
+        "label": "愿意按流程保管资料",
+        "summary": "不方便时也保留权限和最小字段。",
+        "interviewQuestions": [
+          "投诉和隐私事件怎样升级？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "设施岗有权核开放时段或只发工程意见？施工围挡、替代入口和复验结果在哪个系统？",
+      "前台实际兼哪些任务？遇身份核验、访问权限或需要协助的访客，按哪个角色和渠道升级？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟在两张来访卡上标替代入口",
+    "summary": "任选一轨，以下编号、接待与设施信息均为演练设定，仅纸面练习。无真实访客个人信息、不接楼控、不进现场。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "中华人民共和国个人信息保护法",
+        "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+        "note": "目的、最小必要、处理条件与保管"
+      },
+      {
+        "label": "国家税务总局太仓市税务局机关物业采购需求",
+        "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+        "note": "合同服务范围、台账交接与使用方验收实例"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周四十五点前回。批准入口状态表和来访指引均乙版。周五西门暂停使用。东门周五九点半开放，南门九点开放。来访甲九点一刻，来访乙十点。周四九点收到称西门恢复的丙稿，未批。西门缺签字复验与维保书面回执。\n\n题设设施负责人核复验和回执后批准西门恢复，授权工单员更新。接待主管批准修改预约指引，授权前台发送并记回执。只按预约甲乙代号写。甲只能选南门，乙可用东或南；办公方指定东门在已开放时优先承接，较早来访由南门接待。",
+    "taskA": {
+      "title": "设施轨 · 写可用入口状态",
+      "instruction": "交时间、两份乙版、丙稿、缺项、两时段的选择和批准链。"
+    },
+    "taskB": {
+      "title": "前台轨 · 写预约改道回执",
+      "instruction": "为甲乙写入口并说明理由，交已知状态、权限、时限和通知要求。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周四十五点前、两份乙版、周四九点丙未批；周五甲九点一刻南、乙十点东。",
+      "共用：西门停用，缺两证；设施负责人批、授权工单员更新；接待主管批、授权前台发与记录。",
+      "A轨：甲不能用九点半才开的东，乙按规则优先东。",
+      "A轨：证据齐并获批准之前西门保持停用。",
+      "B轨：预约只用代号，不收集其他信息。",
+      "B轨：前台按获批版本发送及记录。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周四十五点前，入口表与指引乙版，周四九点丙稿未批。周五甲九点一刻走南，乙十点走东。东九点半启用，甲赶不上，乙优先东。西门停用，缺签复验及维保书面回执，现仍停用，齐后设施负责人批、授权工单员更新。接待主管批指引，授权前台仅按代号发并记回执。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周四十五点前交。入口与指引乙版，周四九点丙稿未批。西门停用，缺签复验与维保书面回执。周五甲九点一刻选九点开的南，乙十点可用九点半开的东且优先。设施负责人批恢复、授权工单员更新；接待主管批指引，授权前台只按代号用获批指引发送并记回执。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "用职业档案区分设施故障与前台接待，记下你愿意承担的现场或访客责任，再用工作表提炼面试问题。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "设施经理",
+        "href": "/zh/career/jobs/facilities-managers"
+      },
+      {
+        "label": "前台接待与信息文员",
+        "href": "/zh/career/jobs/receptionists-and-information-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "园区前台和设施协调如何比待遇？",
+      "answer": "锁同城同级及同一用工形式，拆固定、夜班、驻场和实际工作量，书面核固浮比。设施问独立验收怎样定级，前台问能否独立维护预约和负责例外，单纯值守不能推职级。把试用、保底、实际工时和通勤按一年核。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年能让 AI 直接改来访入口吗？",
+      "answer": "在飞书访客大师支持修改的办公点，经授权的接待人员可以更新已获批的到访时间或地点，系统按规则发短信。入口能否开放及替代路线由设施确认，接待主管批准指引，前台按授权处理预约和通知。接待只使用必要的访客资料。"
+    },
+    {
+      "id": "status",
+      "question": "施工队说完工，能马上回复西门开了吗？",
+      "answer": "先查物业或设施是否已确认复验、启用和生效时段。施工方自报可成为跟进线索，前台转述获批信息。现场找不到有效标识时，可按制度联系负责部门核实；不要把施工方报表中的估计时间确定成对所有访客生效的预约安排。"
+    },
+    {
+      "id": "privacy",
+      "question": "前台为什么不能在群里发全部访客信息？",
+      "answer": "个人信息处理要限定目的、范围及权限。应按组织授权向必要人员交接，对外指引一般可用入口、日期、预约代号等足够字段。"
+    },
+    {
+      "id": "move",
+      "question": "做前台如何转设施？",
+      "answer": "带一份脱敏或虚设的改道与报修闭环，补设备台账、巡检、验收和工单逻辑。面试确认是否进现场和是否需按实际作业持证。"
+    },
+    {
+      "id": "boundary",
+      "question": "前台可以替访客决定特殊通行吗？",
+      "answer": "按单位服务和访问流程，先说明已核的常规路线，例外请求交指定负责人。实际是否允许特定通行需经授权确认。通过门禁与使用场地不是同一个环节，若预约登记只显示已通知，也要依规定把需要的协助单交对应岗位。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "reception",
+      "title": "接待、隐私与具体用人",
+      "links": [
+        {
+          "label": "中华人民共和国个人信息保护法",
+          "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+          "note": "目的、最小必要、处理条件与保管"
+        },
+        {
+          "label": "高校公开河北宾馆集团前台接待岗位",
+          "href": "https://jy.sjziei.edu.cn/job/view/id/2386524",
+          "note": "用人样本，前台接待大专，酒店实例"
+        },
+        {
+          "label": "武汉人社公开会务见习",
+          "href": "https://rsj.wuhan.gov.cn/wechat/zpxx/sxjx/202503/t20250307_2548663.html",
+          "note": "大专及会议接待、报修工作"
+        },
+        {
+          "label": "长治滨湖文旅服务中心岗位招聘",
+          "href": "https://rsj.changzhi.gov.cn/ldlsc/qyzp/202609/t20260907_3203073.html",
+          "note": "市人社雇主样本，接待或一线安保岗位"
+        },
+        {
+          "label": "国家税务总局太仓市税务局机关物业采购需求",
+          "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+          "note": "合同服务范围、台账交接与使用方验收实例"
+        },
+        {
+          "label": "财政部办公厅办公物业采购标准",
+          "href": "https://www.mof.gov.cn/jrttts/202406/t20240607_3936777.htm",
+          "note": "财办库〔2024〕113号规范需求文件参考"
+        },
+        {
+          "label": "武汉财政局办公物业采购需求标准全文",
+          "href": "https://czj.wuhan.gov.cn/ZTZL/CZPFZL/202408/t20240821_2444402.html",
+          "note": "同文网页定位履约、设备运行和验收"
+        },
+        {
+          "label": "南宁税务局办公物业采购项目",
+          "href": "https://guangxi.chinatax.gov.cn/nanning/tzgg/xjtzgg/202601/P020260119623921850387.pdf#page=86",
+          "note": "工程主管与接待人员配备条件，项目实例"
+        },
+        {
+          "label": "故障与会务岗位的北京公共资源物业采购样本",
+          "href": "https://ggzyfw.beijing.gov.cn/cmsbj/u/cms/cn.gov.bjggzyfw.www/202601/19160540czx4.pdf#page=38",
+          "note": "政府采购需求实例"
+        },
+        {
+          "label": "飞书访客大师官方帮助",
+          "href": "https://www.feishu.cn/hc/zh-CN/articles/041088185880-%E8%AE%BF%E5%AE%A2%E5%A4%A7%E5%B8%88%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98",
+          "note": "支持修改的办公点，预约时间或地点变更后按规则发短信"
+        }
+      ]
+    },
+    {
+      "id": "facility",
+      "title": "设施、工作权限与薪资",
+      "links": [
+        {
+          "label": "湖南机电职业技术学院发布鸿荣源物业招聘",
+          "href": "https://www.hnjdzy.edu.cn/zhinengzb/contents/1507/660.html",
+          "note": "工程管培大专及以上及专业要求"
+        },
+        {
+          "label": "江门市公开办公物业采购需求",
+          "href": "https://www.jiangmen.gov.cn/bmpd/jmszwfwsjglj/zwgk/tzgg/content/post_3325277.html",
+          "note": "派驻各主管分工及项目经理用人评价"
+        },
+        {
+          "label": "中海物业设施工程管理招聘",
+          "href": "https://job.haut.edu.cn/module/position_details/id-474423/nid-6014",
+          "note": "河南工业大学雇主样本，本科及以上"
+        },
+        {
+          "label": "应急管理部高层民用建筑消防安全规定",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202106/t20210621_405573.shtml",
+          "note": "2021年8月施行，限高层民用建筑"
+        },
+        {
+          "label": "中国政府网安全生产法公开正文",
+          "href": "https://www.mem.gov.cn/fw/flfgbz/fg/202107/t20210716_416558.shtml",
+          "note": "单位及人员责任、作业培训"
+        },
+        {
+          "label": "应急管理部等印发现行特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026-06-01施行，目录含电工作业与高处作业"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "培训考核与持证边界"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

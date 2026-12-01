@@ -1,0 +1,677 @@
+{
+  "pairId": "facilities-managers-vs-security-management-specialists",
+  "locale": "zh",
+  "title": "设施经理 vs 安全管理专员：临时接待区要启用，谁确认场地，谁确认安保交岗？",
+  "shortTitle": "设施经理 vs 安全管理专员",
+  "description": "比较设施经理和实体安全管理专员的场地交付、整改、培训记录与运营权限。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "临时接待区的场地签字到了，晚班却还没确认使用新登记表。设施经理要写清桌面、通道和维保状态，安全管理专员要核风险评估、整改和各班交接。喜欢把空间和设备交成可使用状态，先看设施；喜欢把制度、培训和问题跟到底，先看实体安保管理。本页不把保安员、消防设施操作或安全生产管理职位归进同一身份。",
+    "roleA": {
+      "badgeTitle": "设施经理",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "企业设施运营经理、楼宇设施经理",
+      "keywords": "工单、巡检、维保"
+    },
+    "roleB": {
+      "badgeTitle": "安全管理专员",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "实体安保专员、园区安保管理或秩序主管；明确岗位边界",
+      "keywords": "风险评估、培训、整改"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "设施在改造或临时启用前要交哪些检查和签认？维护、消防与使用权由谁核？",
+      "安全管理岗位做风险评估和复核，还是直接执行保安服务？谁批准规程、岗前培训、整改与开放？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "从设施交付到安保接班",
+    "summary": "一个状态说场地可交，一个状态说班组流程已核。运营负责人看两项证据后决定启用。",
+    "ariaLabel": "设施经理与安全管理专员职责流程",
+    "leftZoneTitle": "设施经理",
+    "leftSteps": [
+      {
+        "title": "核交付",
+        "detail": "查场地单及现行工单"
+      },
+      {
+        "title": "标限制",
+        "detail": "记录已知用途与不能延伸的范围"
+      },
+      {
+        "title": "交运营",
+        "detail": "说明已签和仍待批准的事项"
+      }
+    ],
+    "centerZoneTitle": "临时接待区",
+    "upperBridge": {
+      "title": "设施核场地",
+      "line1": "留台账、工单与签认",
+      "line2": "交使用限制给运营"
+    },
+    "lowerBridge": {
+      "title": "安保核班组",
+      "line1": "查现行表单和真实回执",
+      "line2": "交整改后复核意见"
+    },
+    "rightZoneTitle": "安全管理专员",
+    "rightSteps": [
+      {
+        "title": "查旧表",
+        "detail": "确认各班引用及最小字段"
+      },
+      {
+        "title": "查演练",
+        "detail": "补晚班回执并让负责人复核"
+      },
+      {
+        "title": "报启用",
+        "detail": "将两类证据交运营审核"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看设施是否就绪和安保能否接班",
+    "summary": "设施与实体安保都可能查同一个区域。岗位名称带安全时先确认范围是实体安保、生产安全、消防还是数据与信息安全。",
+    "roleAColumn": "设施经理",
+    "roleBColumn": "安全管理专员",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "核心交付",
+        "roleA": "场地交付单、设备台账、维保工单、可用状态和待检查字段。将现场用途、工单和维修记录连起来，供运营方复核。",
+        "roleB": "风险评估、整改清单、培训或班组交岗记录及复核结论。需要能说明哪项措施存在、哪些班组已知悉，以及还缺谁复核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具",
+        "roleA": "看维护台账、工单、场地交付和服务工程资料。需要给负责人可核的场地范围、现场状态和与批准版本的差异。",
+        "roleB": "用风险清单、值班交接、培训记录和应急预案，标明审核权限及资料最小必要字段。执行人员具体程序以真实单位授权为准。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "整改完成也可能要等供应商复验，楼宇维护排在非营业时会要求响应。多点位设施故障重叠时容易遇到临时调班。",
+        "roleB": "要跟多个班次检查制度是否实际执行，通知、培训照片及签到只能说明部分事实。值守协作和事件复盘可能发生在班后，报告授权限制更严格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "谁能签场地、安保和启用",
+        "roleA": "设施负责人在组织权限内核场地，专业操作另有作业证、培训及安全要求。场地交付提供一个条件，运营方是否启用仍依实际安排。",
+        "roleB": "专员形成安保复核供运营批准。保安服务公司许可、自聘保安备案与从事保安员工作取证各有规则；能做风险记录不自动取得巡查或检查权限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "高校发布设施相关工程管培样本列全日制大专及以上以及工程、机电等方向；普通设施经理看规模、工单和维保经验。",
+        "roleB": "上海政府发布的物业保安经理样本列大专及以上及三年以上物业保安管理经验。内蒙古办公物业采购另列安保主管、安保人员的差别，按项目核证。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "雇主与周期",
+        "roleA": "自营办公楼、产业园、工厂行政设施团队或外包设施管理公司。节奏随维护、紧急事件和改造交接变化。",
+        "roleB": "企业园区、场馆、物业秩序管理及保安服务企业可设实体安保职责。核是多点位制度审核、班组管理或夜间值班。",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "转岗带什么材料",
+        "roleA": "从安保转设施可带风险与整改跟踪，再补设备状态、维保和场地交付。问有无独立验收权限。",
+        "roleB": "从设施转实体安保可带风险排查和现场协作，再补班组培训、记录保护、应急沟通与角色权限。核取证要求与管理岗位的区别。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "临时接待区准备好后谁能启用",
+    "summary": "场地已经交付，但有一个班仍用旧表。两条证据不能在同一列打勾，否则无法知道谁还需要整改。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "设施方拿到已签场地单，群发草稿却说两班都可以使用乙表。安保需要对照实时有效资料。",
+    "triggerCaveat": "案例中设施负责人核场地，安全负责人核两个班组和回执，运营负责人在证据齐后批启用，值班协调员按权限登记。",
+    "rows": [
+      {
+        "stage": "查场地",
+        "roleLabel": "设施经理",
+        "tone": "roleA",
+        "verifiedFacts": "已有签收与设备位置记录。",
+        "openGaps": "哪些条件仍需其他团队。",
+        "actionAndApproval": "把场地交付及限制交运营。"
+      },
+      {
+        "stage": "查班组",
+        "roleLabel": "安全管理专员",
+        "tone": "roleB",
+        "verifiedFacts": "早班按乙表有回执，晚班未齐。",
+        "openGaps": "晚班乙版演练和批准。",
+        "actionAndApproval": "要求班组补实际证据，按最小字段处理。"
+      },
+      {
+        "stage": "核启用",
+        "roleLabel": "安全管理专员",
+        "tone": "roleB",
+        "verifiedFacts": "场地和安保两项分开。",
+        "openGaps": "运营的启用批准。",
+        "actionAndApproval": "设施和安保两项确认齐后，由运营负责人批准启用，授权值班协调员登记并通知。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "场地单和已核安保回执都有效，两个岗位说清对象、时间和缺项，等运营批准再对使用团队发。",
+    "defenseLayerNote": "如现场情况或记录版本变化，重新交第一责任人核查。本例不涉及人员测试、门禁控制或隐蔽安全措施。"
+  },
+  "payAndCerts": {
+    "title": "把场地运营和实体安保的收入放到同一口径",
+    "summary": "有些设施和安保岗位直接受雇于园区，有些由物业或保安服务企业承接。需要按真实签约雇主比年薪与工时。",
+    "salaryHeading": "用行业统计看合同环境",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，租赁和商务服务业非私营单位110,162元，私营单位68,919元；房地产业为89,679元、53,338元。表2和表5同期全国人民币元每年，只有雇主实际落入行业时采用，不能推算岗位工资差。\n\n设施可列固定、工程津贴、驻场、故障响应与项目考核；实体安保可拆固定、培训或覆盖责任、夜间值守和项目绩效。实际固浮比及补贴按书面 Offer 看，岗位若包干加班要问工时与补贴依据。\n\n同城同级先算保底、试用期、保证班次和出差，再问跨楼宇应急和检查时如何分配加班，也要核保安主管的班表、替班与实际复核责任。两份岗位若都外包，问项目更换、班次调整与薪级条件。",
+    "certs": [
+      {
+        "name": "保安服务资质和从业",
+        "officialScope": "保安服务公司依条例申请保安服务许可证，符合条件的自聘保安单位按条例备案；从事保安员工作按条件申领保安员证。",
+        "workplaceBoundary": "内部风险治理或组织协调的具体任务看合同及实际用工。执行保安员任务仍按条例核条件，不按职位名推断。",
+        "verificationTips": "查承接公司、单位自聘方式及本人实际职责，省内按当地公安要求核。",
+        "officialLinks": [
+          {
+            "label": "保安服务管理条例（2022修订）",
+            "href": "https://ga.sz.gov.cn/gkmlpt/content/12/12770/mpost_12770971.html",
+            "note": "深圳公安公开现行同文，企业许可、自聘备案与保安员"
+          },
+          {
+            "label": "江苏省保安服务许可备案办法",
+            "href": "https://gat.jiangsu.gov.cn/art/2026/4/30/art_59265_11764629.html",
+            "note": "地方许可与人员备案方式"
+          },
+          {
+            "label": "上海政府公开物业保安经理招聘",
+            "href": "https://www.shanghai.gov.cn/nw17239/20260320/9794f78a2e6f4038bf9f12d280b892fd.html",
+            "note": "物业保安经理，大专及以上和物业安保管理经历"
+          }
+        ]
+      },
+      {
+        "name": "消防安全职责",
+        "officialScope": "高层民用建筑适用应急管理部规定，按场所与职责区别业主、使用人、受委托服务方。",
+        "workplaceBoundary": "设施经理和实体安保按组织任务协同，消防设施作业及法定安全责任另核；专业社会消防技术服务依当时有效规定。",
+        "verificationTips": "按场所、用途和实际工种问任职、值班和操作条件。",
+        "officialLinks": [
+          {
+            "label": "应急管理部高层民用建筑消防安全规定",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202106/t20210621_405573.shtml",
+            "note": "2021年8月施行，限高层民用建筑"
+          },
+          {
+            "label": "应急管理部机关团体企业消防安全规定",
+            "href": "https://www.mem.gov.cn/gk/gwgg/xgxywj/xfhz/200111/t20011114_232661.shtml",
+            "note": "消防责任、巡查及履责组织"
+          },
+          {
+            "label": "应急管理部第7号令社会消防技术服务管理规定",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202109/t20210923_398961.shtml",
+            "note": "专业技术服务职责，截至2026-12-01的对应版本"
+          }
+        ]
+      },
+      {
+        "name": "特种作业、职称与组织授权",
+        "officialScope": "特种作业按2026现行目录和相应应急培训考核规定；工程职称按人才制度。",
+        "workplaceBoundary": "看台账、组织报告和审批责任对应具体岗位，作品无法代替现场许可。",
+        "verificationTips": "问实际作业、人员证书、职责授权及审批链。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发现行特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "2026-06-01施行，目录含电工作业与高处作业"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "培训考核与持证边界"
+          },
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+            "note": "人社部发〔2019〕16号，青岛人社转发"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "值守",
+        "question": "跨班培训、夜间核查和应急响应各怎么算工时？"
+      },
+      {
+        "label": "评估",
+        "question": "场地复验与风险整改是否计入绩效，数据由谁认定？"
+      },
+      {
+        "label": "发展",
+        "question": "能独立签场地或复核安保应达到哪些任务、培训、资格及权限？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周交场地交付单或一套安保整改记录",
+    "summary": "用合成位置、班组和表单代码，无真实安保细节或身份资料。只做文件流程，不操控设施、测试人员或模拟规避。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "设施经理",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从办公物业公开需求取设备、维护和交接字段，建一张模拟场地台账，写用途和批准责任。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "用两份工单模拟一项尚缺复验，给使用方一个状态简报，说明有应急预案也要核场地实际情况。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "为两个不同开场计划各填一张场地交付，证据不足项能追到相应负责人。让同伴找一个未确认字段。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交两套设施状态和维保目录，留运营层确认事项，说明场地核对完成和启用批准的区别。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "安全管理专员",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "对照现行保安服务及个人信息规定写三种人员责任，区分物业委托、自聘保安和机构的风险评审。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "给两班设计只含模拟编号的表单变更确认，要求能追谁收到、谁培训、谁复核，不能用照片替代证据。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "整理一张整改跟踪表，按待签、已训练及已复核分栏。只核模拟字段，练用最小信息汇报状态。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交风险复核和审批清单给同伴核对。哪项仅训练完、哪项还缺检查，分别写团队责任及运营批准。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能栏核能否交场地或安保复核，条件栏核是否能接受跨班次、法规责任和使用权限。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "ready",
+        "track": "roleA",
+        "label": "会交场地准备证据",
+        "summary": "指出签署、设备和未验项。",
+        "interviewQuestions": [
+          "场地谁复验？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "能把临时状态给运营",
+        "summary": "用工单、位置和允许的用途说明。",
+        "interviewQuestions": [
+          "哪些材料发给哪一组？"
+        ]
+      },
+      {
+        "id": "risk",
+        "track": "roleB",
+        "label": "能说明风险及整改证据",
+        "summary": "把培训与是否执行分开核。",
+        "interviewQuestions": [
+          "夜班整改谁确认？"
+        ]
+      },
+      {
+        "id": "sign",
+        "track": "roleB",
+        "label": "区分保安与管理权限",
+        "summary": "能说清实际用工和报批责任。",
+        "interviewQuestions": [
+          "需要承担直接保安服务吗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "wait",
+        "track": "roleA",
+        "label": "接受现场窗口和复验等待",
+        "summary": "停用和就绪有不同负责。",
+        "interviewQuestions": [
+          "独自到场还是协同？"
+        ]
+      },
+      {
+        "id": "sites",
+        "track": "roleA",
+        "label": "适应多楼及供应商协调",
+        "summary": "问驻点、应急排班和工单量。",
+        "interviewQuestions": [
+          "供方复验一般在哪个时段？"
+        ]
+      },
+      {
+        "id": "team",
+        "track": "roleB",
+        "label": "接受跨班组沟通",
+        "summary": "核早晚班训和记录差异。",
+        "interviewQuestions": [
+          "夜班由谁监督？"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleB",
+        "label": "按程序保管和通报",
+        "summary": "事件最小字段和授权可见范围。",
+        "interviewQuestions": [
+          "异常由谁对接运营与保安？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "设施在改造或临时启用前要交哪些检查和签认？维护、消防与使用权由谁核？",
+      "安全管理岗位做风险评估和复核，还是直接执行保安服务？谁批准规程、岗前培训、整改与开放？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟看两班能否用同一版接待表",
+    "summary": "任选一轨，仅分析虚设交接文件。公开法规说明角色和信息边界，不做真实安保测试、不采集身份、不操作设施。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "保安服务管理条例（2022修订）",
+        "href": "https://ga.sz.gov.cn/gkmlpt/content/12/12770/mpost_12770971.html",
+        "note": "深圳公安公开现行同文，企业许可、自聘备案与保安员"
+      },
+      {
+        "label": "中华人民共和国个人信息保护法",
+        "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+        "note": "目的、最小必要、处理条件与保管"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周五十六点前报。获批场地交付单和接待表均乙版。场地交付单已签。早班九点用乙表演练及交接均已记录；晚班十四点记录仍引用甲表，未见乙表演练回执。十五点收到称两班齐的丙稿，未批。题设甲表有一项与接待无关的字段，无须写出字段。\n\n需要接待班组按批准乙表补晚班演练回执，由安全负责人核改表及晚班回执。设施负责人确认已签场地单，运营负责人收到设施和安保两项确认后批准启用，授权值班协调员登记与通知。不得补写未发生的培训。",
+    "taskA": {
+      "title": "设施轨 · 写场地就绪与待批事项",
+      "instruction": "写截止、文件、两班及丙稿，阐明签了场地还缺哪些证据与授权。"
+    },
+    "taskB": {
+      "title": "安保轨 · 写班组复核意见",
+      "instruction": "列两班记录与字段要求，判断晚班还缺什么，交两条确认及启用权限。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周五十六点、两份乙版、十五点丙稿未批；早班九点乙、晚班十四点甲缺乙演练回执。",
+      "共用：设施核已签单，安全核乙表和晚班回执，运营负责人批，授权值班协调员登记通知。",
+      "A轨：场地已签只证明设施条件，不足以启用。",
+      "A轨：未齐安保确认前仍为待批。",
+      "B轨：晚班用乙再演练；不带无关字段或捏造记录。",
+      "B轨：补回执经安全负责人评审后才算本方齐。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周五十六点前报。场地和接待表乙，场地单已签。早班九点乙表演练和交接已记；晚班十四点仍甲且缺乙演练回执；十五点丙未批。设施负责人确认场地，晚班改乙补回执，安全负责人核表及回执。两确认后运营负责人批启用，授权值班协调员登记通知。当前不足以启用，仍待批。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周五十六点前报，场地单和表乙，场地已签。早班九点乙演练交接已记，晚班十四点仍甲缺乙回执，十五点丙稿未批。组织晚班按乙表重新演练，再交真实回执，不带无关字段、不补造记录，安全负责人核表和回执，设施负责人核场地。两项齐运营负责人批，授权值班协调员登记通知。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "可用职业档案确认设施运营、实体安保和其他安全岗位的职责，再用工作表记录新项目的现场、培训和权限三个问题。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "设施经理",
+        "href": "/zh/career/jobs/facilities-managers"
+      },
+      {
+        "label": "安全管理专员",
+        "href": "/zh/career/jobs/security-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "设施值守和实体安保管理如何比工资？",
+      "answer": "同城同级且相近管理半径，设施拆固定、驻场和维护绩效，安保拆固定、夜班、培训整改或项目奖。固浮比查书面 Offer。问独立验收和独立审查是否纳入定级，避免把单纯值守当成治理岗位。按保底、试用、工时和绩效兑现换算首年。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以代替风险复核吗？",
+      "answer": "飞书多维表格可按设置读取截止时间和未完成状态，提醒负责人跟进待交材料。晚班须按乙版实际演练并留回执，安全负责人核材料，运营负责人批准启用。记录只用必要字段，按权限查看。"
+    },
+    {
+      "id": "license",
+      "question": "做实体安保管理一定要有保安员证吗？",
+      "answer": "依岗位谁从事保安员工作判断，查用人单位是否提供保安服务或仅安排内部管理任务。公司保安服务许可、单位自聘备案与个人保安员证主体不同。"
+    },
+    {
+      "id": "risk",
+      "question": "有培训签到就能视为整改完成吗？",
+      "answer": "签到可以说明参与记录；是否能使用正确版本，要看适用班、流程、真实回执和授权复核。活动或场地另有启用批准。"
+    },
+    {
+      "id": "map",
+      "question": "安全管理专员就是安全生产或消防岗吗？",
+      "answer": "职位名可能跨职能，先问对象、职责及资格。这页比较实体安保治理；生产安全管理、消防控制和高层建筑法定义务回具体制度核。"
+    },
+    {
+      "id": "switch",
+      "question": "设施转实体安保要补哪一件作品？",
+      "answer": "可拿自拟的场地交接与整改台账，补人员培训、状态复核、权限和记录保护。看目标岗做治理还是担任实际保安员，再查准入。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "safety",
+      "title": "实体安保、物业与岗位证据",
+      "links": [
+        {
+          "label": "中华人民共和国个人信息保护法",
+          "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+          "note": "目的、最小必要、处理条件与保管"
+        },
+        {
+          "label": "保安服务管理条例（2022修订）",
+          "href": "https://ga.sz.gov.cn/gkmlpt/content/12/12770/mpost_12770971.html",
+          "note": "深圳公安公开现行同文，企业许可、自聘备案与保安员"
+        },
+        {
+          "label": "应急管理部高层民用建筑消防安全规定",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202106/t20210621_405573.shtml",
+          "note": "2021年8月施行，限高层民用建筑"
+        },
+        {
+          "label": "江苏省保安服务许可备案办法",
+          "href": "https://gat.jiangsu.gov.cn/art/2026/4/30/art_59265_11764629.html",
+          "note": "地方许可与人员备案方式"
+        },
+        {
+          "label": "长治滨湖文旅服务中心岗位招聘",
+          "href": "https://rsj.changzhi.gov.cn/ldlsc/qyzp/202609/t20260907_3203073.html",
+          "note": "市人社雇主样本，接待或一线安保岗位"
+        },
+        {
+          "label": "应急管理部机关团体企业消防安全规定",
+          "href": "https://www.mem.gov.cn/gk/gwgg/xgxywj/xfhz/200111/t20011114_232661.shtml",
+          "note": "消防责任、巡查及履责组织"
+        },
+        {
+          "label": "应急管理部第7号令社会消防技术服务管理规定",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202109/t20210923_398961.shtml",
+          "note": "专业技术服务职责，截至2026-12-01的对应版本"
+        },
+        {
+          "label": "上海政府公开物业保安经理招聘",
+          "href": "https://www.shanghai.gov.cn/nw17239/20260320/9794f78a2e6f4038bf9f12d280b892fd.html",
+          "note": "物业保安经理，大专及以上和物业安保管理经历"
+        },
+        {
+          "label": "内蒙古自治区教育厅办公区物业采购",
+          "href": "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150001/gpx-tender/2024/8/23/402881d29122686d01917e8fb0090308.pdf?accessCode=c23edf3cb5e318d8ccb3eb2108cdab94#page=19",
+          "note": "第19页安保主管与实际安保人员分别配员"
+        },
+        {
+          "label": "湖南机电职业技术学院发布鸿荣源物业招聘",
+          "href": "https://www.hnjdzy.edu.cn/zhinengzb/contents/1507/660.html",
+          "note": "工程管培大专及以上及专业要求"
+        },
+        {
+          "label": "江门市公开办公物业采购需求",
+          "href": "https://www.jiangmen.gov.cn/bmpd/jmszwfwsjglj/zwgk/tzgg/content/post_3325277.html",
+          "note": "派驻各主管分工及项目经理用人评价"
+        },
+        {
+          "label": "国家税务总局太仓市税务局机关物业采购需求",
+          "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+          "note": "合同服务范围、台账交接与使用方验收实例"
+        },
+        {
+          "label": "财政部办公厅办公物业采购标准",
+          "href": "https://www.mof.gov.cn/jrttts/202406/t20240607_3936777.htm",
+          "note": "财办库〔2024〕113号规范需求文件参考"
+        },
+        {
+          "label": "武汉财政局办公物业采购需求标准全文",
+          "href": "https://czj.wuhan.gov.cn/ZTZL/CZPFZL/202408/t20240821_2444402.html",
+          "note": "同文网页定位履约、设备运行和验收"
+        },
+        {
+          "label": "南宁税务局办公物业采购项目",
+          "href": "https://guangxi.chinatax.gov.cn/nanning/tzgg/xjtzgg/202601/P020260119623921850387.pdf#page=86",
+          "note": "工程主管与接待人员配备条件，项目实例"
+        },
+        {
+          "label": "飞书多维表格工作流官方说明",
+          "href": "https://www.feishu.cn/content/article/7581775868524104882",
+          "note": "第5项按截止时间和任务状态提醒负责人"
+        }
+      ]
+    },
+    {
+      "id": "facility",
+      "title": "设施作业、职责与薪资口径",
+      "links": [
+        {
+          "label": "中海物业设施工程管理招聘",
+          "href": "https://job.haut.edu.cn/module/position_details/id-474423/nid-6014",
+          "note": "河南工业大学雇主样本，本科及以上"
+        },
+        {
+          "label": "中国政府网安全生产法公开正文",
+          "href": "https://www.mem.gov.cn/fw/flfgbz/fg/202107/t20210716_416558.shtml",
+          "note": "单位及人员责任、作业培训"
+        },
+        {
+          "label": "应急管理部等印发现行特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026-06-01施行，目录含电工作业与高处作业"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "培训考核与持证边界"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转发"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

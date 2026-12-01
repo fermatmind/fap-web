@@ -1,0 +1,388 @@
+{
+  "pairId": "computer-systems-analysts-vs-database-architects",
+  "locale": "zh",
+  "title": "计算机系统分析师 vs 数据库架构师：新规则上线，旧系统怎么继续用？",
+  "description": "同一登记号跨渠道重复时，系统分析师确认业务规则和验收用例，数据库架构师设计约束、索引和兼容迁移。比较两岗的交付、工作条件、薪资与转岗准备，再做五分钟纸面审稿。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {"ai": false, "thirtyDay": true},
+  "hero": {
+    "directAnswer": "门店和网店各报一笔售后，登记号却一样。计算机系统分析师交业务规则和验收用例，数据库架构师交数据模型、约束方案和保留旧系统读写的迁移设计。",
+    "roleA": {
+      "badgeTitle": "计算机系统分析师",
+      "riasecLabel": "霍兰德 ICR",
+      "aliases": "招聘可搜系统分析师",
+      "keywords": "业务状态、接口边界、需求规格、用户验收"
+    },
+    "roleB": {
+      "badgeTitle": "数据库架构师",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "招聘可看数据库架构，以及明确承担建模与迁移设计的高级数据库工程岗位",
+      "keywords": "逻辑模型、物理模型、兼容迁移、架构决策"
+    },
+    "interviewBoundaryTitle": "面试先问自己会拿到哪份交件",
+    "interviewBoundaryQuestions": [
+      "最近一次规则变更由谁确认，系统分析师要交哪些新旧客户端的验收用例？",
+      "最近一次库表变更由谁定模型、谁做迁移，架构师要交哪些兼容证据？"
+    ],
+    "riasecBoundaryNote": "徽章按费马档案的六维兴趣向量取前三，原兴趣短码分别为 IC、CI。它可用于挑选你愿意试做的任务，不能判断职业胜任力、任职资格或录用结果。"
+  },
+  "topology": {
+    "title": "业务规则和数据结构怎样接起来",
+    "summary": "从售后流程改造到系统整合，两岗都要解释新旧差异。分析师让业务方看懂规则会怎样改变操作，架构师让实施方看到规则怎样落到模型和迁移次序。",
+    "ariaLabel": "左侧确认业务规则与验收，右侧设计数据模型与迁移，中间交接范围和回验样本。",
+    "leftZoneTitle": "系统分析",
+    "leftSteps": [
+      {"title": "访谈现有流程", "detail": "分清谁登记、谁受理、谁有权改状态，以及各渠道何时查旧记录。"},
+      {"title": "确认规则和例外", "detail": "与业务方确认登记号适用范围，记录重试、跨渠道查询和生效日。"},
+      {"title": "建立验收用例", "detail": "写清用户操作、预期回执和旧单可见性，请业务代表用同组数据签收。"}
+    ],
+    "centerZoneTitle": "同一组样本双向交接",
+    "upperBridge": {
+      "title": "交给架构",
+      "line1": "交规则版本、数据范围、例外路径和必须兼容的客户端。",
+      "line2": "遇到未定的业务规则，将待决项与已确认要求分开保留。"
+    },
+    "lowerBridge": {
+      "title": "交还业务",
+      "line1": "交模型选项、新旧数据差异及切换前可重放的验收样本。",
+      "line2": "对照现有客户端行为，记录尚待验证的写入或查询。"
+    },
+    "rightZoneTitle": "数据库架构",
+    "rightSteps": [
+      {"title": "画出逻辑模型", "detail": "定义渠道、登记和审计记录的实体关系、主键和数据字典。"},
+      {"title": "说明物理设计", "detail": "按读写路径选约束和索引，记录每种设计能覆盖的冲突范围。"},
+      {"title": "安排兼容迁移", "detail": "先保留旧读写，再以对账验证新结构，写明切换和返回条件。"}
+    ]
+  },
+  "matrix": {
+    "title": "用八项交付细节对照招聘说明",
+    "summary": "先看最终交件、雇主类型和每天要用的材料。遇到职位同时写系统设计与数据库设计，问清分别由谁签收、哪类交件占时间最多，以及能不能独立做完一项。",
+    "roleAColumn": "计算机系统分析师",
+    "roleBColumn": "数据库架构师",
+    "expandButtonLabel": "展开 3 行对照",
+    "collapseButtonLabel": "收起 3 行对照",
+    "rows": [
+      {
+        "id": "deliverables", "dimension": "核心交付",
+        "roleA": "交需求规格、接口规则和业务验收。部分退货上线时，要写明哪些人可发起、怎么查已退数量、重试如何回执，并给柜台能重放的样本。",
+        "roleB": "交逻辑模型、物理模型、数据字典和迁移设计。部分退货上线时，把原订单行和每次退货关联，写明索引、校验和现有历史记录如何承接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers", "dimension": "雇主与项目周期",
+        "roleA": "软件项目供应商和内部数字化团队是可看的方向。实施阶段从调研走到试运行，下一轮流程改造还要复用现有的接口约定和验收材料。",
+        "roleB": "可查数据库产品团队与拥有大型应用平台的技术部门。早期着重模型设计，系统扩张后会遇到容量、版本兼容、迁移验证和跨团队接入问题。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools", "dimension": "一线工具与材料",
+        "roleA": "用 Visio 的 UML 活动图交代泳道和条件分支，再用状态表和验收用例说明切换期的旧客户端行为。流程、接口和验收应引用同一版规则。",
+        "roleB": "用实体关系图和数据字典评审逻辑模型，用 PostgreSQL 的约束、索引和 EXPLAIN 核对物理设计。查询计划是比较证据的一部分，还要看负载假设。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions", "dimension": "工作环境与劝退代价",
+        "roleA": "实施试运行存在驻场项目，业务协调会吃掉连续专注时间。有的需求还要等门店空档确认，适合问清现场天数、会议节奏与范围变更的拍板人。",
+        "roleB": "一次迁移可能牵涉多个客户端和历史数据，返工成本伴随兼容期延长。核清架构师是否随迁移窗口到场，谁接故障，以及不能按时切换时谁决定延期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval", "dimension": "规则与变更批准权",
+        "roleA": "组织各方验证规则含义和影响范围，把待决项交业务负责人确认。规则签收、发布成功和用户可操作有各自证据，需求评审要留下时间与版本。",
+        "roleB": "提交约束和数据迁移选项，并说明兼容、负载、回退的代价。技术负责人按组织流程批准，实施员在对应权限内执行，架构师提供验证证据。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry", "dimension": "入行准备与学历",
+        "roleA": "有实施、业务运营或测试经验，可先做从需求到验收的案例。让面试官看到你怎样处理一次规则冲突，再按招聘条件核学历和相关项目年限。",
+        "roleB": "数据库开发、数据建模和迁移经历都可作为起点。具名雇主样本看兼容评估和迁移经验证据，职级与学历应按目标招聘条目核对。",
+        "defaultVisible": false
+      },
+      {
+        "id": "failure", "dimension": "同一故障优先追哪里",
+        "roleA": "旧客户端找不到新登记时，先核用户角色、请求范围和原有查找规则，再把哪些记录应该出现写成用例，判断需要补规则还是调整实现。",
+        "roleB": "围绕相同样本核对旧读写路径、键值映射和接口版本是否一致，再用差异清单追到模型、回填或切换步骤。暂缺证据的记录继续保留。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression", "dimension": "长线积累与转岗分水岭",
+        "roleA": "想做更大的系统范围，要交得出跨团队规则、取舍依据和验收结果。转架构时再补基数、读写负载、索引代价和历史迁移证据。",
+        "roleB": "想主持架构决策，要能写清为什么选这种模型、方案怎样迁移以及何时重评。转系统分析时，补业务访谈、用户路径和验收组织能力。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟交接：同一个登记号，能合并吗？",
+    "summary": "一次合并会同时改变柜台怎么查单和数据库怎么保存记录。两岗拿到同样的重复样本时，先把能观察到的键值冲突与尚未确认的业务含义分开。",
+    "triggerLabel": "交接起点：",
+    "triggerBody": "门店和网店系统过去分别登记。接入统一入口后，样本里看到不同渠道使用同一登记号，也发现同渠道有重送。旧客户端仍按原渠道和编号查单。",
+    "triggerCaveat": "本例采用合成材料。业务负责人确认编号规则，技术负责人审批迁移，获授权实施员执行。真实项目里的角色、批准范围和验证节点按组织约定核实。",
+    "rows": [
+      {
+        "stage": "确认业务规则", "roleLabel": "计算机系统分析师", "tone": "roleA",
+        "verifiedFacts": "可以看到原渠道参与查询，同一编号可从不同来源出现。验收仍要覆盖原门店的查单与提交路径，并能识别网店的原始请求。",
+        "openGaps": "业务需确认两渠道编号是否指同一事项，以及历史同号如何处理。重送与独立登记的判定也要有依据，避免把不同用户请求当成一笔。",
+        "actionAndApproval": "分析师提交两种编号口径、旧端变化及测试样本，请业务负责人定范围、例外和生效时间。确认以后再更新验收规格与用户通知。"
+      },
+      {
+        "stage": "评审兼容方案", "roleLabel": "数据库架构师", "tone": "roleB",
+        "verifiedFacts": "单表的单列和组合唯一约束验证的是不同范围。先保留原记录与内部键，给冲突样本做清单，由评审查看候选约束与旧数据能否并存。",
+        "openGaps": "旧客户端的依赖和历史冲突尚需盘点。合并是否可逆、新写入能否在必要时回到旧结构，都需要样本、映射和实测证据。",
+        "actionAndApproval": "架构师提交兼容阶段、对账与返回条件。技术负责人批准后，获授权实施员按方案执行。未处置的冲突继续保留并交回责任人。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什么证据齐了才切换",
+    "recoveryAcceptanceCriteria": "新口径已确认，旧端按渠道查单与提交用例通过，新端覆盖跨渠道和重送样本。核新旧记录数与逐条映射，再记录试切、返回路径和启用的具体时间。",
+    "defenseLayerNote": "唯一约束进入评审前，先确定它守的是哪个实体范围，对已有记录做冲突核对。兼容期保留原始标识和可用旧路径，复验后再单独决定何时结束兼容。"
+  },
+  "payAndCerts": {
+    "title": "薪资按职责拆，证书按用途看",
+    "summary": "比较录用条件时，先分开项目交付和平台方案责任，再看公告中的持证和聘任要求。即使岗位名称相同，独立负责的范围及变更窗口也可能不一样。",
+    "salaryHeading": "一套行业背景，无精确两岗差额",
+    "salaryBody": "2025年全国规模以上信息传输、软件和信息技术服务业专业技术人员税前年均工资为275,504元。同年同市场同单位只有这一套行业岗位大组代理数据，无两职可相减的数。\n\n系统分析岗报价可拆固定月薪、项目验收奖金和驻场补贴。架构岗可拆固定月薪、按平台交付或技术目标约定的奖金，以及迁移窗口补偿。固浮比例与兑现条件看书面报价。\n\n先将同城同级的税前月薪按保证发薪月数折成年额，再加可核实的保底款并扣算试用差额。另比浮动兑现期、股权归属、出差或夜间切换成本。同口径后才比较总额。",
+    "certs": [
+      {
+        "name": "软考高级系统分析师",
+        "officialScope": "在计算机技术与软件专业技术资格的高级设置中，系统分析师属于水平评价制度。用人单位按相应政策和实际工作需要办理聘任。",
+        "workplaceBoundary": "可将它用于目标岗位的资格筛选或聘任条件核对。业务规则与用户验收仍按项目流程确认，面试可用需求规格与例外样本证明工作能力。",
+        "verificationTips": "在属地当年报名公告中查开考日期和资格名称。单位有聘任或项目条件时，再查采用的级别、适用人员及需要提供的材料。",
+        "officialLinks": [{"label": "北京人事考试服务频道软考问答", "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html"}]
+      },
+      {
+        "name": "软考中级数据库系统工程师",
+        "officialScope": "数据库系统工程师列于计算机技术与软件专业技术资格的中级设置，可以核对专业知识和相应聘任条件。水平评价效力以官方规定为准。",
+        "workplaceBoundary": "投数据库架构类职位可用它佐证数据库基础，并配套展示建模、性能与兼容迁移的材料。架构职级认定和技术方案签批由单位负责。",
+        "verificationTips": "先查官方考试安排和当地公告，再核目标企业是要求数据库知识、厂商平台认证，还是评审与迁移经验，以免把准备时间投到次要条件。",
+        "officialLinks": [{"label": "工信部计算机与软件专业技术资格规定", "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html"}]
+      },
+      {
+        "name": "注册准入和变更审批",
+        "officialScope": "国家职业资格目录分准入类和水平评价类。本页两项软考属水平评价。遇到项目写注册或签章条件，查明适用文件、主体和具体行为。",
+        "workplaceBoundary": "业务验收、技术评审和生产实施可以由不同人承担。核合同、单位授权流程与系统权限，确认持证要求落在哪一项交件或人员安排上。",
+        "verificationTips": "用国家职业资格目录核类别，持证用于聘任时再看单位规定。具体迁移事项请查谁有权批准、谁有操作权限，以及证据由谁收存。",
+        "officialLinks": [{"label": "国家职业资格目录", "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"}]
+      }
+    ],
+    "interviewChecklistTitle": "三项录用核对",
+    "interviewChecklistQuestions": [
+      {"label": "定级", "question": "这个职级独立评审哪些业务范围或模型？交件由谁复核，何时用于晋升或调薪？"},
+      {"label": "奖金", "question": "项目验收延期、迁移窗口变化时，哪几项奖金受影响？何时结算，试用期如何折算？"},
+      {"label": "时间", "question": "连续驻场、跨团队评审或晚间切换如何排期？补贴、补休和备用响应人怎么安排？"}
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "合成材料可复核",
+    "title": "四周完成一套需求或架构作品",
+    "summary": "任选一轨练习退货流程或课程报名系统。把公开参考、合成输入、责任人与完成条件放在同一份作品里，给读者足够的信息独立复查每周的决策。",
+    "tracks": [
+      {
+        "id": "systems-analysis", "title": "系统分析轨：改造部分退货", "badge": "业务规则与验收", "tone": "roleA",
+        "weeks": [
+          {"weekLabel": "第 1 周", "deliverable": "交泳道图。按微软 Visio 活动图指南画柜台、顾客和主管三条泳道。让同伴读图指出正常申请、退回补材料和拒绝三条路径各由谁处理。"},
+          {"weekLabel": "第 2 周", "deliverable": "交规则清单。用六条合成订单和退货记录写可退数量、取消、重复提交三组预期。请同伴扮演业务方裁决边界冲突，记录结论和版本。"},
+          {"weekLabel": "第 3 周", "deliverable": "交旧端兼容约定。拿自编的两版权限表和接口返回示例，圈出旧客户端必须看到的状态。为权限不足和接口超时各准备一条提示验收。"},
+          {"weekLabel": "第 4 周", "deliverable": "交业务验收包。把部分退货在新端申请、旧端查询、异常补核连成一组用例。请同伴抽查三条，能从预期和实测追到对应规则。"}
+        ]
+      },
+      {
+        "id": "architecture", "title": "数据库架构轨：课程报名和历史记录", "badge": "建模与兼容迁移", "tone": "roleB",
+        "weeks": [
+          {"weekLabel": "第 1 周", "deliverable": "交实体关系图和数据字典。用课程、学员、报名的自编记录写基数、键和字段含义。让同伴示范如何从一条报名回到课程及学员。"},
+          {"weekLabel": "第 2 周", "deliverable": "交两份候选模型。按 PostgreSQL 约束手册对照单列键和组合键，对六条纸面记录分别标出应接受、应拒绝和仍须业务确认的情形。"},
+          {"weekLabel": "第 3 周", "deliverable": "交索引评审页。参照 EXPLAIN 文档，用合成查询计划对比按课程查报名和按学员查历史。逐项写出选择依据、数据分布假设和仍需实测的量。"},
+          {"weekLabel": "第 4 周", "deliverable": "交兼容迁移审阅包。参照渐进迁移指南，给两版客户端写回填前后对账、切换条件和旧路径保留规则。让同伴据异常样本指出何时应暂停。"}
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作条件各核一遍",
+    "summary": "技能看你能交出的材料，条件看你愿意承担的日常。擅长建模也可以只投迁移窗口合适的团队，擅长访谈也可以优先选择驻场节奏明确的实施岗位。",
+    "skillsHeading": "可以演示的技能",
+    "skillsOptions": [
+      {
+        "id": "a-process", "track": "roleA", "label": "把流程写到可以验收",
+        "summary": "拿一对互相冲突的用户说法，写出条件、例外、负责确认的人和两个验收用例。请同伴先读规格再重放，检查两个人能否得到一致的结果。",
+        "interviewQuestions": ["能否举一个需求变更，说明从谁提出到谁签收，新人负责其中哪份规格或用例？"]
+      },
+      {
+        "id": "b-model", "track": "roleB", "label": "写得出约束和反例",
+        "summary": "选一个有重复记录的合成问题，画出实体关系和候选键。为每个方案各举一个允许写入和一个拒绝写入的例子，再记录尚不明的业务含义。",
+        "interviewQuestions": ["这次招人能直接参与哪些模型评审？评审所需的异常样本、负载和兼容证据怎样收集？"]
+      },
+      {
+        "id": "b-compat", "track": "roleB", "label": "能复查迁移兼容",
+        "summary": "给版本升级画一张新旧读写矩阵，挑一个失败情形写暂停和返回条件。请同伴核对他是否能从一条差异跟到原字段及负责确认的人。",
+        "interviewQuestions": ["最近的兼容期要支持哪些客户端？切换前由谁核对账和业务回归，失败后谁决定返回？"]
+      }
+    ],
+    "conditionsHeading": "可以接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "a-onsite", "track": "roleA", "label": "驻场与业务日程",
+        "summary": "如果平日要配合一线员工访谈与验收，把业务空档、实施试运行和出差周期分开记录。用自己的通勤与会议承受度核对可接受范围。",
+        "interviewQuestions": ["项目现场在哪，试运行时驻场周期怎样排，哪些确认可以异步完成？"]
+      },
+      {
+        "id": "a-priority", "track": "roleA", "label": "有明确的需求拍板人",
+        "summary": "若需求随多部门意见来回变动，确认谁定优先级、谁说清生效时间、谁通知测试和实施。没有明确责任人时，多算协调和返工的时间成本。",
+        "interviewQuestions": ["跨部门冲突如何升级？能否举一次需求冻结后仍发生变更的例子？"]
+      },
+      {
+        "id": "b-window", "track": "roleB", "label": "切换窗口与技术责任",
+        "summary": "把方案评审、切换演练和夜间支持的职责分开核对。关注架构师要不要参加实际切换、出了差异有没有备援，以及结果不达标时如何暂停。",
+        "interviewQuestions": ["最近一次迁移窗口怎么轮换？谁负责判定数据合格、保留旧路径或暂停？"]
+      }
+    ],
+    "defaultInterviewQuestions": ["请给一份本岗真正要交的材料，说明新人负责什么、交给谁以及何时算完成。"],
+    "crossTrackNote": "熟悉业务术语和 SQL 是两边都可利用的起点。想接用户取舍就加做一份验收用例，想接数据设计就加做一张带旧版本约束和异常样本的模型。",
+    "offlinePrintHint": "把两栏打印后带去面试，记录团队提供的一次真实交付、工作时段及批准人。回家后用同一份记录比较工作条件，再补问尚未核到的事情。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：给重复登记号写一条审稿意见",
+    "summary": "任选一轨，用离线卡写一张纸面审稿便签。所有记录均为合成材料，读者可直接推演。公开原件用于核约束范围与新旧结构的兼容思路。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {"label": "PostgreSQL 18 唯一约束", "href": "https://www.postgresql.org/docs/18/ddl-constraints.html#DDL-CONSTRAINTS-UNIQUE-CONSTRAINTS", "note": "核对约束如何分别作用于单列和一组列。"},
+      {"label": "Prisma 渐进迁移指南", "href": "https://github.com/prisma/dataguide/blob/main/content/03-types/02-relational/05-expand-and-contract-pattern.mdx", "note": "对照保留旧结构、验证新结构与切换的阶段。"}
+    ],
+    "factSummaryHeading": "离线题面：",
+    "factSummarySegments": [
+      {"text": "门店和网店分别各有一条有效登记，编号都是零七，两个来源的请求标识不同。门店又收到同一门店请求的重送，尚未写入。表里因此只有两条历史行。\n\n"},
+      {"text": "旧端按渠道和编号查询与提交。已确认同一请求重送只回原登记。跨渠道编号能否视为同一事项尚待业务负责人决定。技术负责人批准迁移，获授权的实施员执行。"}
+    ],
+    "taskA": {
+      "title": "A轨写验收便签",
+      "instruction": "指出哪项是重送、哪项仍待确认，写当前如何保留旧行为。给重送和旧端查单各写一条预期，填写规则确认、迁移批准与执行的人。"
+    },
+    "taskB": {
+      "title": "B轨写模型评审便签",
+      "instruction": "区分重送和跨渠道待决冲突，说明旧端如何保留。推演单列和组合约束对两条历史行的结果，列迁移前还要核什么以及由谁确认、批准和执行。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，共用两项与所选轨两项都满足才通过。",
+    "rubricItems": [
+      "共用：识别门店重送与跨渠道同号，跨渠道含义仍交业务负责人。",
+      "共用：保留旧渠道读写，不合并旧记录，写明技术审批与授权执行。",
+      "A轨：重送验收预期回原登记，新增行数为零。",
+      "A轨：写旧端查单预期，各渠道按原编号看到自己的旧记录。",
+      "B轨：单列唯一遇到冲突，组合唯一可保留两条不同渠道的行。",
+      "B轨：提交迁移前需核的新旧键映射和对账证据。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "门店同一请求重送，应回原登记且新增零行。旧端继续按渠道和零七读写，门店和网店各查到自己的旧记录，两条都保留。跨渠道同号是否代表同一事项先请业务负责人确认，当前不并单。规则和验收通过后，由技术负责人批准迁移，获授权实施员执行。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "门店是重送。两条旧记录的零七在编号单列唯一时冲突，渠道与编号组合时可并存。保留两条旧记录及原渠道读写，业务负责人未确认跨渠道含义前暂缓合并。先审新旧键映射并对账，说明两条旧记录都能追溯，再交技术负责人审批，由获授权实施员执行。"
+  },
+  "tools": {
+    "title": "选一种方式继续核对",
+    "summary": "还在找方向时先看兴趣和工作方式，开始投递后可直接对照具体岗位或整理面试记录。每个入口都对应一个当前问题，可以随进展按需使用。",
+    "cards": [
+      {
+        "id": "holland", "badge": "找兴趣", "meta": "霍兰德 60 题", "tone": "neutral", "title": "霍兰德职业兴趣测试",
+        "description": "如果暂时没有明确方向，先找出愿意反复练习的活动，再到职业档案核对它对应的真实任务。",
+        "purposeHint": "用于梳理兴趣六维与三字代码。", "ctaLabel": "查看职业兴趣", "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94", "badge": "核工作方式", "meta": "职业测试 94 题", "tone": "accent", "title": "职业测试",
+        "description": "对两个方向都感兴趣时，盘点对协作方式、工作活动和工作条件的偏好，再整理面试问题。",
+        "purposeHint": "用于盘点工作活动、方式和条件。", "ctaLabel": "梳理工作方式", "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare", "badge": "换两岗", "meta": "职业对比", "tone": "roleB", "title": "自选两岗对比",
+        "description": "待选清单里还有数据库开发或实施顾问时，把最纠结的两岗放在一起，先对照实际交件。",
+        "purposeHint": "用于比较另两项职业选择。", "ctaLabel": "选择两个岗位", "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet", "badge": "记面试行动", "meta": "职业探索工作表", "tone": "roleA", "title": "职业探索工作表",
+        "description": "把已经问清的交付、工作条件和待核事项记录下来，可复制、导出或打印后继续比较。",
+        "purposeHint": "用于整理证据和面试行动。", "ctaLabel": "填写工作表", "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "看两岗的完整任务和入行准备",
+    "profileLinks": [
+      {"label": "计算机系统分析师职业档案", "href": "/zh/career/jobs/computer-systems-analysts"},
+      {"label": "数据库架构师职业档案", "href": "/zh/career/jobs/database-architects"}
+    ]
+  },
+  "faqs": [
+    {
+      "id": "salary",
+      "question": "同城怎么比薪资，怎样谈更高职级？",
+      "answer": "先比底薪、项目或平台奖金、驻场或切换补偿，固浮看书面。查跨部门验收或独立迁移是否影响定级调薪。避开只抄需求或只改表，确认能独立交件。同城同级折算税前年额、试用折扣、奖金和额外工时。"
+    },
+    {
+      "id": "automation",
+      "question": "到 2026 年，工具能替团队定模型和验收吗？",
+      "answer": "GitHub Copilot 可起草合成测试代码，PostgreSQL 18 可检查唯一约束并展示查询计划。业务人员确认规则，架构师核历史覆盖与兼容性，授权人员审签和实施。"
+    },
+    {
+      "id": "unique",
+      "question": "跨渠道唯一，可以直接靠数据库约束吗？",
+      "answer": "若两渠道落在同一张受约束的表，先核约束列、空值和已有冲突。若记录分布在不同库或独立系统，还要设计跨系统控制，并说明如何验证与处理并发差异。"
+    },
+    {
+      "id": "check",
+      "question": "部分退货总量能只加一个检查约束吗？",
+      "answer": "当判定要读取多条退货明细时，PostgreSQL 的行检查约束不支持以表中其他行作可靠约束。先写批准量计算和并发验收，再按评审确认实现及补救办法。"
+    },
+    {
+      "id": "migration",
+      "question": "旧客户端继续运行时，怎么改数据结构？",
+      "answer": "可以先增加兼容结构，准备新数据，比对两个读写路径后再切换。先核旧端仍依赖的字段、值和行为，并安排新写入如何回退。撤除旧结构要另核所有旧端都已退出。"
+    },
+    {
+      "id": "dba-transition",
+      "question": "数据库管理员转架构，先补什么作品？",
+      "answer": "先补一份架构决策记录。选熟悉的数据对象，比较两个模型在查询、约束和迁移上的取舍。写清历史数据、系统依赖、验证范围与选择在什么条件下要重评。"
+    },
+    {
+      "id": "analysis-transition",
+      "question": "系统分析转数据库架构，第一步练什么？",
+      "answer": "从已经会写的验收用例进入。给同一业务画出实体、键、基数和历史版本，再给每条规则配输入数据和预期，最后解释旧数据怎样迁移并保留查找能力。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks", "title": "两岗职责与在地岗位证据",
+      "links": [
+        {"label": "O*NET Computer Systems Analysts", "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks", "note": "15-1211.00 Tasks，系统分析、测试和系统协作的美国职业任务参考。"},
+        {"label": "O*NET Database Architects", "href": "https://www.onetonline.org/link/summary/15-1243.00#Tasks", "note": "15-1243.00 Tasks，架构文档、建模策略与可扩展和可靠性要求。"},
+        {"label": "上海政府采购网软件项目招标文件", "href": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/f074bfba-b0a9-496f-b944-2c6c25d77bcb.pdf#page=46", "note": "PDF 第 46 页岗位职责表，系统分析师项涉及调研、规格及实施和试运行驻场。单项目样本。"},
+        {"label": "海康威视高级数据库工程师武汉岗位", "href": "https://talent.hikvision.com/home/socity/position?postId=13F10C871E2692721FF4648E6F9004D4", "note": "岗位职责与专业技能介绍含容量评估、兼容性评估及异构迁移。用于识别相邻岗位承担的任务。"},
+        {"label": "GB/T 45803-2025 统一架构建模语言", "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=71384EFE6C3998903A1455692F3754FC", "note": "现行推荐性国家标准元信息，2025-12-01 实施。"},
+        {"label": "Microsoft Visio UML 活动图指南", "href": "https://support.microsoft.com/zh-cn/visio/create-a-uml-activity-diagram", "note": "设计图表小节说明泳道、分支、判定及流程表达。"}
+      ]
+    },
+    {
+      "id": "architecture-and-migration", "title": "约束、执行计划与兼容迁移原件",
+      "links": [
+        {"label": "PostgreSQL 18 约束", "href": "https://www.postgresql.org/docs/18/ddl-constraints.html", "note": "第 5.5 节 CHECK、UNIQUE、主键和外键，核跨行限制、空值和组合唯一性。"},
+        {"label": "PostgreSQL 18 索引创建", "href": "https://www.postgresql.org/docs/18/sql-createindex.html", "note": "UNIQUE 参数与 Building Indexes Concurrently，含已有数据检查和限制。"},
+        {"label": "PostgreSQL 18 修改表结构", "href": "https://www.postgresql.org/docs/18/sql-altertable.html", "note": "ADD table_constraint 及已有唯一索引转约束的条件，架构评审需核目标表与语法支持范围。"},
+        {"label": "PostgreSQL 18 视图", "href": "https://www.postgresql.org/docs/18/sql-createview.html", "note": "Description 指出替换视图时原有列的名称、顺序和类型要求。字段相容后仍要验证语义。"},
+        {"label": "PostgreSQL 18 查询计划", "href": "https://www.postgresql.org/docs/18/sql-explain.html", "note": "EXPLAIN 的 Description 及示例，区分计划估计与实际执行信息。"},
+        {"label": "PostgreSQL 18 表分区", "href": "https://www.postgresql.org/docs/18/ddl-partitioning.html", "note": "Declarative Partitioning 的 Limitations，分区唯一键有额外约束。"},
+        {"label": "Prisma Data Guide 渐进式结构演进", "href": "https://github.com/prisma/dataguide/blob/main/content/03-types/02-relational/05-expand-and-contract-pattern.mdx", "note": "并行保留旧结构、历史回填、双路径验证、切换和返回的材料。"},
+        {"label": "AWS 数据库分解规范性指南", "href": "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/database-decomposition/database-decomposition.pdf#page=37", "note": "第 37 页的向后兼容讨论，支持迁移阶段保留现有调用方。"},
+        {"label": "GitHub Copilot 官方说明", "href": "https://docs.github.com/en/copilot/get-started/about-github-copilot", "note": "代码辅助范围。案例只描述起草合成用例代码，规则、兼容和发布由对应人员核验。"}
+      ]
+    },
+    {
+      "id": "pay-and-certifications", "title": "中国大陆薪资代理与职业资格",
+      "links": [
+        {"label": "国家统计局 2025 年城镇单位就业人员年平均工资情况", "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html", "note": "2026-05-15 发布。表 7 信息传输、软件和信息技术服务业专业技术人员列，税前年平均工资按元列示。"},
+        {"label": "国家统计局 2025 年城镇单位工资口径解读", "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963706.html", "note": "单位直接支付的劳动报酬，包括奖金津贴及个人代扣代缴部分。"},
+        {"label": "国家职业资格目录 2021 年版", "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf", "note": "专业技术人员职业资格第 36 项，计算机技术与软件专业技术资格属于水平评价类。"},
+        {"label": "软考暂行规定、实施办法和资格设置表", "href": "https://jyzx.yunfu.gov.cn/api/stamperAddress/uploadedFiles/2025/08/04/ddff453070e244d991024b4415098c13.pdf#page=86", "note": "国人部发〔2003〕39 号。暂行规定聘任相关内容与资格设置表支持高级系统分析和中级数据库系统工程师的区分。"},
+        {"label": "北京市人社局 2026 年软考问答", "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html", "note": "查当年考试科目安排与属地报名的官方入口说明。"}
+      ]
+    }
+  ]
+}

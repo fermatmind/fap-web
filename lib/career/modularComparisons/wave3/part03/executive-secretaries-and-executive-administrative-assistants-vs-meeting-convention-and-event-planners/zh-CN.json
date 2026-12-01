@@ -1,0 +1,671 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-meeting-convention-and-event-planners",
+  "locale": "zh",
+  "title": "高管秘书与行政助理 vs 会展与活动策划经理：主讲人晚到，谁改日历谁改全场流程",
+  "shortTitle": "高管秘书与行政助理 vs 会展与活动策划经理",
+  "description": "从主讲人晚到、会场流程和日历委托切入，比较高管秘书与行政助理、会展与活动策划经理的工作、薪酬与入行。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "主讲人说要晚到半小时。高管办公室还要接一场客户会，场内主持人却已经拿到旧串场稿。高管秘书与行政助理要核高管能到哪一段、哪些话能发给谁。会展与活动策划经理要核节目、主持、音视频和观众等候能否一起调整。面试时先确定你要跟进的是一个负责人能否参加，还是整场活动能否照新流程交付。",
+    "roleA": {
+      "badgeTitle": "高管秘书与行政助理",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "高管支持岗位也写作执行秘书或执行行政助理。总裁、总经理助理是否同类，要看招聘分工。",
+      "keywords": "共享日历、会前简报、行动项、行程单"
+    },
+    "roleB": {
+      "badgeTitle": "会展与活动策划经理",
+      "riasecLabel": "霍兰德 ECS",
+      "aliases": "涵盖会议、会展和活动策划。招商、现场执行及项目管理可由不同岗位承担。",
+      "keywords": "流程表、串场、音视频彩排、供应商确认单、发布版本"
+    },
+    "interviewBoundaryTitle": "面试时各问一件具体的事",
+    "interviewBoundaryQuestions": [
+      "上一次负责人改时段时，新人能在共享日历里做哪一步？谁确认可对外说的内容？",
+      "现场流程失去一个嘉宾时，我会参加彩排、场馆和供应商的协调，还是只替团队发新版文件？"
+    ],
+    "riasecBoundaryNote": "霍兰德代码取费马职业兴趣向量的前三维。它帮你发现偏爱的任务，技能、准入和工作授权还需单独核对。"
+  },
+  "topology": {
+    "title": "嘉宾时间变动，先确认两份可执行安排",
+    "summary": "高管日历保留个人安排，活动流程还要照顾多组人员。交接时给可确认时间、可共享内容、批准状态和生效范围。",
+    "ariaLabel": "嘉宾时间变动，先确认两份可执行安排",
+    "leftZoneTitle": "管理层办公室",
+    "rightZoneTitle": "会展项目组",
+    "centerZoneTitle": "同一场论坛",
+    "upperBridge": {
+      "title": "给会务的更新",
+      "line1": "最早可到场时间",
+      "line2": "可分享的备选窗口和未知"
+    },
+    "lowerBridge": {
+      "title": "给办公室的回传",
+      "line1": "批准后的发言段落",
+      "line2": "彩排、集合点和生效版"
+    },
+    "leftSteps": [
+      {
+        "title": "锁高管日历",
+        "detail": "逐项核行程、必到人和后续承诺，软占位与已确认时段分开。"
+      },
+      {
+        "title": "送可共享信息",
+        "detail": "保留私人行程细节，给策划足够做排期的到场窗口。"
+      },
+      {
+        "title": "更新承诺与简报",
+        "detail": "拿到批准后的流程号，再在会前简报、日历和行动项里同步。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "查流程依赖",
+        "detail": "把主持、字幕、演示稿、场馆及音视频工位放在同一张时间表。"
+      },
+      {
+        "title": "列选项与代价",
+        "detail": "比较空档、远程条件和备选段落，写清谁需要重新确认。"
+      },
+      {
+        "title": "发布可执行版本",
+        "detail": "获批后由指定会务人员发放流程和串场，新旧标识同时回写。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "从高管工作台到会场工作台的八项差别",
+    "summary": "企业管理支持、展馆展会与会议服务是三条可辨赛道。看招聘说的“会务”具体是接住领导的任务，还是从前期方案到现场交付。",
+    "roleAColumn": "高管秘书与行政助理",
+    "roleBColumn": "会展与活动策划经理",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "平时处理的对象",
+        "roleA": "安排高管会见、差旅、审阅和内部事项。会前交一页简报，纪要跟进负责人和截止期，分清已发邀请与已确认。",
+        "roleB": "展会先厘清主题、面积及预算，会议服务先核参会者、场地和流程。把时段、工位、人员及交付条件写进执行表。",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverable",
+        "dimension": "用什么验收工作",
+        "roleA": "交日历、简报和待决定事项。指出可顺延的工作、不能替换的与会者及分享范围，会后回写行动台账。",
+        "roleB": "交活动方案、流程表、观众动线、供应商确认与复盘。每个工位要知道何时接手，活动结束后另核交付和费用。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工具和日常材料",
+        "roleA": "用共享日历、文档版本、表格和纪要。新版 Outlook 支持代理，能做什么由委托和账户设定决定。",
+        "roleB": "用流程表、串场稿、场地平面图、音视频彩排表和供应商确认单。展览岗还可能 CAD 排展位，图表应对应现场版。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁能批准外发",
+        "roleA": "办公室确认授权的日历与简报，预算、对外承诺另走审批。口头备选先标待定，把责任人和答复时点留清楚。",
+        "roleB": "策划核执行条件，项目负责人依主办方或项目授权批准发布与新增费用。需要安全许可时，承办者依法申请，由有管辖权的公安机关办理。政府直接举办和营业性演出另核证照卡所列规则。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作节奏和劝退代价",
+        "roleA": "临时改期会打断工作，要重查跨部门参与人、差旅及材料。问支持人数、跨时区、待命和休假权限交接。",
+        "roleB": "布展、走台、撤场可能跨日，需要同时接住现场反馈。问清时段和补偿，特别是延误发生时谁能决定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "market",
+        "dimension": "雇主和周期",
+        "roleA": "企业总部偏管理会议和督办，机构办公室还可能偏文稿，外事团队还会安排差旅和来宾。对照实际交付看岗位。",
+        "roleB": "会务公司可接多机构论坛，展馆或主办方有招商到布展，品牌项目可能交代理落地。核从哪个阶段接手。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历和转行",
+        "roleA": "钰霖知识产权总经理助理校招样本要求本科及以上、专业不限，并列外语条件。交付含会议召集、纪要和结果跟踪。",
+        "roleB": "北京科印传媒会展专员校招样本要求本科及以上，新闻、数字媒体、市场营销、会展等专业；职责含预算和布展。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "能迁移和要补的能力",
+        "roleA": "可迁移跨团队排期、异常升级和版本记录，补日历委托、保密与书面简报。作品说明如何选择必到人员与议题。",
+        "roleB": "能带来会邀、行程和供应商联络经验，仍要补平面图、工位和彩排。做一份写得清备用方案批准人的流程。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟论坛：嘉宾时间换了，场内已经拿到旧稿",
+    "summary": "高管办公室受托确认嘉宾行程，策划方了解台上台下的变动成本。先分别更新内部核对单，确认后才会生成发布用的新流程。",
+    "triggerLabel": "仍未批准对外变更：",
+    "triggerBody": "嘉宾回报只能晚到，会场另有候选时段，但主持与音视频调度尚未确认，观众手册仍是旧版。",
+    "triggerCaveat": "本模拟中办公室负责人复核高管可用时段，活动项目经理批准生效流程，获授权的会务发布岗更新外部材料。",
+    "rows": [
+      {
+        "stage": "给出高管侧窗口",
+        "roleLabel": "行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "核实嘉宾能够承诺的新到场时间并确认是否撞后续会议。",
+        "openGaps": "回查哪些备选窗口尚是临时占位以及信息可分享范围。",
+        "actionAndApproval": "交办公室负责人复核，再向策划提交可共享的时间与未知。"
+      },
+      {
+        "stage": "核全场时序",
+        "roleLabel": "活动策划师",
+        "tone": "roleB",
+        "verifiedFacts": "流程稿包含讲者、主持、时间和上下场安排。",
+        "openGaps": "台上人力及音视频空档不足会影响下一段，须得承接人员答复。",
+        "actionAndApproval": "准备选项与代价，标待选，交项目经理。"
+      },
+      {
+        "stage": "按获批版本发布",
+        "roleLabel": "项目经理",
+        "tone": "roleB",
+        "verifiedFacts": "最新流程与可用日历一致后，向讲者和场馆确认。",
+        "openGaps": "若任一工位未确认，不能保证新段落可以执行。",
+        "actionAndApproval": "批准后由获授权发布岗更新，旧串场停止沿用。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何时能恢复外发",
+    "recoveryAcceptanceCriteria": "新版议程需与主持排期、音视频测试和已确认嘉宾时间互相一致，项目经理确认生效版本与发布时间，办公室据此向相关人员更新日历和集合点。",
+    "defenseLayerNote": "全部为编辑模拟。题面为小型工作论坛，公众活动的法定安全与许可按实际规模和对象核定。"
+  },
+  "payAndCerts": {
+    "title": "工资、证照与实际权限",
+    "summary": "管理支持服务的对象、高管承诺和活动项目责任不同，付薪条件要落实到实际支持范围与活动周期。",
+    "salaryHeading": "行业口径、计薪和年度折算",
+    "salaryBody": "国家统计局 2025 年中国大陆城镇单位统计使用人民币年均工资，表二、表五按行业和非私营、私营单位分列，表七只有规上宽岗位类别。租赁和商务服务业非私营 110,162 元、私营 68,919 元，可作行业代理。跨行业的高管支持看单位归类。同年同单位可对照汇总，两岗同门类时没有两套职名数，不能拿行业相减当岗位差。\n\n办公室 Offer 可以按固定工资、部门绩效和商务出行费用分列。会展岗位可把固定薪与项目节点、现场补偿、可能存在的招商奖励分列，活动取消后如何兑现还需按书面条件核算。具体固浮比以书面 Offer 为准，差旅报销与工资应分开。\n\n用同城同级税前固定年薪和保证月数打底，再盘点晚间响应、布撤展、不同城市的驻场与差旅。按条件记录项目奖的预计兑现月份，设活动延期与离岗两种情形复算，确认调休能否在下一项目开始前实际使用。",
+    "certs": [
+      {
+        "name": "会展培养和岗位经验",
+        "officialScope": "会展专科培养可覆盖会展营销、服务与运营，具体课程按学校专业介绍。",
+        "workplaceBoundary": "业务分工由主办、服务商或展馆约定，专业学习不授予项目发布权。",
+        "verificationTips": "对照招聘的现场职责、制作技能和带教目标。",
+        "officialLinks": [
+          {
+            "label": "北京城市学院会展策划与管理专业",
+            "href": "https://zs.bcu.edu.cn/info/1085/5845.htm",
+            "note": "2025 年专科培养说明，课程与会展服务、运营、项目实训。"
+          },
+          {
+            "label": "北京科印传媒会展专员招聘",
+            "href": "https://jy.tust.edu.cn/correcruit/content/id/46945.html",
+            "note": "2027 届校招，职责和条件含本科及以上、会展或新闻等、预算与布展协作。"
+          }
+        ]
+      },
+      {
+        "name": "大型群众性活动许可",
+        "officialScope": "先按公众对象、条例列举类型和每场预计至少一千人判断适用范围。影剧院、音乐厅、公园、娱乐场所等的日常业务活动除外。县级以上各级人民政府、国务院部门直接举办的活动不实行安全许可。营业性演出另有安全管理规定的，依专门规定办理。",
+        "workplaceBoundary": "需要申请安全许可时，由承办者向有管辖权的公安机关申请。政府直接举办的例外仍由举办机关负责安全保卫。普通内部会议要按实际对象与规模判断。",
+        "verificationTips": "用实际活动类型及人数核条件，并查承办单位指定责任人。",
+        "officialLinks": [
+          {
+            "label": "大型群众性活动安全管理条例",
+            "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=204",
+            "note": "国务院第 505 号令。第二、五、十一、二十五条分别涉及适用范围、安全责任、营业性演出和直接举办例外。"
+          }
+        ]
+      },
+      {
+        "name": "日历委托与单位授权",
+        "officialScope": "新版 Outlook 给执行管理员及代理参与会议管理的操作方式。",
+        "workplaceBoundary": "软件里的委托权限和单位批准预算、发布活动及商务承诺分别核。",
+        "verificationTips": "看账户角色允许发怎样的更新及谁批准对外。",
+        "officialLinks": [
+          {
+            "label": "微软 Outlook 执行管理员与代理",
+            "href": "https://support.microsoft.com/zh-cn/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates",
+            "note": "代理管理会议与委托权限；适用新版 Outlook 的文档场景。"
+          },
+          {
+            "label": "微软 Outlook 更改会议",
+            "href": "https://support.microsoft.com/en-us/outlook/calendar/change-an-appointment-meeting-or-event-in-outlook",
+            "note": "组织者可修改已创建的会议并发送更新。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿真实岗位条件来核",
+    "interviewChecklistQuestions": [
+      {
+        "label": "第一个项目",
+        "question": "我会独立交日历与简报，还是负责一场活动的流程与供应商对接？"
+      },
+      {
+        "label": "现场留档",
+        "question": "上一场临时改议程后，谁承担夜间确认、加班和撤场，哪个岗位回写交付记录？"
+      },
+      {
+        "label": "考核范围",
+        "question": "按活动执行、招商、支持人数还是团队目标计绩效？活动延期由谁确认？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先选愿意练的产出，再选能维持的节奏",
+    "summary": "工作方式分两栏。让自己有一次可回看的纸面记录，用具体职责与面试反馈验证。",
+    "skillsHeading": "我愿意练的工作技能",
+    "skillsOptions": [
+      {
+        "id": "calendar",
+        "track": "roleA",
+        "label": "维护高管的时间承诺",
+        "summary": "分辨临时占位、已确认和撤销，说明联系人怎样用同一份日历。",
+        "interviewQuestions": [
+          "新人可以更新哪些日历，你们用什么区分占位和确认？"
+        ]
+      },
+      {
+        "id": "brief",
+        "track": "roleA",
+        "label": "压缩会前材料",
+        "summary": "从模拟长文抽出待选择事项、必须到场人与答复日期。",
+        "interviewQuestions": [
+          "简报会由办公室复核，还是各业务线自行编辑？"
+        ]
+      },
+      {
+        "id": "stage",
+        "track": "roleB",
+        "label": "做一份现场切换表",
+        "summary": "在流程表中并排放主持、音视频、场地方，标出两个占用冲突。",
+        "interviewQuestions": [
+          "最近的活动改期由谁查冲突再更新串场？"
+        ]
+      },
+      {
+        "id": "supplier",
+        "track": "roleB",
+        "label": "核供应商改版动作",
+        "summary": "用演练确认单标记生效版本、替换材料和收到反馈的工位。",
+        "interviewQuestions": [
+          "跟供应商沟通后要回写哪些确认字段？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "notice",
+        "track": "roleA",
+        "label": "能处理优先级打断",
+        "summary": "复盘某件安排中途被挪动后还有哪些人要确认。",
+        "interviewQuestions": [
+          "哪些临时请求有权打断已经确认的外部会议？"
+        ]
+      },
+      {
+        "id": "support",
+        "track": "roleA",
+        "label": "支持范围有同事交接",
+        "summary": "查看休假代理和夜间待命在实际团队中的分工。",
+        "interviewQuestions": [
+          "两位负责人同时需要人时，谁分派，周末谁接手？"
+        ]
+      },
+      {
+        "id": "floor",
+        "track": "roleB",
+        "label": "接受阶段性场内工作",
+        "summary": "把布展、彩排与撤场想成整段排班，考虑站立、出差和通勤。",
+        "interviewQuestions": [
+          "最晚的撤场时刻与次日到场之间是否有调班？"
+        ]
+      },
+      {
+        "id": "season",
+        "track": "roleB",
+        "label": "能承受项目进入淡季",
+        "summary": "把负责的活动数量、是否保证底薪、间隔安排分开看。",
+        "interviewQuestions": [
+          "延期项目之外，空档安排有人接班或给培训吗？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否展示一份删去私人行程、联系人及预算金额的流程材料？",
+      "主讲人晚到时，哪名同事被授权先对外答复？"
+    ],
+    "crossTrackNote": "同时喜欢两侧可看企业会务岗，核实能否参与日历协调和会场方案评审。",
+    "offlinePrintHint": "打印时留白，写雇主确认的日历和发布权限。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "用三十天做办公室工作包或会务流程包",
+    "summary": "选一轨用合成案例与公开规则。四周能交至少四类互相可复查的材料，所有原件链接只作说明。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "高管秘书与行政助理",
+        "badge": "高管办公室",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "造三位参与人的一周模拟日历，明确必须到场的角色与每项时间来源，能找出至少两次冲突。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "写会前一页简报，标出两个议题、决策权限、依赖资料和待回复事项，让同伴能复述优先顺序。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "交会后行动台账，每条有负责人、答复期和状态，另留一条待核事实及其转交路径。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交由两份模拟邮件组成的交接包，核日历、简报与承诺状态，写一页信息删减说明。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "会展与活动策划经理",
+        "badge": "会议会展",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "借会展教学标准做一个模拟活动的项目说明，给目标、两类观众、场地查证项和三项交付定义。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "画流程和工位表，给主持、讲者、技术和场馆排时段，标两段缓冲。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "交供应商核对清单，含交付版次、彩排回执、费用归属和缺项负责者；让同伴能查到三条证据。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "写模拟改期复盘，附两案影响、获批发布日期和新旧稿去向。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：主讲人晚到，哪两项还不能发布",
+    "summary": "任选一轨，五分钟写纸面核对单。全为模拟，不发会邀。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "微软 Outlook 更改会议",
+        "href": "https://support.microsoft.com/en-us/outlook/calendar/change-an-appointment-meeting-or-event-in-outlook",
+        "note": "组织者可修改已创建的会议并发送更新。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "Outlook 允许组织者更新已创建的会议。题中时段、会场和批准角色均为演练设定。"
+      },
+      {
+        "text": "\n\n论坛流程 V2 把发言排十点整到十点二十。嘉宾最早十点半到；另有十点四十到十一点的空段，主持人十一点必须离场。十点到十点二十可考虑远程，音视频测试尚未确认；后段主持是否能接、是否要留交接时间也未确认。"
+      },
+      {
+        "text": "\n\n办公室负责人复核嘉宾时间，活动项目经理批准新版流程，获授权会务发布员才能发给主持、场馆和音视频。批准前保留 V2 的发布状态，给发言加内部待定标记，暂不向外保证时段。"
+      }
+    ],
+    "taskA": {
+      "title": "行政轨 · 嘉宾日程核对单",
+      "instruction": "算嘉宾最早到场比原发言开始晚多少，列可确认与待确认的时间，写交谁复核及外发边界。"
+    },
+    "taskB": {
+      "title": "会务轨 · 流程候选方案",
+      "instruction": "也核迟到分钟数，比较两条备选，复核后段的主持交接，说明旧版与新版分别如何处理。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：V2 原为十点到十点二十，最早十点半到，晚三十分钟；十点远程测试未知。",
+      "共用：后段十点四十到十一点，主持十一点离场，交接待核。项目经理批准前不对外承诺。",
+      "A轨：嘉宾时间与两个候选分开记，交办公室负责人复核，保留内部待定。",
+      "A轨：批准后才由获授权会务发布员外发；行政侧可据批准版更新嘉宾日程。",
+      "B轨：写远程需测试、后段只有二十分钟，需核主持及交接，并给项目经理复核后批准。",
+      "B轨：保持 V2 发布状态和内部待定位，批准后由获授权会务发布员发新稿。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "V2 发言十点到十点二十，嘉宾最早十点半到，比开始晚三十分钟。十点远程测试未知；十点四十到十一点是备选，主持十一点离场，交接待核。交办公室负责人复核，保留 V2 和内部待定。项目经理批准前暂不对外承诺，批准后由获授权会务发布员发新版，行政据此更新嘉宾日历。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "V2 十点到十点二十原段无法依到场时间执行，嘉宾十点半最早到，晚三十分钟。十点远程需确认测试；十点四十到十一点只有二十分钟，待核主持与交接，主持十一点离场。维持 V2 发布状态并写内部待定，先请办公室负责人复核嘉宾时间，交项目经理批准，之后由获授权会务发布员外发。"
+  },
+  "tools": {
+    "title": "按现在的求职问题选工具",
+    "summary": "用一项工具或单岗档案接上你正在判断的工作。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在定方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "比较时间协调、书面支持、活动执行和多方沟通对应的兴趣。",
+        "purposeHint": "先辨认想反复做的任务。",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "对照工作条件",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "费马职业测试",
+        "description": "对照高管临时安排、活动驻场、优先级变化和交接方式。",
+        "purposeHint": "核对自己能接受的工作方式。",
+        "ctaLabel": "探索工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "备选不止这两个",
+        "meta": "双岗对比",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "也可以拿场馆运营、行政文员或市场项目岗位与其中一个重新对比。",
+        "purposeHint": "把还在犹豫的两个职业放回同一张表。",
+        "ctaLabel": "换一组职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备下一次面试",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "职业兴趣探索工作表",
+        "description": "记录一项日历或流程权限，再列一条具体面试追问。",
+        "purposeHint": "留下一项要核对的证据或提问。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "高管秘书与行政助理",
+        "href": "/zh/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "会展与活动策划经理",
+        "href": "/zh/career/jobs/meeting-convention-and-event-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "两边都安排会议，怎么从招聘文字辨别？",
+      "answer": "看最终接收方。执行行政交负责人能用的日程、材料与行动，活动策划交场馆、主持和供应商能执行的版本。职位同时列两种职责时，面试请对方举哪类事情占真实项目的主要责任。"
+    },
+    {
+      "id": "invite",
+      "question": "助理改了会议邀请就等于活动改期吗？",
+      "answer": "只变更日历时，场地、讲者和供应商的安排仍需要另行确认。共享日历、现场流程和对外版本可以有不同批准人。按组织者或委托机制发会邀，核通知对象和回执。"
+    },
+    {
+      "id": "degree",
+      "question": "学会展专业可以当高管助理吗？",
+      "answer": "可以关注办公室、活动与会议协同的入口。行业培养强调现场策划，助理更要做管理层优先级、删减简报和处理信息权限的作品。目标样本对学历、专业和外语有不同要求。"
+    },
+    {
+      "id": "pay",
+      "question": "会展项目奖能让 Offer 更高吗？",
+      "answer": "固定薪、现场补偿、项目里程碑奖和招商奖励先拆开，具体固浮比以书面 Offer 为准。核项目规模或独立管日历是否进入定级，警惕只发会邀或只按指令搬流程。用同城同级年度表统一发薪月数，纳入晚间确认、撤场工时、费用与项目取消时的兑现。"
+    },
+    {
+      "id": "auto",
+      "question": "2026 年排期工具或 AI 可以代替会务确认吗？",
+      "answer": "新版 Outlook 支持代理参与管理，会议组织者可更新会议邀请。表格可协助找重复安排，生成工具可帮起草通知。谈判时段、判断可公开内容、查主持与技术回执，仍由经授权人员核实。"
+    },
+    {
+      "id": "license",
+      "question": "会展工作都需要大型活动许可吗？",
+      "answer": "先看是否面向公众、属于条例列举类型，且预计每场至少一千人。影剧院、音乐厅、公园、娱乐场所等在日常业务范围内举办的活动除外。县级以上各级人民政府、国务院部门直接举办的活动不实行安全许可，安全保卫由举办机关负责。营业性演出另有安全管理规定的，按专门规定办理。需要许可时，承办者向有管辖权的公安机关申请。"
+    },
+    {
+      "id": "cost",
+      "question": "会务岗试岗前最值得查什么？",
+      "answer": "先查活动从布展到撤场哪些时段要在现场，再看替班和假期。管理办公室则查晚间响应、支持人数和权限，问一条临时改期会经过几个人。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "岗位、雇主与会展培养",
+      "links": [
+        {
+          "label": "钰霖知识产权总经理助理招聘",
+          "href": "https://career.buct.edu.cn/resource/public/upload/2025/12/16/1765868261-8658432a5c-88b5-8be0-3363-236b4633f2fe.pdf#page=4",
+          "note": "2026 校招，电子页 4 总经理助理职责和任职要求，本科及以上、专业不限及语言条件。"
+        },
+        {
+          "label": "泰坦通信总裁助理招聘",
+          "href": "https://career.neusoft.edu.cn/attachment/neusoft/ueditor/file/20251203/2974_%E6%B3%B0%E5%9D%A6%E9%80%9A%E4%BF%A1-%E5%85%A8%E8%81%8C%E5%B2%97%E4%BD%8D.pdf#page=5",
+          "note": "第五项总裁助理，日程、会议、商务出行；统招本科及以上与应届/经验路径。"
+        },
+        {
+          "label": "北京科印传媒会展专员招聘",
+          "href": "https://jy.tust.edu.cn/correcruit/content/id/46945.html",
+          "note": "2027 届校招，职责和条件含本科及以上、会展或新闻等、预算与布展协作。"
+        },
+        {
+          "label": "北京城市学院会展策划与管理专业",
+          "href": "https://zs.bcu.edu.cn/info/1085/5845.htm",
+          "note": "2025 年专科培养说明，课程与会展服务、运营、项目实训。"
+        },
+        {
+          "label": "义乌工商学院会展策划与管理专业",
+          "href": "https://rwly.ywicc.edu.cn/info/1024/5755.htm",
+          "note": "2026 年专业介绍，核心课及会展活动执行实训，限培养。"
+        },
+        {
+          "label": "中心集团展览项目管理招录",
+          "href": "https://career.cuhk.edu.cn/attachment/careercuhk/ueditor/file/20251214/3124_2026%E5%B9%B4%E4%B8%AD%E5%BF%83%E9%9B%86%E5%9B%A2%E6%8B%9B%E8%81%98%E8%AE%A1%E5%88%92%E8%A1%A8.pdf#page=1",
+          "note": "2026 年计划表会展管理行，一手雇主条件样例。"
+        },
+        {
+          "label": "O*NET 高管秘书与行政助理任务",
+          "href": "https://www.onetonline.org/link/summary/43-6011.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        },
+        {
+          "label": "周口职业技术学院会展人才培养方案",
+          "href": "https://whly.zkvtc.edu.cn/__local/2/EF/69/32ADAD68A2499BE643A1509643E_1FEAFC30_82E71.pdf#page=24",
+          "note": "2025 级方案，会议策划与管理课程，需求调研、执行、风险与资源。"
+        },
+        {
+          "label": "文秘专业人才培养方案",
+          "href": "https://www.qypt.edu.cn/__local/7/CF/6B/A0525F789E6261868C59E0C9A98_17FE4E4A_D82CD.pdf?e=.pdf#page=67",
+          "note": "清远职业技术学院，会议礼仪、会前检查和纪要，供培养对照。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "统计、授权与会场规范",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表 2 和表 5 同年分行业及非私营、私营，表 7 规上宽岗位组。"
+        },
+        {
+          "label": "大型群众性活动安全管理条例",
+          "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=204",
+          "note": "国务院第 505 号令。第二、五、十一、二十五条分别涉及适用范围、安全责任、营业性演出和直接举办例外。"
+        },
+        {
+          "label": "工信部转载《中华人民共和国个人信息保护法》",
+          "href": "https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_04a0f1fb5df244e39688fd5372623a8d.html",
+          "note": "2021 年通过，第六条目的相关及最小范围，第九条处理者责任。"
+        },
+        {
+          "label": "党政机关公文处理工作条例",
+          "href": "https://www.miit.gov.cn/xwdt/szyw/art/2020/art_6afb8ee6d07540dcacccbeb47dbc0fd4.html",
+          "note": "2012 年施行，第二条限定各级党政机关；第十九、二十条起草与审核；作机关文书示例。"
+        },
+        {
+          "label": "劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "第十七条列工作时间、劳动报酬等必备条款。"
+        },
+        {
+          "label": "人社部劳动合同示范文本",
+          "href": "https://rsj.ezhou.gov.cn/hdjl/xzzq/202205/t20220523_469368.html",
+          "note": "鄂州人社转载 2022 示范文本，工作时间、劳动报酬和全日制适用用法。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "日历管理和可复核材料",
+      "links": [
+        {
+          "label": "微软 Outlook 执行管理员与代理",
+          "href": "https://support.microsoft.com/zh-cn/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates",
+          "note": "代理管理会议与委托权限；适用新版 Outlook 的文档场景。"
+        },
+        {
+          "label": "微软 Outlook 更改会议",
+          "href": "https://support.microsoft.com/en-us/outlook/calendar/change-an-appointment-meeting-or-event-in-outlook",
+          "note": "组织者可修改已创建的会议并发送更新。"
+        },
+        {
+          "label": "微软 Office 版本历史",
+          "href": "https://support.microsoft.com/zh-cn/office/collab-files/view-previous-versions-of-office-files",
+          "note": "Microsoft 365 的版本历史仅适用于存放在 OneDrive 或 SharePoint 的文件。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "数据类型、数值范围、下拉与输入规则。"
+        },
+        {
+          "label": "第八届进博会参展商手册",
+          "href": "https://www.ciie.org/resource/static/zbh/default/assets-2025/download/PDF/2025CIIEExhibitorManualPart2C.pdf#page=3",
+          "note": "2025 年，3.3 现场活动申报与有权批准人，限该展会。"
+        },
+        {
+          "label": "中国国际进口博览会常见问题",
+          "href": "https://www.ciie.org/zbh/cn/19qa/Chinese/",
+          "note": "参展类型、搭建和入场服务问题，限该展会。"
+        }
+      ]
+    }
+  ]
+}

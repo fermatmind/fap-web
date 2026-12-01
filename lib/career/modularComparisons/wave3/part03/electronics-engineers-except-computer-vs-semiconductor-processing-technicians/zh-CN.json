@@ -1,0 +1,632 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-semiconductor-processing-technicians",
+  "locale": "zh",
+  "title": "电子工程师 vs 半导体加工技术员：一批样品电测异常，先核设计还是先核晶圆履历？",
+  "shortTitle": "电子工程师 vs 半导体加工技术员",
+  "description": "比较电子工程师与半导体加工技术员，区分设计复测、晶圆工单、异常批次处置、岗位资格和计薪。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "两批设计相同的器件到测试台，一批出现偏差。电子工程师查样品电测能否用来复核电路与器件规格，半导体加工技术员查晶圆实际走过什么工序、工单和检验能否对上。喜欢拿方案解释样品表现，先看电子；喜欢把制造步骤做成可追溯批次，先看加工。产品设计、制造工艺、当班操作和质量放行会按岗位拆开。",
+    "roleA": {
+      "badgeTitle": "电子工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "硬件设计、器件应用、电子研发工程师",
+      "keywords": "原理图、器件、接口"
+    },
+    "roleB": {
+      "badgeTitle": "半导体加工技术员",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "半导体工艺技术员、晶圆厂制造技术员；招聘也有储备技术员",
+      "keywords": "晶圆、制造工单、批次"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "电子岗可以直接查看晶圆批次和原始电测资料，还是只交设计规格与复测项？",
+      "制造岗走设备、工艺还是当班操作路线？谁批准工单、谁复核异常并决定批次处置？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "电子样品到晶圆履历",
+    "summary": "样品编号是连接硬件规格与工厂记录的桥。先确定是哪一批，再区分设计电测证据和工厂处置权。",
+    "ariaLabel": "电子工程师与半导体加工技术员职责流程",
+    "leftZoneTitle": "电子工程师",
+    "leftSteps": [
+      {
+        "title": "锁版本",
+        "detail": "确定设计和样品配置"
+      },
+      {
+        "title": "查电测",
+        "detail": "核原始记录和抽样范围"
+      },
+      {
+        "title": "交建议",
+        "detail": "提交复测和可能解释"
+      }
+    ],
+    "centerZoneTitle": "同一批来样",
+    "upperBridge": {
+      "title": "设计给输入",
+      "line1": "列版次和电测方法",
+      "line2": "说明需复查的项目"
+    },
+    "lowerBridge": {
+      "title": "工厂给批次",
+      "line1": "列工单及工序",
+      "line2": "保留检验和交接证据"
+    },
+    "rightZoneTitle": "半导体加工技术员",
+    "rightSteps": [
+      {
+        "title": "读工单",
+        "detail": "确认批准文件与批号"
+      },
+      {
+        "title": "查检验",
+        "detail": "对应抽样记录和工序状态"
+      },
+      {
+        "title": "交异常",
+        "detail": "明确待填事项及处置负责人"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看硬件设计和晶圆加工",
+    "summary": "先问用工单位要你维护的是产品设计，还是工序与批次记录。某些电子部件厂和晶圆制造厂同时设两种岗位。",
+    "roleAColumn": "电子工程师",
+    "roleBColumn": "半导体加工技术员",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付物",
+        "roleA": "电子原理图、器件规格、样品配置、原始电测和改版影响。用相同设计版本对齐两批数据，说明复测可答什么、仍缺什么。",
+        "roleB": "工单、工艺执行及设备运行记录、批号、抽样与检验数据、交接班异常单。下一班接手的是批次状态和待办，缺页时先由当班记录员留痕再找工艺负责人。需要能追溯工单版本、工序、设备批次与当时处理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具和材料",
+        "roleA": "电子设计软件、物料清单、样品电测记录和分析表。若两个测点或接触条件不同，先把数据来源与版本写明。",
+        "roleB": "用制造执行系统、批次流转卡、检验表和受控工单。工艺配方按权限读取，现场只能按岗位培训与批准文件操作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "样品、复测资源或工厂履历未到位时，研发验证与试产排期可能延后。问设计团队能否直接查制造记录，若由供应商转述，应为问题定位留多久。",
+        "roleB": "晶圆车间雇主可要求无尘服、倒班及准时交接。工序问题未闭合时，不能只为结班省略缺项，值班还要等质量或工艺复核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "变更和批次处置",
+        "roleA": "工程师提出设计或复测建议，改版走产品研发及质量流程。设计复测结果先说明适用条件，再交有权人员。",
+        "roleB": "技术员按批准工单执行并留记录，工艺侧复查履历和末道检验。批次处置及放行按单位书面权限由有权质量人员审批，授权记录员更新。工艺、制造或质量的岗位名称本身不赋予放行权。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "高校公开硬件工程师样本写相关本科及以上，专业可含电子信息、测控和通信，交付含原理图、调试及验证。",
+        "roleB": "长飞先进2026届芯片制造作业员校招面向大专生，理工科优先，需能接受倒班及穿无尘服，技术员列在该企业的技能晋升路径。另一个先进封装工艺工程岗位按学历和相关工艺经验组合筛选。",
+        "defaultVisible": true
+      },
+      {
+        "id": "workplace",
+        "dimension": "岗位分布和节奏",
+        "roleA": "电子产品、部件或设备企业可设硬件研发、应用支持等岗。工作节奏跟器件、回板、试产入口和客户复查有关。",
+        "roleB": "晶圆加工、封装测试等制造环节角色会分别管理人员、批次和设备；问实际处在晶圆前道、晶圆级封装还是检测段。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "如何拿证据谈转岗",
+        "roleA": "从制造转设计可展示批次分析能力，再补电路与器件选型，作品写清为什么说是设计相关，怎样用证据排其他解释。",
+        "roleB": "从电子转加工应理解工序、统计口径、交接班和访问权限，拿一张样品编号能追到检验和工单的模拟履历作谈资。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同样设计的一批样品出现偏差",
+    "summary": "电子研发接到一个样本异常，工厂还未回末道检验。当天应说明已知、缺项和批次记录状态。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "样品电测记了一处异常，但检测报告无法追溯到原始编号。加工记录有最新流转时间，仍缺末道检验复查。",
+    "triggerCaveat": "题设分别由电子负责人核原始数据、工艺负责人核工序及检验，质量负责人批准批次处置，授权记录人员更新。",
+    "rows": [
+      {
+        "stage": "留证据",
+        "roleLabel": "半导体加工技术员",
+        "tone": "roleB",
+        "verifiedFacts": "工单版本与批号可追。",
+        "openGaps": "缺末道检验复查。",
+        "actionAndApproval": "填异常移交，等工艺负责人确认。"
+      },
+      {
+        "stage": "查设计",
+        "roleLabel": "电子工程师",
+        "tone": "roleA",
+        "verifiedFacts": "器件规格、两批核对条件及抽样数已读。",
+        "openGaps": "缺乙批电测原始编号。",
+        "actionAndApproval": "给出复测证据要求，报电子负责人。"
+      },
+      {
+        "stage": "跟批次",
+        "roleLabel": "半导体加工技术员",
+        "tone": "roleB",
+        "verifiedFacts": "从批次流转表可联系上下游。",
+        "openGaps": "是否具备处置条件。",
+        "actionAndApproval": "质量负责人批后，授权记录人员更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "样品编号能连到同版规格、批号、方法与末道检验。复测计划清楚说明待核范围和谁负责，留存旧版资料作对照。",
+    "defenseLayerNote": "班组按批准流程留异常；改版或解除批次状态要另查权限。样本结果体现所测范围，不能直接用于整批处理。"
+  },
+  "payAndCerts": {
+    "title": "研发奖金、轮班津贴和工艺授权",
+    "summary": "区分实际用人企业和所在工序，再核签署劳动合同的公司、岗位等级及实际工作条件。",
+    "salaryHeading": "制造业只有共同参照",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，制造业非私营单位113,594元，私营单位76,055元。两者是表2、表5的全国同期人民币元每年，单位覆盖不同。电子研发和晶圆加工若都落制造业，没有可相减的岗位数据；均值也不代表某厂、某班或起薪。\n\n设计岗可拆固定、样机验证或量产后的研发绩效、驻厂配合等。加工岗可能有固定薪、轮班、夜班、节假日及绩效，奖金也可能取决于实际考核。只用书面 Offer 确认固浮比及发放规则，判断班次与奖励是否长期有效。\n\n同城同级把两份报价统一到第一年，单列保底月数、试用工资、轮班天数、工时及通勤。看长白班、倒班或忙季调班的额外成本，抽出每班真实能拿到的津贴，核岗位培养和升一级前后的条件。",
+    "certs": [
+      {
+        "name": "工程技术标准",
+        "officialScope": "集成电路工程技术人员国家职业技术技能标准按工程专业方向描述能力。",
+        "workplaceBoundary": "工程技术能力的评价与生产线上岗权限分别核，工厂会按岗位安排培训。",
+        "verificationTips": "核设计、制造、封装中哪一环，与具体单位的职级和职责一起查。",
+        "officialLinks": [
+          {
+            "label": "人社部集成电路工程技术人员技能标准发布",
+            "href": "https://zsgx.mohrss.gov.cn/zsgx/htmlDocument/2021-09-29/detail_50271.html",
+            "note": "工程技术人员标准，区别一线加工岗"
+          },
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+            "note": "人社部发〔2019〕16号，青岛人社转发"
+          }
+        ]
+      },
+      {
+        "name": "车间与工单授权",
+        "officialScope": "制造岗位按公司流程和批准文件完成相应作业。",
+        "workplaceBoundary": "技能训练、设备资格和批次质量处置有不同责任。",
+        "verificationTips": "核何种工作需要设备签核和质量主管批准，看到缺项如何升级。",
+        "officialLinks": [
+          {
+            "label": "长飞先进半导体校招",
+            "href": "https://www.wifa.edu.cn/xxjsxb/view_18313.html",
+            "note": "武汉外语外事职业学院转载长飞先进2026届芯片制造作业员招聘。大专生、理工科优先，可接受倒班及穿无尘服。技术员列在技能晋升路径。"
+          },
+          {
+            "label": "江阴长电先进封装制造招聘",
+            "href": "https://eee.hytc.edu.cn/info/1033/54431.htm",
+            "note": "高校公开雇主工艺岗位，相关本科"
+          }
+        ]
+      },
+      {
+        "name": "特种作业操作证",
+        "officialScope": "按国家目录判断真实作业事项。",
+        "workplaceBoundary": "晶圆加工岗位名不能决定是否有实际电工作业；负责另外工种时需核证和雇主授权。",
+        "verificationTips": "先问清工作对象、实际操作与场地，再看作业类别和证件条件。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发现行特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "2026-06-01施行，目录含电工作业与高处作业"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "培训考核与持证边界"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "轮班",
+        "question": "培训和正式轮班阶段如何计薪，换班津贴什么时候生效？"
+      },
+      {
+        "label": "绩效",
+        "question": "良率、异常记录和出货进度分别怎样考核，谁核数据？"
+      },
+      {
+        "label": "成长",
+        "question": "操作员、技术员和工艺工程的培养条件及独立任务怎么变？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周只用模拟来样做设计复测和批次追溯",
+    "summary": "从公开质量与岗位材料找字段，不进入洁净室，不处理真实工单或生成可用工艺配方。两轨分别被同伴核一次。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电子工程师",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "画一件虚设器件从原理图和规格到电测编号的引用表。只用虚设数值，给两个不同批号相同设计版。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "对照样品清单，分别做完备和缺方法的记录。写清原件、数据和结论需要谁确认。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "给两个不同批次同一规格，写哪些证据能说明一批异常、哪些不能证明是设计问题。列可比复测项。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交设计复测建议、版号和保留意见。给同伴一个额外批次，只靠你的说明确定哪份结果能引用。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "半导体加工技术员",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "按公开岗位与质量规范列工单、批号、工序和检验登记字段。做三张虚设工序卡，分已核与待核。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "把两条虚设抽样记录归入对应批次，在一项中留编码缺失。交接时写待测、复核责任和新旧版对应。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "给两个相同批号但跨班次的模拟输入，核何时应重复检查编号并请上一级确认。写出哪些状态只对样本有效。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交可复查的批次履历和异常单，附谁负责检验、谁批准批次处置。用三条虚设数据让同伴找错版。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能栏看能不能追到原始编号。条件栏看能否接受试产返工或晶圆制造轮班。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "design",
+        "track": "roleA",
+        "label": "读懂电测规格",
+        "summary": "同版方法才可逐项对比。",
+        "interviewQuestions": [
+          "工程更改前是否参加复测？"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleA",
+        "label": "设计改版影响写得清楚",
+        "summary": "说明数据为何仍能支持或需返验。",
+        "interviewQuestions": [
+          "工厂会给怎样的批次可见性？"
+        ]
+      },
+      {
+        "id": "lot",
+        "track": "roleB",
+        "label": "会给批次留履历",
+        "summary": "工单、批号、工序和检验能查。",
+        "interviewQuestions": [
+          "偏差由谁确认？"
+        ]
+      },
+      {
+        "id": "count",
+        "track": "roleB",
+        "label": "能解释样品分母",
+        "summary": "查抽样表和有效结果才报比例。",
+        "interviewQuestions": [
+          "良率是工序、样本还是整批？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "time",
+        "track": "roleA",
+        "label": "接受等样和补测",
+        "summary": "不同阶段的投入时间不同。",
+        "interviewQuestions": [
+          "项目试产时需要在厂多久？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "接受供应与质量共同复核",
+        "summary": "核样品替换和变更窗口。",
+        "interviewQuestions": [
+          "设计同质控争议最终谁裁定？"
+        ]
+      },
+      {
+        "id": "clean",
+        "track": "roleB",
+        "label": "适应洁净服和交接",
+        "summary": "先看工作环境和轮班。",
+        "interviewQuestions": [
+          "班前准备和轮班怎么计工时？"
+        ]
+      },
+      {
+        "id": "hold",
+        "track": "roleB",
+        "label": "能等获授权处置",
+        "summary": "状态卡留已有信息和下一责任人。",
+        "interviewQuestions": [
+          "跨班次异常怎么确保有人接？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "电子岗可以直接查看晶圆批次和原始电测资料，还是只交设计规格与复测项？",
+      "制造岗走设备、工艺还是当班操作路线？谁批准工单、谁复核异常并决定批次处置？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟对电测单与晶圆批次履历",
+    "summary": "任选一轨，用笔写交接。公开招聘只给制造工作背景。如下均为模拟批号、记录和限值，不读真实设备，不生成或调整工艺。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "长飞先进半导体校招",
+        "href": "https://www.wifa.edu.cn/xxjsxb/view_18313.html",
+        "note": "武汉外语外事职业学院转载长飞先进2026届芯片制造作业员招聘。大专生、理工科优先，可接受倒班及穿无尘服。技术员列在技能晋升路径。"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周四十五点前交。批准器件规格和工单均乙版。甲批抽四片，异常零片；乙批抽四片，异常一片。两张表都写电测方法一。九点来一张丙版工单草稿，尚未批准。乙批原始电测编号缺失，末道检验复查未回。\n\n按演练规则先留乙版为基线。电子负责人核电测原始编号与方法，工艺负责人核末道检验及履历。两处齐且版本一致后，质量负责人批批次处置、授权记录员更新系统。此处四片是抽样，只能算样本比例；不操作、不替真实批放行。",
+    "taskA": {
+      "title": "电子轨 · 写样品复测意见",
+      "instruction": "写两批样本的单位、数和方法，解释现有结果支持什么范围。交时限、版次、证据缺口和授权。"
+    },
+    "taskB": {
+      "title": "加工轨 · 写异常批次回执",
+      "instruction": "用批号关联工单与检验事项，写两批样本结果和时间、版本。列还要谁确认、谁批、谁登记。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周四十五点前交、两份乙版、九点丙稿未批；甲零比四片、乙一比四片，方法一。",
+      "共用：电子核原始电测编号和方法，工艺核末道复查、履历，齐证据核版后质量批、授权人登记。",
+      "A轨：乙样本一比四，整批良率未知。",
+      "A轨：电测需可查原始编号，丙稿不可用于改工单。",
+      "B轨：保留乙批末道复查未回，写履历。",
+      "B轨：证据缺失期间不给批次放行。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周四十五点前。器件和工单乙版有效，九点丙工单稿未批。方法一，甲四片零异常，乙四片一异常，乙样本占四分之一，不能推整批良率。电子负责人核乙原始编号和方法，工艺负责人核未回末道复查及履历。齐证据并核版后质量负责人批处置，授权记录员更新。现在丙稿不可用于改工单。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周四十五点前。工单、规格乙版有效，九点丙稿未批。方法一，甲抽四片零异常，乙抽四片一异常，只到样本。电子负责人核乙批原始电测编号与方法，工艺负责人核未回末道检验及履历；证据齐、版本统一后质量负责人批批次处置，授权记录员登记。目前暂不放行。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "先选你愿意查的日常材料，再核招聘方向。把岗位叫技术员但实际在做什么记录到工作表。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "电子工程师",
+        "href": "/zh/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "半导体加工技术员",
+        "href": "/zh/career/jobs/semiconductor-processing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "晶圆制造轮班后一定比电子研发收入高吗？",
+      "answer": "固定同城同级和工时口径，设计拆底薪、样机绩效和驻厂补贴，制造拆固定、班次补贴、良率绩效和加班，固浮比按书面条件。比较培养到独立跟批或承担设计复核需要多久，避免把短期抄工单视为技术晋升。最后将试用、保底、班表和兑现折成一年。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能从异常样本自动判整批不良吗？",
+      "answer": "工具可按批号发现缺字段、生成复测清单或对照工单版本。样品对应、抽样条件及批次处置仍需查原件和企业质量审批，单次异常不能用来替代批准。"
+    },
+    {
+      "id": "between",
+      "question": "加工技术员就是晶圆工艺工程师吗？",
+      "answer": "先看岗位是否巡视和执行已批准工序、维护记录，还是有工艺开发、复核、评估和改版任务。招聘样本有不同学历与方向，签核权由工厂和质量体系确定。"
+    },
+    {
+      "id": "trace",
+      "question": "抽样结果还不能证明什么？",
+      "answer": "先问样本怎么选、分母多少、原始编号是否对得上。抽样记录能说明该范围；把一个批的四片外推给整批，须继续核批准抽样方法、标准及更多证据。"
+    },
+    {
+      "id": "shift",
+      "question": "看到倒班应该先问班费还是排班？",
+      "answer": "先问班次长短、休息、夜班频率与交接时间，再按实际班次数算班费。夜班交通、洁净服准备和等待质量处置的时间也要核。再区分交接班需到场、待岗与电话待命，三类时间的车间管理和工资算法可能不同。"
+    },
+    {
+      "id": "switch",
+      "question": "半导体加工经验如何转电子研发？",
+      "answer": "可带可追溯的批次分析思路，再补器件、电路和样品测试。用脱敏或模拟来样讲一项设计问题如何排除工序混杂，不带原工厂资料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "fab",
+      "title": "晶圆、质量及职业样本",
+      "links": [
+        {
+          "label": "人社部集成电路工程技术人员技能标准发布",
+          "href": "https://zsgx.mohrss.gov.cn/zsgx/htmlDocument/2021-09-29/detail_50271.html",
+          "note": "工程技术人员标准，区别一线加工岗"
+        },
+        {
+          "label": "长飞先进半导体校招",
+          "href": "https://www.wifa.edu.cn/xxjsxb/view_18313.html",
+          "note": "武汉外语外事职业学院转载长飞先进2026届芯片制造作业员招聘。大专生、理工科优先，可接受倒班及穿无尘服。技术员列在技能晋升路径。"
+        },
+        {
+          "label": "江阴长电先进封装制造招聘",
+          "href": "https://eee.hytc.edu.cn/info/1033/54431.htm",
+          "note": "高校公开雇主工艺岗位，相关本科"
+        },
+        {
+          "label": "浙江机电职业技术大学晶圆制造雇主招聘",
+          "href": "https://jy.zime.edu.cn/hr/sxh_view.aspx?qyid=FBD657010DADDEBA&zphid=6B6AB73FD2E031EF",
+          "note": "高职平台具体用人样本"
+        },
+        {
+          "label": "东北林业大学星曜半导体招聘",
+          "href": "https://hzxy.nefu.edu.cn/info/1204/3440.htm",
+          "note": "晶圆制造工程等方向的用人实例"
+        },
+        {
+          "label": "全国标准信息 GB/T 19001—2016",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8211B23BE58F6076946628F7E83CB1BC",
+          "note": "质量管理体系入口"
+        },
+        {
+          "label": "KiCad 官方原理图手册",
+          "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+          "note": "元器件、引脚及原理图校验"
+        },
+        {
+          "label": "古瑞瓦特硬件及系统测试校招",
+          "href": "https://job.hust.edu.cn/extxjh/961788420309677.do",
+          "note": "高校转载雇主系统测试、硬件及学历原文"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "电子工程、工种与工资来源",
+      "links": [
+        {
+          "label": "GB/T 4728.1—2018",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AFB34DDA789F637546166983140B34C5",
+          "note": "电气简图用图形符号目录"
+        },
+        {
+          "label": "GB/T 6988.1—2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FE198A10F973D18CF8CA9893E1E7C9E",
+          "note": "电气技术文件编制规格"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转发"
+        },
+        {
+          "label": "安康人社2026公开岗位表",
+          "href": "https://rsj.ankang.gov.cn/Content-2899295.html",
+          "note": "自动化电气设计相关本科岗位"
+        },
+        {
+          "label": "蚌埠禹会区2026公开岗位清单",
+          "href": "https://www.yuhui.gov.cn/zfxxgk/public/29601/53287816.html",
+          "note": "电子装备电气工程师本科以上与选型验证"
+        },
+        {
+          "label": "KiCad 官方 PCB 编辑器手册",
+          "href": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html",
+          "note": "版图的规则检查、组件与层管理"
+        },
+        {
+          "label": "应急管理部等印发现行特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026-06-01施行，目录含电工作业与高处作业"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "培训考核与持证边界"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

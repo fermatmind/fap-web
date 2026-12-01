@@ -1,0 +1,609 @@
+{
+  "pairId": "emergency-medicine-physicians-vs-family-medicine-physicians",
+  "locale": "zh",
+  "title": "急诊医学医师 vs 家庭医学医师：急诊交班后还有待办，谁追结果，谁接续随访？",
+  "shortTitle": "急诊医学医师 vs 家庭医学医师",
+  "description": "从院内急诊的当次医疗记录和基层全科的连续照护记录看两岗分工、中国大陆执业和岗位准备。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "一份急诊就诊摘要已经送到社区，摘要却列着一个还没回来的项目。急诊医学医师负责本次诊疗以及院内交接的完整性，基层全科医师在接收信息后把复诊、转诊回函和随访放回连续照护计划。愿意在多个当次就诊之间判断和交接，先看急诊；愿意跟同一个人跨多次就诊，先看全科。两个方向均以中国大陆医师资格、执业注册和单位授权为前提。",
+    "roleA": {
+      "badgeTitle": "急诊医学医师",
+      "riasecLabel": "霍兰德 ISC",
+      "aliases": "急诊科医师、急诊医学科医师；本页聚焦院内急诊",
+      "keywords": "当次记录、院内接续、交接班"
+    },
+    "roleB": {
+      "badgeTitle": "家庭医学医师",
+      "riasecLabel": "霍兰德 SIC",
+      "aliases": "职业档案称家庭医学医师；大陆招聘和培养核全科医学、基层全科，签约家庭医生是服务角色",
+      "keywords": "基层全科、转诊、随访"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "急诊科具体轮哪几类岗位，交班留哪些未结事项？外部回函由哪个角色追踪、审核和发送？",
+      "目标机构的全科岗位是否兼家庭医生签约、基本公共卫生或访视？每周门诊、转诊协调和随访分别占多少？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "急诊摘要怎样接入基层记录",
+    "summary": "院内团队先写清本次就诊、接班和待回文件。基层收到后按自身职责归档和跟进，双方都应能指出下一位责任人。",
+    "ariaLabel": "急诊医学医师与家庭医学医师职责流程",
+    "leftZoneTitle": "急诊医学医师",
+    "leftSteps": [
+      {
+        "title": "核当前",
+        "detail": "记录本次诊疗文书状态"
+      },
+      {
+        "title": "交待办",
+        "detail": "注明谁跟未结项目和发送"
+      },
+      {
+        "title": "留回执",
+        "detail": "在授权系统确认接班"
+      }
+    ],
+    "centerZoneTitle": "同一个人的两段服务",
+    "upperBridge": {
+      "title": "急诊交已确认记录",
+      "line1": "列本次去向及未结事项",
+      "line2": "交班后留可追回执"
+    },
+    "lowerBridge": {
+      "title": "全科交持续安排",
+      "line1": "登记确认材料和随访",
+      "line2": "协调转诊后回填证据"
+    },
+    "rightZoneTitle": "家庭医学医师",
+    "rightSteps": [
+      {
+        "title": "收摘要",
+        "detail": "确认来源及是否正式"
+      },
+      {
+        "title": "对随访",
+        "detail": "将可用信息纳入当前计划"
+      },
+      {
+        "title": "回状态",
+        "detail": "记录待回项目及下一人"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八个维度看一次医院就诊与跨次连续照护",
+    "summary": "本页以在医院急诊排班与在基层承担全科工作为主。两边都要看自己的注册范围和机构岗位要求，家庭医生团队还可能包括其他专业人员。",
+    "roleAColumn": "急诊医学医师",
+    "roleBColumn": "家庭医学医师",
+    "expandButtonLabel": "展开其余 3 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付物",
+        "roleA": "在自己执业及院内授权范围形成急诊病历，记录当次评估、处理及去向，依交接班制度列待回结果和接续团队。即使转交给院内其他科室，也要保留本次决定和信息来源。",
+        "roleB": "在基层全科开展持续健康服务和诊疗。在签约或转诊机制内留居民健康档案、随访、转诊回函和下一项责任。一次收到摘要只增加一份证据，仍须核对其他周期记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具和材料",
+        "roleA": "用医院电子病历、检验或检查系统、急诊交接清单、床旁与科室联络系统。系统状态需分草稿、审签和发布，未回项目应有指定接续渠道。",
+        "roleB": "用基层医疗信息系统、健康档案、签约服务台账、预约和双向转诊系统。核纸质和电子回函是否匹配，标明确认时间、授权来源及下次随访安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "按医院班表可能遇到夜班、节假日和同时就诊。交接时仍需要说明当次工作和未闭环项目，注意排班与休息、跨岗支援、暴露与防护培训。",
+        "roleB": "门诊、健康管理和随访事项同时存在。若单位将签约量和履约并行考核，部分沟通和追踪时间不能仅用诊间接诊数衡量；基层也有值班、转诊、走访或补位安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁审核、签署和接收",
+        "roleA": "执业医师签本人职责范围内的医疗记录，根据院内制度向接班医师或相应科室移交。跨机构发送按患者信息保护和医疗机构流程。",
+        "roleB": "基层医师在自己的注册和授权范围完成相应记录。团队可分接收、协调、随访和审核责任，外院未通报的结果仍标待回，不能代签对方记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "教育训练和转岗分水岭",
+        "roleA": "中山市大涌医院2026年急诊医师样本要求临床医学本科及以上，列技术资格、可接受的执业专业，急诊专业及规培通过列优先条件。岗位条件逐项看公告。",
+        "roleB": "宁国市人民医院2026急诊科或全科医学科校招样本列临床医学相关本科及以上；北京和内蒙古公开规培方案列急诊和全科方向。基层全科招聘还要核地方用工与注册范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "schedule",
+        "dimension": "工作场所与对接者",
+        "roleA": "医院急诊可对接预检分诊、急诊留观和各专科。本页聚焦院内，院前急救岗位及其体系要另查。班次和角色轮换以医院排班为准。",
+        "roleB": "社区卫生服务中心、乡镇卫生院及有全科和签约业务的机构可有相应岗位。分清全科门诊、公共卫生工作、外出服务及医院转诊对接的比例。",
+        "defaultVisible": false
+      },
+      {
+        "id": "career",
+        "dimension": "转方向时可沿用的能力",
+        "roleA": "全科带来的信息整理、转诊和沟通可用于急诊；转岗要弄清专科训练、院内排班及是否需变更执业注册。急诊的短时接班和未结事项说明可带到基层。",
+        "roleB": "急诊转基层全科可用既有临床和沟通经验，再补获认可的训练、家庭医生工作方式和长期记录能力。参与转岗培训还要确认官方对象及当地落实。",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "工作是否有结束点",
+        "roleA": "以当次诊疗、去向决定和未结责任为主。即便患者离开，未出记录在依流程交到指定角色前仍需明确状态。",
+        "roleB": "以持续服务计划跟进，收到回函也要看是否纳入现有档案、谁复核以及何时联系。单次完成转诊并不代表随后工作已归档。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一张便签称已补齐，正式补件仍未回",
+    "summary": "把这次文书交接当成职业分工。这两组材料覆盖的时间范围不同，复查时需要分清摘要已收和后续文件收到。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "接班前确认急诊摘要已发，另有一份补充文件未归档。基层有既定预约，后来收到一句没有签署的“已补齐”。",
+    "triggerCaveat": "题设采用急诊与基层各自负责的签发及接收链。急诊值班负责人核签，由授权登记员归档发送；基层负责人复核，协调员登记。",
+    "rows": [
+      {
+        "stage": "交当前",
+        "roleLabel": "急诊医学医师",
+        "tone": "roleA",
+        "verifiedFacts": "乙版摘要已有接收证据。",
+        "openGaps": "补件与送达回执未见。",
+        "actionAndApproval": "列交接人和当班后追踪动作，报负责人。"
+      },
+      {
+        "stage": "记接续",
+        "roleLabel": "家庭医学医师",
+        "tone": "roleB",
+        "verifiedFacts": "既定预约纳入本方连续记录。",
+        "openGaps": "补件回函无法作为正式内容。",
+        "actionAndApproval": "保留计划和已有接收，待负责人复核。"
+      },
+      {
+        "stage": "回状态",
+        "roleLabel": "家庭医学医师",
+        "tone": "roleB",
+        "verifiedFacts": "两组负责人各查本人负责的文书。",
+        "openGaps": "新件何时正式归档。",
+        "actionAndApproval": "各授权人员做发或收回执，按双方流程留痕。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "当正式补件及接收回执均可追查，对应更新急诊待办及基层记录。预约原先如何安排与文件收件状态分别保留。",
+    "defenseLayerNote": "院内交班、跨机构发送及基层随访服从机构授权和个人信息保护制度。虚设记录没有医学内容和临床决定。"
+  },
+  "payAndCerts": {
+    "title": "医院和基层的报酬怎样比较",
+    "summary": "先弄清聘用主体、在岗性质、岗级和排班条件。事业单位、公立医院合同岗位与其他机构的聘用和待遇文件可能不同。",
+    "salaryHeading": "卫生和社会工作行业只够当参照",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，卫生和社会工作行业非私营单位146,266元，私营单位75,631元。两数来自表2和表5，均为全国同期人民币元每年，单位范围不同并覆盖大量非医师岗位。用这两数不能推算急诊和基层全科收入或地区岗位差。\n\n急诊可按聘用文件核固定、岗位绩效、值夜与节假日补助。基层全科可核固定薪、基本医卫服务考核、签约服务绩效或相关补助。某项目是否向个人支付、如何兑现及固浮比查书面文件和单位制度，不把地区服务经费总额当个人工资。\n\n同城同级或相近年资，统一第一年口径看试用和培训阶段收入、工时、值守、奖金及休息。核急诊夜班、交班和应急待命的计时方式，也问基层诊间外协调、访视和档案维护有无预留工时。专业能力和薪级看评估权和聘用状态。",
+    "certs": [
+      {
+        "name": "医师资格与执业注册",
+        "officialScope": "依《医师法》第12–14条及2026修订办法，依法取得相应资格、经注册取得医师执业证书，按注册地点、类别和范围执业。",
+        "workplaceBoundary": "入科、专科服务与家庭医生团队的任务仍按机构授权。培训或职称不能用来替代实际注册。",
+        "verificationTips": "查岗位与现有执业地点、类别、范围，转岗需变更时核第二十条和当地材料。",
+        "officialLinks": [
+          {
+            "label": "《中华人民共和国医师法》",
+            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202204/t20220412_2674457.html",
+            "note": "首都之窗公开法律全文，医师资格与注册第12–14条"
+          },
+          {
+            "label": "医师执业注册管理办法（2026修订）",
+            "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=106176",
+            "note": "商务部公开同文，注册条件、内容及程序"
+          },
+          {
+            "label": "江苏省卫生健康委转载医师执业注册管理办法",
+            "href": "https://wjw.jiangsu.gov.cn/art/2026/6/17/art_80251_11790914.html",
+            "note": "按2026年第15号令修订的正式同文"
+          }
+        ]
+      },
+      {
+        "name": "住院医师规范化培训及全科转岗培训",
+        "officialScope": "公开规培基地分急诊、全科专业，可凭合格训练证明所学。全科转岗培训有适用对象与本地安排。",
+        "workplaceBoundary": "与医师资格、注册、机构授权各自办理，不能据培训名称自行开展诊疗。",
+        "verificationTips": "核专业基地、招录条件、派出单位、培训时间和证书适用情形。",
+        "officialLinks": [
+          {
+            "label": "北京市2026年住院医师规范化培训招收工作方案",
+            "href": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202607/t20260710_4756297.html",
+            "note": "全日制医学本科及以上与急诊、全科专业入口"
+          },
+          {
+            "label": "北京市全科医生转岗培训实施方案",
+            "href": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202105/t20210524_2396471.html",
+            "note": "国家大纲的北京实施例，核培训对象和流程"
+          },
+          {
+            "label": "武汉市卫生健康委员会全科培训答复",
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/fdzdgknr/qtzdgknr/jytabl_1/202004/t20200430_1201657.shtml",
+            "note": "全科住培与转岗培训实施理解，历史地方样本"
+          }
+        ]
+      },
+      {
+        "name": "医疗专业技术职称",
+        "officialScope": "卫生专业技术职称制度按医等类别评价，医疗人才按规定参加考试或评审。符合具体政策的全科规培及到基层情形有中级考试衔接。",
+        "workplaceBoundary": "岗位聘用、薪级和注册权限分开。医疗机构要求的年资、专业职称以公告和当地细则为准。",
+        "verificationTips": "核目标聘期岗位及职称条件是否一致，考核能否体现急诊或持续服务职责。",
+        "officialLinks": [
+          {
+            "label": "卫生专业技术人员职称制度改革指导意见",
+            "href": "https://www.sport.gov.cn/rlzx/n5622/c23461887/content.html",
+            "note": "人社部发〔2021〕51号，资格、职称和基层岗位评审"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "排班",
+        "question": "夜班、节假日和交接时段如何计算，是否另有应急待命？"
+      },
+      {
+        "label": "履约",
+        "question": "随访、转诊和健康档案的绩效来自哪份书面方案？"
+      },
+      {
+        "label": "级别",
+        "question": "专业培训阶段、受督导阶段和可独立承担职责后的聘用及工资如何变化？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能栏看愿意做短时交班还是长线追踪。条件栏要对排班、执业和受监督实践分别核清。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "record",
+        "track": "roleA",
+        "label": "交班时能交代本次与未结",
+        "summary": "用虚设记录写清来源、去向、下一步。",
+        "interviewQuestions": [
+          "急诊科保障书面交接如何做？"
+        ]
+      },
+      {
+        "id": "right",
+        "track": "roleA",
+        "label": "确认职责和院内流程",
+        "summary": "能分开注册范围、培训与当前岗位授权。",
+        "interviewQuestions": [
+          "急诊专业训练和新入科考核是什么？"
+        ]
+      },
+      {
+        "id": "follow",
+        "track": "roleB",
+        "label": "能追两处机构的回函",
+        "summary": "分清已收摘要和待收补件。",
+        "interviewQuestions": [
+          "现行平台谁登记接收？"
+        ]
+      },
+      {
+        "id": "plan",
+        "track": "roleB",
+        "label": "会整理持续服务计划",
+        "summary": "在现有与新增计划间保持时间线可查。",
+        "interviewQuestions": [
+          "全科服务中随访和转诊占多少？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "能接受值夜和节假日排班",
+        "summary": "核交接时间、当班支援与休息。",
+        "interviewQuestions": [
+          "实际每月怎么排并补跨科任务？"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleA",
+        "label": "接受带教和复核",
+        "summary": "核入科阶段是否有授权医师监督及反馈。",
+        "interviewQuestions": [
+          "事务职责和医师签署如何区分？"
+        ]
+      },
+      {
+        "id": "continuity",
+        "track": "roleB",
+        "label": "愿意长期跟进记录",
+        "summary": "能处理预约、院内外沟通和缺件。",
+        "interviewQuestions": [
+          "门诊以外的随访有无专用时段？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "接受不同社区的服务安排",
+        "summary": "核机构人员、岗位类别和签约服务。",
+        "interviewQuestions": [
+          "团队内一方外出时由谁负责接续？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "急诊科具体轮哪几类岗位，交班留哪些未结事项？外部回函由哪个角色追踪、审核和发送？",
+      "目标机构的全科岗位是否兼家庭医生签约、基本公共卫生或访视？每周门诊、转诊协调和随访分别占多少？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟交一次脱敏的跨机构记录",
+    "summary": "任选一轨，只读以下虚设编号。公开制度背景用于区分院内交接及基层随访，不读病情、不作诊断、处方或临床决策。练习不接触患者。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "国家卫生健康委医疗质量管理办法",
+        "href": "https://www.nhc.gov.cn/wjw/c100221/202201/d2633bf795e443b6a879f27e408539f3/files/8924f2be71ec43499d98cb7c7d68def8.pdf#page=21",
+        "note": "核心制度包括值班交接与病历管理"
+      },
+      {
+        "label": "家庭医生签约基本服务包清单（试行）",
+        "href": "https://www.nhc.gov.cn/jws/c100073/202504/57fa208d505041168bcf192331a129d2/files/1745214346283_15710.pdf",
+        "note": "随访、居民健康档案及转诊服务"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周二十六点前回。虚设记录清一的急诊交班单与基层随访表为已确认乙版。十三点基层已签收急诊摘要的乙版；还有一份补充文件待回，急诊补件系统尚无已签文件。十四点来了写“已补齐”的丙版便签草稿，无签署、无材料。\n\n模拟流程，急诊值班负责人查补件、核签后让授权登记员归档并发送。基层全科负责人复核受控回函及原有预约，授权协调员登记接收并保留周五十点已有随访。题里缺两样，正式补件和签收补件的回执。只可回报文书状态，不更改临床决定。",
+    "taskA": {
+      "title": "急诊轨 · 写院内接班信息",
+      "instruction": "写时限、两份乙版、摘要签收、丙稿、两项缺证。明确从谁审核到谁登记发出。"
+    },
+    "taskB": {
+      "title": "基层轨 · 写连续服务回执",
+      "instruction": "列已收摘要和待回补件，写两条审核及授权执行链，并写回报截止、签收摘要、收到丙稿及既有随访预约的时间。只交文书状态。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周二十六点前、两表乙版、十三点乙版摘要已签收、十四点丙草稿未签、补件及其签收回执均缺。",
+      "共用：两位负责人分审核、两类授权人员分别归档发送和登记接收。",
+      "A轨：急诊交班仍标补件待回，未签便签不入正式记录。",
+      "A轨：只交文书状态，保留周五十点预约。",
+      "B轨：区分已收摘要和未收补件，周五十点保留。",
+      "B轨：不替急诊处理补件，也不改临床决定。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周二十六点前回。交班单、随访表乙版；十三点已签收乙版摘要，十四点丙便签未签。补件和其收件回执均缺。急诊值班负责人核签，授权登记员归档发送；基层全科负责人核回函和预约，授权协调员记接收，保留周五十点随访。补件待回，丙稿不归档，仅交文书状态。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周二十六点前回。两表乙版，十三点基层签收急诊乙摘要，十四点丙便签未签；缺正式补件和其签收回执。急诊值班负责人核签，由授权登记员归档发送；全科负责人核回函及预约，由授权协调员登记接收。周五十点随访照留，不代急诊补件，不改临床决定。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "先用岗位档案核医疗任务，再用工作表记录在合规训练中愿意做的任务和要问的排班。测评用于探索活动偏好。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "急诊医学医师",
+        "href": "/zh/career/jobs/emergency-medicine-physicians"
+      },
+      {
+        "label": "家庭医学医师",
+        "href": "/zh/career/jobs/family-medicine-physicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "急诊夜班多，收入一定比基层全科高吗？",
+      "answer": "按同城同级或同年资对齐实际聘用，急诊拆固定、绩效及夜班待命，全科拆固定、基层服务绩效及访视或签约津贴，固浮比看书面文件。问独立承接交班或持续照护的定级途径，避免用单纯值守或抄录代表医师成长。按首年、试用、培训、实际工时和兑现条件比较。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以代写并发送交接吗？",
+      "answer": "经机构批准的系统可辅助校对日期、显示待收字段或整理预约。医疗记录的核对、签署、发送及权限仍依制度，并遵守个人信息与病历管理。不得把真实患者内容交给未经批准的工具。"
+    },
+    {
+      "id": "career",
+      "question": "家庭医学医师等于家庭医生吗？",
+      "answer": "职业档案按职业主题称家庭医学医师，大陆求职常回实际专业与招聘名称核全科岗位。家庭医生签约是服务形式，参与主体和团队结构按国家政策及当地实施核，不能单靠名称推断执业范围。"
+    },
+    {
+      "id": "switch",
+      "question": "急诊方向转基层全科要先核什么？",
+      "answer": "先核雇主岗位、现有注册范围和是否适用认可的训练。有变更注册事项则按新版注册办法及属地材料处理；再看带教、基层轮转及持续服务职责。"
+    },
+    {
+      "id": "handoff",
+      "question": "签收急诊摘要后谁追未回文件？",
+      "answer": "看摘要列的责任、院内交接及双方协议。记接收状态和计划，未收到受控材料先在适当记录标待回，由确定的责任团队核回函与发送。不能单从纸面计划推临床安排。"
+    },
+    {
+      "id": "training",
+      "question": "规培合格后可以直接按目标科室执业吗？",
+      "answer": "按实际医师资格、执业注册地点类别及范围、所在单位授权和岗位条件办理。规培对应训练经历和专业能力，是否受聘与能承担哪些工作另查。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "medical",
+      "title": "岗位、注册、质量和训练",
+      "links": [
+        {
+          "label": "《中华人民共和国医师法》",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202204/t20220412_2674457.html",
+          "note": "首都之窗公开法律全文，医师资格与注册第12–14条"
+        },
+        {
+          "label": "医师执业注册管理办法（2026修订）",
+          "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=106176",
+          "note": "商务部公开同文，注册条件、内容及程序"
+        },
+        {
+          "label": "国家卫生健康委急诊医学质量控制指标（2024）",
+          "href": "https://app.www.gov.cn/govdata/gov/202405/17/515069/article.html",
+          "note": "急诊专业指标发布及附件"
+        },
+        {
+          "label": "国家卫生健康委医疗质量管理办法",
+          "href": "https://www.nhc.gov.cn/wjw/c100221/202201/d2633bf795e443b6a879f27e408539f3/files/8924f2be71ec43499d98cb7c7d68def8.pdf#page=21",
+          "note": "核心制度包括值班交接与病历管理"
+        },
+        {
+          "label": "北京市2026年住院医师规范化培训招收工作方案",
+          "href": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202607/t20260710_4756297.html",
+          "note": "全日制医学本科及以上与急诊、全科专业入口"
+        },
+        {
+          "label": "中山市大涌医院急诊医师招聘",
+          "href": "https://www.zs.gov.cn/dyz/gggs/content/post_2630789.html",
+          "note": "本科、临床、相关执业专业与规培条件"
+        },
+        {
+          "label": "宁国市人民医院2026校招",
+          "href": "https://www.ningguo.gov.cn/OpennessContent/show/3782273.html?branch=453",
+          "note": "急诊科或全科医学科具体招聘字段"
+        },
+        {
+          "label": "吉林省提升家庭医生签约服务感受度实施方案",
+          "href": "https://wsjkw.jl.gov.cn/zfxxgk/zfwj/gfxwj/202605/t20260520_9620967.html",
+          "note": "当地服务包执行、工作量考核与报酬机制"
+        },
+        {
+          "label": "北京市全科医生转岗培训实施方案",
+          "href": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202105/t20210524_2396471.html",
+          "note": "国家大纲的北京实施例，核培训对象和流程"
+        },
+        {
+          "label": "国家卫生健康委三级医院评审标准实施细则",
+          "href": "https://www.nhc.gov.cn/wjw/c100375/202212/53835bbd14c745469df5e2686efce8bc/files/1733999175393_69074.pdf#page=41",
+          "note": "医院落实值班与交接制度，核现行本机构要求"
+        },
+        {
+          "label": "内蒙古2026年住院医师规范化培训招收通知",
+          "href": "https://wjw.nmg.gov.cn/zzb/wjtz/202606/t20260622_2918544.html",
+          "note": "选招条件与急诊、全科招录的地方实例"
+        },
+        {
+          "label": "卫生专业技术人员职称制度改革指导意见",
+          "href": "https://www.sport.gov.cn/rlzx/n5622/c23461887/content.html",
+          "note": "人社部发〔2021〕51号，资格、职称和基层岗位评审"
+        },
+        {
+          "label": "江苏省卫生健康委转载医师执业注册管理办法",
+          "href": "https://wjw.jiangsu.gov.cn/art/2026/6/17/art_80251_11790914.html",
+          "note": "按2026年第15号令修订的正式同文"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "基层连续服务、用人和工资",
+      "links": [
+        {
+          "label": "家庭医生签约基本服务包清单（试行）",
+          "href": "https://www.nhc.gov.cn/jws/c100073/202504/57fa208d505041168bcf192331a129d2/files/1745214346283_15710.pdf",
+          "note": "随访、居民健康档案及转诊服务"
+        },
+        {
+          "label": "苏州市基层卫生事业发展实施意见",
+          "href": "https://www.suzhou.gov.cn/szsrmzf/zfbgswj/202501/45b49dd462de4080841058022b526a00.shtml",
+          "note": "基层平台账户协作与持续服务的地方样本"
+        },
+        {
+          "label": "鸡西市社区卫生服务中心招聘",
+          "href": "https://www.jixi.gov.cn/jixi/c100391/202607/c06_366755.shtml",
+          "note": "基层招聘公告和岗位附件"
+        },
+        {
+          "label": "2025—2027年提升家庭医生签约服务感受度若干措施",
+          "href": "https://app.www.gov.cn/govdata/gov/202508/19/534967/article.html",
+          "note": "国家部门文件，签约主体、服务、信息联通"
+        },
+        {
+          "label": "武汉市卫生健康委员会全科培训答复",
+          "href": "https://wjw.wuhan.gov.cn/zwgk_28/fdzdgknr/qtzdgknr/jytabl_1/202004/t20200430_1201657.shtml",
+          "note": "全科住培与转岗培训实施理解，历史地方样本"
+        },
+        {
+          "label": "乡镇卫生院服务能力标准（2026年版）",
+          "href": "https://www.nhc.gov.cn/jws/c100073/202610/1368f8f5d0414d85bb20e920203aa22d/files/%E4%B9%A1%E9%95%87%E5%8D%AB%E7%94%9F%E9%99%A2%E6%9C%8D%E5%8A%A1%E8%83%BD%E5%8A%9B%E6%A0%87%E5%87%86%EF%BC%882026%E7%89%88%EF%BC%89.pdf#page=10",
+          "note": "基层家庭医生服务、转诊与全科队伍"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

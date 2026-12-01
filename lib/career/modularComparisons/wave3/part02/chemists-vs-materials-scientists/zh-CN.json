@@ -1,0 +1,592 @@
+{
+  "pairId": "chemists-vs-materials-scientists",
+  "locale": "zh",
+  "title": "化学家 vs 材料科学研究人员：乙批卡扣开裂，怎么分头查因？",
+  "description": "乙批塑料卡扣出现裂纹，已有筛查只覆盖两项组分。化学家追分析证据，材料研究人员追加工与性能。对照两种研发交付、审批边界和入行作品。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "文件夹用了不到一周，卡扣就裂了。成分报告却没测出能解释裂纹的差异。化学家先说明报告测到了什么，材料研究人员再把断口、加工履历与性能试验接起来，缩小查因范围。",
+    "roleA": {
+      "badgeTitle": "化学家",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "化学分析、方法开发、质量分析方向",
+      "keywords": "红外光谱、色谱、校准曲线、方法确认"
+    },
+    "roleB": {
+      "badgeTitle": "材料科学研究人员",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "材料表征、失效分析、选材方向",
+      "keywords": "加工记录、扫描电子显微镜、性能试样、规格书"
+    },
+    "interviewBoundaryTitle": "问清团队最后要哪种证据",
+    "interviewBoundaryQuestions": [
+      "方法已定还是需要开发？我要交的是设备输出、带适用范围的报告，还是把方法验证和质控一起交齐？",
+      "项目现有配方已有检测报告，新人要处理的是过程履历、失效判别还是选型评审？谁批准追加测试及放行？"
+    ],
+    "riasecBoundaryNote": "两岗兴趣向量前三都是 IRC，可用来理解为什么研究、动手和记录活动存在交集。兴趣不等于胜任力。方法能力、材料项目经验和团队授权要分别核实。"
+  },
+  "topology": {
+    "title": "同一块塑料，从成分走到性能",
+    "summary": "先把样件编号锁住。化学分析回答哪部分组成可以确认。材料研究结合状态、结构和使用条件写可检验的解释。两份材料都留下边界，下一位读者才知道该从哪条线继续找原因。",
+    "ariaLabel": "塑料样件从组成分析和材料失效两条线走向项目决策",
+    "leftZoneTitle": "组成与方法",
+    "leftSteps": [
+      {
+        "title": "确认样品和分析目的",
+        "detail": "把两批样件、取样位置与准备测的组分逐一对应。红外光谱能提供吸收特征。需要看分离后的成分或含量时，再按方法要求选择色谱等手段。"
+      },
+      {
+        "title": "按方法核读数",
+        "detail": "核对方法版本、参考材料、校准曲线与必要的质控。只在已覆盖的基体和目标项上比较，两份图谱相近无法排除未测项目。"
+      },
+      {
+        "title": "交带边界的结果",
+        "detail": "把结论连回样品、方法、测量条件和可追查原件。接着做材料诊断的人可以据此决定还要不要分析其他组分。"
+      }
+    ],
+    "centerZoneTitle": "两批样件及其编号",
+    "upperBridge": {
+      "title": "交接化学证据",
+      "line1": "把检测项目和未排查项目一并写清。",
+      "line2": "材料侧据此选择要补的性能或结构信息。"
+    },
+    "lowerBridge": {
+      "title": "失效位置反推取样",
+      "line1": "补上断口附近、完好部位和取样批次。",
+      "line2": "化学侧核是否需要按新位置补测。"
+    },
+    "rightZoneTitle": "加工、结构与使用",
+    "rightSteps": [
+      {
+        "title": "重建加工与使用履历",
+        "detail": "把配方版本、成型批次、存放条件和裂纹出现位置排在一页。先知道这批经历了什么，再决定对照哪个样品。"
+      },
+      {
+        "title": "确定表征和测试问题",
+        "detail": "用扫描电镜图核有无可比较的结构形貌，或按适用规定对读性能试样。分别问这项证据能排除哪种解释、所需状态记录是否齐全。"
+      },
+      {
+        "title": "缩小评审范围",
+        "detail": "交性能比较、失效假设及验证建议。实际更换材料或恢复批次使用，由组织指定人员按规格书和验证记录批准。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "两种研发工作如何分配证据",
+    "summary": "先看交付和工具，再看项目变更、审批与工作摩擦。如果岗位同时要求成分和性能结果，请确认主交付及另一专业人员的支持范围。",
+    "roleAColumn": "化学家",
+    "roleBColumn": "材料科学研究人员",
+    "expandButtonLabel": "展开工作环境、审核和入行作品",
+    "collapseButtonLabel": "收起工作环境、审核和入行作品",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "主交付物",
+        "roleA": "提交化学测定或方法报告，把检测项目连回样品、校准、质量记录和限制。复核时应能指出原数据与测定条件。",
+        "roleB": "提交结构或性能表征、失效分析和下一步验证建议。选型评审者能看出哪些条件已覆盖、哪些仍待核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "markets",
+        "dimension": "工作去向",
+        "roleA": "化学品研发、企业分析及质量实验室、研究机构可覆盖不同任务。先看岗位需要处理原料、产品或研究样品。",
+        "roleB": "高分子、金属、陶瓷或涂层项目可能需配方、材料表征、工艺与应用协作。确认岗位归研发、测试还是工艺支持。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "红外光谱、色谱工作站以及具体任务需要的参考材料、校准曲线和空白记录。工具输出按方法与原数据核读。",
+        "roleB": "试样履历、断口照片、扫描电子显微镜、应力应变图或其他性能曲线。用规格书关联合格判断和使用条件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "exceptions",
+        "dimension": "证据出错怎么追",
+        "roleA": "先核样品编号、基体、方法与目标物。报告未检出差异只适用于本次目标项。若新取样范围不同，先判断方法是否适用。",
+        "roleB": "同时追加工、结构和性能。断裂位置不同可改变取样计划。重测前先核试样的使用史和上一轮测定是否可比。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cycles",
+        "dimension": "项目与协作周期",
+        "roleA": "分析工作受送样、仪器排期、方法确认及项目交期约束。数据异常时还需要补充样品或质量记录。",
+        "roleB": "材料项目跨制备、测试与设计评审，能否补到同批样品关系到迭代节奏。试制和耐久验证可能有不同排期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "工作环境",
+        "roleA": "处理同一方法的多份样品时需保持注意力，交报告前还要核异常和版本。面试时核风险、防护、排班和批次压力。",
+        "roleB": "失败后要把样件、设备和跨部门记录重新拉齐。设备预约或中试等待会推迟结论，确认是否要到工艺和客户现场。",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "审核",
+        "roleA": "分析员根据单位要求形成结果，方法批准与报告签审按授权分工。材料或批次放行另走业务审批。",
+        "roleB": "研究人员形成材料解释和测试方案，项目决策由指定人批准。供应商变更、生产导入和放行可有各自的评审。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行作品",
+        "roleA": "给一份可追溯的方法范围与异常判断，面试人可沿报告读回原始记录。不同岗位另核学位和项目要求。",
+        "roleB": "给一页材料履历、对比图和待补证据，把建议和已证事实标清。展示如何兼顾材料和使用条件。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "开裂批次如何同时交给两岗",
+    "summary": "模拟乙批塑料文件夹卡扣有裂纹记录，甲批缺同条件同范围记录。已有化学筛查只覆盖两项指定组分。材料评审还需把加工履历与性能证据连起来。",
+    "triggerLabel": "需要停一下的结论：",
+    "triggerBody": "甲乙两批按同一文件筛查，已测化学项目差异未能解释这次裂纹，乙批成型履历有一项空白。装配团队想知道能否继续把两批作为同一材料使用。",
+    "triggerCaveat": "样品、验收和角色安排为编辑模拟。真实批次与安全决定依组织审批、合同规格及检查记录。",
+    "rows": [
+      {
+        "stage": "锁定报告覆盖",
+        "roleLabel": "化学分析员",
+        "tone": "roleA",
+        "verifiedFacts": "可将已测项目与甲乙批报告一一对应。",
+        "openGaps": "取样是否来自裂纹附近？未测组分是否需要补证？",
+        "actionAndApproval": "提交原报告及覆盖边界，保留未测组分未知。"
+      },
+      {
+        "stage": "核准方法用途",
+        "roleLabel": "分析复核人",
+        "tone": "roleA",
+        "verifiedFacts": "收到方法、样品与质控摘要。",
+        "openGaps": "多出来的比较或新取样有没有超出方法范围？",
+        "actionAndApproval": "按单位权限批准沿用分析结果的用途或安排获授权人员补证。"
+      },
+      {
+        "stage": "追加工和断口",
+        "roleLabel": "材料研究人员",
+        "tone": "roleB",
+        "verifiedFacts": "乙批裂纹位置有记录，成型履历缺一项。",
+        "openGaps": "缺项能在生产记录补齐吗？性能件是否同条件对照？",
+        "actionAndApproval": "形成待查履历与验证建议，提交项目负责人。"
+      },
+      {
+        "stage": "处理批次建议",
+        "roleLabel": "项目负责人",
+        "tone": "roleB",
+        "verifiedFacts": "收到两岗已知与未知的边界。",
+        "openGaps": "必要记录和规格符合性是否足以完成本轮评审？",
+        "actionAndApproval": "依模拟安排批准由授权人员检查或补证。达到规格评审条件后交负责处置的岗位。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "到什么程度能重新评审",
+    "recoveryAcceptanceCriteria": "能把两批样件追回各自成型履历、确认对照条件，再把化学报告与性能证据按各自覆盖范围复核，才能继续讨论可替代性。如果关键记录无法追回或复核仍有冲突，保留限用状态，提交缺项。",
+    "defenseLayerNote": "一张成分报告排不掉加工影响，一张断口照片也定位不了原因。把两类证据都连回同一批次，才能排出补证顺序。"
+  },
+  "payAndCerts": {
+    "title": "从任务责任拆开两份薪酬",
+    "summary": "两岗有相邻的工程职称和用工场景，报价却可能分技术支持、批次检测和研发项目。先分清公司使用哪套职级，再看资质是否与实际交件相连。",
+    "salaryHeading": "能比较的是报价与工时",
+    "salaryBody": "国家统计局表7按行业和大岗位组列2025年全国规模以上企业税前年均工资，单位为元。两岗若落在同组，只有一套行业代理均值。没有同城同级的两项岗位观测，不能相减。\n\n分析岗位可拆固定工资、岗位或班次条件与质量、方法或项目绩效。研发岗位可拆固定工资、项目里程碑、试制支持和驻场条件。单位可能把完整验证、客户交付或技术职称纳入定级，先看级别和考核材料。\n\n同城同级已拿报价时，把工资月数、试用期、保底现金、奖金发放和加班条件列成同一年度。分别算样品等待、出差或中试加班的时间，再比较现金与时间。差旅报销和变动奖金单列。",
+    "certs": [
+      {
+        "name": "工程系列职称",
+        "officialScope": "工程技术人才政策列及材料、化工、质量等领域，属于按专业评价能力与贡献的制度。",
+        "workplaceBoundary": "单位可纳入聘任或定级，方法、报告或批次批准权限分别有相应条件。",
+        "verificationTips": "看单位选用的人才系列、项目材料和定级制度，再到主管部门核资格政策。",
+        "officialLinks": [
+          {
+            "label": "人社部与工信部工程技术职称指导意见",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/wjfb/art/2020/art_09bb59c2df974722a8ee3441976f37d2.html",
+            "note": "2019年，工程系列适用领域与职称评价。"
+          }
+        ]
+      },
+      {
+        "name": "化学检测与报告授权",
+        "officialScope": "CNAS 化学检测领域应用说明涉及在相关认可范围内确认人员能力、方法与质量记录。",
+        "workplaceBoundary": "分析员需核其获授权的项目和方法。签发报告及产品使用各核职责。",
+        "verificationTips": "向实验室索取可公开的认可范围、授权流程和方法确认要求。",
+        "officialLinks": [
+          {
+            "label": "CNAS 化学检测应用说明",
+            "href": "https://www.cnas.org.cn/cms_files/filemanager/328304128/attach/202412/F007DEDD6A15262A4A32005BDE998EEB.pdf",
+            "note": "查看人员授权、方法与结果有效性要求，阅读纸面数据时无需进行测定。"
+          }
+        ]
+      },
+      {
+        "name": "材料试验方法与项目审批",
+        "officialScope": "全国标准信息平台可核塑料拉伸性能的现行标准及实施日期，属于方法依据。",
+        "workplaceBoundary": "使用哪项标准、谁可操作、谁能审材料变更分别由适用项目、实验室与业务授权决定。",
+        "verificationTips": "核标准版本、试样规定及规格书，请单位明确哪一级能出具或批准结论。",
+        "officialLinks": [
+          {
+            "label": "塑料拉伸性能标准官方信息",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F035B5DFFA578AF1B78EC4BFB37A85E1",
+            "note": "核查现行版本与公开范围，题面不引用未公开的试验参数。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把合同条款和实际责任对齐",
+    "interviewChecklistQuestions": [
+      {
+        "label": "化学分析",
+        "question": "方法开发、重复测定和仅用成熟方法处理样品，定级和奖金有何分别？"
+      },
+      {
+        "label": "材料研发",
+        "question": "材料选型、试制支持和对客户提交证据，哪些计入首年考核？"
+      },
+      {
+        "label": "同城报价",
+        "question": "换班、驻场和重测如何排班并结算？哪部分金额无项目也能获得？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周作品",
+    "title": "分别做一套分析和材料证据作品",
+    "summary": "任选一轨。以公开 CNAS 文件和标准元数据为依据，自制示例谱图、数据或记录并标明编辑模拟。全程只做纸面核对。",
+    "tracks": [
+      {
+        "title": "化学分析与复核",
+        "badge": "分析线",
+        "id": "roleA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "做送样到报告的信息流，指定哪些字段来自申请、测定和复核。给同伴两条记录编号，看能否从结论回到样品。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "从 CNAS 文件提取方法适用证据，画基体、检测项目、参考材料及范围的一页图。用一个超范围例子检验读者会不会误下结论。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "为三张模拟谱图写判断表，分别记录可见峰、分析条件和疑问。让另一人复查哪一项已判断、哪一项需做实证。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "写一页材料部门读得懂的分析意见，再附正式报告字段索引。读者可据此提出一个可定位的补充取样问题。"
+          }
+        ]
+      },
+      {
+        "title": "材料失效与下一步验证",
+        "badge": "材料线",
+        "id": "roleB",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "从公开标准元数据做一张试验范围卡。标明允许确认的信息、缺全文的事项以及对应的项目规格依据。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "编一页示例成型记录，把试样和断口照片连接起来。安排一个错号和一个漏填，用交叉核对查出两处差异。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "给裂纹写三个候选解释，各配一项区分证据。列出必要的对照、资料保管人及批准角色，让同伴判断先补哪项。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一份材料评审包，分列已证、未知与继续验证。试着拿掉一个关键字段，检查哪些结论应恢复为待确认。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "拆开你会的技能与愿意付的代价",
+    "summary": "先选能展示的本领，再核工作条件。愿意坐在谱图前追踪半天和愿意在不同团队间追数据，是两类工作体感。",
+    "skillsHeading": "可以拿作品验证",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "写出方法覆盖范围",
+        "summary": "用一个样品和一种方法说明对象、基体、目标项和边界。",
+        "id": "1",
+        "interviewQuestions": [
+          "自己要做方法确认，还是按既定程序执行？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "对照原记录和报告",
+        "summary": "给一页异常记录，标清报告上的单位、质量记录和哪个版本可使用。",
+        "id": "2",
+        "interviewQuestions": [
+          "能否看一张脱敏的复核表？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "追两批加工和状态",
+        "summary": "沿试样号码核制备、存放、测试和断裂的关联。",
+        "id": "3",
+        "interviewQuestions": [
+          "历史试样和生产记录能否按批次拿到？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "把假设变成下一项比对",
+        "summary": "选一个能区分加工和材料成分解释的证据，列何时算补齐。",
+        "id": "4",
+        "interviewQuestions": [
+          "新人提出的验证方案由谁审并安排？"
+        ]
+      }
+    ],
+    "conditionsHeading": "愿意接受的工作节奏",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "重复测定与审数据",
+        "summary": "多个样品或仪器结果占用审查时间，异常会延长交付。",
+        "id": "1",
+        "interviewQuestions": [
+          "批次多和项目赶时，样品与仪器怎么排？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "样件等待与工艺协作",
+        "summary": "项目可能跨实验室、设备预约与试制，需要反复找证据。",
+        "id": "2",
+        "interviewQuestions": [
+          "现场支持怎么排，试样缺失怎么处理？"
+        ]
+      },
+      {
+        "label": "复核与技术交接",
+        "summary": "提交报告后还可能接到查证与变更请求，先确认自己负责跟到哪一步。",
+        "id": "3",
+        "interviewQuestions": [
+          "客户或设计团队提出异议时，谁负责响应和复核？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "前三个月交成分、性能还是项目环节的哪份文件？",
+      "报告提交、技术审核和材料批准分别由谁承担？"
+    ],
+    "crossTrackNote": "想找既做配方又做材料性能的岗位，先对照主交付和两边可调用的设备及复核支持。",
+    "offlinePrintHint": "打印时给每一项留一行，分别写作品名、预计时间和想问的人。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟追一批开裂的塑料件",
+    "summary": "任选一轨做五分钟。用同一张模拟样件记录写一句可交付的话和一项补证。公开文件帮助识别材料的范围，练习无需开启设备。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开文件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "纸面记录：",
+    "factSummarySegments": [
+      {
+        "text": "甲乙两批卡扣有独立编号。送检卡只列两种指定组分，结果在这两项未见可解释裂纹的差异。乙批有开裂照片，只有乙批成型记录缺一项。尚无能同条件对读的两批性能报告，题面没提供未测组分的信息。\n\n编辑模拟分工：化学分析员向分析复核人提交分析说明。材料研究人员向项目负责人提交补证卡。复核人决定分析结论的用途，项目负责人批准由有权限的人补证，材料可替换与否留待按规格评审。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "CNAS 化学检测应用说明",
+        "href": "https://www.cnas.org.cn/cms_files/filemanager/328304128/attach/202412/F007DEDD6A15262A4A32005BDE998EEB.pdf",
+        "note": "查看人员授权、方法与结果有效性要求，阅读纸面数据时无需进行测定。"
+      },
+      {
+        "label": "塑料拉伸性能标准官方信息",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F035B5DFFA578AF1B78EC4BFB37A85E1",
+        "note": "核查现行版本与公开范围，题面不引用未公开的试验参数。"
+      }
+    ],
+    "taskA": {
+      "title": "写化学分析短签",
+      "instruction": "写两项被测结果支持的范围，画出记录如何连回两批编号。写一项当前未知的化学证据，以及这句话应送给谁复核。"
+    },
+    "taskB": {
+      "title": "写材料复核便条",
+      "instruction": "标记乙批成型记录缺一项，说明拟查哪些原始记录及性能比较缺口。写补证顺序、批准和执行人，并保留两批可否替换未知。"
+    },
+    "rubricTitle": "交件前核对",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，共用两项加本轨两项，全部满足即完成。",
+    "rubricItems": [
+      "共用：保留甲乙批区别，指出裂纹已记录在乙批。",
+      "共用：结论限两项化学筛查，保留未测成分未知。",
+      "A轨：将已查到的证据连回报告和样品，写明一项未测或需经复核的化学证据。",
+      "A轨：提交分析复核人决定用途。",
+      "B轨：补乙批成型履历与可比性能报告，保留替换判断。",
+      "B轨：提交项目负责人批准授权人员补证。"
+    ],
+    "sampleAnswerALabel": "分析样答：",
+    "sampleAnswerA": "乙批有裂纹记录，两批各有独立编号。我把已测两项与原报告和样品一一对应，结论仅为这两项未见可解释裂纹的差异，未测组分仍未知。将用途说明交分析复核人，请其确认现有结果能否交给材料团队，并核对下一步是否要从断口附近补充取样。",
+    "sampleAnswerBLabel": "材料样答：",
+    "sampleAnswerB": "只见乙批裂纹，化学筛查限两项，无法判断完整配方。先追乙批缺失的成型项目并保留原记录，再找能在同一条件下比较的两批性能证据。项目负责人决定是否批准授权人员补证。收到带编号和条件的记录才能按规格评审，两批能否替换暂未定。"
+  },
+  "tools": {
+    "title": "现在挑一个问题继续问",
+    "summary": "想验证兴趣、工作条件、第三个候选岗或面试行动时，打开一个对应工具。",
+    "profileLinksLabel": "继续看单岗档案",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣",
+        "meta": "60题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "梳理自己喜欢追化学测定、动手做材料，还是持续做记录与核对。",
+        "purposeHint": "方向还没定，先看喜欢的任务。",
+        "ctaLabel": "开始霍兰德测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "94题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "梳理自己对仪器排队、项目制协作、试制与持续审核的偏好。",
+        "purposeHint": "已有方向，核对工作方式。",
+        "ctaLabel": "开始职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换一对",
+        "meta": "对照职责",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "换入具体院系教师或另一合适岗位，看它最后提交什么。",
+        "purposeHint": "手上还有第三个选项。",
+        "ctaLabel": "换一对职业",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "记录",
+        "meta": "面试行动",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "写下一个希望看见的样例，以及需要负责人确认的一条签审条件。",
+        "purposeHint": "准备投递，记录行动。",
+        "ctaLabel": "打开工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "化学家",
+        "href": "/zh/career/jobs/chemists"
+      },
+      {
+        "label": "材料科学研究人员",
+        "href": "/zh/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same-comp",
+      "question": "成分报告看不出差异，能认为两批塑料一样吗？",
+      "answer": "要先确定目标项、方法、取样和使用要求，才能说哪些性能或条件可比。当前报告可以说明哪些指定项目未辨出差异。性能还会受材料结构、加工历史和使用条件影响，需要用对应证据比较。"
+    },
+    {
+      "id": "mixed",
+      "question": "同时写配方与性能的岗位，怎么辨别主职？",
+      "answer": "先看试用期第一份交件。若要求定量、提方法或保留质控记录，偏化学分析。若要根据服役条件写规格、做材料验证或定位断裂原因，偏材料证据。两项都做时，核有没有独立复核和测试资源。"
+    },
+    {
+      "id": "transfer",
+      "question": "从分析化学转材料研发，哪个作品能证明能力？",
+      "answer": "带一份把检测项、样品与实际性能放在一起的作品。展示已确认哪些组分、哪项成型或结构差异仍待核，以及下一步需要哪些试样或性能证据。按岗位目标准备相关学位与项目材料。"
+    },
+    {
+      "id": "pay",
+      "question": "分析岗和材料岗谈薪时，各该重点问什么？",
+      "answer": "分析岗先拆底薪、班次补贴和方法绩效，材料岗先拆底薪、项目奖与驻场费用。问完整方法确认、客户验证或材料评审能否计入职级，固浮比以书面报价为准。\n\n警惕长期只导峰表或录入试样编号。同城同级比较时，把保底工资月数、试用期、奖金的跨年发放条件及超时结算放在一起，再列一年内实际要到场的天数。"
+    },
+    {
+      "id": "tools-2026",
+      "question": "2026年谱图与曲线软件可以负责到哪一步？",
+      "answer": "OpenLab CDS 等工作站可处理和记录色谱数据，MicroLab 可以用报告模板整理红外结果。分析复核要查样品、方法和异常。材料人员使用曲线还要检查试样履历和比较条件。放行和变更由相应授权岗位负责。"
+    },
+    {
+      "id": "qualification",
+      "question": "工程职称、标准和报告授权可以互相替代吗？",
+      "answer": "分别查三个问题。职称看个人专业评价和单位聘任，标准看试验方法与采用版本，报告授权看本人能否在该项目上承担审核或签发。交接前写清要交的证据和批准人。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "analysis",
+      "title": "化学分析与数据记录",
+      "links": [
+        {
+          "label": "CNAS 化学检测应用说明",
+          "href": "https://www.cnas.org.cn/cms_files/filemanager/328304128/attach/202412/F007DEDD6A15262A4A32005BDE998EEB.pdf",
+          "note": "查看人员授权、方法与结果有效性要求，阅读纸面数据时无需进行测定。"
+        },
+        {
+          "label": "OpenLab 色谱数据系统",
+          "href": "https://www.agilent.com/en/p/software-informatics/chromatography/openlab-cds",
+          "note": "设备数据整理和工具范围。"
+        },
+        {
+          "label": "OpenLab 数据分析审计轨迹",
+          "href": "https://openlab.help.agilent.com/2.7/en/mergedProjects/DataAnalysis/iDA_DataAnalysis_AuditTrail.htm",
+          "note": "2.7官方文档，方法与处理参数变更留痕。"
+        },
+        {
+          "label": "Agilent 红外软件文档",
+          "href": "https://www.agilent.com/en/p/spectroscopy/molecular/ftir/software/ftir",
+          "note": "MicroLab 的预设和自定义报告模板。"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "材料测试与失效",
+      "links": [
+        {
+          "label": "塑料拉伸性能标准官方信息",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F035B5DFFA578AF1B78EC4BFB37A85E1",
+          "note": "核查现行版本与公开范围，题面不引用未公开的试验参数。"
+        },
+        {
+          "label": "中国科学院金属研究所结构分析组",
+          "href": "https://imr.cas.cn/yjtd/fxcszx/jsfx_fxcs/jgfx_fxcs/jgfxjj_fxcs/",
+          "note": "仪器与物相、微区结构或形貌的工作实例。"
+        },
+        {
+          "label": "中国科学院金属研究所材料疲劳与断裂研究部",
+          "href": "https://imr.cas.cn/jgsz/synl/202604/t20260410_8183668.html",
+          "note": "材料力学性能和工程构件失效的公开任务。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "工程职称与工资统计",
+      "links": [
+        {
+          "label": "人社部与工信部工程技术职称指导意见",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/wjfb/art/2020/art_09bb59c2df974722a8ee3441976f37d2.html",
+          "note": "2019年，工程系列适用领域与职称评价。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7为规模以上企业按行业及大岗位分组的税前年均工资，无法精确到两岗。"
+        }
+      ]
+    }
+  ]
+}

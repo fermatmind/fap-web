@@ -1,0 +1,661 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-paralegals-and-legal-assistants",
+  "locale": "zh",
+  "title": "高管秘书与行政助理 vs 律师助理与法律助理：两个附件都叫终稿，谁核会议信息谁核原件",
+  "shortTitle": "高管秘书与行政助理 vs 律师助理与法律助理",
+  "description": "从同一审查会的两个附件出发，比较高管行政支持、律师助理与法律助理的交付、执业边界和工资构成。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "会邀附件写着终稿，来件目录又出现同名文档。参会者等的是会前材料，律师要核它究竟来自哪位提供方。高管秘书与行政助理管会邀、接收人和材料分发。律师助理与法律助理核原件、查公开依据并写供律师复核的草稿。你更愿意帮助负责人快速作决定，还是把一份结论追到材料出处？",
+    "roleA": {
+      "badgeTitle": "高管秘书与行政助理",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "也可见执行秘书、执行行政助理等名称。总经理助理岗位可能兼会议跟踪或经营协同，按真实交付辨认。",
+      "keywords": "会前简报、会议包、纪要、督办台账、访问控制"
+    },
+    "roleB": {
+      "badgeTitle": "律师助理与法律助理",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "律所律师助理和机构法务支持可在来件、检索与文书上交叉，按监督关系区分。",
+      "keywords": "来件、案卷、版本索引、法规检索、批注"
+    },
+    "interviewBoundaryTitle": "面试时各问一件具体的事",
+    "interviewBoundaryQuestions": [
+      "一条会议附件从收件到获准转发，经谁复核？新人能决定收件名单和分享方式吗？",
+      "检索或来件索引怎样让负责律师复用？多久能从整理转到受监督的核对和初稿？"
+    ],
+    "riasecBoundaryNote": "霍兰德代码取费马职业兴趣向量的前三维。它帮你发现偏爱的任务，技能、准入和工作授权还需单独核对。"
+  },
+  "topology": {
+    "title": "同一份附件，沿收到、核对和分发走三步",
+    "summary": "办公室保留会邀与接收权限，法律支持保留来件与引用。审查版本和向谁分发分别确认，再让两套记录互相追到同一个来源。",
+    "ariaLabel": "同一份附件，沿收到、核对和分发走三步",
+    "leftZoneTitle": "管理层的会前材料",
+    "rightZoneTitle": "律师的审查材料",
+    "centerZoneTitle": "同一份待确认附件",
+    "upperBridge": {
+      "title": "办公室交接",
+      "line1": "目前会邀和附件号",
+      "line2": "接收范围与需确认时间"
+    },
+    "lowerBridge": {
+      "title": "审查侧回传",
+      "line1": "按授权可用的附件版本",
+      "line2": "来件出处与未确认事项"
+    },
+    "leftSteps": [
+      {
+        "title": "留会议时段",
+        "detail": "登记主持人、会议号、必到人员及现有会前包。"
+      },
+      {
+        "title": "标材料状态",
+        "detail": "看到同名附件时把已发、待核和可分发范围分开写。"
+      },
+      {
+        "title": "更新会邀和台账",
+        "detail": "经允许才发材料，记录覆盖范围、接收人和决定时间。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "先保留来件",
+        "detail": "两份附件保持原版本，写来源、时点及允许访问范围。"
+      },
+      {
+        "title": "整理审查核对单",
+        "detail": "做版本索引和待查提问；引用指向公开来源和版本。"
+      },
+      {
+        "title": "按负责律师意见归档",
+        "detail": "根据明确指示留审查包和决定记录，草稿保持待复核。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "办公室和法律支持的八项工作差异",
+    "summary": "管理层支持、律所案卷与企业法务协作分别有不同工作对象。会议信息和审查材料对同一文件会问不同问题。",
+    "roleAColumn": "高管秘书与行政助理",
+    "roleBColumn": "律师助理与法律助理",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "工作围绕什么展开",
+        "roleA": "看负责人优先级、参会冲突、决策信息是否齐全。临时政策或客户要求进来时，先确认会上的决定事项和受众，再安排谁看到什么材料。",
+        "roleB": "看事实、案卷、证据来源、适用依据和程序时点。诉讼支持关注材料目录与节点，非诉或企业法务支持也可能围绕合同、项目材料或问题清单。",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "交什么才算完成",
+        "roleA": "日历、简报、受控会议包和可查的行动项是办公室产出。验收看负责人能否据此主持会议、找到责任人，并知道哪些内容等业务方确认。",
+        "roleB": "索引、检索表、时间线和律师复核用草稿是法务支持产出。验收看出处、版本、分页和原件是否相符，疑点能否交负责律师处理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工具和工作材料",
+        "roleA": "用共享日历、文书格式、可用的文件版本记录、办公系统及督办表。善用不同权限的材料目录和会邀，会议纪要的删减要尊重批准范围。",
+        "roleB": "用案卷目录、双版本比对、批注、法律法规数据库及有权限的团队系统。受支持的 Microsoft 365 文件可查编辑历史，来件对象和传递范围仍要看登记信息。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sign",
+        "dimension": "形成、批准和发出",
+        "roleA": "助理可准备会议安排和记录草稿，主持人或负责人确认需决定的内容。附件能不能向外发另看资料权责，会议标题上写着审查不改变访问权限。",
+        "roleB": "助理可以整理、检索并起草交审。以律师名义提供服务及相关执业要求由律师法规定，律师助理岗位录用、申请执业实习和持证执业分别核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "压力来自哪里",
+        "roleA": "多个经理要同一段时间，决定者可能在外联或差旅。会前补件、会后催行动更考验信息边界和跨部门关系，可确认是否长期晚间值守以及休假如何代理。",
+        "roleB": "案卷繁多和重复核对消耗注意力，项目节点或程序截止前可能加班。不同业务团队的节奏差异大，面试要问高峰、项目驻场以及谁有空及时审草稿。",
+        "defaultVisible": true
+      },
+      {
+        "id": "market",
+        "dimension": "雇主和项目阶段",
+        "roleA": "企业总部、事业机构办公室或大型项目组可见行政支持，分别偏日程、文字或经营协同。问这份职位会参与哪些决定环节，能否看到完整的行动记录。",
+        "roleB": "律所的诉讼与非诉、企业合同或合规团队工作对象不同。试着拿最近一个合成例子识别职责是归档、研究、草稿还是团队运转支持。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历和转行分水岭",
+        "roleA": "钰霖知识产权总经理助理样本要求本科及以上、专业不限，另有外语条件；职责含召集会议、纪要和结果跟踪。跨岗作品可带日历、备忘和权限清单。",
+        "roleB": "天津四方君汇律师助理样本要求法学本科及以上，相关实习或法律职业资格为优先项。另有律所对项目和学历要求不同，持证执业条件须另核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "可以怎么转岗",
+        "roleA": "法律支持的索引和期限管理可迁到办公室。补对外措辞、日历委托和给决策者的摘要，项目经历要用公开或合成数据表达。",
+        "roleB": "办公室经验可迁移到事实整理和协调。转律所可先练公开法规检索、来件目录和带出处的材料摘要，按招聘补法学和审阅流程。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟合同审查会：两个版本进入同一日程",
+    "summary": "采购来件和对方补件的文件名相同。一份已经挂到内部会邀，另一份到了审查目录，只有负责律师能确认本次审查取哪份，外发交办公室核权。",
+    "triggerLabel": "保留原预约，材料待核：",
+    "triggerBody": "管理员看到更新版次，却没有接到律师或办公室的正式答复。会邀时段还有效，附件状态需标内用待确认。",
+    "triggerCaveat": "本模拟由负责律师确认审查版本，办公室负责人批准会邀和分发范围，经授权的会议组织者更新会邀。",
+    "rows": [
+      {
+        "stage": "行政标材料状态",
+        "roleLabel": "行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "现有会邀、必到人和已附材料可核。",
+        "openGaps": "需确认是否保留日期和要向谁发附件。",
+        "actionAndApproval": "保留原时段，报办公室负责人，外发附件先暂停。"
+      },
+      {
+        "stage": "法律核来件",
+        "roleLabel": "律师助理",
+        "tone": "roleB",
+        "verifiedFacts": "回查来件的时间、提供方、版本，分别记在案卷。",
+        "openGaps": "新文件可能为补件，也可能只是参考，尚不能推定律师选版。",
+        "actionAndApproval": "把缺项交负责律师确认，初稿保持待审。"
+      },
+      {
+        "stage": "按批准信息更新",
+        "roleLabel": "获授权会议组织者",
+        "tone": "roleA",
+        "verifiedFacts": "版本决定和接收名单须有记录。",
+        "openGaps": "若还没审批，不对外共享任何替换文件。",
+        "actionAndApproval": "批准后更新会邀并留记录，法律助理按指示登记审查材料。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎么恢复会议包分发",
+    "recoveryAcceptanceCriteria": "审查版本、会议接收名单与材料权限都回到各自确认记录；旧版留存，不再转发做主审材料。",
+    "defenseLayerNote": "选用演练编号和示例稿件，不接触真实合同、账户或个人信息。"
+  },
+  "payAndCerts": {
+    "title": "工资、证照与实际权限",
+    "summary": "管理层支持与案卷工作可能都在办公室，任务责任、忙季和工资结构各看用人单位。",
+    "salaryHeading": "行业口径、计薪和年度折算",
+    "salaryBody": "中国大陆城镇单位 2025 年人民币年均工资，按国家统计局表二和表五分行业、非私营和私营。表七给规上宽岗位类别。租赁和商务服务业非私营 110,162 元、私营 68,919 元，可作行业参照，同年同单位可读汇总；两岗落同一门类时没有两套职名数，不相减当岗位差。\n\n办公室薪酬可拆固定薪、部门绩效与差旅补贴。律所助理可拆固定薪、依合同给付的项目绩效或驻场补偿，工作进入执业路径后另看条款与评价。具体固浮比以书面 Offer 为准，单位报销和学习投入另列。\n\n同城同级统一固定税前年薪、保证月数、到岗和发放周期。把开会响应、项目驻场与晚班核在一份年度表上，项目款按触发条件列是否能兑现；培训、资格准备或通勤用自己承担的净成本比较。",
+    "certs": [
+      {
+        "name": "法律职业资格和律师执业",
+        "officialScope": "申请律师执业依法核法律职业资格、实习等条件，执业证书与职业资格证书效力不同。",
+        "workplaceBoundary": "律所助理受聘与执业许可分开，未取得律师执业证书不得以律师名义服务。",
+        "verificationTips": "看公告要求的是录用条件、资格优先还是正在招聘执业律师。",
+        "officialLinks": [
+          {
+            "label": "司法部《中华人民共和国律师法》",
+            "href": "https://xzfy.moj.gov.cn/c/2021-01-06/487877.shtml",
+            "note": "现列 2017 年第三次修正，第五条执业申请、第十三条无证不得以律师名义；依法另有规定除外。"
+          },
+          {
+            "label": "天津四方君汇律师助理招聘",
+            "href": "https://career.tjcu.edu.cn/correcruit/content/id/12518.html",
+            "note": "2026-09-10，任职条件 1–3；法学本科及以上样本，法律职业资格或相关实习为优先项。"
+          }
+        ]
+      },
+      {
+        "name": "申请律师执业人员实习",
+        "officialScope": "全国律协规则规定实习登记、实习管理与考核，并约束实习人员活动。",
+        "workplaceBoundary": "普通招聘写实习生或助理，不自动等于已办理申请律师执业的实习登记。",
+        "verificationTips": "核对接收律所、指导律师、地方律协办法及是否完成登记。",
+        "officialLinks": [
+          {
+            "label": "中华全国律师协会实习管理规则",
+            "href": "https://www.acla.org.cn/info/1a19899a34c9496e9f3d7b04dad6b071",
+            "note": "2021-05-01 施行，登记、考核与实习人员执业限制。"
+          }
+        ]
+      },
+      {
+        "name": "会议授权与信息责任",
+        "officialScope": "个人信息处理适用目的相关与最小范围等规则。",
+        "workplaceBoundary": "文件编辑权限、会议代表权限、材料外发与法律审核各有批准渠道。",
+        "verificationTips": "核文件所在系统、接收对象和记录保管方式。",
+        "officialLinks": [
+          {
+            "label": "工信部转载《中华人民共和国个人信息保护法》",
+            "href": "https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_04a0f1fb5df244e39688fd5372623a8d.html",
+            "note": "2021 年通过，第六条目的相关及最小范围，第九条处理者责任。"
+          },
+          {
+            "label": "微软 Outlook 执行管理员与代理",
+            "href": "https://support.microsoft.com/zh-cn/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates",
+            "note": "代理管理会议与委托权限；适用新版 Outlook 的文档场景。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿真实岗位条件来核",
+    "interviewChecklistQuestions": [
+      {
+        "label": "岗位谁审稿",
+        "question": "我会出会前简报，还是供律师审阅的引用表？新人一般通过什么审稿得到反馈？"
+      },
+      {
+        "label": "真实工时",
+        "question": "在外审、公司高管改期和项目截止时各有什么加班后安排？"
+      },
+      {
+        "label": "晋级证据",
+        "question": "提交哪类独立产出才可以升一级，律师助理转实习执业是否另换合同？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作条件分别核",
+    "summary": "用一份合成材料做一项对照，再把用人单位范围写进下一轮面试问题。",
+    "skillsHeading": "我愿意练的工作技能",
+    "skillsOptions": [
+      {
+        "id": "invite",
+        "track": "roleA",
+        "label": "整理会议交付",
+        "summary": "把会邀、附件标记和行动日期放入同一个模拟记录。",
+        "interviewQuestions": [
+          "具体用哪个文件作为会前依据？"
+        ]
+      },
+      {
+        "id": "share",
+        "track": "roleA",
+        "label": "维护材料访问范围",
+        "summary": "用内部、指定审阅和可发版三类模拟权限核会议包。",
+        "interviewQuestions": [
+          "谁批准新增接收人？"
+        ]
+      },
+      {
+        "id": "case",
+        "track": "roleB",
+        "label": "做来件来源索引",
+        "summary": "用两份演练来件练版本、来源、接收时点和待核字段。",
+        "interviewQuestions": [
+          "律师会看哪份来件对照表？"
+        ]
+      },
+      {
+        "id": "research",
+        "track": "roleB",
+        "label": "复核引文出处",
+        "summary": "用公开法规原文记录标题、发布单位、生效范围和定位。",
+        "interviewQuestions": [
+          "草稿引文由谁核实？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "priority",
+        "track": "roleA",
+        "label": "接受会邀改变",
+        "summary": "用经理临时改时段想象重复确认和关系压力。",
+        "interviewQuestions": [
+          "会议应答是否需晚间处理？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "支持有代理人",
+        "summary": "区分一般联络、晚间变化和授权人暂不可达。",
+        "interviewQuestions": [
+          "请假时哪些权限能临时交接？"
+        ]
+      },
+      {
+        "id": "deadline",
+        "track": "roleB",
+        "label": "能连续复查细节",
+        "summary": "多版文件的核对容易在节点靠近时密集发生。",
+        "interviewQuestions": [
+          "是否安排二人核对和紧急补件规则？"
+        ]
+      },
+      {
+        "id": "client",
+        "track": "roleB",
+        "label": "接受项目差异",
+        "summary": "了解项目驻场与办公室工作的切换。",
+        "interviewQuestions": [
+          "跟项目出差多久、何时结算补偿？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "谁能核出一份文件合法共享的最小接收范围？",
+      "新人能否接到一次有反馈的索引或简报任务？"
+    ],
+    "crossTrackNote": "可先找有审查配合的项目行政，检验自己享受的是会议收口，还是追事实与依据的过程。",
+    "offlinePrintHint": "打印后仅写公共或合成材料编号，避免留下案件或参与人的身份细节。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "用三十天完成管理会议包或合成案卷",
+    "summary": "均用合成记录及可公开来源。法律轨练习只交事实和来源，留给合格复核人判断。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "高管秘书与行政助理",
+        "badge": "办公支持",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "做一页日历协调稿，列两组冲突、三位角色与安排确认范围，交另一人照表排会。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "交一份模拟简报与两级访问清单，逐项标材料接收人及删去的字段。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做模拟会议记录和行动台账，三项行动各有责任人、日期与依赖附件，另一人能回查。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交换岗作品包，三份材料有同一会议号与版本日志，口头说明何时需要重新批准外发。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "律师助理与法律助理",
+        "badge": "法律支持",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "编一份六项演练来件目录，按原件来源、来源日期、版本和访问权限分栏。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "从官方库选择一项与公共办公有关的规则，留两个章节定位和状态，不写适用结论。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "用两份自行写成的同名短稿生成差异对照，列三条待核事实和引用出处。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一页案卷移交说明，示范旧稿保留、审阅权限和未知项去向，由同伴复查四份附件。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：两份同名附件，哪一版能发",
+    "summary": "任选一轨，花五分钟核案卷或会邀。卡片全为模拟，不打开真实合同，不发送或共享文件。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "微软 Office 版本历史",
+        "href": "https://support.microsoft.com/zh-cn/office/collab-files/view-previous-versions-of-office-files",
+        "note": "Microsoft 365 的版本历史仅适用于存放在 OneDrive 或 SharePoint 的文件。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "微软说明如何查看 Microsoft 365 中存于 OneDrive 或 SharePoint 的文件版本。本题的来源、时点、权限和批准链由下方的演练登记给定，历史版本与外部来件是两种记录。"
+      },
+      {
+        "text": "\n\n会邀 M7 为周三十五点，当前附件是采购周二九点发送的 V2。来件表 L7 登记对方周二十一点三十分送达 V3。R7 标注负责律师尚未确认审查版本，办公室也没有批准新增外部接收人。"
+      },
+      {
+        "text": "\n\n保留 M7 时段和现有内部会邀，把附件标待核；律师确认审查版本后，办公室负责人还须批准分发范围。只有获授权的会议组织者更新会邀，法律助理依律师指示更新案卷索引。"
+      }
+    ],
+    "taskA": {
+      "title": "行政轨 · 会前待核便笺",
+      "instruction": "写两份来件和时间差，保留会前安排，明确暂停何种分享并交对应负责人。"
+    },
+    "taskB": {
+      "title": "法律轨 · 来件索引与缺项",
+      "instruction": "写来源、时间、两个版本与差值，标审查版本的状态、指定的确认人和后续登记。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：M7 周三十五点保留；采购周二九点 V2，L7 对方周二十一点半 V3，相隔两小时半。",
+      "共用：R7 的审查版本未确认，附件待核；办公室没有批准新增外部接收人。",
+      "A轨：交办公室负责人核分发范围；内部会邀保留，暂停向新增外部接收人发附件。",
+      "A轨：律师确认审查版本且范围获批后，由获授权组织者更新会邀。",
+      "B轨：两份来件分列，交负责律师确认选版，法律助理按指示更新案卷。",
+      "B轨：指出外部接收范围还需办公室批准，只有获授权会议组织者可更新会邀。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "M7 保留周三十五点内部会邀。附件是采购周二九点送的 V2；L7 是对方周二十一点半送的 V3，差两小时半。R7 显示负责律师未确认审查版，附件标待核。暂停向新增外部人发附件，范围交办公室负责人。负责律师确认版本且范围获批后，由获授权会议组织者更新会邀。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "M7 保留周三十五点。索引分列采购周二九点 V2 与 L7 对方周二十一点半 V3，差两小时半。R7 审查版未确认，附件待核，交负责律师确认，我按指示更新案卷。新增外部接收人未获办公室批准，暂停分享；律师确认选版且办公室批准分发后，只有获授权会议组织者更新会邀。"
+  },
+  "tools": {
+    "title": "按现在的求职问题选工具",
+    "summary": "先选自己眼下要核的工作对象或入职条件。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在定方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "梳理编辑材料、协调人和追查事实分别有多吸引你。",
+        "purposeHint": "先辨认想反复做的任务。",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "对照工作条件",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "费马职业测试",
+        "description": "对照团队审阅、截止压力、资料保密和跨部门沟通。",
+        "purposeHint": "核对自己能接受的工作方式。",
+        "ctaLabel": "探索工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "备选不止这两个",
+        "meta": "双岗对比",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "可换行政文员、合规专员、法务运营等选择。",
+        "purposeHint": "把还在犹豫的两个职业放回同一张表。",
+        "ctaLabel": "换一组职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备下一次面试",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "职业兴趣探索工作表",
+        "description": "记下想练的审稿或简报以及需要的监督与权限。",
+        "purposeHint": "留下一项要核对的证据或提问。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "高管秘书与行政助理",
+        "href": "/zh/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "律师助理与法律助理",
+        "href": "/zh/career/jobs/paralegals-and-legal-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "roles",
+      "question": "两岗都整理文件，有什么一眼能看出的区别？",
+      "answer": "看文件往哪里走。会前材料让决定按时发生，案卷让律师按来源复核事实。岗位都写整理文档时，可请面试官描述第一份交付和谁审。"
+    },
+    {
+      "id": "authority",
+      "question": "律师助理能独立以律师名义签意见吗？",
+      "answer": "律师法对律师名义和执业有明确要求。普通律师助理工作可以整理、检索和拟稿，不能把受聘助理等同持证执业；具体事项依法由有权限的人处理。"
+    },
+    {
+      "id": "intern",
+      "question": "招聘里写实习，就会计入申请律师执业实习吗？",
+      "answer": "将实习登记与普通雇佣或学校实践分开。看接收律所、指导律师、登记及考核是否符合律协规则，再查所在地的办理条件。"
+    },
+    {
+      "id": "pay",
+      "question": "比较助理与律师助理薪酬，哪些条件最影响到手？",
+      "answer": "固定薪、团队绩效、项目奖励和驻场补偿分列，具体固浮比以书面 Offer 为准。核独立简报或可复查材料能否算定级，避开长期只录号或只收发文件。按同城同级核保证发薪月数、项目兑现、差旅和加班、资格准备的自付费用。"
+    },
+    {
+      "id": "auto",
+      "question": "2026 年文档工具和 AI 能确认哪个版本可外发吗？",
+      "answer": "Microsoft 365 中存放在 OneDrive 或 SharePoint 的文件可查编辑历史，辅助生成只适合组织经许可的内容。是否为有效来件、引用是否正确以及是否同意外发，由负责律师和办公室按各自权限核对。"
+    },
+    {
+      "id": "study",
+      "question": "只有行政经验能申律师助理吗？",
+      "answer": "先找支持性质的公开招聘并看学科条件。天津四方君汇样本列法学本科或以上，其他助理、档案和法律运营岗位要按具体公告判断。"
+    },
+    {
+      "id": "feedback",
+      "question": "什么经历最适合作为面试作品？",
+      "answer": "用合成文件演示，你怎样把问题交到真正的复核人手上。行政轨带会议包，法律轨带版本索引、来源表和待核事实，不拿真实案件换作品。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "两岗职责与雇主样本",
+      "links": [
+        {
+          "label": "钰霖知识产权总经理助理招聘",
+          "href": "https://career.buct.edu.cn/resource/public/upload/2025/12/16/1765868261-8658432a5c-88b5-8be0-3363-236b4633f2fe.pdf#page=4",
+          "note": "2026 校招，电子页 4 总经理助理职责和任职要求，本科及以上、专业不限及语言条件。"
+        },
+        {
+          "label": "泰坦通信总裁助理招聘",
+          "href": "https://career.neusoft.edu.cn/attachment/neusoft/ueditor/file/20251203/2974_%E6%B3%B0%E5%9D%A6%E9%80%9A%E4%BF%A1-%E5%85%A8%E8%81%8C%E5%B2%97%E4%BD%8D.pdf#page=5",
+          "note": "第五项总裁助理，日程、会议、商务出行；统招本科及以上与应届/经验路径。"
+        },
+        {
+          "label": "天津四方君汇律师助理招聘",
+          "href": "https://career.tjcu.edu.cn/correcruit/content/id/12518.html",
+          "note": "2026-09-10，任职条件 1–3；法学本科及以上样本，法律职业资格或相关实习为优先项。"
+        },
+        {
+          "label": "同济大学法学院刊载全职律师助理招聘",
+          "href": "https://law.tongji.edu.cn/info/1355/8703.htm",
+          "note": "2026-09-17，任职条件含重点法学院、研究生优先与优秀本科生例外。"
+        },
+        {
+          "label": "建纬律师事务所律师助理岗位",
+          "href": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5328C0EF23749DF1E0653A68DD0E9B18",
+          "note": "岗位要求法学背景仅限具名建设工程法律服务样本。"
+        },
+        {
+          "label": "O*NET 高管秘书与行政助理任务",
+          "href": "https://www.onetonline.org/link/summary/43-6011.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        },
+        {
+          "label": "O*NET 律师助理与法律助理任务",
+          "href": "https://www.onetonline.org/link/summary/23-2011.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        },
+        {
+          "label": "文秘专业人才培养方案",
+          "href": "https://www.qypt.edu.cn/__local/7/CF/6B/A0525F789E6261868C59E0C9A98_17FE4E4A_D82CD.pdf?e=.pdf#page=67",
+          "note": "清远职业技术学院，会议礼仪、会前检查和纪要，供培养对照。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "执业、信息、权限与统计",
+      "links": [
+        {
+          "label": "司法部《中华人民共和国律师法》",
+          "href": "https://xzfy.moj.gov.cn/c/2021-01-06/487877.shtml",
+          "note": "现列 2017 年第三次修正，第五条执业申请、第十三条无证不得以律师名义；依法另有规定除外。"
+        },
+        {
+          "label": "中华全国律师协会实习管理规则",
+          "href": "https://www.acla.org.cn/info/1a19899a34c9496e9f3d7b04dad6b071",
+          "note": "2021-05-01 施行，登记、考核与实习人员执业限制。"
+        },
+        {
+          "label": "工信部转载《中华人民共和国个人信息保护法》",
+          "href": "https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_04a0f1fb5df244e39688fd5372623a8d.html",
+          "note": "2021 年通过，第六条目的相关及最小范围，第九条处理者责任。"
+        },
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表 2 和表 5 同年分行业及非私营、私营，表 7 规上宽岗位组。"
+        },
+        {
+          "label": "党政机关公文处理工作条例",
+          "href": "https://www.miit.gov.cn/xwdt/szyw/art/2020/art_6afb8ee6d07540dcacccbeb47dbc0fd4.html",
+          "note": "2012 年施行，第二条限定各级党政机关；第十九、二十条起草与审核；作机关文书示例。"
+        },
+        {
+          "label": "劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "第十七条列工作时间、劳动报酬等必备条款。"
+        },
+        {
+          "label": "人社部劳动合同示范文本",
+          "href": "https://rsj.ezhou.gov.cn/hdjl/xzzq/202205/t20220523_469368.html",
+          "note": "鄂州人社转载 2022 示范文本，工作时间、劳动报酬和全日制适用用法。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "文件版本与协调工具",
+      "links": [
+        {
+          "label": "微软 Outlook 执行管理员与代理",
+          "href": "https://support.microsoft.com/zh-cn/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates",
+          "note": "代理管理会议与委托权限；适用新版 Outlook 的文档场景。"
+        },
+        {
+          "label": "微软 Outlook 更改会议",
+          "href": "https://support.microsoft.com/en-us/outlook/calendar/change-an-appointment-meeting-or-event-in-outlook",
+          "note": "组织者可修改已创建的会议并发送更新。"
+        },
+        {
+          "label": "微软 Office 版本历史",
+          "href": "https://support.microsoft.com/zh-cn/office/collab-files/view-previous-versions-of-office-files",
+          "note": "Microsoft 365 的版本历史仅适用于存放在 OneDrive 或 SharePoint 的文件。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "数据类型、数值范围、下拉与输入规则。"
+        }
+      ]
+    }
+  ]
+}

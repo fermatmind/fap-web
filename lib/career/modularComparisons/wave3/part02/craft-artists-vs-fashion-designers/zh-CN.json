@@ -1,0 +1,640 @@
+{
+  "pairId": "craft-artists-vs-fashion-designers",
+  "locale": "zh",
+  "title": "工艺艺术家 vs 时装设计师：一片手作纹样，怎样进成衣系列？",
+  "shortTitle": "工艺艺术家 vs 时装设计师",
+  "description": "比较工坊手作和品牌成衣系列开发的交件、报价、作品授权与入行条件，用同一饰片练习内审决策。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一片织纹放在展台上很好看，缝到同款外套上，大家却问下一批能不能做成同一个颜色。工艺艺术家交实物小样和材料工序，时装设计师定系列款式、试样位置和给版房的规格。",
+    "roleA": {
+      "badgeTitle": "工艺艺术家",
+      "riasecLabel": "霍兰德 ARE",
+      "aliases": "可从纤维工艺、刺绣工作室和文创手作岗位找实际做样与交件的机会。",
+      "keywords": "材料成形 · 单件作品 · 小批次委托"
+    },
+    "roleB": {
+      "badgeTitle": "时装设计师",
+      "riasecLabel": "霍兰德 ARE",
+      "aliases": "可搜服装设计师、产品设计助理或服装设计管培生，查是否能跟样衣。",
+      "keywords": "系列板 · 款式图 · 面辅料与样衣评审"
+    },
+    "interviewBoundaryTitle": "面试时问自己的成果交给谁",
+    "interviewBoundaryQuestions": [
+      "这份工作按已有样品复做，还是要负责试材质和提新的单件原型？哪项差异有权接受？",
+      "样衣和预算发生冲突时，我负责改系列选项、改技术包，还是跟进版房的调整？谁定最终版本？"
+    ],
+    "riasecBoundaryNote": "按本站兴趣向量，两岗前三均为艺术、现实、企业，即 ARE。工艺艺术家另存简码 AR，时装设计师另存简码 ARE。兴趣可帮选试做方向，作品、协作和实际交件用于判断能力。"
+  },
+  "topology": {
+    "title": "手作饰片怎样交给系列团队",
+    "summary": "工艺方把样件编号、用料、颜色与可复做条件交给设计组。设计组回同编号的款式位置、规格和样衣评审，工艺方凭回件确认哪项修改可做、对交期有什么影响。",
+    "ariaLabel": "从手工饰片到成衣技术包的两个工作流",
+    "leftZoneTitle": "材料到作品",
+    "leftSteps": [
+      {
+        "title": "试小样",
+        "detail": "看纹理、手感与可选择的材料批次。"
+      },
+      {
+        "title": "成形留样",
+        "detail": "记录工序、耗时与允许保留的差异。"
+      },
+      {
+        "title": "交制作边界",
+        "detail": "附样件、可交数量与已知使用范围。"
+      }
+    ],
+    "centerZoneTitle": "同编号饰片与外套试样",
+    "upperBridge": {
+      "title": "工坊交给设计组",
+      "line1": "实物小样、批次记录和授权状态",
+      "line2": "注明可复做范围与报价口径"
+    },
+    "lowerBridge": {
+      "title": "设计组回给工坊",
+      "line1": "款式位置、选用理由和修改清单",
+      "line2": "附技术包版号和样衣评审结果"
+    },
+    "rightZoneTitle": "系列到样衣",
+    "rightSteps": [
+      {
+        "title": "定系列任务",
+        "detail": "写穿用场景、色系与饰片使用位置。"
+      },
+      {
+        "title": "发技术包",
+        "detail": "给版师和样衣组款式图及面辅料要求。"
+      },
+      {
+        "title": "评样衣",
+        "detail": "核实物、成本与交期，留版本和决定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八项工作对照",
+    "summary": "工艺创作有工作室独件、展售和委托小批。时装方向有品牌系列、成衣企业开发和设计工作室。两边都做小样，区别在于靠实物解释材料，还是靠规格推动系列落地。",
+    "roleAColumn": "工艺艺术家",
+    "roleBColumn": "时装设计师",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起其余三行",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "交材质小样、成形作品、工序卡和差异说明。对外委托还要列交货、验收和返工条件。别人应能从记录看出为什么保留某块手作纹理。",
+        "roleB": "交系列板、款式图、面辅料清单和可供版师接手的技术包。试样评审后，整理留款、改单或取消的原因，以及各款具体交期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "纤维方向用布样、色线、模板和实物照片看纹理。可用 Illustrator 排出重复图案预览，再用手作小样判断光下颜色、触感和边缘。",
+        "roleB": "用系列板和 Illustrator 款式图协调设计，可用 CLO 整理工程里的材料明细。回到实体样衣查看运动、位置和垂坠，再更新技术包。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "做样可能要多次换材料、比颜色和重复手作。自己接单还要报价、包装、催款。工位的体力消耗和订单空档会一起影响可接数量。",
+        "roleB": "设计岗要在电脑出图、看面料、样衣评审和供应商沟通间切换。临近评审改料会牵动多个款，核交期压力、试样加急与谁负责补件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与项目周期",
+        "roleA": "看工艺工作室、文创企业、非遗工坊，也可独立接受委托。展售项目围绕作品交期，委托围绕打样、验收及回款推进，需区分正职和按单。",
+        "roleB": "品牌设计组跟系列主题及款式齐套，成衣企业开发岗可按客户需求做选样和确认。工作室定制则按一组客户或具体用途调整，周期逐岗查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "权责与批准",
+        "roleA": "工艺人员可提出材料取舍和复做范围。涉及素材复制与变更，核协议中的权利和用途。交出样件时随件留用法说明及未授权项。",
+        "roleB": "设计师提出款式、用量及改动建议。版师处理结构，样衣组制样，生产按获批准版本执行。品牌或客户审批按团队职责和实际协议。",
+        "defaultVisible": true
+      },
+      {
+        "id": "training",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "工坊训练样本强调技艺和实物表现。投递时可展示不同材料的对照片、工序与失败样，说明交期、质量或耗料如何改变方案。",
+        "roleB": "公开设计岗有服装专业本科样本。用作品集带出目标人群、系列关系、款式细节和试样改动。只给灵感图，接手人看不到如何制样。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rework",
+        "dimension": "一次改动会牵动什么",
+        "roleA": "更换同色线材也可能改变光泽和厚度。先拿留样卡对照原批次，重新留一片可返查的小样，标出能复做的数量和剩余不确定性。",
+        "roleB": "一处饰片改到肩部，会同时影响活动、重量、做工和成本。先在技术包定位该处再核相邻款，给版房清楚的删改项与下次复核条件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "相邻方向与成长",
+        "roleA": "从做单件走向独立开发材料方案、委托小批或策划展售。每次交件保留原型和接受条件，便于下一件复做或报价。",
+        "roleB": "从助理整理款式和面辅料走到独立跟一组样衣或承担系列。作品先证明能从需求写到工艺，再给评审为什么保留或放弃一款。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "饰片 F12 进入系列前，哪份材料先补齐",
+    "summary": "纸面模拟。工坊给一件外套系列交饰片 F12，手作样件 H1 有特别的肌理，但批次颜色有差异。设计组用试配卡 S1 做同编号对照。",
+    "triggerLabel": "样件评审遇到的分歧：",
+    "triggerBody": "工艺方希望保留手作的深浅变化，系列面板要求同款颜色能持续复现。现有许可只覆盖样件影像的内部评审，品牌还没有量产复制许可。",
+    "triggerCaveat": "选样、试配费用和版权许可应分开核。质感满足内审可先留作对照，照片和图样使用范围仍按书面授权。",
+    "rows": [
+      {
+        "stage": "交批次与授权状态",
+        "roleLabel": "工艺组",
+        "tone": "roleA",
+        "verifiedFacts": "交 F12 的 H1 与批准内审的图片，附材料批次、颜色差异和可复做时间。",
+        "openGaps": "需再核批次深浅能否满足系列要求，量产复制许可待确认。",
+        "actionAndApproval": "获授权工艺员列可改动和保留项，经项目负责人批准内审记录后交设计组。"
+      },
+      {
+        "stage": "回传试配卡与修改范围",
+        "roleLabel": "设计组",
+        "tone": "roleB",
+        "verifiedFacts": "回 F12 的 S1，相同编号下记使用位置、面辅料变化与下一次试样要核的项目。",
+        "openGaps": "实体耐洗、实际供期、完整报价和量产合法使用条件待核。",
+        "actionAndApproval": "设计员编内部试配建议并回工艺方。项目负责人只批准内审，授权和生产审批分别由相应权利人、有权限的品牌负责人办理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "由内审走到制作确认的条件",
+    "recoveryAcceptanceCriteria": "最终技术包要能找回 F12 和实物样件，写明认可的颜色范围、位置及可复做批次。核面辅料报价和供期、试穿与耐洗证据，按用途取得授权，再由相应负责人批准生产。",
+    "defenseLayerNote": "样衣组只接已批准范围的任务。原样留档、内部试配、公开宣传和量产使用分别写状态，避免用一次审批替代其他审批。"
+  },
+  "payAndCerts": {
+    "title": "比较受雇收入，也要算接单的工时",
+    "summary": "工坊正职、独立工艺委托和品牌设计岗有不同的结算对象。先区分工资、提成与作品使用费，再问负责到哪一步。",
+    "salaryHeading": "制造业行业均数不能排两岗工资",
+    "salaryBody": "国家统计局2025年表7，全国规上企业制造业专业技术人员税前年均151,997元。同期同市场同单位，同一行业且同一人员类别仅一个均数，没有两套岗位数可相减。\n\n工坊或设计岗可拆固定月薪、交件绩效和项目奖，固浮比以书面录用条件为准。独立工艺委托按定金、尾款和材料返工核，复制使用费另看许可。设计定级看是否承担独立款式或系列。\n\n同城同级算保证年薪，再看绩效触发、试用折扣、社保公积金、加急和差旅。把接单实际回款减去包装、耗材和坏件，按含沟通和修改的工时折算，比较全年可接工作量。",
+    "certs": [
+      {
+        "name": "工艺美术系列职称",
+        "officialScope": "国家指导意见设工艺美术员至正高级工艺美术师。评审侧重代表性成果和实绩，具体要求由所在地区的评价文件列明。",
+        "workplaceBoundary": "可用于专业技术评价与单位聘任。实际能否承接某种工艺或带项目，仍看作品、用人条件和合同。",
+        "verificationTips": "查目标地区当年的材料和年限，把原型、署名、合同和个人实际责任对应起来。",
+        "officialLinks": [
+          {
+            "label": "工艺美术专业人员职称改革指导意见",
+            "href": "https://chinajob.mohrss.gov.cn/h5/c/2021-03-16/295752.shtml"
+          }
+        ]
+      },
+      {
+        "name": "女子服装号型标准",
+        "officialScope": "GB/T 1335.2—2008 的对象是成批生产的女子服装，规定号型及应用。该标准可作技术依据，客户和品牌的规格另核。",
+        "workplaceBoundary": "号型选用与具体试穿由团队按品类办理。样衣适合哪个穿用场景，要结合面料、款式和实样评审。",
+        "verificationTips": "查国家标准平台适用范围，拿目标款尺码表和试样结果跟已用的规格对照。",
+        "officialLinks": [
+          {
+            "label": "国家数字标准馆《服装号型 女子》",
+            "href": "https://www.ndls.org.cn/standard/detail/118ebe85d33230bb2e42c627c8983bfb"
+          }
+        ]
+      },
+      {
+        "name": "样件与图样的版权授权",
+        "officialScope": "若图样构成受保护作品，委托作品的权属依合同，无明确约定或未订合同的，著作权归受托人。依法需要许可的使用应核实际授权。",
+        "workplaceBoundary": "这是作品使用权限。看样件、对外宣传和生产复制涉及的权利或用途不同，不能拿样衣验收或买下原件代替版权许可。",
+        "verificationTips": "找具有相应权利的人确认授权用途、期间和范围，保留同样件编号对应的书面记录。",
+        "officialLinks": [
+          {
+            "label": "国家版权局《中华人民共和国著作权法》",
+            "href": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "谈条件时核三项",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定级和交件",
+        "question": "独立做委托原型或跟完一组款式，会进入哪一级考核？"
+      },
+      {
+        "label": "奖与回款",
+        "question": "项目奖或尾款看评审、实物验收、销货还是到款？"
+      },
+      {
+        "label": "返样和试穿",
+        "question": "改颜色、改排版、换面料分别由谁承担费用和延误？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周任选一轨",
+    "title": "做一组能讲清原型或系列的作品",
+    "summary": "两边都用纸、色卡和合成制单，在桌上完成。用自己的图形和材料描述，保留制作范围、报价假设和授权状态。",
+    "tracks": [
+      {
+        "id": "craft",
+        "title": "工艺原型作品",
+        "badge": "材料、工序与委托",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "做同色不同肌理的纸面材料板。用三组纸纹或布样和自画图分别写用途，验收时说明在什么光线下比、最多能证实什么。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "做一个原创饰片原型方案。给两种纸面结构记录所需工时、可接受的边缘变化和失败项，验收时能从原型追到每个材料选择。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一份合成订单排程。列样件、试料、小批和返工四个安排，估计材料用量。验收时能把报价和交期中的同一项拆开解释。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交委托与展示说明各一页。写清收到什么、如何验收和图样用到哪里，验收时可从一个场景区分展出、宣传与复制的使用范围。"
+          }
+        ]
+      },
+      {
+        "id": "fashion",
+        "title": "时装系列作品",
+        "badge": "系列、技术包与评审",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "给一项穿用需求画三款系列板。用自己创作的色样，把连贯的色系和每款不同任务标出来，验收时可说清为什么三款要放在一起。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "给其中一款写纸面技术包。附正背款式图、面辅料与位置编号，验收时让同伴从表定位对应图和预留未定项。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一次试样评审记录。用两条合成反馈比较位置变动、轮廓或成本，留下保留及取消理由。验收时能明确指出要改的技术包页面。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "提交一份批准前资料包。列供应风险、成本假设、已获授权素材和需补证项。验收时让同伴从最终建议倒查样件版本和依据。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能与工作条件分别选",
+    "summary": "用一件作品找要补的动作，用一份招聘说明找要核的安排。两栏分别记录，无需合成一个分数。",
+    "skillsHeading": "哪项能用作品证明",
+    "skillsOptions": [
+      {
+        "id": "material",
+        "track": "roleA",
+        "label": "能解释材料为何适合",
+        "summary": "能拿两种材质小样说明纹理、厚薄及制作差异。",
+        "interviewQuestions": [
+          "材料送来偏色时，工坊先查批次还是先交对照样？"
+        ]
+      },
+      {
+        "id": "costings",
+        "track": "roleA",
+        "label": "能交工序和报价说明",
+        "summary": "能回查工时、耗料、返工原因以及实物验收条件。",
+        "interviewQuestions": [
+          "试材和原创小样由谁负责，怎样算进报价？"
+        ]
+      },
+      {
+        "id": "collection",
+        "track": "roleB",
+        "label": "能把想法整理成系列",
+        "summary": "能从穿用需求解释某几款如何用同一色系而各有作用。",
+        "interviewQuestions": [
+          "新人在哪次评审前能提出留款、改款的理由？"
+        ]
+      },
+      {
+        "id": "spec",
+        "track": "roleB",
+        "label": "能更新款式规格",
+        "summary": "能把试穿意见变成位置图、面料变化及下一版中的动作。",
+        "interviewQuestions": [
+          "技术包里哪一项由设计维护，哪一项由版房和采购确认？"
+        ]
+      }
+    ],
+    "conditionsHeading": "哪项能长期接受",
+    "conditionsOptions": [
+      {
+        "id": "workflow",
+        "track": "roleA",
+        "label": "接受按工序推进",
+        "summary": "要留时间给试料、重复制作和边缘返工，核工位与团体分工。",
+        "interviewQuestions": [
+          "最高峰时一轮订单要确认几次，失败材料怎么算？"
+        ]
+      },
+      {
+        "id": "commission",
+        "track": "roleA",
+        "label": "能面对委托空档",
+        "summary": "愿意跟定金、材料采买和尾款，按项目安排时间。",
+        "interviewQuestions": [
+          "新增修订和取消订单时，已做样件与工时怎么结？"
+        ]
+      },
+      {
+        "id": "reviews",
+        "track": "roleB",
+        "label": "接受系列评审节点",
+        "summary": "愿意按试穿、预算和供应变动修数款图，保留前一版。",
+        "interviewQuestions": [
+          "多个款撞同一评审日，谁决定保留或延后哪一款？"
+        ]
+      },
+      {
+        "id": "suppliers",
+        "track": "roleB",
+        "label": "愿意协同面辅料与版房",
+        "summary": "能在设计、采购及实样之间逐项对齐，解释供应变化。",
+        "interviewQuestions": [
+          "打样迟到时谁查料，谁决定是否改技术包？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "项目开始后第一件能独立负责的成果是什么？"
+    ],
+    "crossTrackNote": "两边都能试时，先核你愿意反复做材料和表面，还是愿意反复对款式、技术包和供应进度。",
+    "offlinePrintHint": "写下一项作品证据和一条面试要核的工作安排。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟任选一轨，交 F12 评审便签",
+    "summary": "只用纸笔。工艺轨核样色，设计轨核替代款已知增量。按同一编号提交内审便签。数据及授权均为模拟。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开行业原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "离线题面：",
+    "factSummary": "外套饰片 F12。工艺留样 H1 的三片都在同一灯光下与系列色卡比。两片同色，一片偏深。题设系列要求同色，偏深片可另列为独件候选。\n\n设计试配卡 S1 拟用素色替代片，每件外套一片，拟做十二件。每片三元，整批定位模板四十八元平均分摊。仅这两项的预算上限每件八元。其他费用、耐洗与供期均未知。\n\n原图影像仅获内部评审许可，复制量产尚未获许可。工艺员登记色样，设计员写试配草案，项目负责人只批准内审。",
+    "publicLinks": [
+      {
+        "label": "国家版权局著作权法",
+        "href": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+        "note": "看委托、原件及许可范围。"
+      },
+      {
+        "label": "CLO 面辅料清单官方帮助",
+        "href": "https://support.clo3d.com/hc/en-us/articles/360045984074-Bill-of-Material",
+        "note": "看材料清单字段，题面金额为合成。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨 · 写留样色差便签",
+      "instruction": "列两类色样和各自数量，用总样片数算符合比例。把可留作系列内审和独件候选分开，写清同编号、未知项和权限。"
+    },
+    "taskB": {
+      "title": "B轨 · 写替代片试配便签",
+      "instruction": "算整批及单件已知增量，判两项小计是否在上限内。写清分母、未知项、编号和审批，交工艺方和项目负责人内审。"
+    },
+    "rubricTitle": "展开自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨。共用两项和本轨两项均满足即通过。",
+    "rubricItems": [
+      "共用：标明 F12、H1、S1，保留其他费用、耐洗和供期未知。",
+      "共用：本轨经办人交件，项目负责人只批内审，原图未获量产复制许可。",
+      "A轨：一片深、两片同色，比例为三片中两片。",
+      "A轨：同色两片作系列内审参考，深色片作独件候选。",
+      "B轨：十二片加整批模板共八十四元，除以十二件得七元每件。",
+      "B轨：仅两项小计在八元上限内，不据此放行。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "F12 关联 H1 和 S1。同一灯光下三片中两片同色，符合比例三分之二，明细交设计组作系列内审参考。偏深一片另列独件候选。工艺员登记，项目负责人只批内审，原图影像也只许内审，未获复制量产许可，当前不放行。其他费用、耐洗和供期均未知。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "F12 关联 H1 和 S1。十二片每片三元，加模板四十八元，整批八十四元。除十二件是每件七元，两项小计低于八元上限。设计员把草案交工艺组与项目负责人，后者只批内审。原图无量产复制许可，其他费用、耐洗和供期均保留待核，暂不放行。"
+  },
+  "tools": {
+    "title": "用一个工具推进眼前的决定",
+    "summary": "挑兴趣、工作条件、候选对比或面试记录中当下最需要的一项。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索兴趣",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "查看六维活动兴趣，判断更想先试实物制作、草图与选材，还是别的工作活动。",
+        "purposeHint": "适合还在挑方向。",
+        "ctaLabel": "看兴趣方向",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作条件",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "梳理对工作活动、工作方式和条件的偏好，例如独立制作、集中评审和供应沟通。",
+        "purposeHint": "适合已确定行业，要比较实际安排。",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换职业",
+        "meta": "双岗对照",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "手动另选两岗，围绕作品、版型或生产资料继续比较首要交件。",
+        "purposeHint": "适合已有两项新的候选。",
+        "ctaLabel": "打开双岗对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "记录行动",
+        "meta": "面试准备",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "把试做时的发现写成一条作品说明和一条面试问题，按需留存。",
+        "purposeHint": "适合准备访谈或投递。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "工艺艺术家职业档案",
+        "href": "/zh/career/jobs/craft-artists"
+      },
+      {
+        "label": "时装设计师职业档案",
+        "href": "/zh/career/jobs/fashion-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "portfolio",
+      "question": "会手工和画图，先做什么求职作品？",
+      "answer": "投工坊，先展示一件原型如何从材料试验做到可交。投时装设计，先做小系列，写目标人群、款式图和评审改动。用作品说明什么取舍真的改变了后续制作。\n\n如果同一件作品用于两种面试，工艺版本从实物和批次说，设计版本从系列角色、位置与技术包说，两份都标明个人实际完成的部分。"
+    },
+    {
+      "id": "handoff",
+      "question": "服装设计师要自己打版或缝整件衣服吗？",
+      "answer": "看岗位。系列团队的设计师要把款式、面辅料和试样调整交给版房，助理也可能直接参与简单试样或跟进。定制工作室可能让一人跨更多工序。\n\n面试请对方用一件真实款说明谁写技术包、谁改纸样、谁试穿和谁核生产版本。你就知道要练到哪一步。"
+    },
+    {
+      "id": "license",
+      "question": "买到手作原样就能把图案放进品牌衣服吗？",
+      "answer": "先核还需什么许可。原件所有权转移不会改变著作权的归属，美术、摄影作品原件的展览权另有法定规则。构成受保护作品时，委托权属先查合同。\n\n请有权授权的一方确认复制、改编、宣传和销售等用途。把拟用款号、范围、期限和变更留痕，内部看样通过仍须查实际许可。"
+    },
+    {
+      "id": "pay",
+      "question": "工艺委托和设计岗 Offer 怎么放在一起比？",
+      "answer": "先对齐有保证的收入与工时。设计岗按底薪、项目绩效和可能的奖金拆开，固浮比例看书面条件。工艺委托看预收款、验收尾款、料耗与修改上限，复制许可价格另记。\n\n定级核试材封样或独立跟完一组款是否计入考核。若每天只描图或机械拼装，查何时能接原型、系列和试样复盘。同城同级对照保底年薪、奖金触发、社保公积金与年度额外时间。"
+    },
+    {
+      "id": "automation",
+      "question": "2026年 Illustrator 和 CLO 能自动替我定稿吗？",
+      "answer": "Illustrator 可以做网格、径向或镜像重复，供工艺与设计一起看图案排布。CLO 可整理工程的面料和辅料明细，换料后要更新表。AI 纹理功能可辅助做屏幕上的候选纹理。\n\n穿着活动、实物色差及耐洗要看试样。用量和成本取决于输入、排料和实际报价。技术包定稿、新图使用权与量产仍由相应人员核准。"
+    },
+    {
+      "id": "series",
+      "question": "保留手作差异会不会让一个系列做不下去？",
+      "answer": "只要先约定哪种差异可接受、供应和工时允许，手作差异可以留在系列里。要求同款颜色稳定时，先核光线、材料批次和可交量，必要时将差异款单独分组。\n\n对照实样确定保留条件，别让一张照片承担全部判断。试样评审同时看穿用、成本与交期，确定下一版的试样目标。"
+    },
+    {
+      "id": "rules",
+      "question": "先考证、背号型，还是先做样衣？",
+      "answer": "先看目标岗位硬条件，再补一份能被复核的样衣记录。工艺美术职称用于人才评价和聘任。女子服装号型标准面向成批生产女装，提供号型依据。\n\n拿作品做面试时附款式、尺码、面料和试样修改记录。证书、标准和团队批准各有用途，材料和实物需要单独确认。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "craft",
+      "title": "手作与工坊工作证据",
+      "links": [
+        {
+          "label": "O*NET 工艺艺术家任务",
+          "href": "https://www.onetonline.org/link/summary/27-1012.00#Tasks",
+          "note": "27-1012.00，Tasks 与工作活动。核材料、原型、手作与销售任务背景。"
+        },
+        {
+          "label": "玉溪市政府公开的滇绣工作室案例",
+          "href": "https://www.yuxi.gov.cn/yxs/xqymx/20251203/1637329.html",
+          "note": "2025年12月公开，核工作室创作、订单和成品结算样本。"
+        },
+        {
+          "label": "常德市文旅部门关于桃源刺绣的答复",
+          "href": "https://cdswlgtj.changde.gov.cn/zwgk/public/6617363/2236495741.html",
+          "note": "2024年公开答复，工坊、培训、定制品及展销。"
+        },
+        {
+          "label": "薛氏刺绣工作室材料",
+          "href": "https://www.jscl.gov.cn/api/marketimage/webfile/KH000000006/attach/2023-01-10/ba6d05dc228249378f7ac64446b613c8.pdf#page=1",
+          "note": "简介与经营情况，核工作室展售、研发及人员能力要求。"
+        },
+        {
+          "label": "国家行政法规库《传统工艺美术保护条例》",
+          "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1183",
+          "note": "传统工艺美术的法定范围与保护背景，工艺岗位的实际材料和用人另查。"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "服装系列开发、作品与岗位",
+      "links": [
+        {
+          "label": "O*NET 时装设计师任务",
+          "href": "https://www.onetonline.org/link/summary/27-1022.00#Tasks",
+          "note": "27-1022.00，Tasks。核款式规格、材料选用与样衣修改任务。"
+        },
+        {
+          "label": "天津工业大学就业网江苏阳光服装设计岗",
+          "href": "https://jobs.tiangong.edu.cn/recruitment/content/type/2/id/2794.html",
+          "note": "2026年10月宣讲，服装设计师要求、款式图、面辅料和样衣制作。"
+        },
+        {
+          "label": "西安工程大学就业网服装设计管培生",
+          "href": "https://job.xpu.edu.cn/detail/job?career_id=694271&id=2148515",
+          "note": "2027届，岗位任务涉及面辅料、技术文件、样衣和单件成本。"
+        },
+        {
+          "label": "东华大学就业网婚纱礼服设计招聘",
+          "href": "https://ejob.dhu.edu.cn/single/2026/11/03/2611031055533671125919111514160682210002.html",
+          "note": "2026年11月，婚纱礼服的色卡、纸样和样衣对接样本。"
+        },
+        {
+          "label": "教育部《服装与服饰设计专业教学标准》",
+          "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_bk/bk_whysdl/whysdl_yssjl/202502/P020250207567695599400.pdf#page=1",
+          "note": "职业本科标准，职业面向与对应的服装设计、制版及相关岗位。"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "人才评价、国家标准与版权用途",
+      "links": [
+        {
+          "label": "人社部、工信部工艺美术职称改革指导意见",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2021-03-16/295752.shtml",
+          "note": "人社部发〔2021〕15号，职称设置和评价标准。"
+        },
+        {
+          "label": "河南工艺美术职称评价标准",
+          "href": "https://rsj.zhoukou.gov.cn/sitesources/zkrlzyhshbzj/page_pc/ztzl/zcps/sbpstj/articlea31240cce2c947b6bb292a817799bd42.html",
+          "note": "2022年文件，评审标准与工艺专业目录，仅作属地样本。"
+        },
+        {
+          "label": "国家标准公开平台《服装号型 女子》",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=220299CC07916ACAB86D71CB568BE36E",
+          "note": "GB/T 1335.2—2008，标准信息和现行状态。"
+        },
+        {
+          "label": "国家数字标准馆女子服装号型范围",
+          "href": "https://www.ndls.org.cn/standard/detail/118ebe85d33230bb2e42c627c8983bfb",
+          "note": "GB/T 1335.2—2008 的范围摘要，适用成批生产女子服装。"
+        },
+        {
+          "label": "国家版权局《中华人民共和国著作权法》",
+          "href": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+          "note": "2020年修正文本，第十九、二十条与许可使用章节。核委托、原件与许可用途。"
+        }
+      ]
+    },
+    {
+      "id": "tools-pay",
+      "title": "软件官方帮助与工资口径",
+      "links": [
+        {
+          "label": "Adobe Illustrator 桌面重复图案帮助",
+          "href": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-patterns/repeat-patterns-overview.html",
+          "note": "Grid、Radial 与 Mirror 三种重复排布，用于视图方案。"
+        },
+        {
+          "label": "CLO 面辅料清单官方帮助",
+          "href": "https://support.clo3d.com/hc/en-us/articles/360045984074-Bill-of-Material",
+          "note": "BOM 编辑及更改面辅料后更新。估算面料成本依排料用量。"
+        },
+        {
+          "label": "CLO AI 纹理生成官方帮助",
+          "href": "https://support.clo3d.com/hc/en-us/articles/24181031004313-AI-Texture-Generator",
+          "note": "软件生成数字纹理预览，适用于讨论设计备选。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7制造业的专业技术人员列。统计范围、指标解释和工资总额见正文附注。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "pairId": "electrical-and-electronics-installers-and-repairers-transportation-equipment-vs-electronic-equipment-installers-and-repairers-motor-vehicles",
+  "locale": "zh",
+  "title": "运输设备电气电子安装与维修工 vs 机动车电子设备安装维修工：车上的屏幕出问题，修地铁和修乘用车差在哪？",
+  "shortTitle": "运输设备电气电子安装与维修工 vs 机动车电子设备安装维修工",
+  "description": "比较轨道车辆车载设备和乘用车电装维修，聚焦车号、车架号、客户同意、复验、排班和交车。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "两个柜台都接到一句“车里屏不亮”。地铁班组先对车号和车厢，乘用车门店还要对车辆配置和车主同意的事项。运输设备维修工交检修工单、同车复验和运营内部交回记录；机动车电装交匹配车型的车载电子服务、维修档案与客户交件。本文对照城市轨道车辆和乘用车音响导航类工作，铁路其他装备、汽车牵引高压、整车机电和涉及安全系统的事项应另核授权。",
+    "roleA": {
+      "badgeTitle": "运输设备电气电子安装与维修工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "城轨车辆检修维修岗位可覆盖车载服务设备",
+      "keywords": "车载系统、检修工单、交回班组"
+    },
+    "roleB": {
+      "badgeTitle": "机动车电子设备安装维修工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "车载电子设备安装、汽车电装、影音导航安装等相近招聘词",
+      "keywords": "车型匹配、乘用车电装、交件"
+    },
+    "interviewBoundaryTitle": "面试时核对交付物",
+    "interviewBoundaryQuestions": [
+      "列车上哪些设备归本岗，工单怎么和车号绑定，车辆运行决定交给谁？",
+      "门店做的是附件安装还是机动车维修备案范围内的维修，变更项目和交车谁确认？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三来自费马职业兴趣的六维向量排序，用于描述活动偏好。胜任力、任职资格与实际录用另行核对。"
+  },
+  "topology": {
+    "title": "按对象编号辨认两种车载工单",
+    "summary": "轨道端按运营单位维护要求保留车辆查验记录。门店端按车型、配置和客户委托查资料。筛岗位时先看你想跟同一车队还是面对不同客户车辆。",
+    "ariaLabel": "运输设备电气电子安装与维修工与机动车电子设备安装维修工工作流",
+    "leftZoneTitle": "运输设备电气电子安装与维修工",
+    "leftSteps": [
+      {
+        "title": "识别车组",
+        "detail": "按车号车厢找到资料"
+      },
+      {
+        "title": "核证据",
+        "detail": "关联车载工单和复验对象"
+      },
+      {
+        "title": "递交班组",
+        "detail": "交给有权验收和回用的链路"
+      }
+    ],
+    "centerZoneTitle": "车载服务任务",
+    "upperBridge": {
+      "title": "列车用车号",
+      "line1": "对车厢、系统和工单号",
+      "line2": "完工后仍须交运营核验"
+    },
+    "lowerBridge": {
+      "title": "乘用车用车架号",
+      "line1": "对车型配置和客户委托",
+      "line2": "交核验与维修档案"
+    },
+    "rightZoneTitle": "机动车电子设备安装维修工",
+    "rightSteps": [
+      {
+        "title": "核车型",
+        "detail": "记录车辆标识和设备版本"
+      },
+      {
+        "title": "确认委托",
+        "detail": "写明车型适配与车主授权"
+      },
+      {
+        "title": "办理交件",
+        "detail": "按门店流程核结果并留档"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看车队维修和客户电装",
+    "summary": "轨道车辆和乘用车都会用车辆技术资料，但同类术语对应不同系统。两边各自核设备归属、客户或运营授权、复验记录、排班和交接压力。",
+    "roleAColumn": "运输设备电气电子安装与维修工",
+    "roleBColumn": "机动车电子设备安装维修工",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "交付物",
+        "roleA": "客室信息系统维护的设备标识、维修工单、缺陷复验和未解决问题清单。交班之后能按车号追查上一次更换或复核。",
+        "roleB": "车载音响、导航、显示或通信设备的车型适配确认、委托记录、服务结果与交件信息。若属于维修经营，按经营管理规定留维修档案。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "车辆手册、车号库、车厢部件表、班组工单系统和状态记录。读取诊断或监测资料要对应车辆及设备版本。",
+        "roleB": "车型维修技术信息、车架号和配置记录、设备料号、委托单、检查结果。是否使用诊断工具与用途由维修规范和授权决定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "列车入库及交回节点会影响作业时段。岗位可在车厢、工位间走动，还要同其他车载班组交接，问清实际梯次、夜班和集中检修。",
+        "roleB": "可能在门店、客户或车队所在地安排装配。面对车型差异、客户等车和返工沟通，有雇主样本写明出差，不能从样本估计平均频率。",
+        "defaultVisible": true
+      },
+      {
+        "id": "auth",
+        "dimension": "权限和交车",
+        "roleA": "班组按运营方规程作业、记结果与报告缺陷。是否能重新安排车辆按运营授权和调度流程，维修票签字不会自动变成上线决定。",
+        "roleB": "先核客户同意和经营范围。涉及机动车维修管理的，质量检验、合格证签发及档案各有要求。实际办理人按岗位资格和企业授权确认。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "城市轨道运营企业车辆检修样本要求大专及以上。高职车辆应用技术课程样本含车辆电气检查与维护，现场还需岗位培训和车型资料。",
+        "roleB": "车载智能设备安装招聘样本要求大专和相关装配经验。汽车检测与维修高职专业是培养路径之一，转岗还应核客户沟通和车型维修资料能力。",
+        "defaultVisible": true
+      },
+      {
+        "id": "industry",
+        "dimension": "雇主和工作节奏",
+        "roleA": "地铁运营公司、车辆厂及专业维保服务团队承担类似任务。运营端会遇到入库计划、定期维护与临时缺陷，维保厂受合同验收影响。",
+        "roleB": "乘用车售后、电装服务企业或到店安装团队有相关任务。交付围绕车辆预约、材料到货和客户验收，车型和设备适配占据不同时间。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "经验怎样迁移",
+        "roleA": "车号追溯、故障记录和复验可迁移到乘用车，仍需摸清门店委托、不同车型配置与维修档案。一般车载电装经历也要补运营规程和车队工作流。",
+        "roleB": "车型和零部件识别能帮你进入设备维修。转轨道端需学车辆手册、检修分级和班组运行交接，避免把客户交件的权限搬成列车回用权限。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一批车载附件资料怎样分两路查",
+    "summary": "模拟服务商当天先向轨道客户交车载服务工单，再向乘用车客户交一项音响维修。两组都遇到旧的车载设备版本被搬进新记录。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "轨道装备按车号核客室信息系统零件资料。乘用车工单则按车架号、车型及委托事项核对应设备，维修过程中发现客户申请并未包含改换另一配置附件。",
+    "triggerCaveat": "在模拟项目中，轨道负责人批准班组结单或继续复验，门店负责人批准门店交件。涉及车型、价格或委托范围的变化先请客户书面确认。",
+    "rows": [
+      {
+        "stage": "核车载",
+        "roleLabel": "运输设备维修工",
+        "tone": "roleA",
+        "verifiedFacts": "原工单绑定到具体车组及车厢，存在两个附件资料版本。",
+        "openGaps": "新资料是否适用于本车并且已经经过复验。",
+        "actionAndApproval": "在车辆工单注明所用版和待证条件，提交车辆负责人。"
+      },
+      {
+        "stage": "核委托",
+        "roleLabel": "机动车电装维修工",
+        "tone": "roleB",
+        "verifiedFacts": "车型与现有零件可从车架号及铭牌资料对齐。",
+        "openGaps": "拟换附件超出客户已授权范围。",
+        "actionAndApproval": "标出需追加同意的项目，不擅自扩大需求。"
+      },
+      {
+        "stage": "分类交付",
+        "roleLabel": "机动车电装维修工",
+        "tone": "roleB",
+        "verifiedFacts": "两类车辆的交接范围已分别判断。",
+        "openGaps": "还待有权人复核两份结果与登记记录。",
+        "actionAndApproval": "按运营及门店不同授权执行，交付前留复验与授权来源。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接完成的验收条件",
+    "recoveryAcceptanceCriteria": "两工单都要补齐设备型号及其证据，复验结果必须属于各自车辆。有权限人员确认后依各自流程交回，约定项目变化需保留客户同意。车型材料不能混放。",
+    "defenseLayerNote": "故障症状相似可能有不同原因。先核证据再决定能否交车。客户或运营单位若发现同症状，再用本车记录对比。"
+  },
+  "payAndCerts": {
+    "title": "工资怎么比，行业证书和经营范围怎么核",
+    "summary": "先确认雇主的实际行业和服务方式。维修经营备案是企业义务，工人职业培训和企业授权要另外核。",
+    "salaryHeading": "行业参照按单位，电装合同按服务范围",
+    "salaryBody": "国家统计局2025年全国城镇单位分行业年平均工资，交通运输、仓储和邮政业非私营单位133,981元、私营单位73,133元，居民服务、修理和其他服务业分别70,226元与52,059元。同期全国、人民币元每年，都是单位行业代理。维修企业实际归类可变；若同在一行业没有两套岗位数，不能用行业相减估工资差。\n\n城轨端可看固定月薪、轮班与现场或检修绩效。乘用车附件安装的一份雇主样本列固定与安装提成，以及出差补贴。门店或到场型服务还要查返工、用品和实际服务工时怎样核算，具体固浮比和兑付条件以书面 Offer 为准。\n\n把同城同级报价折到同一年，先列保底、试用工资、持续补贴，再把件数提成假设、夜班费和交通成本单列。若岗位预计有多地外勤和等待时间，把它们从有效服务时间中分出，确认报销政策和返工是否重新计时。",
+    "certs": [
+      {
+        "name": "机动车维修经营备案",
+        "officialScope": "机动车维修管理规定区分经营类别和专项电气系统维修要求。",
+        "workplaceBoundary": "备案对经营者。附件安装是否构成相应维修业务，要看实际服务。个人培训资料与企业备案分开。",
+        "verificationTips": "查当地公开的经营者名单和目标门店业务类别，核质量检验及授权。",
+        "officialLinks": [
+          {
+            "label": "交通运输部《机动车维修管理规定》",
+            "href": "https://xxgk.mot.gov.cn/jigou/fgs/202312/t20231204_3961931.html",
+            "note": "维修经营与专项电气业务类别、备案和质量档案"
+          },
+          {
+            "label": "汽车维修业经营业务条件 GB/T 16739.2—2023",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4C953E739E6F7E7286C7BB59C94D1347",
+            "note": "国家标准信息，适用综合小修与专项维修"
+          }
+        ]
+      },
+      {
+        "name": "车辆检修岗位培训",
+        "officialScope": "城轨运维办法由运营单位负责设备运行维护规程；车辆专业标准支撑相应技能培养。",
+        "workplaceBoundary": "岗位培训、作业授权和整列车回用权限分开。",
+        "verificationTips": "核具体企业招聘条件、实作范围、上岗培训和回用负责人。",
+        "officialLinks": [
+          {
+            "label": "交通运输部城市轨道交通设施设备运行维护办法",
+            "href": "https://xxgk.mot.gov.cn/xzgfxwj/202411/t20241115_4159468.html",
+            "note": "城轨设备运行维护、操作规程、记录、缺陷和复核"
+          },
+          {
+            "label": "北京轨道运营公司公开招聘",
+            "href": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261102_4928634.html",
+            "note": "北京轨道车辆检修维修招聘的岗位及学历样本"
+          },
+          {
+            "label": "安徽交通职业技术学院城市轨道车辆专业",
+            "href": "https://www.acvtc.edu.cn/cxx/info/1201/16241.htm",
+            "note": "专科培养示例，车辆电气维护与检修、车辆记录"
+          }
+        ]
+      },
+      {
+        "name": "特种作业操作证",
+        "officialScope": "若工作实际落入特种作业目录中的电工作业，按现行目录与培训考核规定核相应证件。",
+        "workplaceBoundary": "轨道维修、汽车电装不能依据行业头衔一并判断证件或豁免。涉及新能源汽车高压的工作须按实际作业另核。",
+        "verificationTips": "以明细工单对照目录项目和雇主授权，核实时点与标准。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发2026年特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "正文公告含附件，按作业类别核适用"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "特种作业人员培训考核、持证及单位义务"
+          },
+          {
+            "label": "国家标准信息 GB/T 47439—2026",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AA03F21B25FACFF947C1FA707F31A3CC",
+            "note": "新能源汽车维修作业安全要求，实施信息回目录"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿书面条款对照",
+    "interviewChecklistQuestions": [
+      {
+        "label": "提成",
+        "question": "门店安装按完工、客户签收还是过质保观察期计算？"
+      },
+      {
+        "label": "值班",
+        "question": "轨道车辆夜班是否另外付费，交接记入哪一班？"
+      },
+      {
+        "label": "返工",
+        "question": "同一工单返工如何算耗材、工时和奖金？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周作品，从车型到工单，再到能复核的交件",
+    "summary": "全部用公开规章、课程指南和自编模拟车辆。只核文件和权限，不接任何设备，不采真实车架号或车主资料。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "运输设备电气电子安装与维修工",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "用车辆应用专业的公开课程及运维办法列三类车载服务设备。做两个同类车型的设备目录，留车号、车厢标记、部件类别和适用工单版次。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "按轨道运行维护办法做复验列表，为三个模拟工单写车号、观察、已确认条件和未闭合项，故意放一条错车号给同伴找出。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "依据运营风险排查原件，做一般缺陷与需上报风险的判断练习，三张事实卡各留缺材料和流程节点，不代运营方定级。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "根据行车组织文件做车辆结单到回用的权责图。用两张成果不同的模拟单说明哪些岗位是签记录，哪些环节还须安排回用。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "机动车电子设备安装维修工",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "按公开汽车维修技术信息办法做车型资料查验计划，自拟两辆同款但不同配置的示例，列所需车型、配置、设备和制造商说明入口。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "依据维修管理规定做一页经营范围辨识卡，把独立加装、原车电子修理和新增安全相关工作放成三个模拟问题，并说明进一步核什么。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "以汽车检测与维修专业的公开课程作资料来源，给自编装置更换写一页服务前后记录，练习明确客户确认、适配验证和报告交件。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "对照备案管理做一次交车资料审核，把模拟照片、检查项目和客户授权按车架号归档，交清单与一个拒收理由，由旁人查回材料。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用招聘描述核对岗位",
+    "summary": "选前先做一份车辆和一份门店的交接卡。技能看证据能不能追溯，条件看排班、现场和客户压力。",
+    "skillsHeading": "看你能交什么",
+    "skillsOptions": [
+      {
+        "id": "railid",
+        "track": "roleA",
+        "label": "对应车组与车厢",
+        "summary": "能找出同车不同部件的记录切口。",
+        "interviewQuestions": [
+          "工单系统怎样区分同车型的两辆车？"
+        ]
+      },
+      {
+        "id": "railcase",
+        "track": "roleA",
+        "label": "辨认复验及未闭合项",
+        "summary": "会把故障现象、维修和结单分开。",
+        "interviewQuestions": [
+          "复验交给哪个班组？"
+        ]
+      },
+      {
+        "id": "carid",
+        "track": "roleB",
+        "label": "查车型配置和委托",
+        "summary": "能用车型材料确定信息缺口。",
+        "interviewQuestions": [
+          "不在初始委托的变更由谁接受？"
+        ]
+      },
+      {
+        "id": "carcase",
+        "track": "roleB",
+        "label": "记录交车所用证据",
+        "summary": "说清验证发现和不能确认的问题。",
+        "interviewQuestions": [
+          "谁负责在适用情况下签发合格证？"
+        ]
+      }
+    ],
+    "conditionsHeading": "看你愿意接受什么",
+    "conditionsOptions": [
+      {
+        "id": "depot",
+        "track": "roleA",
+        "label": "接受车辆段和工位",
+        "summary": "核进入车辆段、车厢的环境与地点。",
+        "interviewQuestions": [
+          "低客流或停运时段如何排班？"
+        ]
+      },
+      {
+        "id": "rot",
+        "track": "roleA",
+        "label": "愿意做班组交接",
+        "summary": "有复查失败时能向下一班交清现状。",
+        "interviewQuestions": [
+          "轮班相交时间有多长？"
+        ]
+      },
+      {
+        "id": "customer",
+        "track": "roleB",
+        "label": "愿意对客户解释差额",
+        "summary": "能处理更换范围、价格和时间变化。",
+        "interviewQuestions": [
+          "客户不同意额外项目怎么记？"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "接受外勤或快节奏门店",
+        "summary": "先分固定工位与上门工单。",
+        "interviewQuestions": [
+          "门店能调班吗，临时返工由谁算工时？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "列车上哪些设备归本岗，工单怎么和车号绑定，车辆运行决定交给谁？",
+      "门店做的是附件安装还是机动车维修备案范围内的维修，变更项目和交车谁确认？"
+    ],
+    "crossTrackNote": "分别记录能做的任务与能接受的条件。把一条技能证据和一条未确认条件带到下一次面试。",
+    "offlinePrintHint": "可打印清单，在每项旁边记下证据、联系人与确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟分两路写车载交接",
+    "summary": "任选一轨，只用纸笔。机动车维修管理原件用来理解委托、检验与档案。两台设备、时间和权限都是模拟，题面包含全部资料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "交通运输部《机动车维修管理规定》",
+        "href": "https://xxgk.mot.gov.cn/jigou/fgs/202312/t20231204_3961931.html",
+        "note": "维修经营与专项电气业务类别、备案和质量档案"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周五十五点前汇报。轨道车号七零六、三车厢客室信息屏挂工单轨甲，旧记录写设备甲版，现场复验表为空。乘用车车架号代号汽九，音响原件为丙版，客户同意检查与同版维修，门店收到了丁版替件建议。购买、替换均尚未同意，车型适配材料也未齐。\n\n轨甲要补七零六三车厢该屏的复验，由车辆负责人批准，授权记录员结单。门店若拟丁版，必须核车型和适配，再经车主书面确认，由门店负责人批准、授权维修人员执行并留档。两张单当前都未结，按各自权限交回，车辆上线另按运营程序。",
+    "taskA": {
+      "title": "车载轨 · 做车辆工单交回记录",
+      "instruction": "说明要补哪条复验、谁签与谁登记。交代两辆车现状、期限，写出门店换件前的证据和授权链。"
+    },
+    "taskB": {
+      "title": "乘用车轨 · 做委托核对清单",
+      "instruction": "判定丁版能否按当前委托办理，写两路现状、时限和批准与执行。记录哪一个复验仍待补。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周五十五点前汇报，两单未结，写对两车及甲、丙、丁状态。",
+      "共用：逐字写明两车待补的复验或适配证据，两个批准人和授权执行人。",
+      "A轨：复验人员材料须能回到七零六三车厢客室信息屏。",
+      "A轨：记下车辆上线另按运营程序。",
+      "B轨：只获同版维修许可，丁版另需车主书面同意。",
+      "B轨：适配证明和授权到位后，办理并留档。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周五十五点前回，两单未结。轨甲七零六三车厢甲版屏待同车同屏复验，车辆负责人批准后授权记录员结单，上线另走运营程序。汽九当前丙版，车主仅同意检查与同版维修。丁版缺适配和车主书面同意，齐后由门店负责人批，授权维修人员办理并留档。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周五十五点前回，两单未结。汽九原件丙版，只同意检查和同版维修。丁版先核车型适配、取车主书面同意，门店负责人批准后由授权维修人员办理并留档。轨甲七零六三车厢甲版屏待同车同屏复验，由车辆负责人批准，授权记录员结单。上线仍按运营程序。"
+  },
+  "tools": {
+    "title": "选一个下一步工具",
+    "summary": "把目标岗位服务的车型和客户类型先记下来，再选一个兴趣、条件或招聘准备工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣六维",
+        "meta": "方向未定",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "先梳理你愿意反复做的活动，用兴趣代码缩小职业探索范围。",
+        "purposeHint": "想先弄清自己偏好什么活动",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "职业测试",
+        "meta": "工作偏好",
+        "tone": "roleB",
+        "title": "职业测试 94",
+        "description": "已有目标岗位时，看看其中的工作方式和条件与你的偏好是否相符。",
+        "purposeHint": "想核对工作活动、工作方式与条件",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "更换候选",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "有第三个候选职业时，挑两岗并排查看任务和条件。",
+        "purposeHint": "已有另一个要比较的职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记下可验证的证据、还缺的材料和下一场面试要问的问题。",
+        "purposeHint": "已经有岗位信息，需要记录行动",
+        "ctaLabel": "填写探索记录",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "运输设备电气电子安装与维修工",
+        "href": "/zh/career/jobs/electrical-and-electronics-installers-and-repairers-transportation-equipment"
+      },
+      {
+        "label": "机动车电子设备安装维修工",
+        "href": "/zh/career/jobs/electronic-equipment-installers-and-repairers-motor-vehicles"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "城轨车辆维修和乘用车电装，工资波动从哪里看？",
+      "answer": "看同城同级合同。城轨可列固定薪、班费与检修绩效，电装可列固定薪、完工计件、返工与外勤补贴，固浮比按书面 Offer。定级核独立复验、读车型资料与客户交件能力，避免只安装标准附件或只搬工具却无法接到核心处理。按年折试用期、保底薪数、实际订单兑现、补贴及工时。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年诊断工具和 AI 已经能代替交件复核吗？",
+      "answer": "工具可帮忙按编号找历史工单、对比车型资料或整理检查提纲，结果取决于记录完整和对象匹配。谁能复验、车上系统是否符合条件、客户是否已同意、能否批准交回，各由授权人员在本车记录上确认。"
+    },
+    {
+      "id": "scope",
+      "question": "修车载音响算整车机电师吗？",
+      "answer": "先划实际服务范围。专做配件和音响导航的岗位，工作重点是适配、安装和交付。发动机、底盘或高压系统是其他方向，资格和作业要另核。"
+    },
+    {
+      "id": "license",
+      "question": "汽车电装的工作经历能当作地铁上岗授权吗？",
+      "answer": "可以证明部分维修经验，地铁仍需核运营企业对具体系统的培训、设备权限和交班流程。用一个可查车号、零件、验证记录的案例来说明迁移能力。"
+    },
+    {
+      "id": "customer",
+      "question": "门店觉得升级更划算，可以先装后告知吗？",
+      "answer": "先核客户委托和授权。车型、规格和收费改变可能超出原确认，须把变化及适配依据说明给客户。批准及记录按企业和业务制度完成。"
+    },
+    {
+      "id": "rail",
+      "question": "城市轨道车辆和普通客车都属于同一个工种范围吗？",
+      "answer": "用工岗位按服务对象和管理体系分。城市地铁、轻轨适用相应运行维护办法，铁路和公路车辆另查制度。不要用对比示例代替其他车辆类型的授权和培训。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "rail",
+      "title": "轨道车辆、岗位样本与运营界线",
+      "links": [
+        {
+          "label": "交通运输部城市轨道交通设施设备运行维护办法",
+          "href": "https://xxgk.mot.gov.cn/xzgfxwj/202411/t20241115_4159468.html",
+          "note": "城轨设备运行维护、操作规程、记录、缺陷和复核"
+        },
+        {
+          "label": "北京轨道运营公司公开招聘",
+          "href": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261102_4928634.html",
+          "note": "北京轨道车辆检修维修招聘的岗位及学历样本"
+        },
+        {
+          "label": "交通运输部运营期间安全评估规范",
+          "href": "https://xxgk.mot.gov.cn/jigou/ysfws/202310/P020231010373386741552.pdf",
+          "note": "城轨设施设备维护及作业组织的系统级评估"
+        },
+        {
+          "label": "交通运输部运营安全评估管理办法原件",
+          "href": "https://xxgk.mot.gov.cn/2020/xzgfxwj/202308/W020230828335148776514.pdf",
+          "note": "更新关键设施设备后适用性和安全评估"
+        },
+        {
+          "label": "安徽交通职业技术学院城市轨道车辆专业",
+          "href": "https://www.acvtc.edu.cn/cxx/info/1201/16241.htm",
+          "note": "专科培养示例，车辆电气维护与检修、车辆记录"
+        },
+        {
+          "label": "交通运输部城市轨道交通行车组织管理办法",
+          "href": "https://xxgk.mot.gov.cn/xzgfxwj/202504/t20250414_4166929.html",
+          "note": "运营组织与行车调度责任，区分维修与回用"
+        },
+        {
+          "label": "交通运输部城轨运营风险与隐患管理办法",
+          "href": "https://xxgk.mot.gov.cn/xzgfxwj/202411/t20241115_4159469.html",
+          "note": "按设施、维修与行车组织分风险类别"
+        },
+        {
+          "label": "交通运输部城轨运营险性事件报告与分析办法",
+          "href": "https://xxgk.mot.gov.cn/xzgfxwj/202408/t20240807_4149389.html",
+          "note": "适用运营险性事件，非普通维修自动报送规则"
+        },
+        {
+          "label": "2026年修订城市轨道交通运营管理规定",
+          "href": "https://xxgk.mot.gov.cn/jigou/fgs/202611/t20261116_4227791.html",
+          "note": "已公布，2027-03-01才施行，仅用于辨别新旧规则"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "title": "汽车维修、培训与招聘",
+      "links": [
+        {
+          "label": "交通运输部《机动车维修管理规定》",
+          "href": "https://xxgk.mot.gov.cn/jigou/fgs/202312/t20231204_3961931.html",
+          "note": "维修经营与专项电气业务类别、备案和质量档案"
+        },
+        {
+          "label": "汽车维修业经营业务条件 GB/T 16739.2—2023",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4C953E739E6F7E7286C7BB59C94D1347",
+          "note": "国家标准信息，适用综合小修与专项维修"
+        },
+        {
+          "label": "汽车维修技术信息公开实施管理办法",
+          "href": "https://xxgk.mot.gov.cn/jigou/ysfws/202006/t20200623_3315192.html",
+          "note": "汽车生产者车型维修技术资料的制度入口"
+        },
+        {
+          "label": "车载设备安装雇主岗位原帖",
+          "href": "https://www.zhaopin.com/jobdetail/CC691451520J40863378211.htm",
+          "note": "石家庄大专、电子设备安装经验、出差与提成的个案"
+        },
+        {
+          "label": "广西交通职业学院汽车检测与维修专业",
+          "href": "https://www.gxjtc.edu.cn/qcxy/info/1052/2304.htm",
+          "note": "汽车电气设备检修与维修服务接待的课程样本"
+        },
+        {
+          "label": "国家标准信息 GB/T 47439—2026",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AA03F21B25FACFF947C1FA707F31A3CC",
+          "note": "新能源汽车维修作业安全要求，实施信息回目录"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "作业证与工资口径",
+      "links": [
+        {
+          "label": "应急管理部等印发2026年特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "正文公告含附件，按作业类别核适用"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "特种作业人员培训考核、持证及单位义务"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2及表5，全国行业门类代理，单位人民币元每年"
+        },
+        {
+          "label": "国家统计局2025年工资发布解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "行业与单位统计口径，支持工资比较阅读"
+        }
+      ]
+    }
+  ]
+}

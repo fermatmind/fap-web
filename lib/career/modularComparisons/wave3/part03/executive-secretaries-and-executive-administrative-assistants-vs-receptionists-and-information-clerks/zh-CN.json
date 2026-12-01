@@ -1,0 +1,661 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-receptionists-and-information-clerks",
+  "locale": "zh",
+  "title": "高管秘书与行政助理 vs 前台接待与信息文员：嘉宾早到，谁接待谁批准改期",
+  "shortTitle": "高管秘书与行政助理 vs 前台接待与信息文员",
+  "description": "从一名提前到访的嘉宾出发，比较执行行政助理的高管日程和前台接待与信息文员的访客、电话与工单工作。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "嘉宾提早到了，想马上进会议室。负责人还在开会，另一位必到人只能按原时间出席。前台接待与信息文员先接住来访、核预约并转交请求。高管秘书与行政助理核参会、日历和例外审批，保证后续安排不失控。每天更吸引你的是在第一线把信息问清，还是把各方时间和决策顺序安排好？",
+    "roleA": {
+      "badgeTitle": "高管秘书与行政助理",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "也可见执行秘书、执行行政助理等名称。总裁助理、总经理助理可能负责出行、日程和会后追踪，需要查支持范围。",
+      "keywords": "日历权限、会前简报、参会必到人、跨部门协调"
+    },
+    "roleB": {
+      "badgeTitle": "前台接待与信息文员",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "前台、会务接待、服务咨询有任务重叠；工作对象也可能是电话或服务目录。",
+      "keywords": "预约码、来访登记、等候区、接待联络人、服务工单"
+    },
+    "interviewBoundaryTitle": "面试时各问一件具体的事",
+    "interviewBoundaryQuestions": [
+      "这份职位能调整负责人的哪些会议？临时改期涉及财务、外部访客时谁确认？",
+      "我能在台面留哪些访客字段，什么时候转交，门岗、接待主管和业务联系人如何接力？"
+    ],
+    "riasecBoundaryNote": "霍兰德代码取费马职业兴趣向量的前三维。它帮你发现偏爱的任务，技能、准入和工作授权还需单独核对。"
+  },
+  "topology": {
+    "title": "从接待台把请求交到办公室",
+    "summary": "前台收集足以核预约的状态，行政复核调整时间所需的人和材料。双方只交换完成当前请求所需的信息，再把确定的状态告知访客。",
+    "ariaLabel": "从接待台把请求交到办公室",
+    "leftZoneTitle": "办公室看行程",
+    "rightZoneTitle": "前台看访客或来电",
+    "centerZoneTitle": "同一来访预约",
+    "upperBridge": {
+      "title": "前台给办公室",
+      "line1": "预约、到场时点与请求",
+      "line2": "等候区及可联系状态"
+    },
+    "lowerBridge": {
+      "title": "办公室给前台",
+      "line1": "可对外说的确定安排",
+      "line2": "谁来接待或何时回复"
+    },
+    "leftSteps": [
+      {
+        "title": "照当前日程核时间",
+        "detail": "查正在进行的会议、必到人和原预约，先区分已确认与临时占位。"
+      },
+      {
+        "title": "准备可选安排",
+        "detail": "提出等候、由联络人先接待或等到回复，记录哪些仍待批准。"
+      },
+      {
+        "title": "维护日历及回执",
+        "detail": "获批准变更后才由有权限的人更新并通知，原有议程渠道保持可查。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "按流程识别请求",
+        "detail": "核对预约码、到场时间和来访人提出的目的，不额外登记无关字段。"
+      },
+      {
+        "title": "定位接待人和等候区",
+        "detail": "用目录或预约记录找联系人，把紧急程度和缺口写清。"
+      },
+      {
+        "title": "按确认内容回复",
+        "detail": "用可公开口径回访客；热线类还要给尚无答复的咨询建工单或转办。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "高管支持与接待咨询的八项差异",
+    "summary": "管理层办公室、企业或场馆访客台、电话咨询与政务服务分别按日历、空间流转和工单验收。职位可能合并，但三类产出可分辨。",
+    "roleAColumn": "高管秘书与行政助理",
+    "roleBColumn": "前台接待与信息文员",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "每天接的是什么",
+        "roleA": "管理层日程、会前简报、商务出行和行动跟踪。要留意同一场会的必到人、访问权限和最终需要谁拍板。",
+        "roleB": "访客、来电、服务目录与转接。前台问是否有约和去哪，信息文员查当前公开或获准使用的答复口径，拥挤时还要分流。",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "交付物怎样验",
+        "roleA": "交会邀、安排变更、简报和行动台账。让新接手的人看出哪场确认、谁尚未回应、是否影响下一件工作。",
+        "roleB": "交来访登记、到场通知、等候安排或服务工单。让业务联系人知道谁在等、缺什么，访客能得到获准的信息和回复预期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具和记录",
+        "roleA": "用共享日历、会议记录、文档权限和会前材料目录。预约转成会议时要核参与人通知、时间资源与附件版本。",
+        "roleB": "用预约码核验、访客记录、座席系统、电话转接或知识库。查得到内部消息和获准对外回复是两个权限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "可确认的事到哪里",
+        "roleA": "对照单位委托更新日历。要求提前接见或新增参加人时，先找能确认优先级和资源的负责人，不靠助理自行判断保密范围。",
+        "roleB": "接待台可依已有流程核预约、引导和转交，提前到场不自动具备会议室通行条件。热线也要区分知识库答复与转有权处理部门。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "节奏和劝退代价",
+        "roleA": "高管时间跳变时会连续重排，跨部门的摩擦可能无法一次解决。确认支持人数、晚间回应、会前资料审校和请假代理。",
+        "roleB": "在现场和电话之间切换要保持耐心，站立和晚班看用人地点。问高峰排队谁分流、离岗多久有人补位、投诉如何升级。",
+        "defaultVisible": true
+      },
+      {
+        "id": "market",
+        "dimension": "雇主与时间周期",
+        "roleA": "企业管理办公室随经营或业务会议节奏，项目办公室侧重节点和协作，机构行政也可偏文案与差旅。项目管理经历不能直接等同日历权限。",
+        "roleB": "园区、场馆和办公室前台偏到访和场内服务，公共热线偏连续受理和派单。把外来访问、人流峰值、夜间电话三种要求分开核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历和转行",
+        "roleA": "泰坦通信总裁助理样本要求统招本科及以上，列应届和一至两年相关经验路径。岗位负责日程、会议及商务出行。",
+        "roleB": "苏东吴（广州）物业客服接待样本要求大专以上，岗位承担学校行政楼层前台、会议接待和来宾引导。此为企业的具名招聘，其他前台或座席按各自要求。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "转岗补的作品",
+        "roleA": "从前台转办公室，带异常转接记录，补冲突排程、会前材料和督办；做一份去除身份信息的优先级判断。",
+        "roleB": "从行政转接待，带沟通、资料整理和会务，再补现场指引、热线分类及高峰分流。展示业务联系不到时的回告办法。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟来访：人已经到场，会议还没解锁",
+    "summary": "前台记录到场并问清提前会面的请求。办公室要核必到人和报告顺序；等候区与按原时出席的安排可以同时保留。",
+    "triggerLabel": "访客已到场，会议改期尚未批准：",
+    "triggerBody": "访客持有效预约，内部会议仍占用负责人，必到同事只按原时间可参加。是否先由联络人接待暂无答复。",
+    "triggerCaveat": "本模拟由办公室负责人批准是否变更，获授权会议组织者更新会邀，前台按确认口径告知访客。",
+    "rows": [
+      {
+        "stage": "先接住来访",
+        "roleLabel": "前台接待",
+        "tone": "roleB",
+        "verifiedFacts": "预约与实际到访时刻可查，来访人请求提前。",
+        "openGaps": "提前见面和联络人是否可到场都未确认。",
+        "actionAndApproval": "安排约定等候，按最少字段把请求交行政助理。"
+      },
+      {
+        "stage": "复核关键安排",
+        "roleLabel": "行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "原预约及财务部门必到人仅原时段可用。",
+        "openGaps": "负责人正在开会，还未批准改期或口头见面。",
+        "actionAndApproval": "保留原会邀并提交确认，告前台已知与未知。"
+      },
+      {
+        "stage": "通知和登记",
+        "roleLabel": "获授权组织者",
+        "tone": "roleA",
+        "verifiedFacts": "办公室批准后的决定可进入会邀，前台有经确认的口径。",
+        "openGaps": "若无人批准，原日程保持，访客不应收到其他保证。",
+        "actionAndApproval": "获授权组织者更新会邀，前台确认后回告并留接待状态。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可重新通知的条件",
+    "recoveryAcceptanceCriteria": "新安排明确负责人、必到人和会场，达到审批后再更新日历和访客口径。未批准时保留原议程，也不改变来访登记状态。",
+    "defenseLayerNote": "只用合成预约码和纸面时间，不记录访客真实姓名、证件或联系方式。"
+  },
+  "payAndCerts": {
+    "title": "工资、证照与实际权限",
+    "summary": "把办公室支持范围、前台轮班和信息坐席的工作方式转换成工资、工时与晋级条件。",
+    "salaryHeading": "行业口径、计薪和年度折算",
+    "salaryBody": "国家统计局表二、表五的 2025 年中国大陆城镇单位人民币年均工资，租赁和商务服务业为非私营 110,162 元、私营 68,919 元。表七是规上宽岗位分类。登记类别相同且同年同单位可对照行业汇总；两岗在同类用人单位时没有两套职名数，行业差额不等于职位工资差。\n\n办公室岗位可有固定薪与团队绩效、商务出行补助。接待与信息岗位可按单位安排发固定薪、轮班补偿与服务绩效。具体固浮比以书面 Offer 为准，额外班次与固定发薪区别记录。\n\n同城同级先核税前固定年薪与保证月数，再对比晚间值守、站岗、换班与通勤。单位是否报销通勤、制服、出差，服务绩效按班次还是质量计，要进入同一年度表。",
+    "certs": [
+      {
+        "name": "个人信息处理规则",
+        "officialScope": "个人信息保护法要求处理目的明确合理，采取对个人权益影响最小的方式，收集限于实现目的的最小范围。",
+        "workplaceBoundary": "前台来访登记和办公室会邀的可见范围要由单位明确。",
+        "verificationTips": "核哪些字段必须收、由谁访问、保存到何时。",
+        "officialLinks": [
+          {
+            "label": "工信部转载《中华人民共和国个人信息保护法》",
+            "href": "https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_04a0f1fb5df244e39688fd5372623a8d.html",
+            "note": "2021 年通过，第六条目的相关及最小范围，第九条处理者责任。"
+          }
+        ]
+      },
+      {
+        "name": "12345 受理与转接",
+        "officialScope": "国务院办公厅文件规定地方优化热线、接办协同和知识库建设。",
+        "workplaceBoundary": "这类行政指导限政务服务热线，企业前台看自己的接待与工单规则。",
+        "verificationTips": "如果招的是座席，核可直接答复的范围和转办到谁。",
+        "officialLinks": [
+          {
+            "label": "国务院办公厅优化12345政务服务便民热线",
+            "href": "https://www.beijing.gov.cn/zhengce/gwywj/202101/t20210106_2200748.html",
+            "note": "国办发〔2020〕53号，归并、受理转办、知识库和培训，限政务热线。"
+          },
+          {
+            "label": "国务院进一步优化政务服务指导意见",
+            "href": "https://app.www.gov.cn/govdata/gov/202401/16/511211/article.html",
+            "note": "国发〔2024〕3号，热线受理、重点专席及政务服务原则。"
+          }
+        ]
+      },
+      {
+        "name": "日历代理权限",
+        "officialScope": "新版 Outlook 说明代理管理会议的方式。",
+        "workplaceBoundary": "软件权限、来访放行、业务承诺分别依单位授权。",
+        "verificationTips": "问临时改期、访客入内及接收范围的负责人。",
+        "officialLinks": [
+          {
+            "label": "微软 Outlook 执行管理员与代理",
+            "href": "https://support.microsoft.com/zh-cn/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates",
+            "note": "代理管理会议与委托权限；适用新版 Outlook 的文档场景。"
+          },
+          {
+            "label": "微软 Outlook 更改会议",
+            "href": "https://support.microsoft.com/en-us/outlook/calendar/change-an-appointment-meeting-or-event-in-outlook",
+            "note": "组织者可修改已创建的会议并发送更新。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿真实岗位条件来核",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作强度",
+        "question": "前台每日最长连班多久，高管助理是否要在休假代理别人？"
+      },
+      {
+        "label": "独立职责",
+        "question": "一次访客投诉或改期由谁分流，什么状态能当场承诺？"
+      },
+      {
+        "label": "评价标准",
+        "question": "接待质量、问题闭环和管理层支持怎样纳入定级和发放？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "两栏记录想做的工作和能维持的节奏",
+    "summary": "办公室和接待都有沟通，把沟通对象、问题和结果放具体。",
+    "skillsHeading": "我愿意练的工作技能",
+    "skillsOptions": [
+      {
+        "id": "time",
+        "track": "roleA",
+        "label": "核必到人和时段",
+        "summary": "从冲突日历找可确认窗口，留等待批准项。",
+        "interviewQuestions": [
+          "可参与几人的日程管理？"
+        ]
+      },
+      {
+        "id": "note",
+        "track": "roleA",
+        "label": "写可转交状态",
+        "summary": "用预约号做内部便笺，写状态和审批问题。",
+        "interviewQuestions": [
+          "接待协调由谁回写日历？"
+        ]
+      },
+      {
+        "id": "visitor",
+        "track": "roleB",
+        "label": "做最少字段接待记录",
+        "summary": "只写预约、状态、到方和要交给谁。",
+        "interviewQuestions": [
+          "新人会核哪些预约字段？"
+        ]
+      },
+      {
+        "id": "service",
+        "track": "roleB",
+        "label": "给咨询找出处",
+        "summary": "用公开目录写两份回应和一条转办条件。",
+        "interviewQuestions": [
+          "能看哪些知识库和升级口径？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "timechange",
+        "track": "roleA",
+        "label": "能接受行程改期",
+        "summary": "核受托对象、响应和假期替岗。",
+        "interviewQuestions": [
+          "谁顶班并承接日历权限？"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleA",
+        "label": "能持续维护信息范围",
+        "summary": "在同一办公点区分会邀、办公电话和访问记录。",
+        "interviewQuestions": [
+          "不同人来问时谁决定回复范围？"
+        ]
+      },
+      {
+        "id": "front",
+        "track": "roleB",
+        "label": "能适应现场排队",
+        "summary": "考虑站立、轮休与同一时间的咨询。",
+        "interviewQuestions": [
+          "高峰时段有无后台支援？"
+        ]
+      },
+      {
+        "id": "call",
+        "track": "roleB",
+        "label": "接受重复来电",
+        "summary": "考虑座席轮班、转接和情绪压力。",
+        "interviewQuestions": [
+          "同一件事多次来电怎样保留处理记录？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新人如何知道一条信息能不能答复给来访者？",
+      "实际临时调班与改日程有没有记录可查？"
+    ],
+    "crossTrackNote": "如果想先做前台再转行政，核岗位有无日历、会务或信息分流的真实机会。",
+    "offlinePrintHint": "打印时只记合成预约与角色，不填真实来访人资料。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "三十天做高管行程包或接待响应包",
+    "summary": "借招聘职责、公开帮助和政务案例练合成记录。每周作品用不同的材料和验收方式。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "高管秘书与行政助理",
+        "badge": "办公室",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "做一页模拟会邀表，标必到人、会议地点、权限及两个无法替换的窗口。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "画出会议通知范围，合成四个附件决定各自谁能访问并解释原因。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "写来访请求和高管冲突的消息稿，标三个候选动作与谁批准，便于交接。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "整理一份执行简报、日历与行动表，验收同一场会的版次和通知对象一致。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "前台接待与信息文员",
+        "badge": "接待与查询",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "设计最少字段预约登记表，列三条虚拟到访状态和升级角色。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "从公开服务目录作三条知识点答复，标来源及生效版本，可让同伴查回。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一张等候和来电并发的分流图，写清何时等待、转接或请求补充。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "做值班交接包，把没处理完的两条咨询留序号、状态和回告条件。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：嘉宾提前到场，先答应哪件事",
+    "summary": "花五分钟任选一轨写两张纸面便笺之一。姓名、预约、时段和地点均为演练设定，不使用门禁或会议系统。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "微软 Outlook 更改会议",
+        "href": "https://support.microsoft.com/en-us/outlook/calendar/change-an-appointment-meeting-or-event-in-outlook",
+        "note": "组织者可修改已创建的会议并发送更新。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "Outlook 官方说明会议组织者可以更改自己创建的会议并发出更新。下面只模拟两类状态的转交：访客到场和会议改期。"
+      },
+      {
+        "text": "\n\nV14 预约原定十四点整。来访人十三点二十到了。负责人十三点到十三点五十有别的会议，财务必到人只能十四点到。项目联络人是否能到一楼等候区先接待，尚未答复。"
+      },
+      {
+        "text": "\n\n前台按预约码登记已到和等候区，转交行政。办公室负责人批准是否改期，获授权组织者才能改会邀。批准前保留十四点，由前台按已确认口径回告，不承诺提前会面。"
+      }
+    ],
+    "taskA": {
+      "title": "行政轨 · 日历协调便笺",
+      "instruction": "算早到时间，列负责人和财务限制、联络人未知项、要核的人与会邀当前状态。"
+    },
+    "taskB": {
+      "title": "接待轨 · 到场与答复记录",
+      "instruction": "同算早到时间，填预约码、到场与预约时点及等候区。写明先转给谁、能回复什么、谁批准改期及谁更新会邀。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：V14 十四点预约，十三点二十到，早四十分钟；保留十四点。",
+      "共用：负责人十三点至十三点五十在会，财务必到人只能十四点；项目联络人能否先接待未知。",
+      "A轨：行政转办公室负责人决定是否改期，未知项先保留，当前不修改。",
+      "A轨：只有获授权组织者在批准后改会邀，前台按确认口径回告。",
+      "B轨：前台登记 V14 已到及一楼等候，转给行政助理，不向来访人承诺提前。",
+      "B轨：保留十四点并等待联络人答复。办公室负责人批准改期后，由获授权会议组织者更新会邀，前台按确认口径回复。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "V14 十四点预约，十三点二十到，早四十分钟。负责人十三点至十三点五十在会，财务必到人只能十四点；联络人是否能先到一楼等候区未知。报办公室负责人决定，保留十四点。获批后只由获授权组织者改会邀，前台按确认口径回复，不提前保证会面。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "V14 登记十三点二十已到、一楼等候，十四点预约，早四十分钟。负责人十三点至十三点五十在会，财务必到人只能十四点，联络人未答复。转行政助理，回告现仍十四点。办公室负责人批准后只由获授权组织者改会邀，前台按确认口径答复，暂不承诺提前。"
+  },
+  "tools": {
+    "title": "按现在的求职问题选工具",
+    "summary": "按需求选一个下一步，把记录用于职业判断。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在定方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "比较自己对秩序、沟通、高管协调和前台服务的兴趣。",
+        "purposeHint": "先辨认想反复做的任务。",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "对照工作条件",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "费马职业测试",
+        "description": "对照班次、异常来访、电话和改期的工作条件。",
+        "purposeHint": "核对自己能接受的工作方式。",
+        "ctaLabel": "探索工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "备选不止这两个",
+        "meta": "双岗对比",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "拿行政文员、客服坐席或会务专员做另一组比较。",
+        "purposeHint": "把还在犹豫的两个职业放回同一张表。",
+        "ctaLabel": "换一组职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备下一次面试",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "职业兴趣探索工作表",
+        "description": "写你要问的一个委托或轮班安排与核对动作。",
+        "purposeHint": "留下一项要核对的证据或提问。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "高管秘书与行政助理",
+        "href": "/zh/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "前台接待与信息文员",
+        "href": "/zh/career/jobs/receptionists-and-information-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "titles",
+      "question": "行政前台和高管助理是同一岗位吗？",
+      "answer": "看首份产出。行政前台可兼办公室支持，但来访登记和预约分流是第一线工作，高管助理负责日历、会前包和协调。合并岗位也可按实际责任拆开。"
+    },
+    {
+      "id": "early",
+      "question": "访客提前到，前台能让会议提前吗？",
+      "answer": "前台可登记实际到场并转交提前会面的请求。办公室负责人批准改期后，由获授权会议组织者更新会邀。前台告知等候地点和已确认的时间。"
+    },
+    {
+      "id": "phone",
+      "question": "不坐前台的信息文员主要做什么？",
+      "answer": "电话、目录或受理系统能支持查询、登记和转办。政务热线文件给的是服务场景，企业客服是否可答复要看产品、目录和权限。"
+    },
+    {
+      "id": "pay",
+      "question": "前台轮班补偿与办公室固定薪怎么折算？",
+      "answer": "固定薪、团队绩效、服务考核和轮班补偿先分列，具体固浮比以书面 Offer 为准。看独立安排或复杂接待是否进入定级，避免长期只打印访客条或只抄转会邀。对齐同城同级、年度保薪月数、实际轮班加点、通勤及交通补偿。"
+    },
+    {
+      "id": "auto",
+      "question": "2026 年预约软件和 AI 可以替前台答应提前见面吗？",
+      "answer": "预约系统可记录时段，获授权的会议组织者可在 Outlook 更新会邀，知识库能找公开答复，辅助生成可整理用语。实际已到、日历冲突、接待指引和可公开内容仍由人员核对。"
+    },
+    {
+      "id": "privacy",
+      "question": "能把完整访客登记表发给参会人吗？",
+      "answer": "以实现接待目的所需的最少字段为起点，按单位授权和适用个人信息规则确认接收人。能用预约码回复的场景，没必要把全表复制给与会人。"
+    },
+    {
+      "id": "change",
+      "question": "想转执行行政助理，前台经验怎样算？",
+      "answer": "提取核预约、例外转接和回告的结构，再补多人日历与会前材料。用合成作品展示哪条外部请求被转成了内部可执行安排。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "两岗招聘任务和区域样本",
+      "links": [
+        {
+          "label": "钰霖知识产权总经理助理招聘",
+          "href": "https://career.buct.edu.cn/resource/public/upload/2025/12/16/1765868261-8658432a5c-88b5-8be0-3363-236b4633f2fe.pdf#page=4",
+          "note": "2026 校招，电子页 4 总经理助理职责和任职要求，本科及以上、专业不限及语言条件。"
+        },
+        {
+          "label": "泰坦通信总裁助理招聘",
+          "href": "https://career.neusoft.edu.cn/attachment/neusoft/ueditor/file/20251203/2974_%E6%B3%B0%E5%9D%A6%E9%80%9A%E4%BF%A1-%E5%85%A8%E8%81%8C%E5%B2%97%E4%BD%8D.pdf#page=5",
+          "note": "第五项总裁助理，日程、会议、商务出行；统招本科及以上与应届/经验路径。"
+        },
+        {
+          "label": "苏东吴（广州）物业客服接待招聘",
+          "href": "https://career.gdufs.edu.cn/web/Index/jobfair-com-job?com_id=54242&com_uid=67843&jobfair_id=13",
+          "note": "广东外语外贸大学就业会招聘页，客服接待，职责含学校行政楼层会务、来宾引导，大专以上。"
+        },
+        {
+          "label": "武汉人社会务接待见习",
+          "href": "https://rsj.wuhan.gov.cn/wechat/zpxx/sxjx/202503/t20250307_2548663.html",
+          "note": "2025 年 3 月，场所准备、接待和报修岗位，大专样本。"
+        },
+        {
+          "label": "O*NET 高管秘书与行政助理任务",
+          "href": "https://www.onetonline.org/link/summary/43-6011.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        },
+        {
+          "label": "O*NET 前台接待与信息文员任务",
+          "href": "https://www.onetonline.org/link/summary/43-4171.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        },
+        {
+          "label": "文秘专业人才培养方案",
+          "href": "https://www.qypt.edu.cn/__local/7/CF/6B/A0525F789E6261868C59E0C9A98_17FE4E4A_D82CD.pdf?e=.pdf#page=67",
+          "note": "清远职业技术学院，会议礼仪、会前检查和纪要，供培养对照。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "数据、个人信息与政务服务",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表 2 和表 5 同年分行业及非私营、私营，表 7 规上宽岗位组。"
+        },
+        {
+          "label": "工信部转载《中华人民共和国个人信息保护法》",
+          "href": "https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_04a0f1fb5df244e39688fd5372623a8d.html",
+          "note": "2021 年通过，第六条目的相关及最小范围，第九条处理者责任。"
+        },
+        {
+          "label": "国务院办公厅优化12345政务服务便民热线",
+          "href": "https://www.beijing.gov.cn/zhengce/gwywj/202101/t20210106_2200748.html",
+          "note": "国办发〔2020〕53号，归并、受理转办、知识库和培训，限政务热线。"
+        },
+        {
+          "label": "国务院进一步优化政务服务指导意见",
+          "href": "https://app.www.gov.cn/govdata/gov/202401/16/511211/article.html",
+          "note": "国发〔2024〕3号，热线受理、重点专席及政务服务原则。"
+        },
+        {
+          "label": "党政机关公文处理工作条例",
+          "href": "https://www.miit.gov.cn/xwdt/szyw/art/2020/art_6afb8ee6d07540dcacccbeb47dbc0fd4.html",
+          "note": "2012 年施行，第二条限定各级党政机关；第十九、二十条起草与审核；作机关文书示例。"
+        },
+        {
+          "label": "劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "第十七条列工作时间、劳动报酬等必备条款。"
+        },
+        {
+          "label": "人社部劳动合同示范文本",
+          "href": "https://rsj.ezhou.gov.cn/hdjl/xzzq/202205/t20220523_469368.html",
+          "note": "鄂州人社转载 2022 示范文本，工作时间、劳动报酬和全日制适用用法。"
+        },
+        {
+          "label": "国务院公报政务服务评价",
+          "href": "https://www.gov.cn/gbgl/b21a3e52cbf3409fb2f4352dfdec3f00/files/6eaf4119a9a64d09a5287233cc221513.pdf#page=29",
+          "note": "2020 年第 1 期，政务服务办理与评价，限公共场景。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "日历和文件记录",
+      "links": [
+        {
+          "label": "微软 Outlook 执行管理员与代理",
+          "href": "https://support.microsoft.com/zh-cn/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates",
+          "note": "代理管理会议与委托权限；适用新版 Outlook 的文档场景。"
+        },
+        {
+          "label": "微软 Outlook 更改会议",
+          "href": "https://support.microsoft.com/en-us/outlook/calendar/change-an-appointment-meeting-or-event-in-outlook",
+          "note": "组织者可修改已创建的会议并发送更新。"
+        },
+        {
+          "label": "微软 Office 版本历史",
+          "href": "https://support.microsoft.com/zh-cn/office/collab-files/view-previous-versions-of-office-files",
+          "note": "Microsoft 365 的版本历史仅适用于存放在 OneDrive 或 SharePoint 的文件。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "数据类型、数值范围、下拉与输入规则。"
+        }
+      ]
+    }
+  ]
+}

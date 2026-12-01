@@ -1,0 +1,576 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-microsystems-engineers",
+  "locale": "zh",
+  "title": "电子工程师 vs 微系统工程师：传感器换封装后偏移，是板卡还是器件？",
+  "description": "用一组缺失组合的压力传感记录，比较电子工程师和微系统工程师的交付、证据与入行。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一台压力传感样机换了外壳，读数没受力也不回到原来的零点。另一个同事又换过读出板，大家现在得先弄清是哪两件东西一起变了。\n\n电子工程师核板卡、读出电路和已有测试条件，交能重放的板级对照。微系统工程师回查敏感芯片、封装和批次，交器件性能证据及工艺待查项。要决定改板还是改封装，先把交叉试验缺的那一格找到。",
+    "roleA": {
+      "badgeTitle": "电子工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "本页比较电子器件、电路和电子系统设计，涵盖板级硬件及信号链任务。",
+      "keywords": "读出电路、板卡与样机验证"
+    },
+    "roleB": {
+      "badgeTitle": "微系统工程师",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "相关岗位可面向微机电器件、封装或测试，聘用名以雇主原文为准。",
+      "keywords": "MEMS、晶圆、封装与偏移复核"
+    },
+    "interviewBoundaryTitle": "用两份交付物核对职位",
+    "interviewBoundaryQuestions": [
+      "读出岗交的是电路、固件与回归记录，还是也要替平台做器件评价？",
+      "微系统岗负责晶圆设计、封装试制或成品测试中的哪一步，遇到批次偏移谁批准重做？"
+    ],
+    "riasecBoundaryNote": "霍兰德徽章按费马发布的六维职业兴趣向量取前三，描述喜欢的工作活动。兴趣结果无法判断是否胜任，也不能预测是否录用。"
+  },
+  "topology": {
+    "title": "传感器从敏感结构到系统数据",
+    "summary": "MEMS 把物理变化转成能读的信号。器件结构、封装以及外部读出板都可能影响最后显示。试制时分开维护板卡和样件身份，并用一致工况连接两边数据。",
+    "ariaLabel": "传感器从敏感结构到系统数据的两岗流程",
+    "leftZoneTitle": "电子工程师",
+    "leftSteps": [
+      {
+        "title": "建读出基线",
+        "detail": "用原理图、板卡号、量程和工况记录建立对照。"
+      },
+      {
+        "title": "锁定对照条件",
+        "detail": "在已拿到的记录中只比较版本或标定一致的组合，标缺项。"
+      },
+      {
+        "title": "交板级验证",
+        "detail": "说明复现的范围与未做组合，请项目负责人按条件安排下一轮。"
+      }
+    ],
+    "centerZoneTitle": "压力传感样机与零点记录",
+    "upperBridge": {
+      "title": "板卡记录给器件",
+      "line1": "板号、条件、读数单位",
+      "line2": "区分合成场景"
+    },
+    "lowerBridge": {
+      "title": "器件记录回系统",
+      "line1": "封装、批次与结果",
+      "line2": "剩余缺项明确"
+    },
+    "rightZoneTitle": "微系统工程师",
+    "rightSteps": [
+      {
+        "title": "锁晶圆及封装批次",
+        "detail": "核晶圆、芯片样件、封装和测试编号，避免证据串批。"
+      },
+      {
+        "title": "核器件表现",
+        "detail": "确认零点偏移、工况与批次条件，必要时提出重复和交叉证据。"
+      },
+      {
+        "title": "交器件结论",
+        "detail": "给样件与条件表、可归因上限及工艺或封装待核事项。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "从板级到微纳工艺，日常关心什么",
+    "summary": "传感器研发、产品集成与制造试制都有电子环节。先查职位是否完整跨两侧，再比你愿意长期接触哪类材料、工具和等待周期。",
+    "roleAColumn": "电子工程师",
+    "roleBColumn": "微系统工程师",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心成果",
+        "roleA": "板卡原理图、设备接口兼容性、采样与标定基线、系统验证报告。",
+        "roleB": "MEMS 结构或工艺说明、封装样件清单、批次及器件性能评价。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具与材料",
+        "roleA": "原理图编辑器及电气规则检查，接口规格、板卡表和报告；零点偏移等输出要写毫伏或规定单位。",
+        "roleB": "版图及仿真、晶圆批次和封装记录、样件与结果对应表。样品前处理和规格标识要能复查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "环境与劝退代价",
+        "roleA": "样机调试和设计返工可能集中发生，板卡与固件版本相互影响，反复测到差一点的结果并不容易收尾。",
+        "roleB": "器件和封装的工艺排期会决定何时拿到对照样。涉及洁净空间、供应商试制或失败批重排时，确认所在岗位的实际负担。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "雇主和周期",
+        "roleA": "仪器产品、工控电子、车载传感及科研应用系统，按原理样机、验证、板卡改版和批量导入推进。",
+        "roleB": "研究所、传感器产品公司或微纳制造平台，按器件设计、加工、封装、测试与可靠性回验推进。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "责任和签审",
+        "roleA": "板级结果可供项目决策，需要改变硬件、固件或标定时按项目审批交证据。",
+        "roleB": "样件或器件试制记录由对应专业复核，工艺改变及量产导入须走项目管理。器件验证不能替代系统使用验收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "学历及入行",
+        "roleA": "一则电子学研发岗位列电子工程等专业硕士及以上或同等实际工程经验，且考板卡与采集能力。",
+        "roleB": "一则科研 MEMS 与芯片混合岗要求硕士及以上，并看版图、工艺和研发测试。纯工艺或测试岗以其招聘原文为准。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "典型混合工作",
+        "roleA": "研究或小产品组可能既画读出板又做器件评价，问每一阶段谁有权改变版次和复验计划。",
+        "roleB": "微系统集成要长期与板端团队交换量程、偏移与批次证据。能画器件也要说明成品怎样验。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "后续发展",
+        "roleA": "可向硬件架构、模拟前端、仪器或系统验证走，证据重点从单板功能升到跨模块一致性。",
+        "roleB": "可向器件、工艺、封装或应用集成走，证据重点从单件样品升到可复验的批次和集成结果。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "先让三个读数和两个版本能对上",
+    "summary": "下面是模拟压力传感器研发记录。更改过既定的板卡和封装版本，项目组还在核原因。",
+    "triggerLabel": "模拟工单：",
+    "triggerBody": "旧封装在两块板上的零点均达到本例筛查线。新封装只在其中一块板测得偏高，另一格没有记录。",
+    "triggerCaveat": "读者只读已有数据，题设筛查线与结果不代表国标数值。正式验证、产品放行和配置变更走实际项目的授权。",
+    "rows": [
+      {
+        "stage": "对齐板卡与读出条件",
+        "roleLabel": "电子工程师",
+        "tone": "roleA",
+        "verifiedFacts": "核历史报告、板号和记录工况，标可比较组合。",
+        "openGaps": "另一板使用新封装的读数未取得。",
+        "actionAndApproval": "记录变化及资料来源，把补项交器件团队。"
+      },
+      {
+        "stage": "核样件和封装身份",
+        "roleLabel": "微系统工程师",
+        "tone": "roleB",
+        "verifiedFacts": "区分旧封装与新封装，回查样件来自哪个对应批次。",
+        "openGaps": "仅一块板的新封装异常，缺同工况交叉和更多样件。",
+        "actionAndApproval": "让两专业分别对证据复核，仍不提交根因判断。"
+      },
+      {
+        "stage": "交联合验证意见",
+        "roleLabel": "电子工程师",
+        "tone": "roleA",
+        "verifiedFacts": "已知组合和阈值写明。",
+        "openGaps": "哪些会影响量产、适配或标定还要另做验证。",
+        "actionAndApproval": "项目负责人核批准，授权配置人员按最终文件登记。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交付前的验收",
+    "recoveryAcceptanceCriteria": "两岗共同保留同工况对照、板卡与封装编号以及缺的交叉组合。等器件与电路负责人分别复核，项目负责人批准后，授权配置人再登记版本。",
+    "defenseLayerNote": "同一板卡的差异给出封装相关的线索，不能替代补测缺失组合，也不能覆盖批次差、接触与测试条件。无记录的一格不是零。"
+  },
+  "payAndCerts": {
+    "title": "硬件交付、器件开发和平台测试的价格",
+    "summary": "同一家传感器企业，读出板开发和封装试制作业会采用不同职能等级。研究所、制造企业和技术服务的岗位工资结构也有差别。",
+    "salaryHeading": "统计口径、薪酬构成与年化比较",
+    "salaryBody": "国家统计局 2025 年全国城镇单位行业年平均工资，制造业非私营、私营分别为 113,594 元和 76,055 元，科学研究和技术服务业分别为 182,064 元和 83,560 元。两表同期、人民币元每年，统计人群按行业和单位性质分组，是行业代理。若岗位在同一行业，没有两套工资数；行业差额不能当作岗位工资差。\n\n电子岗可拆固定月薪、板卡项目或试产绩效、出差补贴。器件岗位可拆固定或岗位工资、试制节点和项目奖励，也可能有团队研发考核。定级看能否独立完成板级回归、器件特性评估或跨批次问题关闭；固浮比按书面 Offer。\n\n按同城同级计算固定保证年收入，再把项目奖金与里程碑单列。比较试制窗口、封装厂支持、第三方实验排期、驻点与用工主体，另核奖金发放和实际项目周期，避免把每次更版都当作调薪承诺。",
+    "certs": [
+      {
+        "name": "集成电路工程技术人员 · 职业技术技能标准",
+        "officialScope": "人社部和工信部发布相关职业技术技能标准，面向集成电路工程职业任务。",
+        "workplaceBoundary": "可作为能力与培养参照，不能替代雇主录用、器件制造授权或工程职称。",
+        "verificationTips": "结合具体工作方向核标准、用人要求和培训计划。",
+        "officialLinks": [
+          {
+            "label": "人社部、工信部集成电路等职业技术技能标准公告",
+            "href": "https://zsgx.mohrss.gov.cn/zsgx/htmlDocument/2021-09-29/detail_50271.html",
+            "note": "集成电路相关技能路径与岗位名称范围，区别于通用电子执业许可。"
+          }
+        ]
+      },
+      {
+        "name": "工程技术职称 · 能力评价",
+        "officialScope": "按工程技术人才职称体系和适用的评价条件提交成果。",
+        "workplaceBoundary": "职称是否用于聘用或等级依据单位实际制度，研究招聘另列学历、成果和实验授权。",
+        "verificationTips": "核申报渠道、实绩要求和单位聘任条款。",
+        "officialLinks": [
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://rsjwhjxjy.weihai.cn/uploads/113/file/public/202307/20230727154330_sqkiwml2l4.pdf",
+            "note": "按所属系列及单位，评价实际工程能力和成果。"
+          },
+          {
+            "label": "中科院地质地球所 2027 届招聘",
+            "href": "https://igg.cas.cn/rcjy/rczp/202609/t20260924_8286917.html",
+            "note": "MEMS 传感器及应用系统岗位，设计与工艺开发等任务。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "带两项具体问题去核报价",
+    "interviewChecklistQuestions": [
+      {
+        "label": "例行测试或核心开发",
+        "question": "定级看设计、测试执行还是从试制问题一直闭环？"
+      },
+      {
+        "label": "奖金和试制节点",
+        "question": "样件延期、跨厂驻点和回验完成各有何项目补贴规则？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周桌面作品",
+    "title": "四周做一组能重放的板卡与器件作品",
+    "summary": "参考公开压力传感器标准所标示的器件场景与科研岗位交付。全部输入自编，验收靠版本、工况、差异和证据；纸面结果不作国标检测。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "电子工程师",
+        "badge": "甲轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "画一页读出链，从传感输出列到采样结果。用三种合成信息测试接口表能否分清输入、输出和仪器字段。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "写板卡基线档，给两版板卡标图号、版本和测试条件，能找出一条错接记录。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做三类对照的预期表，分别改板、改封装和同条件重测，每行设一项不可推断。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交系统验收方案，列复查标签、允许上线和需要暂停情形，找同学照表查一遍。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "微系统工程师",
+        "badge": "乙轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "为自编样件做晶圆、封装批次和测试 ID 对照，查一条重复编号。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "写器件数据质量卡，用两份纸面结果核工况、量程与单位是否一致。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "为两种封装状态写假设表，列可能影响零点的边界和至少一项反证。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "出器件复验与交付报告，按样件、批次和读数附验收对照，缺项留给指定责任人。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "小尺度设计和大批次记录，两种工作都要核",
+    "summary": "拿自己画过的一张接口图或追过的一次样品链，判断能否说清同一次测试把什么设定保持不变。再看实验环境适不适合自己。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "能解释零点和读出",
+        "summary": "从板端截图写清采样条件和单位，能把同条件与跨设置分开。",
+        "interviewQuestions": [
+          "新人可以设计回归还是只出数据？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "能追板卡和接口",
+        "summary": "用一个版本问题讲清对哪些样机和模块有影响。",
+        "interviewQuestions": [
+          "放行由谁复核标定记录？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "能追晶圆与封装",
+        "summary": "能把芯片、封装批次和记录串起来，看到没有归属的样件能停止归因。",
+        "interviewQuestions": [
+          "谁填批次并复核样件身份？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "能补交叉证据",
+        "summary": "能找出缺失格并写测量条件和样本，交同学能重算预期。",
+        "interviewQuestions": [
+          "器件工程师是否需要完整提出验证计划？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "试制排期",
+        "summary": "同一天可能要兼设计评审、板卡修订和交付，核是否按项目支援。",
+        "interviewQuestions": [
+          "是否要到代工厂跟线？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "反复联调",
+        "summary": "板卡、程序与器件团队各管一段，核问题例会和复盘的真实节奏。",
+        "interviewQuestions": [
+          "谁有权拉齐跨部门版本？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "进入试制场地",
+        "summary": "核洁净环境、外协试制、工艺保密与设备权限。",
+        "interviewQuestions": [
+          "培训及外协安排谁负责？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "批次等待",
+        "summary": "封装排期拖延会改变交付，不一定由研发自己安排。",
+        "interviewQuestions": [
+          "发生延期怎么重新排团队任务？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "读出岗交的是电路、固件与回归记录，还是也要替平台做器件评价？",
+      "微系统岗负责晶圆设计、封装试制或成品测试中的哪一步，遇到批次偏移谁批准重做？"
+    ],
+    "crossTrackNote": "电子工程偏板卡反复回归，微系统更看试制和样件追溯。兼岗要找两种成果的时间比和审批责任，工作条件与兴趣分别记录。",
+    "offlinePrintHint": "打印或复制时，每项写上已有证据、待核工作条件及一个准备追问的问题。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟找齐传感器的缺失格",
+    "summary": "任选一轨。只对照已有读数；公开原件提供板端和器件类别的背景，纸面筛查值是模拟，不做设备操作。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "纸面题面：",
+    "factSummary": "模拟同工况零点偏移。板甲配封装一录二毫伏，板乙配封装一录三毫伏；板甲配封装二录九毫伏，板乙配封装二无记录。纸面筛查阈值为五毫伏。十六点提交，板端负责人核电路，器件负责人核批次与封装，项目负责人审批变更，授权配置人员登记。学员只写便签。",
+    "publicLinks": [
+      {
+        "label": "国家标准 GB/T 44531-2024",
+        "href": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=77DAB81D791C73B7955B472D835259CF",
+        "note": "基于 MEMS 技术的车规级压力传感器，目录只作产品类型与标准边界参考。"
+      },
+      {
+        "label": "KiCad 9 官方电气规则检查说明",
+        "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+        "note": "原理图规则与网表接口可核，电气规则通过不代表样机性能。"
+      }
+    ],
+    "taskA": {
+      "title": "交板卡复核单",
+      "instruction": "报三条读数与差值，指出缺失组合和原位同条件复核要求。写四个职责和是否能更版。"
+    },
+    "taskB": {
+      "title": "交封装证据单",
+      "instruction": "对照两种封装与板号，给三条读数、筛查结果和缺项，交代复核与登记。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和本轨两项检查，再逐项对照。",
+    "rubricItems": [
+      "共用：十六点交，二、三、九毫伏对应正确，九较五毫伏高四毫伏。",
+      "共用：板端、器件分别复核，项目负责人批准，授权配置人登记，学员只做便签。",
+      "A轨：板乙加封装二缺项，同工况补对照。",
+      "A轨：暂不能归因为板端故障或改版。",
+      "B轨：同板甲换封装二读数高七毫伏，板乙加封装二缺项。",
+      "B轨：先追封装批次与器件状态，单一观测不定根因。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "十六点交。板甲及乙配封装一分别二、三毫伏，板甲配封装二九毫伏，较五毫伏高四毫伏。板乙配封装二缺测，同工况补齐；目前不判板端故障，暂不改版。我只填便签，板端和器件负责人各核，项目负责人批准，授权配置人登记。 保留原测试记录以便复核。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "十六点交。板甲、乙配封装一为二、三毫伏；板甲配封装二九毫伏，比同板配封装一高七毫伏，超过五毫伏线四毫伏。板乙配封装二未测，追封装批次和器件状态，不能定根因。我只记录，两专业分别复核，项目负责人批准，授权配置人登记。"
+  },
+  "tools": {
+    "title": "按进度选一个入口",
+    "summary": "找一份板卡或 MEMS 岗位说明，用交付、实验室条件和工艺界面分清自己要投哪个团队。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "霍兰德 60",
+        "meta": "还在找方向",
+        "tone": "accent",
+        "title": "霍兰德职业兴趣测试",
+        "description": "按喜欢的工作活动缩小探索范围。",
+        "purposeHint": "用于判断先看设计、研究还是现场服务。",
+        "ctaLabel": "探索活动兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "职业测试 94",
+        "meta": "核工作方式",
+        "tone": "neutral",
+        "title": "职业测试",
+        "description": "核对活动、工作方式和工作条件。",
+        "purposeHint": "适合已经看过岗位任务，想确定工作条件优先级。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "换组选项",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "挑另外两个岗位继续对照。",
+        "purposeHint": "适合已经排除当前一岗，手上有其他方向时。",
+        "ctaLabel": "换一对来比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索工作表",
+        "meta": "准备行动",
+        "tone": "neutral",
+        "title": "职业兴趣工作表",
+        "description": "集中记录待核行业、岗位和面试答复。",
+        "purposeHint": "适合已有一份职位说明，想记下可复查的下一步。",
+        "ctaLabel": "记录投递核对",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看单岗档案",
+    "profileLinks": [
+      {
+        "label": "电子工程师",
+        "href": "/zh/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "微系统工程师",
+        "href": "/zh/career/jobs/microsystems-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "工程师头衔一样，怎么比较板卡与器件岗位工资？",
+      "answer": "先拆固定、项目奖金、试制或驻点补贴，固浮比按书面 Offer。用独立硬件回归、器件样本评价与工艺闭环核定级，留意只有制表、跟单、跑例测而接触不到归因的职位。最后对同城同级保证月数、加班、驻点净支出及项目奖金触发。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年工具能一键定位哪一批 MEMS 有问题吗？",
+      "answer": "原理图工具能检查部分电气规则，测试平台可按版次和批次汇总读数，AI 可帮助归类异常。未测试的组合仍为空，样件身份、工况、性能门槛及变更由负责人复核。工具输出不能当作已验证的根因。"
+    },
+    {
+      "id": "scope",
+      "question": "MEMS 指的就是微型电子板吗？",
+      "answer": "微机电系统的核心涉及微器件或微结构。产品会再用电子板读出、处理和传输数据。同一家公司可能把器件和读出分成两团队，也可能用混合岗位把它们接起来。"
+    },
+    {
+      "id": "approval",
+      "question": "器件试制通过，读出电路还要验什么？",
+      "answer": "看接口、采样、量程和板上回归是否满足系统约定。器件报告只说明该样件和试验工况下的表现，换板或换封装的组合要由系统验收补证。"
+    },
+    {
+      "id": "change",
+      "question": "为什么岗里会同时写 MEMS、IC 和封装？",
+      "answer": "有整合器件、前端及封装的工作，也有只负责一段的岗位。把招聘条目按设计、工艺、测试和产品交付拆开，看每项预计投入的时间和谁审核结果。"
+    },
+    {
+      "id": "portfolio",
+      "question": "从普通电子转微系统要先补什么？",
+      "answer": "先掌握器件结构、样件身份和制造约束，再练读一份封装与器件评价。能写跨板卡和封装的同条件复核，会让电子与微系统经验接得更紧。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "practice",
+      "title": "工作现场与资料原件",
+      "links": [
+        {
+          "label": "国家标准 GB/T 44531-2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=77DAB81D791C73B7955B472D835259CF",
+          "note": "基于 MEMS 技术的车规级压力传感器，目录只作产品类型与标准边界参考。"
+        },
+        {
+          "label": "中科院地质地球所 2027 届招聘",
+          "href": "https://igg.cas.cn/rcjy/rczp/202609/t20260924_8286917.html",
+          "note": "MEMS 传感器及应用系统岗位，设计与工艺开发等任务。"
+        },
+        {
+          "label": "中科院上海微系统所传感技术招聘",
+          "href": "https://sim.cas.cn/rczpw/zpxx2017/202505/t20250516_7655529.html",
+          "note": "微纳传感器及微系统科研与工艺平台实例。"
+        },
+        {
+          "label": "KiCad 9 官方电气规则检查说明",
+          "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+          "note": "原理图规则与网表接口可核，电气规则通过不代表样机性能。"
+        },
+        {
+          "label": "中科院高能所电子学研发研究工程师招聘",
+          "href": "https://ihep.cas.cn/zszp/zpxx/fzbzp/202611/t20261110_8307551.html",
+          "note": "定制数据采集板卡及测试，列硕士及以上或同等水平经验的样本。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-qualifications",
+      "title": "中国大陆工资、资格和招聘样本",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表二非私营、表五私营，2025 年列，单位为人民币元每年。"
+        },
+        {
+          "label": "人社部、工信部集成电路等职业技术技能标准公告",
+          "href": "https://zsgx.mohrss.gov.cn/zsgx/htmlDocument/2021-09-29/detail_50271.html",
+          "note": "集成电路相关技能路径与岗位名称范围，区别于通用电子执业许可。"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://rsjwhjxjy.weihai.cn/uploads/113/file/public/202307/20230727154330_sqkiwml2l4.pdf",
+          "note": "按所属系列及单位，评价实际工程能力和成果。"
+        },
+        {
+          "label": "中科院地质地球所 2027 届招聘",
+          "href": "https://igg.cas.cn/rcjy/rczp/202609/t20260924_8286917.html",
+          "note": "MEMS 传感器及应用系统岗位，设计与工艺开发等任务。"
+        },
+        {
+          "label": "中科院高能所电子学研发研究工程师招聘",
+          "href": "https://ihep.cas.cn/zszp/zpxx/fzbzp/202611/t20261110_8307551.html",
+          "note": "定制数据采集板卡及测试，列硕士及以上或同等水平经验的样本。"
+        }
+      ]
+    }
+  ]
+}

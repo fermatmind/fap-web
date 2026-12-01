@@ -1,0 +1,642 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-robotics-engineers",
+  "locale": "zh",
+  "title": "电子工程师 vs 机器人工程师：抓取单元收到两个编号，谁核信号，谁核动作条件？",
+  "shortTitle": "电子工程师 vs 机器人工程师",
+  "description": "比较电子工程师和机器人工程师在传感板、机器人系统集成与验收中的设计分工及入行。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "抓取单元面板亮了，程序却仍显示等待。电子工程师会先问传感板送出的信号是什么，机器人工程师会问程序在哪个状态、收到什么才允许下一步。想做电路、弄清器件差异，先看电子；想让感知、运动与控制完成整项任务，先看机器人。同一项目可能由两边一起复核日志。",
+    "roleA": {
+      "badgeTitle": "电子工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "硬件工程师、电子电路工程师；本页聚焦传感与接口",
+      "keywords": "原理图、器件、接口"
+    },
+    "roleB": {
+      "badgeTitle": "机器人工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "机器人研发工程师、机器人应用集成工程师",
+      "keywords": "运动、状态机、验证"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "我的第一份交付是原理图及接口文档，还是用实际样机核引脚、电气信号和控制器接收？",
+      "机器人团队做感知、运动规划、整机集成中的哪一环？谁拥有发布配置和现场启用的权限？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "传感板到动作条件",
+    "summary": "一条传感器事件从板端到控制器，然后才可能触发动作。沿三类证据读一遍，就知道应把问题留给哪一组。",
+    "ariaLabel": "电子工程师与机器人工程师职责流程",
+    "leftZoneTitle": "电子工程师",
+    "leftSteps": [
+      {
+        "title": "查接口",
+        "detail": "读取图、引脚和器件约定"
+      },
+      {
+        "title": "对记录",
+        "detail": "查板端事件来源及配置"
+      },
+      {
+        "title": "交边界",
+        "detail": "列接口当前能证和待复测字段"
+      }
+    ],
+    "centerZoneTitle": "同一条输入",
+    "upperBridge": {
+      "title": "查电路",
+      "line1": "由图追器件和引脚",
+      "line2": "给控制端清楚的信号规格"
+    },
+    "lowerBridge": {
+      "title": "查系统",
+      "line1": "把回执和状态日志对上",
+      "line2": "留给验收程序的待测项"
+    },
+    "rightZoneTitle": "机器人工程师",
+    "rightSteps": [
+      {
+        "title": "查接收",
+        "detail": "确认信号是否到达控制器"
+      },
+      {
+        "title": "匹配状态",
+        "detail": "确认状态和任务当前条件"
+      },
+      {
+        "title": "交问题",
+        "detail": "收整机验证缺项并登记负责人"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看电路研发和机器人集成",
+    "summary": "面试别只看岗位名。要求对方描述最近一项任务的输入、变更审批和最后交付，能看出自己要常接触的证据。",
+    "roleAColumn": "电子工程师",
+    "roleBColumn": "机器人工程师",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付物",
+        "roleA": "原理图、器件与引脚关系表、传感接口、样机波形记录和修改说明。端口映射更改后，还需把新版接口及相容范围交控制团队。",
+        "roleB": "机器人状态机、控制器和设备的事件及运动任务日志、仿真记录、整机试验与问题单。任务何时通过，需按项目要求核传感、机构与安全条件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具和材料",
+        "roleA": "用电子设计软件配置引脚和连接规则，手边还需器件规格书、设计版次及波形记录。日志少一条线时，从原始文件找证据，不能只看截图。",
+        "roleB": "用仿真环境、状态记录、配置库、现场工单等。ROS 2 或类似记录工具能回放事件，程序包能否用于现场由有授权者决定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "样板换版或器件供货改变时要重核连接关系与验证条件。电路细节上很小的改动也要让控制、测试及供应知道，容易出现反复追图和补证。",
+        "roleB": "机械、电气、传感和软件需要一起联调，能使用试验场的时段可能很紧。岗位若含交付，还需核客户现场时段、驻点和验收前后的加班安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "接口、配置和设备启用",
+        "roleA": "电子负责人确认引脚、信号定义和适用板号，版本发布按项目变更流程。参与现场电气作业时另按工种和授权判断。",
+        "roleB": "机器人负责人确认状态与动作条件，项目批准受控包，现场启用走设备安全审批。对系统做仿真或日志分析，不产生实际启用权限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "高校发布的硬件工程师招聘有电子信息、通信等相关本科及以上，明确包括设计、验证和文档。转机器人前可补一份跨系统接口证据。",
+        "roleB": "装备企业的机器人研发招聘有本科、硕士、博士的不同方向样本。感知、控制、应用及机构对应不同专业，入行先补目标方向实际作品。",
+        "defaultVisible": true
+      },
+      {
+        "id": "workplace",
+        "dimension": "团队与项目阶段",
+        "roleA": "传感器、装备、电子产品企业可有电路研发岗。样机回板、复测和小批试产容易出现跨组任务，可能同时维护多个版本。",
+        "roleB": "机器人本体厂、自动化集成商和用户单位可分设研发或应用角色。按项目确认人是长期做产品、在产线跑交付，还是承接设备运维。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "转岗带哪份成果",
+        "roleA": "把器件规格、电子设计、波形证据和设计更改写成一条链。机器人转硬件需要进一步练器件选型、接口设计和稿件复核。",
+        "roleB": "把任务状态、数据输入和日志关系写成可交别人复查的记录。电子转机器人需要补运动、场景仿真和安全职责，现场授权看单位。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "两个事件进了不同记录时先留什么",
+    "summary": "以测试员写下的板端编号为起点，分别核控制端回执和任务状态，不能凭事件计入整机通过。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "测试组汇报同一班次两次输入，第一条存在匹配回执，第二条只在板端出现。新版接口表仍待审核。",
+    "triggerCaveat": "案例中电子负责人核接口和波形，机器人负责人核控制器回执及任务记录。两项证据齐且核对乙版引用后，由项目负责人批准正式纸面报告，授权文控发送。设备启用另行现场批准。",
+    "rows": [
+      {
+        "stage": "追编号",
+        "roleLabel": "电子工程师",
+        "tone": "roleA",
+        "verifiedFacts": "目前确认板端出现两个不同编号。",
+        "openGaps": "波形和接口版次现场复查待回。",
+        "actionAndApproval": "提交有效原理图及引脚说明，列波形待补。"
+      },
+      {
+        "stage": "读状态",
+        "roleLabel": "机器人工程师",
+        "tone": "roleB",
+        "verifiedFacts": "已知有一次接收与一次仅见于板端。",
+        "openGaps": "第二次接收和可触发状态证据未齐。",
+        "actionAndApproval": "保留控制器原始记录和任务状态，由系统负责人确认。"
+      },
+      {
+        "stage": "对外发包",
+        "roleLabel": "机器人工程师",
+        "tone": "roleB",
+        "verifiedFacts": "纸面包可列缺项和固件引用。",
+        "openGaps": "何时允许实际设备启用。",
+        "actionAndApproval": "临时状态回报标出缺项。两项证据齐且核对乙版引用后，项目负责人批准正式纸面报告，授权文控发送。设备启用另行现场批准。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "缺第二次控制器回执或波形复查时，临时状态回报保留待验证。两项证据齐且核对乙版引用后，项目负责人批准正式纸面报告，授权文控发送。",
+    "defenseLayerNote": "现场设备复用另走设备安全与授权流程。从应用日志可找到问题发生的位置和缺项，不给出联锁或现场启用结论。"
+  },
+  "payAndCerts": {
+    "title": "从样机研发到整机交付，奖金如何算",
+    "summary": "机器人研发、项目集成与实施属于不同招聘任务。有的软件或科研单位和制造雇主采用的行业口径也不同。",
+    "salaryHeading": "制造业同一代理不能区分岗位工资",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，制造业非私营单位113,594元、私营单位76,055元，表2和表5。全国同期人民币元每年，覆盖单位群体不同。两岗同属装备制造时仍只有行业均值，无法相减计算角色差价。\n\n电子岗可拆固定月薪、研发和样机里程碑奖金、客户支持或出差补贴。机器人岗还需核整机验收或项目阶段绩效、驻点和联调时间。只把书面明确的项目和发放条件列进估算，未保证的奖金做情景估算。\n\n同城同级先折算固定及保底，再计奖金达标条件、报销和实际投入时间。区分系统研发与客户现场岗位，问返场和项目换期怎么计；电子岗还可问改料救火及跨组验证工作怎样计入定级。",
+    "certs": [
+      {
+        "name": "职业技能等级",
+        "officialScope": "工业机器人系统运维员标准定义运维任务及技能等级。",
+        "workplaceBoundary": "运维证据或等级可说明对应工作能力，研发任职条件由雇主和实际专业决定。",
+        "verificationTips": "先核招聘是否偏设计、系统集成或设备运维。",
+        "officialLinks": [
+          {
+            "label": "工业机器人系统运维员国家职业技能标准发布通知",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/t20211227_431397.html",
+            "note": "部委制定的运维人员技能标准"
+          },
+          {
+            "label": "工业机器人系统运维员国家职业技能标准",
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab912072690801.pdf",
+            "note": "运维、诊断、维护的范围及技能等级"
+          }
+        ]
+      },
+      {
+        "name": "特种作业操作证",
+        "officialScope": "国家目录按实际作业类别和操作项目，按应急规定培训、考核和持证。",
+        "workplaceBoundary": "读图、写程序和特定电工作业职责可能由不同人承担。现场操作另有授权流程。",
+        "verificationTips": "把实际电工、高处或其他工种逐项核入岗位职责。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发现行特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "2026-06-01施行，目录含电工作业与高处作业"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "培训考核与持证边界"
+          }
+        ]
+      },
+      {
+        "name": "机器人系统安全",
+        "officialScope": "系统与集成受适用机械电气、安全要求。",
+        "workplaceBoundary": "仿真、纸面日志复核和设备启用应分开批准。",
+        "verificationTips": "核防护责任、现场测试权限和签字流程。",
+        "officialLinks": [
+          {
+            "label": "工业机器人安全标准目录",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB+11291.2&p.p90=circulation_date&p.p91=desc",
+            "note": "GB 11291.2—2013 的系统与集成安全标准入口"
+          },
+          {
+            "label": "机械电气设备通用技术条件 GB/T 5226.1—2019",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BEE78AD7B1CEAA7CD32A4747974489A4",
+            "note": "适用机械电气安全规范入口"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "里程碑",
+        "question": "样机通过或客户验收哪个节点计奖金，由谁确认？"
+      },
+      {
+        "label": "时间",
+        "question": "联调晚班、客户返场和跨地出差怎么计工时？"
+      },
+      {
+        "label": "定级",
+        "question": "哪些设计或运动验证由我独立交付，多久可参加级别评审？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周交一份传感接口或一份任务状态证据包",
+    "summary": "用虚设电路编号、日志和仿真记录，材料不含真实项目数据。各轨由同伴拿空白模板复核一次。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电子工程师",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "看电子设计官方手册中的引脚与连接表定义，用三张虚设卡写出信号端、控制端和图纸编号对应。标明每个输入由谁确认。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "把新旧板定义放在一页，列未确认的脚位及替换影响。把模拟波形的来源、板号和采集环境写清。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做一张接口版本变更页，同一编号出现两种旧记录时，写清哪份仍有待证。附三套只用纸面材料即可对照的样品配置。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "汇总成接口包，交给没有看过背景的人核新版和旧版。若发现字段缺失，留修订记录并把待主管确认的事项单列。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "机器人工程师",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从公开机器人日志工具说明取时间、主题与状态字段，给虚设抓取任务做三步状态机。用纸面输入设计一条可查的成功日志。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "给同样配置加入缺控制器回执的情形，保留事件原时标。把下一个状态所需证据标清，判断卡不准动设备。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "为相同任务写一份仿真验收摘要，包括程序版本、模拟条件和未测项目。用另一组错配记录核对判据和报告范围。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交完整的状态回执和审批表，写出谁确认接口、谁确认状态、项目批准和配置发布职责。用公开安全标准目录补一个现场之外的适用范围说明。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能栏看你愿不愿意反复定位字段。条件栏看你能否接受回板、联调和现场窗口。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "pins",
+        "track": "roleA",
+        "label": "核引脚与规格",
+        "summary": "用受控图解释信号方向及板号。",
+        "interviewQuestions": [
+          "需要用哪种制图工具交件？"
+        ]
+      },
+      {
+        "id": "signal",
+        "track": "roleA",
+        "label": "把接口问题写成复测方案",
+        "summary": "从电路与记录两头追，列剩余疑点。",
+        "interviewQuestions": [
+          "哪个岗位会承担接口变更发布？"
+        ]
+      },
+      {
+        "id": "log",
+        "track": "roleB",
+        "label": "用日志解释一个状态",
+        "summary": "知道没有控制器回执时是什么结论。",
+        "interviewQuestions": [
+          "系统验证按哪些事件验收？"
+        ]
+      },
+      {
+        "id": "safe",
+        "track": "roleB",
+        "label": "分清仿真和现场许可",
+        "summary": "画审批及发布渠道。",
+        "interviewQuestions": [
+          "场地运行前谁批，工程角色要不要到场？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "pcb",
+        "track": "roleA",
+        "label": "接受样板反复改版",
+        "summary": "核手头还有多少在制板方案。",
+        "interviewQuestions": [
+          "回板后复测安排如何调整？"
+        ]
+      },
+      {
+        "id": "supply",
+        "track": "roleA",
+        "label": "愿意和供应及生产商议",
+        "summary": "看器件换型是否需要每周支持。",
+        "interviewQuestions": [
+          "同时负责样机采购或返工评估吗？"
+        ]
+      },
+      {
+        "id": "delivery",
+        "track": "roleB",
+        "label": "接受现场和验收窗口",
+        "summary": "问客户驻点时长和复验频率。",
+        "interviewQuestions": [
+          "现场集成与产品开发各占多少？"
+        ]
+      },
+      {
+        "id": "wait",
+        "track": "roleB",
+        "label": "接受跨组联调排期",
+        "summary": "没有机构或接口数据要等。",
+        "interviewQuestions": [
+          "遇到调试和返场冲突谁排优先级？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我的第一份交付是原理图及接口文档，还是用实际样机核引脚、电气信号和控制器接收？",
+      "机器人团队做感知、运动规划、整机集成中的哪一环？谁拥有发布配置和现场启用的权限？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟看板端事件能否接到任务状态",
+    "summary": "任选一轨，拿笔写一个回执。ROS 2 原件只用于理解日志能力。所有事件编号、时间和批准流程皆虚设，只读本卡，不接设备或改程序。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "ROS 2 官方记录与回放文档",
+        "href": "https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Recording-And-Playing-Back-Data/Recording-And-Playing-Back-Data.html",
+        "note": "Jazzy 用户文档，记录回放属于软件能力，不替代安全验证"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周二十五点前回。传感接口表、机器人程序均为批准乙版。九点零二分，板端记事件七且控制器回执也为七。九点零六分，板端记事件八，控制器接收回执空白，任务日志状态仍为等待。九点一刻，新版接口表丙稿送审未批。\n\n两专业分别给证据。电子负责人确认接口和板端波形，机器人负责人确认回执和任务记录；缺第二次控制器回执，波形复查也未回。两项齐且引用乙版校对后，由项目负责人批准纸面报告，授权文控发；设备启用另走现场批准，安全联锁不动。",
+    "taskA": {
+      "title": "电子轨 · 写传感接口复核",
+      "instruction": "列时间、版本、丙稿与两个编号。交出当下可证和待补，写谁各查什么、谁发。"
+    },
+    "taskB": {
+      "title": "机器人轨 · 写整机状态回执",
+      "instruction": "写截止时间、两版与两事件。说明等待最多证明什么，和流程里哪两条证据须补。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周二十五点前；两份乙版有效、九点一刻丙接口稿未批；写七、八各自发生时刻及回执。",
+      "共用：电子核波形、机器人核控制器回执和状态，两项齐且核乙版，项目负责人批，授权文控发。",
+      "A轨：第二次板端显示八，可证板端记录，不能用它填控制器空字段。",
+      "A轨：设备启用另办，安全联锁不动。",
+      "B轨：日志等待，第二次回执缺，不能判控制器已收八。",
+      "B轨：放行纸面包与设备启用是两件事。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周二十五点前回。接口表及程序乙版有效，九点一刻丙接口草稿未批。九点零二分板端七有回执，九点零六分板端八无回执、仍等待，板端记录不能代填接收。电子负责人核波形，机器人负责人补控制器回执及状态，两项齐且核乙版，项目负责人批纸面报告，授权文控发。启用另办，联锁不动。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周二十五点前回，接口表和程序批准乙版，九点一刻丙接口稿未批。九点零二分七有回执，九点零六分八无回执且日志等待，无法确认八已到控制器。电子负责人核波形，机器人负责人核回执和状态；齐证据、核乙版后项目负责人批报告、授权文控发，设备启用另办。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "先用岗位档案核交付写在硬件还是机器人端，再用职业探索工作表记录一项可以拿到实物或纸面成果的任务。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "电子工程师",
+        "href": "/zh/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "机器人工程师",
+        "href": "/zh/career/jobs/robotics-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "机器人研发一定比电子岗多拿项目奖吗？",
+      "answer": "同城同级比较两份书面 Offer。电子拆固定、样机绩效和客户支持津贴，机器人拆固定、联调加班、驻点和验收奖，看实际固浮比。问能否独立决定接口或验证方案以及这两类任务如何定级。对齐保底、试用、奖金兑现与值守工时，剔除仅转发日志的工作预期后再比。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能把两份信号日志自动判成同一事件吗？",
+      "answer": "可先整理字段、时间、板号和任务状态，帮助人查不一致。系统核对要找源头记录、确认时间及编号映射，权限依项目，设备启用仍走实际安全程序。"
+    },
+    {
+      "id": "scope",
+      "question": "都会画图，画什么最能看出差别？",
+      "answer": "电子图回答哪一引脚或器件承载接口以及规格限制；机器人状态或系统图回答何时读到输入、下一动作等待何种业务及安全条件。跨组接口表是共同交付。"
+    },
+    {
+      "id": "switch",
+      "question": "做传感板能转机器人吗？",
+      "answer": "有用的起点是对传感和接口异常留你自己的验证记录。再补状态、运动和仿真。投应用集成时留一份把信号追到执行条件的桌面作品，面试核现场和研发比例。"
+    },
+    {
+      "id": "test",
+      "question": "能直接把运维员证写成机器人研发证吗？",
+      "answer": "运维员标准对应运行维护与诊断技能。研发雇主另外核方向、教育或项目技能。去设备现场时仍应按工种、设备和单位核培训与授权。"
+    },
+    {
+      "id": "trial",
+      "question": "仿真过了能进入设备试验吗？",
+      "answer": "仿真结果可以随受控配置提交。真实启用和受控设备试验由单位和授权人员按设备安全程序判断是否具备条件，仿真先报清已有证据与未覆盖项。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "robot",
+      "title": "机器人业务、人才和记录",
+      "links": [
+        {
+          "label": "工业机器人安全标准目录",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB+11291.2&p.p90=circulation_date&p.p91=desc",
+          "note": "GB 11291.2—2013 的系统与集成安全标准入口"
+        },
+        {
+          "label": "机械电气设备通用技术条件 GB/T 5226.1—2019",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BEE78AD7B1CEAA7CD32A4747974489A4",
+          "note": "适用机械电气安全规范入口"
+        },
+        {
+          "label": "工业机器人系统运维员国家职业技能标准发布通知",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/t20211227_431397.html",
+          "note": "部委制定的运维人员技能标准"
+        },
+        {
+          "label": "工业机器人系统运维员国家职业技能标准",
+          "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab912072690801.pdf",
+          "note": "运维、诊断、维护的范围及技能等级"
+        },
+        {
+          "label": "中联重科机器人研发工程师招聘",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/116863.html",
+          "note": "经南开大学就业网发布，本科至博士的具体研发方向"
+        },
+        {
+          "label": "ROS 2 官方记录与回放文档",
+          "href": "https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Recording-And-Playing-Back-Data/Recording-And-Playing-Back-Data.html",
+          "note": "Jazzy 用户文档，记录回放属于软件能力，不替代安全验证"
+        },
+        {
+          "label": "ROS 2 rosbag2 项目文档",
+          "href": "https://github.com/ros2/rosbag2",
+          "note": "主题记录、元数据与回放，对应软件实例"
+        },
+        {
+          "label": "工业机器人系统运维教材出版说明",
+          "href": "https://www.cmpedu.com/books/book/5609885.htm",
+          "note": "运维培训示例，非工程师法定认证"
+        },
+        {
+          "label": "ROS 2 时间设计文档",
+          "href": "https://design.ros2.org/articles/clock_and_time.html",
+          "note": "时钟源、模拟时间和时间戳口径"
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "title": "电子设计、资格和薪酬",
+      "links": [
+        {
+          "label": "KiCad 官方原理图手册",
+          "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+          "note": "元器件、引脚及原理图校验"
+        },
+        {
+          "label": "KiCad 官方 PCB 编辑器手册",
+          "href": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html",
+          "note": "版图的规则检查、组件与层管理"
+        },
+        {
+          "label": "古瑞瓦特硬件及系统测试校招",
+          "href": "https://job.hust.edu.cn/extxjh/961788420309677.do",
+          "note": "高校转载雇主系统测试、硬件及学历原文"
+        },
+        {
+          "label": "GB/T 4728.1—2018",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AFB34DDA789F637546166983140B34C5",
+          "note": "电气简图用图形符号目录"
+        },
+        {
+          "label": "GB/T 6988.1—2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FE198A10F973D18CF8CA9893E1E7C9E",
+          "note": "电气技术文件编制规格"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转发"
+        },
+        {
+          "label": "蚌埠禹会区2026公开岗位清单",
+          "href": "https://www.yuhui.gov.cn/zfxxgk/public/29601/53287816.html",
+          "note": "电子装备电气工程师本科以上与选型验证"
+        },
+        {
+          "label": "应急管理部等印发现行特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026-06-01施行，目录含电工作业与高处作业"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "培训考核与持证边界"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

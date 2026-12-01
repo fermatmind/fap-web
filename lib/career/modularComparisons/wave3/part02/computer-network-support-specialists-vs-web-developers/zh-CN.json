@@ -1,0 +1,619 @@
+{
+  "pairId": "computer-network-support-specialists-vs-web-developers",
+  "locale": "zh",
+  "title": "网络技术支持专员 vs 网页开发工程师：页面能开，表单为何交不了？",
+  "shortTitle": "网络技术支持专员 vs 网页开发工程师",
+  "description": "报名页能开、表单却交不了。用网络工单与网页回归对照两岗，核请求状态、键盘焦点、中国大陆薪酬和服务主体备案。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "报名页能打开，换个接入表单就超时，只用键盘还跳过提交按钮。网络技术支持专员核哪些接入受影响和何时恢复，网页开发工程师核页面交互、出错提示和改动后的回归结果。",
+    "roleA": {
+      "badgeTitle": "网络技术支持专员",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "也可看企业内部 IT 支持、网络运维、现场技术支持。工作范围可能是接入、终端或供应商协同，优先看是否负责网络事件的交接与恢复。",
+      "keywords": "DNS、接口状态、网络工单、服务复验"
+    },
+    "roleB": {
+      "badgeTitle": "网页开发工程师",
+      "riasecLabel": "霍兰德 CIA",
+      "aliases": "可搜 Web 前端开发工程师、前端研发。网页岗位也可能维护接口或站点服务，先看要交交互页面、联调代码，还是从开发跟到发布。",
+      "keywords": "浏览器开发者工具、请求瀑布、键盘焦点、回归测试"
+    },
+    "interviewBoundaryTitle": "面试确认交付和权限",
+    "interviewBoundaryQuestions": [
+      "网页超时的工单由谁区分接入、网关和应用问题？用户侧恢复要拿到谁的确认？",
+      "负责页面交互时，谁审核代码和键盘验收结果？通过回归后谁负责发布？"
+    ],
+    "riasecBoundaryNote": "本站兴趣向量前三位为网络支持 CIR、网页开发 CIA。O*NET 独立简码分别为 CIR 和 CI。兴趣提示偏好，胜任力、任职资格和录用条件需另看。"
+  },
+  "topology": {
+    "title": "故障单与页面变更怎样接起来",
+    "summary": "用户说打不开时，需要说明不可达的是整个站点、某个资源还是一个请求。页面加载后出现错误或无法操作，则需要把界面状态、版本和验证结果单独记下。",
+    "ariaLabel": "网络支持和网页开发分别形成报障与页面交付证据",
+    "leftZoneTitle": "网络支持 · 用户接入",
+    "leftSteps": [
+      {
+        "title": "拆开报障说法",
+        "detail": "在工单里记时间、接入、终端和实际受影响的业务。别把局部超时泛化到全站，先注明目前能定位到哪个请求或页面。"
+      },
+      {
+        "title": "核可比较的记录",
+        "detail": "对照授权范围内的 DNS 记录、接口状态与请求摘要，注明观察地点和时间。证据对应不上时，说明差别并保留未定原因。"
+      },
+      {
+        "title": "确认恢复和交接",
+        "detail": "把恢复范围、复验结果和确认人留下来。需要平台或应用团队跟进的请求，可连同必要摘要移交，单独跟踪关闭状态。"
+      }
+    ],
+    "centerZoneTitle": "同一个页面版本和观察窗口",
+    "upperBridge": {
+      "title": "工单交给开发",
+      "line1": "交页面版本、接入与请求结果。",
+      "line2": "注明已核范围及待确定的原因。"
+    },
+    "lowerBridge": {
+      "title": "开发交回复验记录",
+      "line1": "交变化范围、键盘和表单回归。",
+      "line2": "注明证据来自哪一版、何种环境。"
+    },
+    "rightZoneTitle": "网页开发 · 交互实现",
+    "rightSteps": [
+      {
+        "title": "把需求写成行为",
+        "detail": "明确表单如何提交、等待时显示什么、遇到失败如何反馈。给键盘路径单写一个验收条件，保证用户能看见当前焦点。"
+      },
+      {
+        "title": "实现并验证变更",
+        "detail": "在允许的测试环境里更新页面行为，保留代码版本和所测环境。用浏览器开发者工具记录请求，也要直接核界面与操作结果。"
+      },
+      {
+        "title": "跟到发布复核",
+        "detail": "交成功、失败与键盘操作的回归记录，标仍有限制的浏览器或环境。按授权由发布负责人处理上线，再核目标页面版本。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看任务、工具和入行",
+    "summary": "两岗都可能收到页面异常。面试时请对方举一个实际成果，看团队希望你说明服务能不能用，还是要你修改页面并交测试。",
+    "roleAColumn": "网络技术支持专员",
+    "roleBColumn": "网页开发工程师",
+    "expandButtonLabel": "展开其余2行",
+    "collapseButtonLabel": "收起这2行",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "当次工作交什么",
+        "roleA": "交网络工单、受影响接入和服务、状态观察以及业务复验。记录外部服务商或内部应用团队谁接手，哪些地点仍未验证。",
+        "roleB": "交页面代码、接口交互和浏览器回归证据。可把成功、错误提示和键盘操作写在同一验收单上，每项注明版本和实际结果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与证据",
+        "roleA": "可用 Jira Service Management 记事件时间线和接手人，附获准共享的接口状态或请求摘要，并注明材料来源。",
+        "roleB": "用 Chrome DevTools 的网络面板读状态和请求瀑布，另用键盘检查焦点和提交路径。测试结果与代码版本要求能对应。",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "谁确认、谁批准",
+        "roleA": "支持员可记录和升级用户问题，网络负责人按流程确认恢复或批准变更。应用侧证据不足时，给接手团队写明未知项。",
+        "roleB": "开发员可提交代码和自测，测试或评审角色按范围确认回归。发布负责人按授权决定放行，提交记录无法替代上线确认。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employment",
+        "dimension": "雇主与工作对象",
+        "roleA": "企业内部 IT 或外部技术服务团队都可提供用户和网络支持。面试先确认要负责门店、办公点位，还是某条线路和服务。",
+        "roleB": "网站产品团队、软件交付团队或企业信息化部门可设前端职位。界面开发可偏内容页面、产品交互或业务管理后台。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "故障会打断计划，用户、供应商和应用团队未必同时在线。若在意作息，先查驻场、待命和当班没解决时的接手规则。",
+        "roleB": "浏览器差异、设计返工和发布窗口会影响进度。有些改动还要补可访问性和异常路径，不能接受反复验收时要先核分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与作品分水岭",
+        "roleA": "招聘可能看计算机或通信基础和用户协作经验。有作品时，用一份可读的模拟工单说明范围怎么缩、恢复凭什么确认。",
+        "roleB": "前端招聘样本会看 HTML、CSS、JavaScript 与代码协作。作品里加入可实际操作的表单、清楚的失败提示和键盘回归。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "从执行到独立负责",
+        "roleA": "从响应一条报障，到维护同类工单的交接和复验口径。面试看是否可以跟到底，还是只负责分流或发状态消息。",
+        "roleB": "从改一个组件，到负责一个页面流程的交付。要能解释接口失败时保留什么状态、各浏览器测了什么、上线后由谁复核。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同版报名页在两个接入下出了什么事",
+    "summary": "下面是纸面测试记录。报名页能打开，但表单保存的请求在两处接入下拿到不同结果。另有一次键盘检查，揭示了独立的界面问题。",
+    "triggerLabel": "合成测试记录：",
+    "triggerBody": "同一浏览器、同一报名页 V7，10:00–10:10 各有一次保存请求。办公接入甲为 200，访客接入乙为 504。另在甲的键盘检查中，Tab 跳过提交按钮，未记录保存结果。",
+    "triggerCaveat": "两个状态只覆盖两条保存请求，无法推断整个站点状态或定位故障责任。跳过按钮记录的是甲的键盘操作，乙的键盘路径还没有记录。",
+    "rows": [
+      {
+        "stage": "支持工单",
+        "roleLabel": "网络技术支持专员",
+        "tone": "roleA",
+        "verifiedFacts": "两处接入同版本各有一次请求，办公甲收到 200，访客乙收到 504。支持台把同一窗口、接入范围和请求类别一起登记。",
+        "openGaps": "要补服务复验以及经授权的网关或应用摘要，才能判断是否是单一接入故障。访客乙恢复、业务实际保存与责任归属都未核。",
+        "actionAndApproval": "支持员将待核项连同记录交网络负责人。由其按权限协调接入、网关和应用团队，获授权人员登记复验，负责人审批工单关闭。"
+      },
+      {
+        "stage": "页面回归",
+        "roleLabel": "网页开发工程师",
+        "tone": "roleB",
+        "verifiedFacts": "甲的键盘记录显示焦点跳过提交按钮，这是界面可操作性问题线索。收到 200 只能说明该条请求的 HTTP 结果，仍需确认业务反馈。",
+        "openGaps": "要在获准环境的同版页面核键盘可到达并操作按钮、焦点可见和提交反馈。未核乙的键盘路径、超时提示和保存结果，暂不补结论。",
+        "actionAndApproval": "开发员把已知条件和待核点写进回归单，由测试人员复核通过证据。测试结果与版本交给授权发布负责人，按流程决定并执行发布。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "一张工单、一份回归，各有通过条件",
+    "recoveryAcceptanceCriteria": "网络恢复看访客乙业务复验的时间、结果和确认人。网页回归要能用键盘到达并操作提交按钮、看见焦点、核成功及失败反馈，并留所测版本与审核人。",
+    "defenseLayerNote": "网页可打开和表单功能通过应分成两个状态。应用或网关归因若仍未知，就继续标待核。发布时用核准的变更和回归记录决定能否放行。"
+  },
+  "payAndCerts": {
+    "title": "薪酬先看口径，许可看是谁的",
+    "summary": "选岗时别把行业平均工资变成首年预计收入。先弄清自己的职位归在哪个岗位大组，合同里的值班、发布或项目责任又对应哪些计薪条件。",
+    "salaryHeading": "行业专业技术组只看一个参考值",
+    "salaryBody": "中国大陆2025年规上信息传输、软件和信息技术服务业专业技术人员税前年均275,504元。同年同市场的人民币行业代理只有一格，不能相减。归组以单位和职责为准。\n\n网络岗可有月固定薪、夜间轮值或驻场津贴。网页岗可有月固定薪和版本或项目绩效。两边的固定与浮动比例、发放基准和周期以书面 Offer 为准。\n\n同城同级先算保证月数、月薪和固定津贴，浮动绩效按条件另列。把试用期减额、额外轮值或发布支持、一次性入职款和差旅报销分开记。",
+    "certs": [
+      {
+        "name": "软考 · 中级网络工程师",
+        "officialScope": "网络工程师属于计算机技术与软件专业技术资格的中级项目。获得资格可以作为单位择优聘任相应专业技术职务的依据。",
+        "workplaceBoundary": "面试可以用证书说明学习基础，再拿工单证明怎么交付。现场访问或网络变更要按项目和单位权限办理，和取得资格分开。",
+        "verificationTips": "查工信部规定和本考区当期通知，再确认招聘方如何使用资格。",
+        "officialLinks": [
+          {
+            "label": "工信部软考暂行规定",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html"
+          },
+          {
+            "label": "上海2026年下半年软考通知",
+            "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html"
+          }
+        ]
+      },
+      {
+        "name": "软考 · 中级软件设计师",
+        "officialScope": "软件设计师同属计算机技术与软件专业技术资格水平考试中级项目。合格证书与单位聘任、团队发放的开发权限各有作用。",
+        "workplaceBoundary": "岗位可以检验软件基础，也要看网页作品、浏览器兼容和异常路径。测试审核与上线权限按实际分工确认，不能由证书决定。",
+        "verificationTips": "查当期软件设计师安排和用人单位聘任要求。",
+        "officialLinks": [
+          {
+            "label": "上海2026年下半年软考通知",
+            "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html"
+          }
+        ]
+      },
+      {
+        "name": "互联网信息服务许可与备案 · 服务主体",
+        "officialScope": "在境内开展适用的互联网信息服务，经营性实行许可，非经营性实行备案。具体项目及服务性质应回现行规则与主管部门核对。",
+        "workplaceBoundary": "项目实际提供服务的主体承担相应义务，网页团队可配合提供材料。把备案编号、网页开发职称与上线操作授权分开核实。",
+        "verificationTips": "查现行管理办法和通信管理部门公开规定，并核项目主体。",
+        "officialLinks": [
+          {
+            "label": "国家行政法规库互联网信息服务管理办法",
+            "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=1756"
+          },
+          {
+            "label": "非经营性互联网信息服务备案管理办法",
+            "href": "https://hunca.miit.gov.cn/zwgk/zcwj/flfg/art/2024/art_0f195e060e174cd68c5170893f390f49.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核对值守与发布支持的计给",
+    "interviewChecklistQuestions": [
+      {
+        "label": "值守",
+        "question": "当班、待命、出现场怎么分别计，超出工作窗口谁接手？"
+      },
+      {
+        "label": "发布",
+        "question": "发布窗口内需要开发到场吗？如果跨季度验收，项目绩效在哪一期发？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30天离线作品",
+    "title": "四周做出两条能验收的作品线",
+    "summary": "只用自拟记录、自有离线网页和浏览器。支持轨整理接入证据，开发轨做界面和回归。每周请旁人按版本和记录复查一次。",
+    "tracks": [
+      {
+        "id": "connectivity",
+        "title": "网络支持作品集",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做报障范围卡。用三条自拟用户反馈标地点、接入和业务，画一张已核与待核的表，让读者能沿着编号找到原始反馈。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做记录对照。依浏览器文档给两份合成请求图标版本、时段、状态和请求名，指出一项因条件不一致无法直接比较的字段。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "写班组移交。给两条模拟工单分别写接收团队、依据和待办条件，留一项归属未知。复核人能指出该由谁确认及何时更新。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "编恢复回执索引。用三份自拟结果说明恢复、未恢复和未复验，记录确认人。请同学用索引找回工单和对应证据。"
+          }
+        ]
+      },
+      {
+        "id": "frontend",
+        "title": "网页开发作品集",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做一个本地表单。用自拟字段实现输入、提交和确认反馈，不连真实服务。请复核人用给定数据，核输入与显示是否对应。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "写三种交互状态。用合成结果让页面呈现等待、成功和失败，给每个状态写一条验收条件，并记录仍允许用户做什么。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "补一份键盘记录。用纸面路径和自有页面检查表单顺序与焦点可见，逐项写期望与所见，复核人能重走同一路径。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交一次版本说明。对比两个离线版本的页面行为，记录浏览器、成功及失败结果和已知限制，附清单区分测试通过与发布许可。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作条件分别判断",
+    "summary": "能够写前端代码，仍可能不喜欢发布窗口。会读请求记录，也可能不想面对电话和轮值。把能交的作品与能接受的节奏分开核。",
+    "skillsHeading": "我已有的作品证据",
+    "skillsOptions": [
+      {
+        "id": "bounds",
+        "track": "roleA",
+        "label": "把报障写得可核",
+        "summary": "能把一句网站挂了写明哪个点位、接入、版本和业务受影响。记清有哪些观察不具备可比条件，待核部分留给接手人。",
+        "interviewQuestions": [
+          "一份接入工单中，哪些字段必填，谁确认影响范围？"
+        ]
+      },
+      {
+        "id": "behavior",
+        "track": "roleB",
+        "label": "写出成功与失败行为",
+        "summary": "能为表单写正常提示、失败反馈和后续动作。出错时记录是否保留用户输入，并给每种界面状态写一个可复验条件。",
+        "interviewQuestions": [
+          "网页开发者会负责出错行为的设计和测试吗？"
+        ]
+      },
+      {
+        "id": "keyboard",
+        "track": "roleB",
+        "label": "做可说明的回归",
+        "summary": "能列网页版本、浏览器和操作路径，把键盘焦点和可提交行为分别记录。确认刚才只验了一条路径时，能够给其他路径留待核标记。",
+        "interviewQuestions": [
+          "团队发版前会按哪些键盘路径和设备做复验？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的环境和节奏",
+    "conditionsOptions": [
+      {
+        "id": "oncall",
+        "track": "roleA",
+        "label": "面对突然插入的报障",
+        "summary": "考虑能否在突发问题中回复用户并维护事实记录，同时等待其他团队。值班或驻场安排要结合实际接单和交班方式判断。",
+        "interviewQuestions": [
+          "班次结束仍等网关或用户反馈时，谁接单和回复？"
+        ]
+      },
+      {
+        "id": "redo",
+        "track": "roleB",
+        "label": "接受设计与浏览器返工",
+        "summary": "能够在相同需求下核多种设备和交互方式。有时视觉设计已确认，异常提示或键盘路径仍需要补，想想是否愿意反复复验。",
+        "interviewQuestions": [
+          "哪些浏览器和辅助操作需要新人跟到回归？"
+        ]
+      },
+      {
+        "id": "release",
+        "track": "roleB",
+        "label": "适应指定发布窗口",
+        "summary": "发布需要协调测试、产品或运行方，可能临时调整。面试确认开发是否跟到线上复核、工作量怎样记、以及未通过怎么交接。",
+        "interviewQuestions": [
+          "发布负责人和线上复验责任人分别是谁？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请用一份脱敏的版本记录或工单说明新人什么时候能独立交付。",
+      "当网络与应用团队都需核证时，谁决定移交状态和反馈时间？"
+    ],
+    "crossTrackNote": "已有支持经验，可把请求和版本留痕迁到网页回归，再补界面实现。已有开发经验要转支持，则练范围判断和明确的用户回执。",
+    "offlinePrintHint": "技能栏留作品编号，条件栏记明确的轮值、出勤和发布问题。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：保存超时，按钮还跳焦点",
+    "summary": "任选一轨，在纸上写一张交接。先抄清两个请求和键盘记录，再分别写看到了什么、还缺什么、交给谁。题面材料够用，无需打开测试页。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Chrome 浏览器网络面板",
+        "href": "https://developer.chrome.com/docs/devtools/network/reference/",
+        "note": "只读状态与时间记录说明。"
+      },
+      {
+        "label": "W3C 键盘焦点可见",
+        "href": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible",
+        "note": "看何时需要看得见当前焦点。"
+      },
+      {
+        "label": "RFC 9110 的状态码语义",
+        "href": "https://www.rfc-editor.org/rfc/rfc9110.html#name-504-gateway-timeout",
+        "note": "只读超时的含义，责任归属另核。"
+      },
+      {
+        "label": "W3C 键盘操作验收",
+        "href": "https://www.w3.org/TR/WCAG22/#keyboard",
+        "note": "核功能能否通过键盘操作。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummary": "合成记录。相同浏览器和报名页 V7，10:00–10:10 一次办公甲保存请求为 200，一次访客乙为 504。甲按 Tab 跳过提交按钮。未给实际保存结果、乙的键盘或恢复记录。\n\n本题网络负责人审批结单，授权支持员登记。开发员记录测试需求，授权测试人员复核，授权发布负责人决定并执行发布。",
+    "taskA": {
+      "title": "A轨 · 写接入工单",
+      "instruction": "写两条状态、版本、时段和甲的键盘现象，逐项标保存结果、乙的键盘与恢复及归因待核。再写乙的恢复凭据、谁审批关单、谁登记。"
+    },
+    "taskB": {
+      "title": "B轨 · 写网页回归单",
+      "instruction": "写两条状态、版本、时段和甲的键盘现象，逐项标保存结果、乙的键盘与恢复及归因待核。再写键盘提交与反馈的验收条件、谁复核和谁发布。"
+    },
+    "rubricTitle": "用纸面记录自检",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，达到全部共用项和本轨项。每轨四项。",
+    "rubricItems": [
+      "共用：记 V7、10:00–10:10、同浏览器、甲 200、乙 504，均为一次保存请求。",
+      "共用：甲键盘跳过提交按钮；乙键盘、乙恢复、实际保存和原因待核。",
+      "A轨：写乙恢复应留业务复验结果、时间和确认人。",
+      "A轨：写网络负责人审批关单、授权支持员登记。",
+      "B轨：键盘能到达并激活提交按钮，焦点可见，核成功和失败反馈。",
+      "B轨：授权测试人员复核，授权发布负责人决定并执行发布。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "同浏览器 V7 在 10:00–10:10 各有一次保存请求，办公甲 200、访客乙 504。甲按 Tab 跳过提交按钮。乙键盘、乙恢复、两次请求的实际保存结果和归因都待核。工单应补乙的业务复验结果、复验时间和确认人，由网络负责人审批关单，授权支持员登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "同浏览器 V7 在 10:00–10:10 各有一次保存请求，甲 200、乙 504。甲按 Tab 跳过提交按钮。乙键盘、乙恢复、实际保存和归因待核。验收需键盘能到达并激活提交按钮，且看得见焦点，成功或失败均有对应反馈。授权测试人员复核，授权发布负责人决定并执行发布。"
+  },
+  "tools": {
+    "title": "按下一步选一个工具",
+    "summary": "工作方向未定时可先挑愿意尝试的活动。已有岗位意向时，可对照工作方式，换一组职业比较，或把面试问题先记下来。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣方向",
+        "meta": "60题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "还在犹豫先练排查记录还是写页面时，可以从喜欢的活动切入，选一个愿意花时间完成的模拟任务。",
+        "purposeHint": "给起步活动排顺序",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "工作方式",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "方向已有但不确定待命、合作、反复回归等条件时，用职业测试梳理工作方式，再核具体职位。",
+        "purposeHint": "对照工作条件",
+        "ctaLabel": "查看职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "比较方向",
+        "meta": "职业工具",
+        "tone": "roleA",
+        "title": "比较相邻职业",
+        "description": "如果也在考虑网络管理员、软件测试或界面设计，可以换两岗比，看看它们分别要交哪些成果。",
+        "purposeHint": "换两个职业比较",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面试准备",
+        "meta": "职业工具",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "把想核的值班、验收权限和自己能拿出的作品写下来，面试后按实际回答更新所需的下一步行动。",
+        "purposeHint": "记面试问题和证据",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗完整档案",
+    "profileLinks": [
+      {
+        "label": "网络技术支持专员",
+        "href": "/zh/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "网页开发工程师",
+        "href": "/zh/career/jobs/web-developers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "handoff",
+      "question": "网页已经能打开，表单算恢复了吗？",
+      "answer": "先看表单自身的业务结果。首页加载只确认这一部分访问；提交、错误提示和保存行为分别看请求与界面记录，有实测回执后再确认相应的恢复范围。"
+    },
+    {
+      "id": "pay",
+      "question": "网络支持和网页开发哪个赚得多？",
+      "answer": "同城也要对齐职级。支持岗可有固定月薪、轮值与现场给付，网页岗可有固定月薪、版本或项目奖金。把保底与浮动写开，以书面 Offer 为准。\n\n看定级或调薪规则，网络侧核独立负责范围、复验和跨团队协调是否计入；网页侧核页面功能、兼容、回归和发布复核是否计入。只转单或套模板的岗位，核能否接触完整交付。\n\n同城同级换算首年税前保底、目标达标额和经常性津贴。另列试用期差额、夜间支持、一次性发放和跨年度奖金的条件，再比较时间成本。"
+    },
+    {
+      "id": "automation",
+      "question": "2026年，Chrome 和 AI 能替两岗做什么？",
+      "answer": "在 Chrome DevTools 的网络面板可以看请求状态、时间与瀑布。具备并启用相应功能时，AI 辅助能解释选定请求的信息，分析人员仍要核原来的条件和证据。\n\n网络组要复验接入与恢复，开发组要验键盘、焦点和表单反馈。摘要和状态码不能替代这些工作，最终批准仍由获授权的负责人完成。"
+    },
+    {
+      "id": "law",
+      "question": "做网页开发前需要先办 ICP 吗？",
+      "answer": "先判断谁在提供境内互联网信息服务以及服务性质。经营性许可与非经营性备案由对应主体按规则办理。求职时要另核岗位要求与发布权限，企业的备案和个人证书作用不同。"
+    },
+    {
+      "id": "status",
+      "question": "遇到 504 就一定是网络故障吗？",
+      "answer": "单条 504 说明作为网关或代理的服务端未及时得到上游响应。可能原因仍要结合记录判断。200 也只回答相应的 HTTP 请求，是否保存还需查业务结果。"
+    },
+    {
+      "id": "first",
+      "question": "网络运维转前端，先学哪一段？",
+      "answer": "先做一段能完整验收的交互，例如自己的离线表单。保留浏览器和版本记录，再分别写成功、失败及键盘操作结果。已有工单经验可迁到回归记录。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "职业任务与招聘来源",
+      "links": [
+        {
+          "label": "O*NET 网络技术支持职业资料",
+          "href": "https://www.onetonline.org/link/summary/15-1231.00",
+          "note": "Tasks 与 Interests，核既有网络支持与 CIR 简码，美国职业参考。"
+        },
+        {
+          "label": "O*NET 网页开发职业资料",
+          "href": "https://www.onetonline.org/link/summary/15-1254.00",
+          "note": "Tasks 与 Interests，核浏览器、测试、更新与 CI 简码，美国职业参考。"
+        },
+        {
+          "label": "绩溪县2026年9月企业招聘",
+          "href": "https://www.cnjx.gov.cn/OpennessContent/show/3827904.html",
+          "note": "本地 IT 支持样本，核网络基础设施、用户及供应商职责。"
+        },
+        {
+          "label": "北京体育大学就业平台Web前端研发工程师",
+          "href": "https://jy.bsu.edu.cn/front/zwxx.jspa?xqzwId=2078019789321687041&zpxxId=2078020991216275457",
+          "note": "2026-07 招聘样本，核 Web 前端、性能及前端基础。"
+        },
+        {
+          "label": "吉林大学就业网超星集团前端招聘",
+          "href": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=829c7af566c247c6b1c795104f0dbfad",
+          "note": "只用前端岗位任务，核网站页面、兼容、性能和版本控制。"
+        }
+      ]
+    },
+    {
+      "id": "tools-and-standards",
+      "title": "浏览器原件和验收标准",
+      "links": [
+        {
+          "label": "Chrome DevTools 网络功能参考",
+          "href": "https://developer.chrome.com/docs/devtools/network/reference/",
+          "note": "请求列表、状态和瀑布时间，仅用于证据可见性。"
+        },
+        {
+          "label": "Chrome DevTools AI 辅助说明",
+          "href": "https://developer.chrome.com/docs/devtools/ai-assistance",
+          "note": "核 Network 功能示例及功能条件，只用于说明可辅助解释。"
+        },
+        {
+          "label": "RFC 9110 HTTP 语义",
+          "href": "https://www.rfc-editor.org/rfc/rfc9110.html#name-504-gateway-timeout",
+          "note": "第15.6.5节核 504 的网关或代理含义；第15.3.1节核 200 状态。"
+        },
+        {
+          "label": "W3C WCAG 2.2 原文",
+          "href": "https://www.w3.org/TR/WCAG22/",
+          "note": "2024-12-12 推荐版本。核 2.1.1 Keyboard、2.4.7 Focus Visible。"
+        },
+        {
+          "label": "W3C 键盘操作理解说明",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard",
+          "note": "用于核界面功能可通过键盘操作的工程参考。"
+        },
+        {
+          "label": "W3C 焦点可见理解说明",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible",
+          "note": "用于区分键盘到达与焦点指示。"
+        },
+        {
+          "label": "Atlassian 工单活动时间线",
+          "href": "https://support.atlassian.com/jira-service-management-cloud/docs/what-is-the-incident-timeline/",
+          "note": "核事件活动、历史与处置记录用途。"
+        }
+      ]
+    },
+    {
+      "id": "cn-pay-and-licensing",
+      "title": "大陆统计、软考与服务主体",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7信息传输、软件和信息技术服务业专业技术人员列275,504元；附注核税前与适用范围。"
+        },
+        {
+          "label": "国家统计局同年工资解读",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963706.html",
+          "note": "首节核税前工资包含的构成。"
+        },
+        {
+          "label": "国家行政法规库互联网信息服务管理办法",
+          "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=1756",
+          "note": "2024年第二次修订，第2–4条核范围、性质和许可备案。"
+        },
+        {
+          "label": "重庆市通信管理局公开现行管理办法",
+          "href": "https://cqca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_3aa3d50dbe1648fda74aeab4f39b2db1.html",
+          "note": "核2024年修订后的第4条和提供者相关义务。"
+        },
+        {
+          "label": "湖南省通信管理局非经营性互联网信息服务备案管理办法",
+          "href": "https://hunca.miit.gov.cn/zwgk/zcwj/flfg/art/2024/art_0f195e060e174cd68c5170893f390f49.html",
+          "note": "2024年修订，核第2、3条及备案主体。"
+        },
+        {
+          "label": "工信部软考暂行规定",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+          "note": "核第9–11条的专业技术资格与单位聘任。"
+        },
+        {
+          "label": "上海2026年下半年软考通知",
+          "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html",
+          "note": "考试设置附件核网络工程师、软件设计师中级考试。"
+        }
+      ]
+    }
+  ]
+}

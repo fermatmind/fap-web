@@ -1,0 +1,667 @@
+{
+  "pairId": "facilities-managers-vs-property-real-estate-and-community-association-managers",
+  "locale": "zh",
+  "title": "设施经理 vs 物业、房地产与社区协会经理：共有走廊漏水，谁核恢复使用，谁回复业主？",
+  "shortTitle": "设施经理 vs 物业、房地产与社区协会经理",
+  "description": "比较设施经理与物业项目管理在共有区域设备、服务合同、投诉和恢复使用上的工作边界。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "共有走廊有积水，维修商说已经处理，业主群仍在等开放通知。设施经理要拿到维保工单、复验和可用范围，物业项目经理要按服务合同协调业主、说明当前状态、留下投诉及回复。喜欢追设备、故障和验收，先看设施；喜欢把服务责任、期限和各方诉求落到记录，先看物业。两项任务可能在同一公司，授权仍按项目分开。",
+    "roleA": {
+      "badgeTitle": "设施经理",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "楼宇设施经理、企业设施运营、工程管理",
+      "keywords": "工单、巡检、维保"
+    },
+    "roleB": {
+      "badgeTitle": "物业、房地产与社区协会经理",
+      "riasecLabel": "霍兰德 ECS",
+      "aliases": "物业项目经理、物业服务中心经理；本页聚焦受聘物业服务方",
+      "keywords": "业主、共有区域、服务合同"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "我负责多少设备、点位和维保合同，谁确认复验通过并签场地状态？",
+      "物业经理是服务企业项目岗、资产岗还是业主组织职务？服务公开、投诉、共有部分及资金分别由谁决定？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "一次漏水的两份交付",
+    "summary": "同一次漏水，设施追现场可用的签认，服务方追业主有没有收到正确状态。",
+    "ariaLabel": "设施经理与物业、房地产与社区协会经理职责流程",
+    "leftZoneTitle": "设施经理",
+    "leftSteps": [
+      {
+        "title": "查台账",
+        "detail": "锁走廊、设备、维修工单"
+      },
+      {
+        "title": "查复验",
+        "detail": "查正式回执及签署"
+      },
+      {
+        "title": "交状态",
+        "detail": "授权登记可用或停用"
+      }
+    ],
+    "centerZoneTitle": "共有走廊",
+    "upperBridge": {
+      "title": "设备可靠性",
+      "line1": "从台账查维修、复验和状态",
+      "line2": "设施负责人批恢复，授权工单员登记"
+    },
+    "lowerBridge": {
+      "title": "服务履约",
+      "line1": "按合同收集投诉及现场状态",
+      "line2": "经批准回复并留回执"
+    },
+    "rightZoneTitle": "物业、房地产与社区协会经理",
+    "rightSteps": [
+      {
+        "title": "核合同",
+        "detail": "确认服务范围和相关人"
+      },
+      {
+        "title": "处理投诉",
+        "detail": "区分已受理、待登记和待验"
+      },
+      {
+        "title": "交回执",
+        "detail": "按授权回复业主并留时间"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看设施运营与物业履约",
+    "summary": "物业岗位先确定是住宅项目服务方、商业租赁经营还是协助业主组织。这里用共有走廊的物业服务方与设施工程岗位对照。",
+    "roleAColumn": "设施经理",
+    "roleBColumn": "物业、房地产与社区协会经理",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "核心交付",
+        "roleA": "设备台账、巡检、维保工单、故障时间和复验记录，向使用方确认哪些区域、何时可使用。设备状态变化应能追到原始维修记录和有权复核者。",
+        "roleB": "物业服务合同履行记录、业主沟通、投诉跟进、服务公开和费用资料。涉及共有部分、专项资金或合同变更时追法定主体和具体授权。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具",
+        "roleA": "看设施台账、维护工单系统、设备资料、图纸和受控服务计划。手上记录要能回到设备号与现场状态，不能用供应商口头报完代替复验。",
+        "roleB": "用物业服务系统、投诉回执、合同台账、收费和公开清单，分清已受理、待协作、主管报备和可回复。账务和个人信息按权限读取。正式答复应让业主知道当下影响、下一次更新时间与负责渠道，不把待核原因写成确定结论。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "非营业时段安排维保、突发故障可能需要到场核。供应商收工后也得等使用验证或手续，岗位横跨设备、工程与服务窗口。",
+        "roleB": "业主对时效、费用、报修边界的看法可能不同。复验或合同处理尚未完成时，先说明当前影响和下次更新时间。要准备在合同、投诉和整改之间切换，碰到所管事项以外问题仍要转交。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "恢复、告知和法定职责",
+        "roleA": "按设施负责、维修和验收分工处理。维修商报完不直接决定复用，涉及法规或特种作业按实际条件。设施侧告知组织负责人，向业主发文看授权。",
+        "roleB": "民法典下物业服务人按约维修养护和保护基本秩序、采取合理安全措施并按规定公开。项目经理按雇主授权回复投诉；业主大会、业委会、物业服务人和行政机关分别履责。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "鸿荣源物业工程管培校招用人样本列全日制大专及以上与机电、工程方向；另可从设施巡检或供应商协调进入。重点是能把异常记录到工单。",
+        "roleB": "公开办公物业采购对项目经理本科学历及项目经验设评分，属于该招标文件。该文件另分项目负责人和维修主管，不用一个资历要求替代两个岗位。招聘项目岗亦核雇主经验及能力，能展示服务合同进度和投诉闭环。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "用工场景",
+        "roleA": "企业自用楼宇、园区、办公楼、工厂、医院或外包设施单位。看受聘方、设备类别、在岗时间和跨项目响应。",
+        "roleB": "住宅、商办物业服务企业或项目运营单位。住户日常、保洁和秩序、协调共有维修等会同时出现，收费或公共收益事项按合同和法定流程。",
+        "defaultVisible": false
+      },
+      {
+        "id": "career",
+        "dimension": "怎样转岗",
+        "roleA": "做物业转设施可带工单监督、投诉复查和验收交接，再补技术台账、预防维保及许可事项，明确能判断的范围。",
+        "roleB": "做设施转物业可带设备证据及供应商管理，补服务公开、费用解释、业主投诉与治理边界。用案例讲清谁可决定、谁负责记录。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "共有走廊怎样分别交维修回执和业主答复",
+    "summary": "维修方报完后，设施仍要查现场复验，物业要给两条投诉各自状态。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "共有走廊仍停用，维修方发送草稿但无相应签认。投诉系统能看到两条来件，第二条尚未入账。",
+    "triggerCaveat": "本例由设施负责人核正式维保回执与签字复验后批准恢复，授权工单员登记。物业负责人另批阶段答复，授权客服登记投诉并发送获批答复。实际职责看项目与合同。",
+    "rows": [
+      {
+        "stage": "查现场",
+        "roleLabel": "设施经理",
+        "tone": "roleA",
+        "verifiedFacts": "台账仍列停用。",
+        "openGaps": "签署复验及正式回执缺。",
+        "actionAndApproval": "交设施负责人并保留待验状态。"
+      },
+      {
+        "stage": "查来件",
+        "roleLabel": "物业、房地产与社区协会经理",
+        "tone": "roleB",
+        "verifiedFacts": "投诉有一已收、一待登。",
+        "openGaps": "何时可发和是否定于恢复。",
+        "actionAndApproval": "授权客服按确认的阶段事实回复。"
+      },
+      {
+        "stage": "交回执",
+        "roleLabel": "物业、房地产与社区协会经理",
+        "tone": "roleB",
+        "verifiedFacts": "恢复和投诉分别有人负责。",
+        "openGaps": "设施恢复和阶段答复都待各自负责人批准。",
+        "actionAndApproval": "设施负责人批恢复后，授权工单员更新状态。物业负责人批阶段答复后，授权客服发送。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "场地状态回执能追工单及批准，客服记录能追答复、时间和下一步。两边可互引编号。",
+    "defenseLayerNote": "施工、费用及共有部分的法定决策根据各项目和主体办理，投诉记录只写必要信息。"
+  },
+  "payAndCerts": {
+    "title": "设备管理与物业项目的工资怎么核",
+    "summary": "比较公司自营、承包设施与住宅物业时，先看雇主主体、园区数量和合同承担范围。",
+    "salaryHeading": "房地产业和商务服务数据是行业参照",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，房地产业非私营单位89,679元、私营单位53,338元；租赁和商务服务业110,162元、68,919元。表2、表5的全国同期人民币元每年。依雇主实际行业选择代理，不能相减得到岗位差。\n\n设施可把固定薪、持证相关津贴、驻场及应急、维保绩效分别列出。物业岗位可能有固定、合同服务考核、投诉处理或项目绩效，考核是否带扣项和兑现规则看书面 Offer，不套社区的缴费分布。\n\n同城同级或相近管理范围统一比较。核夜间到场、工程抢修协调、假日服务安排和驻场报销，再核下班后的电话响应、工单闭环时点与年度项目奖。若都外包，还要看换项目是否影响保底。",
+    "certs": [
+      {
+        "name": "物业合同与业主授权",
+        "officialScope": "民法典第937、942、943条规定服务合同、服务与安全相关义务及公开。物业管理条例按现行修订本核组织。",
+        "workplaceBoundary": "项目经理在服务人合同与权限内执行。业主决定、业委会授权、服务企业责任和投诉处理分别查。",
+        "verificationTips": "要看实际物业服务合同、管理规约及项目授权。",
+        "officialLinks": [
+          {
+            "label": "北京市政府发布民法典",
+            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202006/t20200602_1913330.html",
+            "note": "物业服务合同第937、942、943条及承揽第770条"
+          },
+          {
+            "label": "物业管理条例（2018第三次修订）",
+            "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=1440",
+            "note": "国家行政法规库现行原文，第2、32–36条"
+          },
+          {
+            "label": "武汉市物业管理条例（2025年修订）",
+            "href": "https://zgj.wuhan.gov.cn/xxgk/zcfgyjd_1/qtzdgkwj/202208/t20220804_2018126.shtml",
+            "note": "地方条例，合同履约和协同治理"
+          }
+        ]
+      },
+      {
+        "name": "设施维护与作业证",
+        "officialScope": "特种作业持证按实际作业项目核，应急管理部现行目录与作业制度分别查。",
+        "workplaceBoundary": "排维修、看工单或见证验收不等于获设备操作权。",
+        "verificationTips": "问设备类别、专业人员、资格和验收权限。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发现行特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "2026-06-01施行，目录含电工作业与高处作业"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "培训考核与持证边界"
+          }
+        ]
+      },
+      {
+        "name": "物业技能、工程职称与项目聘用",
+        "officialScope": "2023版物业管理师职业标准规定技能任务和评价，工程技术职称另属人才评价。具体职位另看用工或配员。",
+        "workplaceBoundary": "业主、设施负责人及项目管理的审批职责由合同、单位制度划分。",
+        "verificationTips": "核本项目条款与岗位等级，分清技能和授权。",
+        "officialLinks": [
+          {
+            "label": "人社部物业管理师国家职业标准（2023版）",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511733303.pdf",
+            "note": "职业编码4-06-01-01，技能要求与等级"
+          },
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+            "note": "人社部发〔2019〕16号，青岛人社转发"
+          },
+          {
+            "label": "湖南机电职业技术学院发布鸿荣源物业招聘",
+            "href": "https://www.hnjdzy.edu.cn/zhinengzb/contents/1507/660.html",
+            "note": "工程管培大专及以上及专业要求"
+          },
+          {
+            "label": "江门市公开办公物业采购需求",
+            "href": "https://www.jiangmen.gov.cn/bmpd/jmszwfwsjglj/zwgk/tzgg/content/post_3325277.html",
+            "note": "派驻各主管分工及项目经理用人评价"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "范围",
+        "question": "固定薪、值守补贴、项目奖分别以什么条件兑现？"
+      },
+      {
+        "label": "到场",
+        "question": "夜间共用区域维修由哪些人到场，怎么计时？"
+      },
+      {
+        "label": "定级",
+        "question": "物业项目经理与工程岗位晋升分别看服务合同还是验收成果？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周交一份设施复验包或一份物业合同服务包",
+    "summary": "用虚设设备和业主编号。资料只做岗位练习，不接真实工单、投诉数据或实际设备。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "设施经理",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从办公室公开物业需求提取运行、维保及验收字段，做一张虚设走廊设备和工单表。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "给一个模拟漏水事件记时间、现场描述、待复验项和可用边界，留不同维修商回执状态。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "模拟两次不同工单结果，各写一份能够交接的复验准备单，写出谁批准恢复以及谁登记。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交设备台账、工单和设施状态回执。由没看过案例的同伴辨识两处仍未获批准的状态。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "物业、房地产与社区协会经理",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从民法典和物业管理条例找服务合同、业主与公开范围，给模拟小区列设备事件、服务项目和责任人。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "编三份组号投诉，按事实、待核和服务承诺分类，写不含个人信息的阶段答复。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做一张事项分流卡，区分服务人直接办、公共决策另报和需第三方确认的情形，给同伴盲核。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交服务状态、答复时限、复验转交与业主通知底稿。把正式公开与仅内部可见的范围标清。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能栏记你能交的设备或服务成果，条件栏记你愿意承担的点位、夜间事务及沟通频率。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "asset",
+        "track": "roleA",
+        "label": "设备异常追到工单",
+        "summary": "能说明停用、复验和恢复。",
+        "interviewQuestions": [
+          "需要覆盖哪些设备？"
+        ]
+      },
+      {
+        "id": "verify",
+        "track": "roleA",
+        "label": "辨别维保与验收",
+        "summary": "找有权人和原始回执。",
+        "interviewQuestions": [
+          "谁确认可恢复？"
+        ]
+      },
+      {
+        "id": "contract",
+        "track": "roleB",
+        "label": "读服务合同字段",
+        "summary": "分已履约、待协作及投诉。",
+        "interviewQuestions": [
+          "服务公开谁审？"
+        ]
+      },
+      {
+        "id": "reply",
+        "track": "roleB",
+        "label": "把业主问题闭环",
+        "summary": "对单据、回复和后续时限。",
+        "interviewQuestions": [
+          "跨部门投诉由谁督办？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "night",
+        "track": "roleA",
+        "label": "接受夜间维保协同",
+        "summary": "核驻场及应急班安排。",
+        "interviewQuestions": [
+          "维修窗口由谁排？"
+        ]
+      },
+      {
+        "id": "vendors",
+        "track": "roleA",
+        "label": "接受服务供应商多方复核",
+        "summary": "到场和等待都会计入计划。",
+        "interviewQuestions": [
+          "验收不通过的处理是？"
+        ]
+      },
+      {
+        "id": "residents",
+        "track": "roleB",
+        "label": "能面对持续业主沟通",
+        "summary": "核节假日、报事和收费反馈。",
+        "interviewQuestions": [
+          "遇跨条线投诉谁先收？"
+        ]
+      },
+      {
+        "id": "project",
+        "track": "roleB",
+        "label": "接受项目绩效",
+        "summary": "查扣项、续签和临时支援。",
+        "interviewQuestions": [
+          "合同项目更换是否影响底薪？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我负责多少设备、点位和维保合同，谁确认复验通过并签场地状态？",
+      "物业经理是服务企业项目岗、资产岗还是业主组织职务？服务公开、投诉、共有部分及资金分别由谁决定？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟写共有走廊漏水的两份回执",
+    "summary": "任选一轨，先写状态。公开原件分别给物业合同和办公物业服务背景。题中编号及权限为模拟，不进现场、不操作设备。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "武汉财政局办公物业采购需求标准全文",
+        "href": "https://czj.wuhan.gov.cn/ZTZL/CZPFZL/202408/t20240821_2444402.html",
+        "note": "同文网页定位履约、设备运行和验收"
+      },
+      {
+        "label": "北京市政府发布民法典",
+        "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202006/t20200602_1913330.html",
+        "note": "物业服务合同第937、942、943条及承揽第770条"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周二十五点前回。共有走廊甲停用，批准设备台账和物业服务答复模板均乙版。九点维保方送丙版完成回执草稿，未签。工单已收维修方自报，缺现场复验签认。业主端有两条投诉，其中一条已收件、一条待登记。\n\n题设设施负责人核签复验与正式维保回执后批准恢复，授权工单员更新状态。物业负责人核定阶段答复，授权客服登记第二条投诉并发送批准后的答复。答复写一已收、一待登记；没获恢复批准仍报停用。",
+    "taskA": {
+      "title": "设施轨 · 写待复验工单",
+      "instruction": "交时间、两份乙版、草稿、缺证、两条投诉和两套批准链。"
+    },
+    "taskB": {
+      "title": "物业轨 · 写投诉阶段回复",
+      "instruction": "说明投诉数量与状态，写已知停用事实、缺证和谁能发文。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周二十五点、两份乙版、九点丙稿未签、走廊甲停用、两条投诉一已收一待登记。",
+      "共用：缺正式维保回执与签复验。设施负责人批恢复、授权工单员更新；物业负责人批文、授权客服登记与发送。",
+      "A轨：维修自报不作为恢复依据。",
+      "A轨：没有两项确认前不更新为开放。",
+      "B轨：保留两条投诉的不同处理状态。",
+      "B轨：只发经批的阶段答复，保持停用事实。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周二十五点前回。设备台账和答复模板乙版，周二九点丙完成回执草稿未签。走廊甲仍停用；缺签复验及正式维保回执。齐证后设施负责人批恢复、授权工单员更新。两条投诉一已收、一待登记，物业负责人核答复，授权客服登记和发送，当前只报停用；自报不构成开放依据。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周二十五点前回。设备台账、答复模板乙版，周二九点丙稿无签。走廊甲停用，维保正式回执和签复验未到。设施负责人核齐批恢复、授权工单员更新。业主两条投诉一已收、一待登记；物业负责人批准阶段答复，授权客服登第二条、发批准稿，先告知停用。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "想做哪种闭环时先看两份职业档案，然后把设备复验、投诉以及合同权限的疑问记录到工作表。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "设施经理",
+        "href": "/zh/career/jobs/facilities-managers"
+      },
+      {
+        "label": "物业、房地产与社区协会经理",
+        "href": "/zh/career/jobs/property-real-estate-and-community-association-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "都在同一小区，物业经理和设施经理怎么比工资？",
+      "answer": "按同城同级和实际管理半径比，拆设施固定、驻场、夜间及维保绩效，物业拆固定、服务考核和项目奖，固浮比查书面 Offer。问独立验收和独立回复分别如何定级，不能只看接报多少。按保底月份、试用、实际工时及兑现条件算第一年。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年物业和设施能交给 AI 连线处理吗？",
+      "answer": "江门市2026年住宅物业诉求处置通知列有智慧物业平台、小程序等报事入口。项目人员按流程登记、派单、反馈进度，疑难诉求按规定提级。本文案例中，设施负责人核正式回执和签字复验后决定是否恢复，物业负责人另批阶段答复，授权人员分别登记和发送。涉及业主个人信息的材料按权限处理。"
+    },
+    {
+      "id": "separate",
+      "question": "物业客服回复了，能说明设备可以使用吗？",
+      "answer": "先看答复内容表达的是受理、安排维修还是有权人确认恢复。维修记录、复验和状态公告按当事项目核查。"
+    },
+    {
+      "id": "role",
+      "question": "物业项目经理是不是业委会管理者？",
+      "answer": "物业服务人按合同履约，项目经理是用工和组织角色。业主大会、业委会依法律和管理规约履职。若企业另有社区协同岗位也核其真实授权。"
+    },
+    {
+      "id": "handoff",
+      "question": "一次投诉，两个部门都要关单吗？",
+      "answer": "设备工单记录实际维保和复验，投诉工单记录受理、回复和后续跟进。关联编号可让两边追到同一事实，各自的完成条件分别核。"
+    },
+    {
+      "id": "career",
+      "question": "做设施管理如何转物业项目？",
+      "answer": "可带设备台账、服务验收和整改过程，补合同义务、投诉沟通、使用方及业主职责。选择和过往场所类似的项目，核管理半径与权限。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "property",
+      "title": "共有区域、物业服务与用人证据",
+      "links": [
+        {
+          "label": "北京市政府发布民法典",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202006/t20200602_1913330.html",
+          "note": "物业服务合同第937、942、943条及承揽第770条"
+        },
+        {
+          "label": "物业管理条例（2018第三次修订）",
+          "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=1440",
+          "note": "国家行政法规库现行原文，第2、32–36条"
+        },
+        {
+          "label": "武汉市物业管理条例（2025年修订）",
+          "href": "https://zgj.wuhan.gov.cn/xxgk/zcfgyjd_1/qtzdgkwj/202208/t20220804_2018126.shtml",
+          "note": "地方条例，合同履约和协同治理"
+        },
+        {
+          "label": "中湾智地物业管理公开招聘",
+          "href": "https://zhongwan.buaa.edu.cn/info/1058/1051.htm",
+          "note": "雇主公开项目管理岗位与招录条件"
+        },
+        {
+          "label": "江门市公开办公物业采购需求",
+          "href": "https://www.jiangmen.gov.cn/bmpd/jmszwfwsjglj/zwgk/tzgg/content/post_3325277.html",
+          "note": "派驻各主管分工及项目经理用人评价"
+        },
+        {
+          "label": "河南正弘物业项目管理管培招聘",
+          "href": "https://job.henu.edu.cn/module/position_details/id-477866/nid-8876",
+          "note": "河南大学雇主样本"
+        },
+        {
+          "label": "中海物业设施工程管理招聘",
+          "href": "https://job.haut.edu.cn/module/position_details/id-474423/nid-6014",
+          "note": "河南工业大学雇主样本，本科及以上"
+        },
+        {
+          "label": "福田区住建局智慧物业公开案例",
+          "href": "https://www.szft.gov.cn/ftqjsj/gkmlpt/content/13/13014/post_13014094.html",
+          "note": "具体辖区智慧物业项目"
+        },
+        {
+          "label": "人社部物业管理师国家职业标准（2023版）",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511733303.pdf",
+          "note": "职业编码4-06-01-01，技能要求与等级"
+        },
+        {
+          "label": "湖南机电职业技术学院发布鸿荣源物业招聘",
+          "href": "https://www.hnjdzy.edu.cn/zhinengzb/contents/1507/660.html",
+          "note": "工程管培大专及以上及专业要求"
+        },
+        {
+          "label": "江门市住建局2026年住宅物业诉求处置通知",
+          "href": "https://www.jiangmen.gov.cn/bmpd/jmszfhcxjsj/zwgk/gztg/content/post_3539814.html",
+          "note": "江建房函〔2026〕22号，线上报事、提级处置和反馈进度"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": "设施作业、采购及行业工资",
+      "links": [
+        {
+          "label": "国家税务总局太仓市税务局机关物业采购需求",
+          "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+          "note": "合同服务范围、台账交接与使用方验收实例"
+        },
+        {
+          "label": "财政部办公厅办公物业采购标准",
+          "href": "https://www.mof.gov.cn/jrttts/202406/t20240607_3936777.htm",
+          "note": "财办库〔2024〕113号规范需求文件参考"
+        },
+        {
+          "label": "武汉财政局办公物业采购需求标准全文",
+          "href": "https://czj.wuhan.gov.cn/ZTZL/CZPFZL/202408/t20240821_2444402.html",
+          "note": "同文网页定位履约、设备运行和验收"
+        },
+        {
+          "label": "南宁税务局办公物业采购项目",
+          "href": "https://guangxi.chinatax.gov.cn/nanning/tzgg/xjtzgg/202601/P020260119623921850387.pdf#page=86",
+          "note": "工程主管与接待人员配备条件，项目实例"
+        },
+        {
+          "label": "应急管理部等印发现行特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026-06-01施行，目录含电工作业与高处作业"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "培训考核与持证边界"
+        },
+        {
+          "label": "应急管理部高层民用建筑消防安全规定",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202106/t20210621_405573.shtml",
+          "note": "2021年8月施行，限高层民用建筑"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转发"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

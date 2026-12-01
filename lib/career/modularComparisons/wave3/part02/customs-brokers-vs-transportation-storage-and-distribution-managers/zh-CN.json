@@ -1,0 +1,683 @@
+{
+  "pairId": "customs-brokers-vs-transportation-storage-and-distribution-managers",
+  "locale": "zh",
+  "title": "报关员与企业关务 vs 运输、仓储与配送经理：仓门快关，能安排提货吗？",
+  "shortTitle": "企业关务与运输仓配",
+  "description": "仓门预约快到截止，只有申报受理回执。比较关务和运输仓配的职责、权限、工资与排班，五分钟试做放行、改约及签收证据交接。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "仓门预约还剩五分钟就截止，系统却只有申报受理回执。报关员与企业关务查这一票的放行凭据，运输、仓储与配送经理核门位、人手与备选时段。",
+    "roleA": {
+      "badgeTitle": "报关员与企业关务",
+      "riasecLabel": "霍兰德 CER",
+      "aliases": "报关员、关务专员",
+      "keywords": "申报受理、放行、异常回执"
+    },
+    "roleB": {
+      "badgeTitle": "运输、仓储与配送经理",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "仓储经理、物流经理、运输经理",
+      "keywords": "仓库订单、运输计划、签收凭证"
+    },
+    "interviewBoundaryTitle": "围绕一票晚到的货问边界",
+    "interviewBoundaryQuestions": [
+      "关务岗可以问，海关放行凭据从哪里核，查不到时由谁续查，是否有当班交接？",
+      "仓配岗可以问，预约到点仍缺放行凭据时谁能处理原门位，改约和最终签收各由谁确认？"
+    ],
+    "riasecBoundaryNote": "费马向量前三，关务是常规型、企业型、现实型，档案简码 CE；仓配经理是企业型、常规型、现实型，简码 EC。兴趣用于选择体验任务，技能与授权各看具体证据。"
+  },
+  "topology": {
+    "title": "状态分着记，预约才能有据可改",
+    "summary": "同一票货有各自的监管与作业记录。关务证实海关反馈，仓配确认资源和交接，状态都要有自己的来源和时间。",
+    "ariaLabel": "同一票货物的海关反馈与仓门预约双向交接",
+    "leftZoneTitle": "关务的海关状态链",
+    "leftSteps": [
+      {
+        "title": "按票核身份与来源",
+        "detail": "对齐备案收发货人、受托范围和本票编号，查有权来源回执。"
+      },
+      {
+        "title": "区分受理与放行",
+        "detail": "受理只说明海关接受申报。无可核放行凭据时保留待核，明确谁负责下次查询。"
+      },
+      {
+        "title": "回传时点和凭据",
+        "detail": "向仓配回传已证状态、来源和时间。放行更新只跟有权来源的确认。"
+      }
+    ],
+    "centerZoneTitle": "用一票编号对齐监管和履约记录",
+    "upperBridge": {
+      "title": "关务交仓配状态回执",
+      "line1": "交本票编号、状态、时间及凭据。",
+      "line2": "放行待核时不报可提时间。"
+    },
+    "lowerBridge": {
+      "title": "仓配回关务改约与异常",
+      "line1": "交预约截止、待定选项和接收确认。",
+      "line2": "到货签收由仓配按实物核验留凭。"
+    },
+    "rightZoneTitle": "仓配的资源与交接链",
+    "rightSteps": [
+      {
+        "title": "核仓库订单与容量",
+        "detail": "先看门位、人手、货物数量和既有任务，确认原预约何时截止。"
+      },
+      {
+        "title": "预留备选并按权限确认",
+        "detail": "放行凭据待核时只保留备选。符合移动条件后再核资源及内部批准。"
+      },
+      {
+        "title": "按实际结果签收",
+        "detail": "收货人清点货物，签回数量和时间；货损货差另记异常回执。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "关务与仓配经理的八项工作对照",
+    "summary": "先比较交付、用工场景、工具、权责和工作代价。展开可看入行、忙时及考核。招聘样本只说明有这种分工。",
+    "roleAColumn": "报关员与企业关务",
+    "roleBColumn": "运输、仓储与配送经理",
+    "expandButtonLabel": "展开其余三项对照",
+    "collapseButtonLabel": "收起入行、忙时及考核",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "每天交付",
+        "defaultVisible": true,
+        "roleA": "交本票申报资料、委托、海关反馈和异常回执。值班记录写清哪条回执已核、下一步谁盯；仓配只拿安排所需的状态和时间。",
+        "roleB": "交运输计划、仓库订单安排、门位人手与交接记录。货到后依据收货或配送签收凭证更新结果，差货、货损和迟到分别回报。"
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主与行业去向",
+        "defaultVisible": true,
+        "roleA": "可看报关企业、货代企业中的报关岗位与进出口企业内设关务。问雇用主体是否依法承担报关，岗位是制单复核还是对接委托。",
+        "roleB": "可看物流与仓配服务商、制造货主仓储部门或零售配送中心。仓储重场内收发和库存，运输重运力与时点，范围以实际岗位为准。"
+      },
+      {
+        "id": "systems",
+        "dimension": "一线工具与材料",
+        "defaultVisible": true,
+        "roleA": "核单一窗口的状态信息与海关回执、提运单和随附材料，按票查原件。界面有仓配字段或转述进度时，仍要回查有权来源。",
+        "roleB": "用仓库管理系统 WMS、运输管理系统 TMS、仓库订单、门位预约和签收凭证。SAP EWM 的预约对象可按时段管理仓门。"
+      },
+      {
+        "id": "authority",
+        "dimension": "权限与异常拒绝",
+        "defaultVisible": true,
+        "roleA": "依法有权的收发货人可自理或委托报关企业。有权关务核到海关放行凭据才可确认该状态，主管可以审核内部记录，放行由海关作出。",
+        "roleB": "经理核运输、人员、门位与库位等条件，在权限内批准作业安排。现场收货人按实际交接签收，未齐条件的任务留待定并回报原因。"
+      },
+      {
+        "id": "burden",
+        "dimension": "真实工作环境与劝退代价",
+        "defaultVisible": true,
+        "roleA": "扎进多张界面找同一票货，反馈迟到时还得盯时点、解释不确定。问港口截点附近是否轮值或外勤，谁接待核状态和补件。",
+        "roleB": "要兼顾现场安全与进出库压力，忙时检查门位、协调班组和承运方。核夜班、驻仓和现场走动，尤其问收货差异或人员缺口谁顶上。"
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "defaultVisible": false,
+        "roleA": "公开制单见习可练单证核对，企业关务专员样本也有大专要求。仓配转关务可带物流单据理解，再补备案、委托和状态核验。",
+        "roleB": "可从仓储专员、调度或库区班组练交接。公开物流经理样本要求管理经验，负责协调资源和监督绩效；入行门槛与管理岗要求分别核。"
+      },
+      {
+        "id": "peak",
+        "dimension": "忙时与跨班",
+        "defaultVisible": false,
+        "roleA": "海关有状态更新但实际结果还待核时，先分清谁负责盯回执、谁把结果回传仓配。班末尚未闭合，交编号、状态、来源和下一复查时间。",
+        "roleB": "集中到车、月末盘点和晚到都可能挤占门位。问改约的决策顺序、是否需同时通知运输和库区，以及下个班如何复核接手。"
+      },
+      {
+        "id": "performance",
+        "dimension": "考核与异常口径",
+        "defaultVisible": false,
+        "roleA": "核单证复核、异常跟进和回执准确怎么计。把受理、放行和文件待补分开记，业务延迟与可核的交接错误也应分别追。",
+        "roleB": "看准时率按承诺有效、实际到场或已签收的哪类订单统计。取消单是否进分母要先约定，回到签收凭证和异常回执复核。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "原预约要到点，一票货的三条证据链",
+    "summary": "合成票 L52，入境货物拟接境内仓。关务和仓配共享这个编号。仓门时间、海关状态和实际签收各用相应的原证。",
+    "triggerLabel": "现场触发：",
+    "triggerBody": "十四点二十，L52 只查到十四点十分的申报受理回执。十四点半的原仓门预约须十四点二十五前确认。十六点有一个备选门位，人员及承运安排尚待复核。",
+    "triggerCaveat": "题设收货人已备案并书面委托备案报关企业。关务复核人只签状态核验；仓配值班主管批改约和作业条件，调度按批准接续，收货人到货核实后签收。",
+    "rows": [
+      {
+        "stage": "关务签状态异常回执",
+        "roleLabel": "报关员与企业关务",
+        "tone": "roleA",
+        "verifiedFacts": "L52 的有权来源回执只证明十四点十分受理，十四点二十未见放行凭据。",
+        "openGaps": "放行结果与适用的货物移动条件是否都已核明。",
+        "actionAndApproval": "关务拒绝将受理写为放行，按 L52 回传来源、时间、待核项和复查责任人。只有有权来源的新凭据才能更新海关状态。"
+      },
+      {
+        "stage": "仓配记录改约选择和拒绝执行",
+        "roleLabel": "运输、仓储与配送经理",
+        "tone": "roleB",
+        "verifiedFacts": "原门位十四点二十五前须确认，十六点门位只供备选，仓库订单尚未收货。",
+        "openGaps": "放行凭据、实际门位、人手和运力是否可用。",
+        "actionAndApproval": "原预约截止仍缺凭据则按题设放弃确认。本轮不执行提货或作业；记录十六点备选，回关务改约状态和接手人。"
+      },
+      {
+        "stage": "仓配主管核资源，收货人另核签收",
+        "roleLabel": "运输、仓储与配送经理",
+        "tone": "roleB",
+        "verifiedFacts": "只有相符的放行凭据与仓配确认都到位，才能分别更新状态。",
+        "openGaps": "受控作业尚未发生，实物数量和签收时间仍未知。",
+        "actionAndApproval": "若已核放行及其他移动条件，值班主管核门位、人手和运力后批准计划，由调度接续。到货时收货人按实点签收；异常另记。"
+      },
+      {
+        "stage": "关务接回改约异常",
+        "roleLabel": "报关员与企业关务",
+        "tone": "roleA",
+        "verifiedFacts": "仓配回执证明原预约待失效或已失效，十六点还待确认。",
+        "openGaps": "仍需核海关放行与仓配新计划的各自凭据。",
+        "actionAndApproval": "关务在 L52 登记回执接收时间，签收改约反馈并注明下次核验人。若状态更新，再按同一编号交仓配。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "复查放行凭据、作业批准和签收各自的时间",
+    "recoveryAcceptanceCriteria": "按 L52 追申报受理、放行回执与核验来源。仍缺放行时保留待核，原仓门过期按题设记录失效。查到放行后，也要核移动条件、备选门位、人手和承运安排。\n\n仓配主管批准新计划后，调度接收并记时。货到且清点后才生成签收凭证；件数差异要带异常回执。三项凭据由各自角色签收，旧记录保留用于复查。",
+    "defenseLayerNote": "案例仅推演纸面状态。国内仓配单证可以参考物流单证推荐标准，国际物流另查适用规则。货物是否放行仍看海关凭据。"
+  },
+  "payAndCerts": {
+    "title": "同行业工资怎么看，资格和调度权限怎么分",
+    "summary": "拿同城、同层级和相近轮班条件比较。证书看能证明哪项技能，实际上岗再核单位、岗位或作业主体的权限。",
+    "salaryHeading": "先核行业和工作层级",
+    "salaryBody": "国统表 7 的 2025 年运输、仓储和邮政业全国规上企业全体税前年均工资为 127,560 元。它是同期同单位的行业参照；同一门类只有一套数，缺同城同级的单岗数据，无法相减或定高低。\n\n关务可拆月薪、约定轮值津贴与复核绩效；仓配可拆固定薪资、约定夜班津贴及班组运营奖金。两岗的固浮比、夜班计法和异常归责是否影响奖金，以书面录用条件为准。\n\n同城同级先比固定税前年现金，再列两种绩效情形，记录试用期、发薪月数、假日与夜班工时。加班补偿、报销与福利分别列，算出保证收入折合每小时的水平。",
+    "certs": [
+      {
+        "name": "报关员资格核准与单位备案",
+        "officialScope": "国务院取消原报关员资格核准。现行规则要求依法办理申报的收发货人或受托报关企业预先备案，报关人员属于单位备案信息。",
+        "workplaceBoundary": "单位备案、具体委托和个人岗位权限都要核清。个人录入、复核或交接凭据的权限，按单位分工与授权确认。",
+        "verificationTips": "核单位备案、委托事项，再查招聘方所称报关证是旧项目称谓还是能力要求。",
+        "officialLinks": [
+          {
+            "label": "国发〔2014〕27 号决定",
+            "href": "https://www.samr.gov.cn/djzcj/zcfg/qt/art/2023/art_036e5e2b19c149c482bdb10057f06888.html"
+          },
+          {
+            "label": "海关总署第 253 号令",
+            "href": "https://kab.sww.sh.gov.cn/xwzx/001001/20211124/7ec16d08-6633-4c6b-94a9-a8a4b8731259.html"
+          },
+          {
+            "label": "海关总署第 277 号令",
+            "href": "https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2025/art_703b3595d0b540a3aec57766577e5481.html"
+          }
+        ]
+      },
+      {
+        "name": "物流服务师技能等级与仓配经理聘任",
+        "officialScope": "物流服务师国家职业技能标准含仓储和配送计划、作业质量与异常处理设项，分高级工、技师和高级技师。根据当期条件申报评价。",
+        "workplaceBoundary": "能力评价可用于岗位证明。仓配经理的聘任、班组管理、系统权限与批准改约的范围仍由单位决定。",
+        "verificationTips": "查当地评价备案和当期申报，再看企业是否用于招聘或定级。",
+        "officialLinks": [
+          {
+            "label": "物流服务师国家职业技能标准（2020 年版）",
+            "href": "https://www.lnmtc.com/uploadfile/ueditor/file/202508/1756364572afcb27.pdf#page=4"
+          },
+          {
+            "label": "湖南人社 2026 年统一认定通知",
+            "href": "https://rst.hunan.gov.cn/rst/xxgk/tzgg/202512/t20251204_33862359.html"
+          }
+        ]
+      },
+      {
+        "name": "道路货运经营的适用条件",
+        "officialScope": "涉及营业性道路货运，依法核道路运输经营许可、车辆道路运输证和驾驶人员资格。普通货运车辆的适用例外按现行规定核。",
+        "workplaceBoundary": "核运输经营资质与现场管理权限时，要分清承运人、车、实际操作人员和管理岗。经理头衔与内部许可不能代替依法要求的资质。",
+        "verificationTips": "确认岗位是否涉及实际道路货运经营或驾驶，再查对应法规和主管部门要求。",
+        "officialLinks": [
+          {
+            "label": "交通运输部 2026 年第 5 号令",
+            "href": "https://xxgk.mot.gov.cn/jigou/fgs/202602/t20260213_4200284.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿真实班表和指标问三个问题",
+    "interviewChecklistQuestions": [
+      {
+        "label": "轮值与回执",
+        "question": "晚间等海关回执时如何排班、计时和接班？"
+      },
+      {
+        "label": "绩效分母",
+        "question": "预约取消、改约和客户迟签的单，按哪项结算？"
+      },
+      {
+        "label": "批准边界",
+        "question": "岗位是否可批改约、指派调度或签异常证明？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周双轨作品",
+    "title": "四周练到交班时能追证据",
+    "summary": "公开单证、岗位任务和仓门工具可支撑纸面作品。自行合成货票、状态和资源表，所有决定只在离线材料演练。",
+    "tracks": [
+      {
+        "id": "customs",
+        "title": "关务轨",
+        "badge": "回执与异常",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "做一张海关状态证据表。给六条合成回执标来源、货票和事件时间，让复查人能分开受理、待补和放行。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "制作四票合成异常索引。每票各留委托事项、缺件、记载时间和接手角色，两条故意缺证的能被标为待核。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "用三组冲突的合成状态截图文字做复核卡。逐组指出哪些只证明界面记录，哪些属于模拟有权来源，写出理由。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做一班未闭环交接简报。输入三票模拟待办，让复查人按每票编号找到唯一接手人、最后所见凭据与复查时点。"
+          }
+        ]
+      },
+      {
+        "id": "warehouse",
+        "title": "运输仓配轨",
+        "badge": "门位与签收",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "做一页纸面仓门容量表。为四张合成仓库订单标库位、人手与门位，找出两笔不可同时安排的预约。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "做一份异常改约表。给三个模拟到货晚点情境分别列备选、审批、接收人和失效时间，复查人能指出哪些仍待定。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做五张模拟签收卡，对照仓库订单与实点记录。找齐至少两种数量或外观差异并记录签收范围与异常回执。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "用八笔合成订单做准时率小表。先写承诺生效与取消规则，核分母、分子及来源，让同一组记录能重复算出相同结果。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把证据核验和现场代价分别勾",
+    "summary": "先选能拿作品证明的技能，再选能接受的工作条件。懂单证的人也可能喜欢现场排班，从两栏各挑一个最影响决定的选项。",
+    "skillsHeading": "能展示的技能",
+    "skillsOptions": [
+      {
+        "id": "source",
+        "track": "roleA",
+        "label": "回查同票海关状态",
+        "summary": "能按编号、时点和来源区分当前能证实的状态与待核。",
+        "interviewQuestions": [
+          "能否看合成截图或流程，知道什么凭据足以更新状态？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "写清异常并安排接手",
+        "summary": "交回执索引和下一查验时间，让另一个人接得住。",
+        "interviewQuestions": [
+          "当班看不到有效凭据时，谁接续、谁核回传？"
+        ]
+      },
+      {
+        "id": "capacity",
+        "track": "roleB",
+        "label": "安排门位、人手和时间",
+        "summary": "能识别时间窗重叠，给出带条件的备选计划。",
+        "interviewQuestions": [
+          "谁有权改门位和人手，夜班是否同一权限？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "复核签收与异常",
+        "summary": "能把到场、交接和签收分开，写清实点差异。",
+        "interviewQuestions": [
+          "签收缺件或迟到时，哪个团队签异常回执？"
+        ]
+      }
+    ],
+    "conditionsHeading": "愿意接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "watch",
+        "track": "roleA",
+        "label": "按票盯状态与补件",
+        "summary": "能接受多次查证和截点压力，保留不知道的事项。",
+        "interviewQuestions": [
+          "晚间查回执、节假日补件和现场跑动怎么排？"
+        ]
+      },
+      {
+        "id": "records",
+        "track": "roleA",
+        "label": "长时间复核和交班",
+        "summary": "愿意花时间查政策、委托边界与同票原件。",
+        "interviewQuestions": [
+          "错过回复截点时如何交接，谁负责继续追？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "驻仓与当班现场协调",
+        "summary": "能接受园区通勤、走动巡查及临时人员调整。",
+        "interviewQuestions": [
+          "卸货高峰的站位、走动和夜班各有多少？"
+        ]
+      },
+      {
+        "id": "changes",
+        "track": "roleB",
+        "label": "多票同时晚到或改约",
+        "summary": "愿意处理预约冲突和班组协调，并保留异常依据。",
+        "interviewQuestions": [
+          "两票抢同一个门位时，谁定优先级、谁通知？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "谁能接手待核货票？",
+      "什么凭据可更新业务状态？"
+    ],
+    "crossTrackNote": "关务转仓配补容量与班组安排；仓配转关务补申报主体、委托范围和监管回执的判读。",
+    "offlinePrintHint": "把一个工作条件和一项想练的交付记到面试清单。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：仓门还有五分钟",
+    "summary": "任选一轨，按合成材料写一条交班记录。全程可以在纸上完成，只判断状态和审批条件。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "海关总署货物申报管理规定",
+        "href": "https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2025/art_703b3595d0b540a3aec57766577e5481.html",
+        "note": "看接受申报的含义及有关主体。"
+      },
+      {
+        "label": "市场监管总局物流单证标准解读",
+        "href": "https://www.samr.gov.cn/bzjss/bzjd/art/2025/art_019eb75df41c45f28550860f05377bef.html",
+        "note": "看国内物流单证要素与适用范围。"
+      }
+    ],
+    "factSummaryHeading": "合成题面：",
+    "factSummary": "十四点二十，合成货物 L52 只见十四点十分的海关受理回执，未见放行。原仓门十四点半，须十四点二十五前确认，否则失效。十六点有备选门位，人手与运力待核，货未到仓。\n\n已备案的收货人书面委托已备案报关企业核查状态。关务授权复核人签核回执。仓配值班主管只在放行及其余移动条件已核、门位人手运力都确认后批准改约与作业，调度随后接续。到货并实点后才由收货人签收。获授权的仓配当班经办人按 L52 向关务回传异常状态、时间和责任人。",
+    "taskA": {
+      "title": "A轨 · 写关务状态回执",
+      "instruction": "写已证时点、待查证据、复核人和仓配何时可收到状态更新。写明等待时应拒绝哪个结论。"
+    },
+    "taskB": {
+      "title": "B轨 · 写仓配异常回执",
+      "instruction": "写原预约到期处理、备选状态、回传人、仓配主管批准条件，以及什么时间才能登记实际签收。"
+    },
+    "rubricTitle": "交班前核对",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，核对共用两项和本轨两项。四项全部具备即可交班。",
+    "rubricItems": [
+      "共用：用 L52 区分受理与放行，有关时点写清。",
+      "共用：留原证或回执链接关系，未知事项不写已完成。",
+      "A轨：写十四点十分受理及十四点二十放行待核，交仓配续办。",
+      "A轨：授权复核人核有权来源，拒绝把受理写成放行。",
+      "B轨：十四点二十五仍缺放行则不确认，十六点只记备选，由仓配当班经办人回关务。",
+      "B轨：列批准与调度前置条件，并在实点后登记签收。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "L52，海关回执证实十四点十分受理。十四点二十放行待核，保留原回执，拒绝把受理写成放行。由关务授权复核人查有权来源，先签待核回执给仓配；拿到同票放行凭据再更新并请仓配签收此次更新。货物交接结果仍待仓配核。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "L52 十四点十分受理，十四点二十放行待核。十四点二十五仍缺凭据，原预约失效。十六点只作备选，由获授权的仓配当班经办人回关务。待放行及移动条件、门位人手运力核明，主管批后调度接续。签收须到货清点，由收货人登记；保留原海关回执。"
+  },
+  "tools": {
+    "title": "按当前决定选一个工具",
+    "summary": "按眼下任务选一个入口，探索兴趣、核工作方式、换两岗比较或备面试。",
+    "cards": [
+      {
+        "id": "holland60",
+        "badge": "探索兴趣",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用六类工作兴趣梳理喜欢的活动。",
+        "purposeHint": "方向还没定时用。",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "对照工作活动、工作方式与条件。",
+        "purposeHint": "有了岗位方向，想核工作条件时用。",
+        "ctaLabel": "查看职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "继续比较",
+        "meta": "两个岗位",
+        "tone": "roleA",
+        "title": "职业对比工具",
+        "description": "换两个岗位，把交付和工作条件并排。",
+        "purposeHint": "想再比关务、调度或仓储岗位时用。",
+        "ctaLabel": "换一对职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面试准备",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "记录要核的班表、任务与面试行动。",
+        "purposeHint": "已经有岗位描述，准备面试时用。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "回到两份职业档案",
+    "profileLinks": [
+      {
+        "label": "报关员与企业关务",
+        "href": "/zh/career/jobs/customs-brokers"
+      },
+      {
+        "label": "运输、仓储与配送经理",
+        "href": "/zh/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "关务与仓配都在催货，怎么辨认两个岗位？",
+      "answer": "先说你要交的结果。关务交本票状态、法规与委托范围内的回执；仓配交资源计划、异常改约与签收进度。看招聘描述时，问晚到一票货谁追海关、谁调整仓门和人手。"
+    },
+    {
+      "id": "acceptance",
+      "question": "已受理是否等于海关已放行？",
+      "answer": "受理说明海关接受申报。放行由海关依法作出，应核同票、有权来源且与当前状态对应的凭据。只有受理时继续标放行待核，仓配可留备选安排并记录下一次更新时间。"
+    },
+    {
+      "id": "sign",
+      "question": "有放行回执，就能确认已调度或签收吗？",
+      "answer": "先核实际移动条件及仓配资源。人员、门位与运力经确认并获批准后才更新作业安排。签收时还需要实物到场、清点与收货人留凭，改约和签收各自保留时间。"
+    },
+    {
+      "id": "hire",
+      "question": "从报关转仓配经理，面试要补哪份作品？",
+      "answer": "先补能处理资源冲突的仓门表。用合成收货计划展示门位、人手怎样分配，谁批改约。若目标是主管，再补一份用签收凭证回查差异和准时率的说明。"
+    },
+    {
+      "id": "pay",
+      "question": "关务的轮值津贴与仓配运营奖，怎么比收入和调薪空间？",
+      "answer": "先分底薪和条件项。关务核月薪、轮值补助和复核绩效；仓配核固定薪资、夜班津贴、班组或交付奖。固浮比与奖金触发条件按书面录用条件算，避免把一次性补贴算成固定。\n\n调薪核岗位是否认可独立复核、异常责任、管理班组或作业容量。只录状态或只转发运单的岗，问能否参加原证复核、改约决定或签收差异回查，分清能积累的工作。\n\n同城同级把保证税前年现金、奖金两种情形、试用期和工时一起列。夜班补贴、加班结算和福利分开填，再算每工时保证金额，顺便比较一月实际夜班次数。"
+    },
+    {
+      "id": "tools",
+      "question": "2026 年，单一窗口和仓门软件分别能做到哪？",
+      "answer": "中国国际贸易单一窗口可展示报关单数据和相应状态。校验或预览帮助找缺项，法律上的受理和放行需要有权来源的凭据；关务要核同一票及最近状态。\n\nSAP EWM 的 Dock Appointment 可为仓门记时段并跟踪靠离门作业。预约格可用只反映仓内计划能力，仓配主管仍须核移动前置条件与资源，签收要看实物和回执。"
+    },
+    {
+      "id": "standard",
+      "question": "物流单证推荐标准能直接套到国际物流或海关手续吗？",
+      "answer": "国内物流活动的单证可参考现行物流单证推荐标准。其适用范围排除国际物流业务。跨境段另查适用法规和标准，本例中的预约与收货凭证只服务境内仓配。"
+    },
+    {
+      "id": "metrics",
+      "question": "预约取消的订单，算仓配准时率吗？",
+      "answer": "先看团队冻结的统计规则。把承诺生效前取消、改约后到货和按时签收分别标记，统计时说明分母取哪类订单、时点取到门还是签收。保留异常回执，才有条件复算。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "laws",
+      "title": "海关与运输管理原件",
+      "links": [
+        {
+          "label": "中华人民共和国海关法",
+          "href": "https://gss.mof.gov.cn/gszhs/falvlagui/202603/t20260313_3985268.htm",
+          "note": "财政部关税司转载，2021 年修正文本；第 23、29 条核监管与海关放行。"
+        },
+        {
+          "label": "海关总署第 253 号令",
+          "href": "https://kab.sww.sh.gov.cn/xwzx/001001/20211124/7ec16d08-6633-4c6b-94a9-a8a4b8731259.html",
+          "note": "2022-01-01 施行；第 2、9 条核报关单位类别与人员备案信息。上海口岸部门转载海关总署全文。"
+        },
+        {
+          "label": "海关总署第 277 号令",
+          "href": "https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2025/art_703b3595d0b540a3aec57766577e5481.html",
+          "note": "2025-05-01 施行；第 4、6、8、13、14 条核主体、真实性、单证、签章与合理审查责任。"
+        },
+        {
+          "label": "国发〔2014〕27 号决定",
+          "href": "https://www.samr.gov.cn/djzcj/zcfg/qt/art/2023/art_036e5e2b19c149c482bdb10057f06888.html",
+          "note": "2014-07-22，附件 1 第 27 项取消报关员资格核准。"
+        },
+        {
+          "label": "商务部关于取消对外贸易经营者备案登记的说明",
+          "href": "https://wms.mofcom.gov.cn/ztxx/myblh/art/2023/art_764612da7cc4467cb87514b713845bcf.html",
+          "note": "2023-01-19，商务领域的旧备案登记与海关报关单位备案分开核。"
+        },
+        {
+          "label": "交通运输部 2026 年第 5 号令",
+          "href": "https://xxgk.mot.gov.cn/jigou/fgs/202602/t20260213_4200284.html",
+          "note": "道路货物运输及站场管理规定修改决定及全文；按经营主体、许可范围和适用例外核。"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "title": "仓配单证、岗位与技能",
+      "links": [
+        {
+          "label": "GB/T 18354-2021 物流术语",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=91434A17CE8256349F50E069590E7070",
+          "note": "国家标准平台，2021-12-01 实施；现行推荐性标准的名称与版本。"
+        },
+        {
+          "label": "GB/T 33449-2025 物流单证基本要求官方解读",
+          "href": "https://www.samr.gov.cn/bzjss/bzjd/art/2025/art_019eb75df41c45f28550860f05377bef.html",
+          "note": "2025-11-03 发布；第三部分核国内物流单证用途和国际物流业务排除。"
+        },
+        {
+          "label": "GB/T 33449-2025 物流单证基本要求正式目录",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=84A1B91458E7728A92B7B5D97CC86446",
+          "note": "2025-10-31 发布及实施，现行推荐性国家标准。"
+        },
+        {
+          "label": "O*NET Customs Brokers 任务",
+          "href": "https://www.onetonline.org/link/summary/13-1041.08#Tasks",
+          "note": "2026 年更新版，取单证工作部分；不借用美国许可或权限。"
+        },
+        {
+          "label": "O*NET 运输、仓储与配送经理任务",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00#Tasks",
+          "note": "美国职业任务参考，核收发、仓储、安全与车队职责；不作为中国工资或准入依据。"
+        },
+        {
+          "label": "上海杨浦国际商务制单员见习招聘",
+          "href": "https://www.shanghai.gov.cn/nw17239/20260907/9688319aa5404be98a7872cfca2dd691.html",
+          "note": "2026-09-07，兴亚报关公司岗位的单据制作、核对与归档。"
+        },
+        {
+          "label": "深圳盐田报关与关务招聘样本",
+          "href": "https://www.yantian.gov.cn/cn/zwgk/zdlyxxgk/jycy/zpxx/content/post_12801867.html",
+          "note": "2026-05-21 发布，货代报关岗位的工具与关务专员学历要求。"
+        },
+        {
+          "label": "弥勒仓储物流专员招聘样本",
+          "href": "https://www.hhml.gov.cn/info/35871/908412.htm",
+          "note": "2026 年第八期招聘，制造企业仓储物流专员的出入库、存货与搬运任务。"
+        },
+        {
+          "label": "深圳盐田物流经理招聘样本",
+          "href": "https://www.yantian.gov.cn/cn/zwgk/zdlyxxgk/jycy/zpxx/content/post_12997721.html",
+          "note": "2026-09，物流经理段，核管理经验、运输仓储配送成本、资源与绩效职责。"
+        },
+        {
+          "label": "中国就业网仓储管理员职业画像",
+          "href": "https://chinajob.mohrss.gov.cn/c/2022-06-08/352036.shtml",
+          "note": "2022-06-08，出入库凭证、货位、库存及仓储与物流相邻岗位。"
+        },
+        {
+          "label": "物流服务师国家职业技能标准（2020 年版）",
+          "href": "https://www.lnmtc.com/uploadfile/ueditor/file/202508/1756364572afcb27.pdf#page=4",
+          "note": "辽宁机电职业技术学院所载人社部原标准，PDF 第 4、9–12 页；核等级与仓储配送作业。"
+        },
+        {
+          "label": "湖南人社 2026 年技能等级统一认定",
+          "href": "https://rst.hunan.gov.cn/rst/xxgk/tzgg/202512/t20251204_33862359.html",
+          "note": "湘人社鉴函〔2025〕3 号，附件列物流服务师；实际当期安排另按当地通知。"
+        }
+      ]
+    },
+    {
+      "id": "stats-tools",
+      "title": "薪资数据和具名软件",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资公报",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表 7 运输、仓储和邮政业行，2025 年全国规上企业全体税前年均 127,560 元。"
+        },
+        {
+          "label": "中华人民共和国劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "2012 年修正文本，第 8、17 条，招聘告知、劳动合同报酬与工作时间。"
+        },
+        {
+          "label": "中国国际贸易单一窗口标准版货物申报手册",
+          "href": "https://www.singlewindow.cn/fs/STADOCROOT/09/B2/AE/C3E3F190560D2FCBCE8FF5C7ED.pdf?_downloadmode=1&_rnd=1750819913812&filenamex=201C53554E007A9753E3201D680751C6724875286237624B518CFF088D277269753362A5002D4E0AFF09005F00320030003200350030003600310038002E007000640066#page=62",
+          "note": "2025 年版 PDF 第 62–63 页，按预览与数据状态文字核显示能力；状态认定回有权来源。"
+        },
+        {
+          "label": "SAP EWM Dock Appointment 官方资料",
+          "href": "https://help.sap.com/saphelp_ewm900/helpdata/en/17/b4982fbef411da2b24000f20dac9ef/content.htm?no_cache=true",
+          "note": "Business Context and Use 段；按时段预约仓门并记录靠离门活动。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "pairId": "customer-service-representatives-vs-telemarketers",
+  "locale": "zh",
+  "title": "客户服务代表 vs 电话销售员：追账单还是做销售？",
+  "shortTitle": "客服与电话销售",
+  "description": "账单仍待复核，客户又取消促销来电。比较客服与电话销售的工作、同意记录、排班和计薪，并用三张合成卡做五分钟纸面交接。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "账单还在复核，客户却又收到促销提醒，明确说以后别打。客户服务代表继续核费用和反馈进度，电话销售员记录取消、停止营销并回传队列核查状态。",
+    "roleA": {
+      "badgeTitle": "客户服务代表",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "语音客服代表、多媒体客服代表",
+      "keywords": "来电受理、服务回访、工单跟进"
+    },
+    "roleB": {
+      "badgeTitle": "电话销售员",
+      "riasecLabel": "霍兰德 ECS",
+      "aliases": "电话销售、电销、含电话销售任务的客户经理",
+      "keywords": "营销名单、知情同意、销售记录"
+    },
+    "interviewBoundaryTitle": "同样用耳机，先问两项工作交给谁",
+    "interviewBoundaryQuestions": [
+      "客服岗可以问，账单要其他部门复核时谁在约定时间更新，谁批准更正？",
+      "电销岗可以问，活动名单怎样留下同意依据，客户取消后谁把状态同步到实际使用名单？"
+    ],
+    "riasecBoundaryNote": "费马向量前三，客服是常规型、企业型、社会型，档案简码 CES；电话销售是企业型、常规型、社会型，简码 ECS。兴趣可帮助选择体验任务，胜任和录用另看实际能力。"
+  },
+  "topology": {
+    "title": "一边处理服务，一边核清销售触达",
+    "summary": "客服沿工单续办；电销沿营销活动核名单、说明条件、登记决定。两条记录用工单编号关联，各有处理状态。",
+    "ariaLabel": "服务工单与营销名单按编号双向交接",
+    "leftZoneTitle": "客服的服务工单",
+    "leftSteps": [
+      {
+        "title": "记下问题和依据",
+        "detail": "核查询渠道、账单项目和处理目的，把已证事实与客户提出的疑问分开。"
+      },
+      {
+        "title": "约定更新与升级",
+        "detail": "需要业务组核账时，记接收部门、待补证据与下一更新时间。"
+      },
+      {
+        "title": "按原服务范围反馈",
+        "detail": "按当前获准的服务渠道说明进度，获得更正执行回执后再写结案。"
+      }
+    ],
+    "centerZoneTitle": "同一编号连接工单与名单状态",
+    "upperBridge": {
+      "title": "客服交给电话销售的取消记录",
+      "line1": "只带编号、取消范围、时间和来源。",
+      "line2": "销售侧立即停止该范围的商业电话。"
+    },
+    "lowerBridge": {
+      "title": "电话销售回客服的处理结果",
+      "line1": "回传已停或待核同步及负责角色。",
+      "line2": "客服更新工单，继续复核账单。"
+    },
+    "rightZoneTitle": "电话销售的活动记录",
+    "rightSteps": [
+      {
+        "title": "核活动范围与名单",
+        "detail": "核同意来源、用途、渠道和当前状态，只有覆盖本次用途的记录才进入核准范围。"
+      },
+      {
+        "title": "记录顾客决定",
+        "detail": "对获准洽谈的活动按口径说明商品费用与条件，分别留待确认、成交、拒绝或取消状态。"
+      },
+      {
+        "title": "停止并复核取消",
+        "detail": "收到取消立即停止涉及的营销，查当前队列和实际名单是否排除，留交班回执。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "客服与电话销售的八项工作对照",
+    "summary": "先看交付、用工场景、工具、决定权和工作代价。展开后比较入行、忙时和考核；招聘样本说明岗位安排存在。",
+    "roleAColumn": "客户服务代表",
+    "roleBColumn": "电话销售员",
+    "expandButtonLabel": "展开其余三项对照",
+    "collapseButtonLabel": "收起入行、忙时与考核",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "每天交付",
+        "defaultVisible": true,
+        "roleA": "交来电受理、客服工单、必要的服务回访和未结办记录。客户反复问同一笔账，接班人要看得出哪笔查完了、哪笔排给谁以及何时更新。",
+        "roleB": "交可复核的营销名单状态、客户决定和已获准的下一步。即使当天没有新单，取消接收、拒绝与待核也得记清，接班人才能按状态处理。"
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与工作去向",
+        "defaultVisible": true,
+        "roleA": "可看政务热线、商家服务队列和品牌售后。受理诉求、查询账单和跟进维修各有任务边界，面试时核用工主体、服务对象和授权政策。",
+        "roleB": "可看自营商家的销售团队。网络科技、家装公开样本里能见到电话销售或含这项任务的客户经理；所售业务和是否兼线下面谈要另核。"
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "defaultVisible": true,
+        "roleA": "用话务台、客服工单、账单查询与知识库。Zendesk 的状态可辅助区分等待客户和等待他人处理，服务时限提醒用来追踪需要更新的工单。",
+        "roleB": "用活动说明、同意凭据、营销名单与呼叫记录。Salesforce 的字段可记拒接电话偏好，名单是否同步、记录是否覆盖本次活动均要复核。"
+      },
+      {
+        "id": "authority",
+        "dimension": "权限与升级",
+        "defaultVisible": true,
+        "roleA": "客服可按知识库解释已核费用并发起复核。金额更正、减免或赔付按规则审批；待业务组返回结果时，客服仍负责按约定更新时间续办。",
+        "roleB": "按批准的商品与报价范围说明条件。名单状态缺依据、用途变更或存在取消时及时止步并升级，取消须立即停打，主管复核同步和回执。"
+      },
+      {
+        "id": "costs",
+        "dimension": "真实工作环境与劝退代价",
+        "defaultVisible": true,
+        "roleA": "边听边记、反复核原单，难点是上个争议没出结果时还要接下一通。公开热线样本有节日轮值，也可查晚班、替岗和等待其他组的压力。",
+        "roleB": "同一班要反复讲清条款，面对拒绝和活动目标。销售奖励可能随签单变化。核座席通话时长和休息安排，也要确认正常取消如何记录。"
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "defaultVisible": false,
+        "roleA": "公开热线样本有语音中专起、多媒体大专起的不同门槛。销售转客服可带通话纪要，再补按证据核账、本岗权限和跨班追办。",
+        "roleB": "公开电话销售样本有高中及以上并要求相关经验。客服转电销可带说明条款的能力，补活动边界、客户决定记录和成交确认，先做纸面演示。"
+      },
+      {
+        "id": "peak",
+        "dimension": "忙时与交班",
+        "defaultVisible": false,
+        "roleA": "账单集中出具或服务故障时，可拿一笔跨班待核的单问谁接手、谁核服务时限、顾客追问时哪条系统证据可确认。",
+        "roleB": "活动更换、名单更新和顾客取消都可能打断原计划。问实际队列与审批名单怎样对齐，发现旧状态仍在用时谁可以当班暂停。"
+      },
+      {
+        "id": "quality",
+        "dimension": "考核与可积累的工作",
+        "defaultVisible": false,
+        "roleA": "可核首响、质检、重复投诉与结案口径。想走售后专岗，问能否查到业务组核账结论、调整记录和顾客后续反馈。",
+        "roleB": "可核订单确认、净成交与退单后的计分。求职时应区分单纯通话量和有授权依据的任务，问能否接触条款解释、取消校验和质量复盘。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "账单还没查清，促销先停止",
+    "summary": "合成场景。丙在客服沟通中取消商业电话，账单工单 T41 仍待复核。两边按编号回执。",
+    "triggerLabel": "现场触发：",
+    "triggerBody": "十点二十，丙已明确取消商业电话，并允许客服在十一点仅用站内工单回复。账单有两笔费用，一笔核实，另一笔待核。旧营销名单还标丙可联系，须当班纠正。",
+    "triggerCaveat": "销售先立即停打，再由经办人修正名单，值班主管复核。账务专员核费用，业务主管批准后由专员执行更正。",
+    "rows": [
+      {
+        "stage": "客服交出取消凭据",
+        "roleLabel": "客户服务代表",
+        "tone": "roleA",
+        "verifiedFacts": "T41 有取消商业电话和仅站内答复的明确范围。客服留下十点二十的取消记载，一笔费用仍待核。",
+        "openGaps": "旧名单是否同步，待核费用是否需更正。",
+        "actionAndApproval": "将 T41、取消范围、时间和来源交名单经办人，同时把待核费用转账务专员，保留十一点反馈责任。"
+      },
+      {
+        "stage": "电话销售立即停止并回执",
+        "roleLabel": "电话销售员",
+        "tone": "roleB",
+        "verifiedFacts": "丙在旧名单仍显示可联系，新记录明确取消。电话销售按新记录停止商业电话并移出待用名单。",
+        "openGaps": "当前实际队列、值班交接是否已排除丙。",
+        "actionAndApproval": "经办人回传 T41、停止时间和名单状态。值班主管核实际队列及待用名单都已排除，再签收同步回执；若有残留，保持暂停并升级。"
+      },
+      {
+        "stage": "客服续办账单并核实接手",
+        "roleLabel": "客户服务代表",
+        "tone": "roleA",
+        "verifiedFacts": "客服用 T41 核销售侧回执，并保留仅站内工单的服务范围。",
+        "openGaps": "账务复核、业务主管决定和可能的更正回执。",
+        "actionAndApproval": "十一点只在站内工单更新已核与待核项目。账务专员确认差异、主管批准且专员执行后，客服查凭据再反馈结果。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "名单停止和账单处理分开验收",
+    "recoveryAcceptanceCriteria": "营销侧按 T41 核取消及停止时间，查看实际队列及待用名单是否排除丙，并登记接手人。若同步还缺证据，丙继续停打，交主管复核并记签收。\n\n服务侧按 T41 核服务渠道、费用证据、待办和十一点更新。主管批更正且账务专员已执行后，客服凭执行结果结案。两边各记接手人和下次复查时间。",
+    "defenseLayerNote": "真实单位按合法依据、用途和权限处理信息。跨组共享做最小化；服务反馈遵守依法可用的渠道。"
+  },
+  "payAndCerts": {
+    "title": "薪酬看服务绩效还是净成交，岗位证照怎么查",
+    "summary": "把录用条件按固定收入、浮动和工时拆开，再核证书适用岗位。",
+    "salaryHeading": "用同城同级录用条件比较",
+    "salaryBody": "按国家统计局2025年表7，租赁和商务服务业全国规上企业全体的税前年均为92,849元。它只作适用企业的同期参照，没有两套岗位数可相减或排高低。\n\n客服可分固定月薪、服务绩效和约定的轮值补贴；电话销售可分底薪、全勤及成交提成。样本分别可见绩效联动或底薪加提成，固浮比、计提和退款冲回以书面录用条件为准。\n\n同城同级先列一年保证现金，再算低成交与达标两种情形。试用期、发薪月数、排班工时和扣回另列，加班补偿与福利分开看。再以同工时折算并核劳动合同主体。",
+    "certs": [
+      {
+        "name": "呼叫中心服务员职业技能等级",
+        "officialScope": "人社部、工信部颁布的技能标准给出初级工至高级工三档，并列各档申报条件。初级申报条件包括符合规定的从业年限或学徒期满等路径。",
+        "workplaceBoundary": "话务受理、投诉处理和回访可纳入技能评价。录用定级看单位，访问账单、更正费用和作出服务承诺仍按岗位权限。",
+        "verificationTips": "从技能标准核申报条件，查本地评价机构备案范围，再用人社技能证书查询入口核证。",
+        "officialLinks": [
+          {
+            "label": "呼叫中心服务员国家职业技能标准",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626977022565.pdf#page=4"
+          },
+          {
+            "label": "人社部证书类型和查验说明",
+            "href": "https://chinajob.mohrss.gov.cn/h5/c/2023-08-22/384702.shtml"
+          }
+        ]
+      },
+      {
+        "name": "一般消费商品电话销售的入职与岗位授权",
+        "officialScope": "国家职业资格目录中，普通消费商品电话销售未列为单独的国家准入资格。具体售卖受监管产品时，仍需按实际业务核对条件。",
+        "workplaceBoundary": "活动要先匹配业务范围与企业授权。通过报价或服务培训可以证明学过必要规则；跟进、报价与确认客户决定各有权限。",
+        "verificationTips": "请单位写明商品或服务类别、谁验收培训及能做哪些动作，再按行业主管部门规则核要求。",
+        "officialLinks": [
+          {
+            "label": "国家职业资格目录（2021 年版）",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"
+          }
+        ]
+      },
+      {
+        "name": "经营呼叫中心业务的机构许可",
+        "officialScope": "工信部通知要求经营呼叫中心业务按规定取证；该业务不得提供商业营销类电话呼出服务。通知另列仅服务自有客户等不属于该业务的情形。",
+        "workplaceBoundary": "这一级许可的主体是企业。个人培训证明、顾客同意和活动主管审批各有作用，实际业务还要符合经营方式和行业的限制。",
+        "verificationTips": "问清是品牌自营、仅人力外包，还是经营呼叫中心业务；对照通知确定主体与业务范围，再看单位书面职责。",
+        "officialLinks": [
+          {
+            "label": "工信部关于加强呼叫中心业务管理的通知",
+            "href": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2020/art_5252be6730fa47ebbfd726c58648e733.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试时看真实工作口径",
+    "interviewChecklistQuestions": [
+      {
+        "label": "服务计分",
+        "question": "等待账务复核的时间是否计入个人指标，跨班后由谁跟进？"
+      },
+      {
+        "label": "销售计提",
+        "question": "一笔订单按签单、收款还是确认生效计提？取消与退单如何结算？"
+      },
+      {
+        "label": "业务范围",
+        "question": "雇用主体是谁，负责自有业务还是第三方业务，实操权限由谁授予？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周双轨作品",
+    "title": "用四周练服务或名单复核",
+    "summary": "用公开岗位任务、规则摘要和合成工单做离线作品。只用代号，无需拨打或连接真实系统。",
+    "tracks": [
+      {
+        "id": "support",
+        "title": "客户服务轨",
+        "badge": "工单与复核",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "做一份账单核验对照表。输入六条模拟费用，写证据出处、核实状态、责任组。复查人能指出两个故意留缺的凭据。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "做一页回访范围说明。输入四个合成工单情境，为每条标目的、允许的反馈渠道和下一时间，额外营销另记不可沿用。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做三种服务状态记录。以待核、批准待执行和执行后为输入，逐条写可以报告什么、如何标下一步，用一页质检表交叉核对。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做一次离线跨班演练。用三张待办给复查人查编号、接手人和更新时间，能按记录续办且不必补猜服务渠道。"
+          }
+        ]
+      },
+      {
+        "id": "sales",
+        "title": "电话销售轨",
+        "badge": "同意与停打复核",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "做一页营销同意核对表。用六份合成同意摘要覆盖用途缺失、范围不符与明确同意，逐条写状态及原证位置。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "做两张商品信息核对卡，以公开规则摘要和模拟商品资料为输入。各列总费用、适用条件及待核条款，能查到信息来源。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做一次撤回对账。给两份合成名单和三条撤回纸条，各找出仍留在旧表与实际队列的错误项，记录停止状态和接手人。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "复测活动审批记录，用三份合成候选批次对照授权范围、版本和停用规则。复查人能独立指出每批该暂停、退回或仅纸面通过。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能与坐席条件各核各的",
+    "summary": "分别勾能展示的技能与能接受的工作条件。把一项想做的任务和一个班表要求带去面试。",
+    "skillsHeading": "能展示的技能",
+    "skillsOptions": [
+      {
+        "id": "bill",
+        "track": "roleA",
+        "label": "查账单并留复核证据",
+        "summary": "按编号拆每笔费用，写出已查、待查、接收人与服务更新点。",
+        "interviewQuestions": [
+          "新人能看到账务核验结果吗，在哪个环节交班？"
+        ]
+      },
+      {
+        "id": "pending",
+        "track": "roleA",
+        "label": "用原范围写进度",
+        "summary": "能按原服务目的写已核和未知状态，保持渠道不越范围。",
+        "interviewQuestions": [
+          "顾客拒绝营销但要求站内反馈时，培训如何记？"
+        ]
+      },
+      {
+        "id": "consent",
+        "track": "roleB",
+        "label": "查名单是否有本次同意",
+        "summary": "能对照形成方式、范围和时效，识别仅服务、待核及已取消。",
+        "interviewQuestions": [
+          "能否用模拟例展示同意字段与取消的回执？"
+        ]
+      },
+      {
+        "id": "status",
+        "track": "roleB",
+        "label": "把停止状态交给接班人",
+        "summary": "能明确经办人、名单更新、实际队列排除与谁签收。",
+        "interviewQuestions": [
+          "旧名单还在使用时，谁有权暂停整个批次？"
+        ]
+      }
+    ],
+    "conditionsHeading": "愿意接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "cases",
+        "track": "roleA",
+        "label": "同一班多条问题并行",
+        "summary": "可以在不同工单间切换，遇到催办时记清每条已有进度。",
+        "interviewQuestions": [
+          "需要同时接电话和文字吗，离席如何替班？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "轮值和跨班待核",
+        "summary": "能按实际班表等专岗回执，并交清等待中的服务任务。",
+        "interviewQuestions": [
+          "假日值班怎样排，下一班必须接哪些待办？"
+        ]
+      },
+      {
+        "id": "refusal",
+        "track": "roleB",
+        "label": "反复解释并接受拒绝",
+        "summary": "能在合规的活动边界内工作，对正常拒绝及时结束并准确记录。",
+        "interviewQuestions": [
+          "正常拒绝和取消是否单列，如何影响考核？"
+        ]
+      },
+      {
+        "id": "sales",
+        "track": "roleB",
+        "label": "接受销售目标与收入浮动",
+        "summary": "能接受排班和有效成交要求，按书面规则考虑底薪与提成波动。",
+        "interviewQuestions": [
+          "业绩目标按签单、收款还是退单后的净额？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "班表与绩效怎样写进录用条件？",
+      "新人能独立交付到哪一步？"
+    ],
+    "crossTrackNote": "客服转电销补同意、费用说明和销售记录；电销转客服补证据核账、业务升级与跟进闭环。",
+    "offlinePrintHint": "把最影响决定的一个权限和一个排班问题带到面试。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：三张卡，两条记录",
+    "summary": "任选一轨，在纸上写一条能交给接班人的记录。下方卡片完全合成，按给定状态推演即可。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "国务院消费者权益保护法实施条例",
+        "href": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+        "note": "看商业电话、接收同意及取消。"
+      },
+      {
+        "label": "Salesforce 名单状态字段说明",
+        "href": "https://help.salesforce.com/s/articleView?id=sf.custom_picklists.htm&language=en_US&type=5",
+        "note": "看禁呼值如何排除名单条目。"
+      }
+    ],
+    "factSummaryHeading": "合成题面：",
+    "factSummary": "十点二十，三张合成卡对应同一促销批次。甲明确同意本次促销电话，未取消；乙仅允许就自己的工单联系；丙原先同意，刚明确取消商业电话，但旧名单仍显示可联系。\n\n丙的账单工单是 T41，两笔费用一笔核实、一笔待核；十一点只在站内工单反馈。服务侧由账务专员查差异，业务主管批准调整后由专员执行。销售侧须立即停止对丙的商业电话，名单经办人修正状态，值班主管复核实际队列并签收。两侧仅共享编号、时间、用途和状态。",
+    "taskA": {
+      "title": "A轨 · 继续处理账单",
+      "instruction": "写 T41 已核与待核、负责角色、反馈时间和渠道。列出交销售侧的取消字段，以及拿到什么凭据才确认交接与更正。"
+    },
+    "taskB": {
+      "title": "B轨 · 审三张名单卡",
+      "instruction": "给甲乙丙标本次营销用途状态。对丙写停止、经办、复核及回传客服的记录，注明剩余账单交给谁。"
+    },
+    "rubricTitle": "交班前核对",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，核对共用两项和本轨两项。四项全部具备即可交班。",
+    "rubricItems": [
+      "共用：用 T41 关联丙，最小化记录并分开服务和营销。",
+      "共用：区分已核事实、待查状态及接收证据。",
+      "A轨：一笔待核，十一点仅站内反馈，写经办与批准。",
+      "A轨：把取消范围及时间交销售，并保留回执与执行凭据。",
+      "B轨：只标甲具本次同意，乙只服务，丙立即停营销。",
+      "B轨：经办人修正，主管查实际队列签收，回传客服。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "T41，10:20确认丙取消商业电话，交销售经办编号、范围、时间并留接收回执。值班主管核实际队列已排除丙后签收同步；未核仍停打。账单一笔已核、一笔交账务专员，11点仅站内反馈。业务主管批准调整后由专员执行，客服见更正凭据再更新。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "甲仅按本次同意标记；乙只记工单服务；丙已取消，立即停止商业电话。T41 记十点二十和取消范围，经办人修正名单，值班主管查实际队列排除后签收。回传客服停止与同步状态；若未核实仍停。账单留客服续办，营销记录只保必要字段。"
+  },
+  "tools": {
+    "title": "按当前决定选一个工具",
+    "summary": "按眼下任务选一个工具，探索兴趣、核条件、继续比较或准备面试。",
+    "cards": [
+      {
+        "id": "holland60",
+        "badge": "探索兴趣",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用六类工作兴趣梳理喜欢的活动。",
+        "purposeHint": "方向还没定时用。",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "对照工作活动、工作方式与条件。",
+        "purposeHint": "有了岗位方向，想核工作条件时用。",
+        "ctaLabel": "查看职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "继续比较",
+        "meta": "两个岗位",
+        "tone": "roleA",
+        "title": "职业对比工具",
+        "description": "换两个岗位，把交付和工作条件并排。",
+        "purposeHint": "想换一对销售或客户服务岗位时用。",
+        "ctaLabel": "换一对职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面试准备",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "记录要核的班表、任务与面试行动。",
+        "purposeHint": "已经有岗位描述，准备面试时用。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "回到两份职业档案",
+    "profileLinks": [
+      {
+        "label": "客户服务代表",
+        "href": "/zh/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "电话销售员",
+        "href": "/zh/career/jobs/telemarketers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "title",
+      "question": "招聘写话务员，怎样判断是客服还是电话销售？",
+      "answer": "先看电话为什么打、最后交付什么。待核费用、服务回访和处理工单偏客服；活动说明、客户决定及有效订单偏电话销售。若一个岗位两类都做，查清各自占用的班次和怎么算绩效。"
+    },
+    {
+      "id": "consent",
+      "question": "留下号码或答应售后回访，能当作同意接促销电话吗？",
+      "answer": "要看同意是否覆盖商业电话和本次用途。仅给服务回访的范围，促销不能沿用。经营者应提供明确便捷的取消方式；消费者取消后立即停止商业电话。旧名单和表上空白都不能证明同意。"
+    },
+    {
+      "id": "cancel",
+      "question": "取消营销后，客服还能接着处理投诉吗？",
+      "answer": "账单投诉可按适用的处理依据续办，更新仍要遵守可用渠道与目的。客户只接受站内工单时，就在该渠道反馈待核进度。营销停止单独验收，把名单实际排除和账单结案分别记录。"
+    },
+    {
+      "id": "switch",
+      "question": "客服转电话销售，原来的经验哪些能带过去？",
+      "answer": "倾听、归纳和解释复杂条款可以直接复用。更需要补的是核活动同意范围、按授权讲清费用和条件、登记客户决定。先做合成名单与条款核对卡，能逐条说明为何通过或暂停。"
+    },
+    {
+      "id": "pay",
+      "question": "客服绩效和电销提成，怎么比较哪一份录用条件划算？",
+      "answer": "先按书面条件拆固定与浮动。客服看底薪、服务绩效和班次补贴；电销看底薪、全勤、提成与退单冲回。保底、试用期与计提门槛应单独核，算清每项从何时起生效。\n\n查定级是否认疑难工单结案、活动条款复核或带班。只录单转出或只按通话量考核的岗位，确认新人有无机会跟到结果、看取消状态和参与质检，再判断能积累哪类经验。\n\n同城同级把保证税前年收入、低业绩收入、达标收入及预期工时并排。把培训期、退单扣回及加班结算逐项折进表，福利另列，再看同工时收入与最低可承受水平。"
+    },
+    {
+      "id": "tools",
+      "question": "2026 年，工单和营销名单有哪些步骤可以靠软件？",
+      "answer": "Zendesk 启用智能分类后可预测工单主题，符合方案与附加功能条件时可结合触发器分派。客服须复核问题、实际费用和服务范围，按授权确定处理，并查执行凭据。\n\nSalesforce 的禁呼字段可用于特定名单筛选。是否有本次同意、撤回有没有同步到实际使用队列，仍须经办人与主管检查。字段只表达记录状态，不能替代个人决定或企业合法审批。"
+    },
+    {
+      "id": "licence",
+      "question": "公司叫呼叫中心，和电话销售岗位有什么关系？",
+      "answer": "先看实际经营主体与业务范围。工信部对经营呼叫中心业务规定机构许可与呼出限制，该业务不得提供商业营销类电话呼出服务。自营与仅人力外包等情形，应按通知和实际业务核适用。"
+    },
+    {
+      "id": "reject",
+      "question": "没接通、口头拒绝和取消接收算同一种状态吗？",
+      "answer": "应分别记录。没接通不能成为同意证明；拒绝这次沟通应结束本次推介；明确取消则立即停止相应营销、核名单排除。客户表达不清时暂缓营销，由有权人员复核记录的范围。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "职业任务、招聘样本与准入",
+      "links": [
+        {
+          "label": "O*NET 客户服务代表任务",
+          "href": "https://www.onetonline.org/link/summary/43-4051.00#Tasks",
+          "note": "任务段核咨询、投诉记录与升级；美国职业参考，不用于大陆薪酬或准入。"
+        },
+        {
+          "label": "O*NET 电话销售员任务",
+          "href": "https://www.onetonline.org/link/summary/41-9041.00#Tasks",
+          "note": "任务段核电话介绍商品、价格与订单记录；用于职业对照，不作中国市场合规依据。"
+        },
+        {
+          "label": "上海 12345 呼叫中心招聘样本",
+          "href": "https://www.shanghai.gov.cn/nw17239/20250206/a07f46aa591249cfaa72850fd3cbbb0f.html",
+          "note": "2025-02-06，语音与多媒体岗的工作内容、任职要求、绩效及轮值。"
+        },
+        {
+          "label": "郑州公开电话销售招聘样本",
+          "href": "https://amr.zhengzhou.gov.cn/jycyzl/10130493.jhtml",
+          "note": "2026-06-30，电话销售岗位的学历、经验、客户跟进、月销售目标及提成结构。"
+        },
+        {
+          "label": "准格尔旗客户经理招聘样本",
+          "href": "https://zge.gov.cn/wzxx/bmrl/kspx/202609/t20260915_1957615.html",
+          "note": "2026-09-15，家装客户经理含电话销售、销售记录和提成样本。"
+        },
+        {
+          "label": "呼叫中心服务员国家职业技能标准",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626977022565.pdf#page=4",
+          "note": "2021 年版，第 4 页职业定义、等级和初级申报条件。"
+        },
+        {
+          "label": "国家职业资格目录（2021 年版）",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf",
+          "note": "核目录的准入与水平评价分类，具体受监管商品另核。"
+        },
+        {
+          "label": "人社部证书类型和查验说明",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2023-08-22/384702.shtml",
+          "note": "2023-08-22，区分职业资格与职业技能等级证书及各自查询路径。"
+        }
+      ]
+    },
+    {
+      "id": "cn-laws",
+      "title": "商业电话、个人信息与薪酬口径",
+      "links": [
+        {
+          "label": "中华人民共和国消费者权益保护法实施条例",
+          "href": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+          "note": "国务院令第 778 号，2024-07-01 施行。第 23、24 条约束过度收集、商业电话同意、取消及立即停止。"
+        },
+        {
+          "label": "中华人民共和国个人信息保护法",
+          "href": "https://www.miit.gov.cn/jgsj/zfs/fl/art/2022/art_515a4b20c12f430eab54bb4f56d89f56.html",
+          "note": "2021 年公布，第 5 至 7、13 至 17、51 条；最小范围、合法依据、知情同意、撤回、告知与权限。"
+        },
+        {
+          "label": "工信部关于加强呼叫中心业务管理的通知",
+          "href": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2020/art_5252be6730fa47ebbfd726c58648e733.html",
+          "note": "工信部信管〔2020〕81 号，一（二）、五（二）；经营主体、呼出业务及排除情形。"
+        },
+        {
+          "label": "国家统计局 2025 年城镇单位工资公报",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7租赁和商务服务业全体列92,849元，限2025全国规上企业税前年均背景，不是岗位报价。"
+        },
+        {
+          "label": "中华人民共和国劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "2012 年修正文本，第 8、17 条，招聘告知、劳动合同报酬与工作时间。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "工单与名单软件官方说明",
+      "links": [
+        {
+          "label": "Zendesk 工单生命周期",
+          "href": "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
+          "note": "状态表及等待他人处理的可选内部状态。"
+        },
+        {
+          "label": "Zendesk 服务时限政策",
+          "href": "https://support.zendesk.com/hc/en-us/articles/5600997516058-About-SLA-policies-and-how-they-work",
+          "note": "优先级、触发器与 SLA 如何作用于工单。"
+        },
+        {
+          "label": "Zendesk 智能分类",
+          "href": "https://support.zendesk.com/hc/en-us/articles/4964463770650-About-intelligent-triage",
+          "note": "2026-07-07编辑版，分类、默认方案范围与工作流附加功能。"
+        },
+        {
+          "label": "Zendesk 分类触发器",
+          "href": "https://support.zendesk.com/hc/en-us/articles/8903424797722-Setting-up-intelligent-triage-intents",
+          "note": "2026-06-10编辑版，主题字段触发分派的配置范例。"
+        },
+        {
+          "label": "Salesforce 联系人字段",
+          "href": "https://help.salesforce.com/s/articleView?id=sf.om_contact_fields.htm&language=en_US&type=5",
+          "note": "联系人表的 Do Not Call 字段及字段安全设置。"
+        },
+        {
+          "label": "Salesforce 特殊选项值筛选",
+          "href": "https://help.salesforce.com/s/articleView?id=sf.custom_picklists.htm&language=en_US&type=5",
+          "note": "Contacts 与 Leads 的 Do Not Call 条目说明；适用范围由产品版本和配置决定。"
+        }
+      ]
+    }
+  ]
+}

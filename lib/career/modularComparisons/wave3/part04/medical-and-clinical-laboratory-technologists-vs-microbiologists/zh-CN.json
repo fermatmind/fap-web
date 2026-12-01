@@ -1,0 +1,583 @@
+{
+  "pairId": "medical-and-clinical-laboratory-technologists-vs-microbiologists",
+  "locale": "zh-CN",
+  "title": "临床检验技师 vs 微生物学家：一份结果还是初稿，医院与食品质量组各看什么",
+  "shortTitle": "临床检验技师 vs 微生物学家",
+  "description": "临床检验技师核报告出具与质量记录，食品质量方向的微生物学家核批号与证据覆盖。比较签发、放行、资格、班次和薪酬。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一份资料标着“待复核”，检验技师要先找到负责审核这份记录的人；食品质量方向的微生物学家要先确定它对应哪个批号、能说明多大范围。前者帮一份临床报告走到可追踪的状态，后者把已有质量文件解释成可审阅的研究或质量材料。结果看起来相似，也不能互相补签。",
+    "roleA": {
+      "badgeTitle": "临床检验技师",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "医院检验科、医疗机构临床实验室、独立医学检验实验室",
+      "keywords": "报告签发、检验信息系统、室间质量评价、状态复核"
+    },
+    "roleB": {
+      "badgeTitle": "微生物学家",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "本页讨论微生物学家的食品质量和公开资料研究路径",
+      "keywords": "批号追溯、食品安全国家标准、文件复核、正式报告、放行责任"
+    },
+    "interviewBoundaryTitle": "面试时，把权限问具体",
+    "interviewBoundaryQuestions": [
+      "检验科的待复核、已复核和正式出具各由谁处理，首季有没有机会参与异常交接？",
+      "微生物岗究竟写科研说明、做食品质量文件还是承担法定检验？谁核报告的签章，谁在企业签放行？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字码可帮助辨认工作兴趣，岗位胜任和授权还要看证据、经验与单位分工。"
+  },
+  "topology": {
+    "title": "从一份初稿走向可以采用的证据",
+    "summary": "临床与食品各自有报告来源、版次和权限。把“写过了”“审核了”“正式报告已存在”按状态分开，才能判断资料做哪一种用途。",
+    "ariaLabel": "临床检验技师和微生物学家两条工作链",
+    "leftZoneTitle": "临床检验技师",
+    "leftSteps": [
+      {
+        "title": "从申请号找到报告链",
+        "detail": "受控的检验信息系统保留已知状态和出具时间，暂挂项需要有独立索引。"
+      },
+      {
+        "title": "对齐质量与签发",
+        "detail": "室间质量评价、室内质控和个别报告的审核不是同一个凭证。看机构书面流程。"
+      },
+      {
+        "title": "把待核找对人",
+        "detail": "交班说明已经复核的范围和缺件，诊断性报告交相应执业角色出具。"
+      }
+    ],
+    "centerZoneTitle": "两类文件的状态卡",
+    "upperBridge": {
+      "title": "临床线交状态摘要",
+      "line1": "注明范围、审核和是否正式出具",
+      "line2": "隐藏与本次沟通无关的个人信息"
+    },
+    "lowerBridge": {
+      "title": "食品质量线交批次证据",
+      "line1": "写批号、正式报告及采用范围",
+      "line2": "需要放行时转企业授权人员"
+    },
+    "rightZoneTitle": "微生物学家",
+    "rightSteps": [
+      {
+        "title": "先读批号与文件性质",
+        "detail": "把食品生产记录、第三方检验报告和团队研究摘要对应到同一批号或注明无对应。"
+      },
+      {
+        "title": "核范围和状态",
+        "detail": "引用食品安全国家标准时查适用对象和现行版本。报告状态未确定时，把文书留在待补，不当成结论。"
+      },
+      {
+        "title": "分清签章和决策",
+        "detail": "质量技术人员或研究者解释资料，依法应由检验机构出具的报告有签章要求，企业另核出厂与放行责任。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "临床检验和食品质量方向的八项对照",
+    "summary": "看现在手上的记录要回答谁的问题。默认先看交付物、工具、签审、工作环境和节奏，再看雇主、入行和转向。",
+    "roleAColumn": "临床检验技师",
+    "roleBColumn": "微生物学家",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起延伸对照",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "defaultVisible": true,
+        "dimension": "交付物",
+        "roleA": "做可追索的临床检验记录、待审清单与质量交接，能分清同一申请的多个状态。",
+        "roleB": "做食品质量文件的批号追溯、证据范围说明、公开研究整理或资料复核稿。遇到可能重复的报告先核版本。"
+      },
+      {
+        "id": "comparison-2",
+        "defaultVisible": true,
+        "dimension": "一线工具与材料",
+        "roleA": "检验信息系统、审核状态、室内质控记录、室间质量评价报告与交班记录组成材料链。采信需回到对应记录。",
+        "roleB": "批次台账、标准目录、已发布质量报告、供应商凭证和复核意见构成文书链。先核哪个适用、哪份仍是初稿。"
+      },
+      {
+        "id": "comparison-3",
+        "defaultVisible": true,
+        "dimension": "谁负责签发或放行",
+        "roleA": "技师按授权形成技术材料、记异常并送审。诊断性临床检验报告原则上由执业医师出具，乡镇机构临床实验室有明定例外。",
+        "roleB": "科研结论与正式检验报告分开。适用《食品安全法》时，法定食品检验报告要以机构和检验人签章留责；企业按制度另核出厂。"
+      },
+      {
+        "id": "comparison-4",
+        "defaultVisible": true,
+        "dimension": "真实环境与劝退代价",
+        "roleA": "状态反复更新时要长时间认真核对，而且未闭合事项可能顶着交班时限。若含夜间轮值，应问周转、支援和睡眠成本。",
+        "roleB": "食品质量岗位可能要追不同供方与多个批次。合规资料来晚时，成果考虑限制和验收，不靠把问题交给下个班逃过返工。"
+      },
+      {
+        "id": "comparison-5",
+        "defaultVisible": true,
+        "dimension": "工作节奏",
+        "roleA": "按当天报告周转与质量核查推进，接班先看未发、需复核及上下游咨询人。",
+        "roleB": "研究线按问题、阶段摘要和复核推进；工业质量线按批次、交接、现场文件与发货节点安排。面谈核你要对哪条线。"
+      },
+      {
+        "id": "comparison-6",
+        "defaultVisible": false,
+        "dimension": "雇主与去向",
+        "roleA": "可比较医院检验科及独立医学检验实验室的岗位，机构设立、报告审批和签约主体需分别核。",
+        "roleB": "可看食品微生物教研或企业质量研究。上海理工大学食品质量与安全系一则岗位同时承担本科与研究生教学及食品微生物研究。企业食品审核是相邻工作，可参考其批号追溯和质量文书，不能当成全体微生物学家的工作。"
+      },
+      {
+        "id": "comparison-7",
+        "defaultVisible": false,
+        "dimension": "入行与作品",
+        "roleA": "卫生专业技术资格、岗位学历、任职和科室授权需分开。只用模拟状态表展示交班与复核，不把患者记录作为作品。",
+        "roleB": "前述教研招聘要求食品、生物、预防医学等相关专业博士。这项条件是该岗位筛选。企业质量方向可用合成批号台账展示正式报告、审核记录与研究摘要怎样分开。"
+      },
+      {
+        "id": "comparison-8",
+        "defaultVisible": false,
+        "dimension": "转轨分水岭",
+        "roleA": "研究分析能力能帮助理解质量问题，去临床仍须核符合招聘的专业、相应技术资格及科室培训。",
+        "roleB": "临床文书规范和记录核查可转移；去食品质量方要补食品标准版本、供应商台账和出厂凭证的使用角色。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一份培训资料，为何不能把两个“未完成”一起清掉",
+    "summary": "模拟质量培训班收到临床归档摘要和食品生产文书。某处把待审核记录印成正式附件，另一处发现批号与报告版次不一致。两边分别回答哪里还需要证据。",
+    "triggerLabel": "情境起点：",
+    "triggerBody": "临床汇总有状态和审核角色；食品摘要可见批号、附件性质与归档标记。有一张沿用上期批号的复印件，两边都未核最后审批。",
+    "triggerCaveat": "培训只读合成文书，不用患者数据、设备、材料或任何真实图像。",
+    "rows": [
+      {
+        "roleLabel": "临床检验技师",
+        "tone": "roleA",
+        "stage": "定位临床待审核",
+        "verifiedFacts": "记录有状态、接收时段和已授权人员索引。",
+        "openGaps": "质控记录与正式出具凭证不能相互补位。",
+        "actionAndApproval": "技师登记缺项，指定报告复核岗核准后续审核，诊断性报告由相应有资质的执业人员出具。"
+      },
+      {
+        "roleLabel": "微生物学家",
+        "tone": "roleB",
+        "stage": "对齐食品批号",
+        "verifiedFacts": "附件标题和日期有据，批次号分别写在汇总及正式报告页。",
+        "openGaps": "一份材料何时写、是否适用新批次待确认。",
+        "actionAndApproval": "微生物学家整理文书差异，交质量负责人审阅，由授权文控人员验证版本。"
+      },
+      {
+        "roleLabel": "临床检验技师",
+        "tone": "roleA",
+        "stage": "审核后回交班",
+        "verifiedFacts": "收到现行文件可以更新已核状态。",
+        "openGaps": "有缺环时不能把全部记录写成已出具。",
+        "actionAndApproval": "技师留下未闭合范围和下一步，原记录按机构方式留存。"
+      },
+      {
+        "roleLabel": "微生物学家",
+        "tone": "roleB",
+        "stage": "补足正式报告和企业凭证",
+        "verifiedFacts": "相同品类的旧批资料可用于说明历史覆盖。",
+        "openGaps": "是否具备本批正式报告、出厂所需证明仍分开。",
+        "actionAndApproval": "研究者提交证据范围，质量负责人按职责确认，放行由企业指定角色按适用制度决定。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "两项分别需要什么凭据",
+    "recoveryAcceptanceCriteria": "临床档案看得到状态、审核人、时间和确保用途准确的签发记录。食品档案要使本批批号、材料版本和正式报告可追溯，出厂检验责任不因研究解释而消失。",
+    "defenseLayerNote": "科研人员解释材料时应区分能复查哪一批与能批准什么。只有被授权的人才能改真实状态和结论。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与岗位准入",
+    "summary": "医院、市级公共机构与食品企业的工资结构不同，同一行业统计不能代表个体聘用。",
+    "salaryHeading": "同城报价比谁的年保证、班次和项目现金更清楚",
+    "salaryBody": "国家统计局 2025 年全国城镇单位年平均工资采用单位类型与行业门类，属于代理。医院多看卫生和社会工作门类，食品厂可看制造业对应层级，统计同年同全国市场和人民币年均也无法算两岗差。若两岗本就落在同一门类和单位类型，工资表只有一套行业数，无两套职业数，不能解释为零工资差。\n\n医疗检验岗可列固定薪、班次或特殊时段补偿和科室绩效。食品质量或微生物研究岗可列固定薪、保底预期、质量项目或绩效以及到厂津贴。奖金、培训和续聘均先看书面 Offer，先问不同合同类型的权益，不把项目预估当已承诺。\n\n两份同城同级报价按全年保证税前、试用比例和奖金触发归同一格式。另列夜班、跨点、项目验收延迟和受限休息时间。分别核费用报销与可支配收入，统计局行业数只用来了解不同雇主环境。",
+    "certs": [
+      {
+        "name": "卫生资格与诊断性报告",
+        "officialScope": "卫生专业技术资格考试设临床医学检验技术初级（师）专业。诊断性临床检验报告由执业医师出具；乡、民族乡和镇的医疗机构临床实验室可以由执业助理医师出具。",
+        "workplaceBoundary": "报考、聘用、科室岗位授权与医师出具分别核，不能相互替代。",
+        "verificationTips": "查当期专业和地方审查，问实际岗位需写状态、做质量复核还是另有执业工作。",
+        "officialLinks": [
+          {
+            "label": "医疗机构临床实验室管理办法",
+            "href": "https://wjw.wuxi.gov.cn/doc/2023/02/13/3881836.shtml",
+            "note": "第12、16–22条及质量管理。"
+          },
+          {
+            "label": "2026年度卫生专业技术资格考试通知",
+            "href": "https://www.huaihua.gov.cn/wsjkw/c100587/202512/73a23312619d4460a3685c7cd0e0645c.shtml",
+            "note": "怀化市2026年样本，附件1初级（师）临床医学检验技术 207。"
+          }
+        ]
+      },
+      {
+        "name": "食品检验机构资质、报告与放行",
+        "officialScope": "食品安全法区分机构资质认定、指定检验人责任、正式签章，以及食品生产企业的出厂记录和与合格有关的要求。",
+        "workplaceBoundary": "科研工作和企业内部质量文书不凭“微生物学家”头衔签发法定报告或决定放行。",
+        "verificationTips": "按该单位承担业务向质量负责人核清机构范围、检验角色和放行签批。",
+        "officialLinks": [
+          {
+            "label": "中华人民共和国食品安全法",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6bff4ef87291497fa72949e1fc88efb5.html",
+            "note": "2025年修正，第51–52、84–86条。"
+          }
+        ]
+      },
+      {
+        "name": "食品质量方向的岗位能力",
+        "officialScope": "公开食品检验和审核文书要求可用于准备标准、批号和复核记录知识；某些职位在认证或合规体系另有能力要求。",
+        "workplaceBoundary": "来源中的食品审核员是相邻工作，并非全国微生物学家个人执业许可。",
+        "verificationTips": "先确定招聘是食品研究、企业内部质量文书还是审核服务，以目标岗位的公开条件为准。",
+        "officialLinks": [
+          {
+            "label": "食品审核岗位招聘样本",
+            "href": "https://food.nwsuaf.edu.cn/zhdt/jyxx/2be6f1775f1349938e53af74a931a6e4.htm",
+            "note": "2026年样本，仅证明文件审核和追溯的相邻任务存在。"
+          },
+          {
+            "label": "中华人民共和国食品安全法",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6bff4ef87291497fa72949e1fc88efb5.html",
+            "note": "2025年修正，第51–52、84–86条。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用书面条件核对这份岗位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "跟班补偿",
+        "question": "上夜班、节假日或临时替班如何计算，是否按实际班次数？"
+      },
+      {
+        "label": "工厂驻点",
+        "question": "是合同常驻还是按项目出差，差旅费和驻点津贴要分开核。"
+      },
+      {
+        "label": "独立交付定级",
+        "question": "质量复核、报告审阅或出厂凭证核验的角色要求是否计入晋级条件？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想练的技能，与你能接受的工作条件",
+    "summary": "先核能不能对着文书重走证据，再决定愿不愿适应班次、批次和权限限制。",
+    "skillsHeading": "核对能否做出交付",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "按状态找证据",
+        "summary": "能分开未复核、复核通过和已正式出具。",
+        "interviewQuestions": [
+          "新人能看哪些汇总？",
+          "真实复核由谁留记录？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "label": "按批号核覆盖",
+        "summary": "看得出两个报告虽同名但不是同一批。",
+        "interviewQuestions": [
+          "谁维护批号对应？",
+          "同批多个版本谁确认？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "label": "写限制不是写结论",
+        "summary": "说明当前还缺何人、何件和何口径。",
+        "interviewQuestions": [
+          "能否出研究说明？",
+          "什么要送质量负责人？"
+        ]
+      }
+    ],
+    "conditionsHeading": "核对工作方式与代价",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "持续交班",
+        "summary": "固定班与夜间班的精力消耗不同。",
+        "interviewQuestions": [
+          "高峰是什么？",
+          "跨班未结给谁？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "label": "到场与协作",
+        "summary": "多个工区或合作方可能把纸面复查延长。",
+        "interviewQuestions": [
+          "谁在现场支持？",
+          "季度计划包括多少到场？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "label": "权限分层",
+        "summary": "可能无法看到全量记录，还得写清局限。",
+        "interviewQuestions": [
+          "目标岗有何查阅范围？",
+          "哪些缺件只能由归口人补？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "你们怎样区分材料复核和报告出具？",
+      "涉及另一个质量团队时，从移交到签收要留下什么？"
+    ],
+    "crossTrackNote": "技能相似的人也可能有不同的工作条件偏好。把报告复核、批次闭环和轮值拆成三个具体问题。",
+    "offlinePrintHint": "把已有作品与待核的工作条件分别记下，便于看下一份岗位时对照。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟状态卡：还能用哪一批、哪一份报告",
+    "summary": "任选一轨看模拟质量汇总。原件只对照责任，题设不给任何临床数值、实验数据或生产操作。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "模拟 9 月 8 日北京时间 13:00—15:00，临床科室 18 份申请：正式出具 11 份、等指定岗位复核 5 份、缺状态 2 份。观察只覆盖当班，另班未知；模拟档案只计正式出具。"
+      },
+      {
+        "text": "食品台账当天同窗有 16 个批号：9 批具本批正式报告，4 批只见内部初稿，3 批未核日期。模拟汇总只计能对回本批正式报告，生产放行另有已授权角色。"
+      },
+      {
+        "text": "题设：临床审核负责人确认分类、授权技师登记；食品质量主管批准摘要使用、授权文控登记。放行和诊断性报告分别另走机构流程。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "医疗机构临床实验室管理办法",
+        "href": "https://wjw.wuxi.gov.cn/doc/2023/02/13/3881836.shtml",
+        "note": "看报告和非临床权限。"
+      },
+      {
+        "label": "中华人民共和国食品安全法",
+        "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6bff4ef87291497fa72949e1fc88efb5.html",
+        "note": "看出厂记录与法定报告。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨：临床状态复核单",
+      "instruction": "写正式出具比例、另两类的数量、时间分母及缺件。谁批准谁登记，哪些状态不应算正式出具？"
+    },
+    "taskB": {
+      "title": "B轨：食品批次材料摘要",
+      "instruction": "写可确认有本批正式报告的比例和其他状态。注明时间分母、谁批准使用和谁登记，能否据此放行？"
+    },
+    "rubricTitle": "做完后检查每轨四项",
+    "rubricPassRule": "任选一轨，通过两项共用检查及所选轨两项。",
+    "rubricItems": [
+      "共用：保留北京时间、统计分母和覆盖时期。",
+      "共用：待核状态和已知分开，写审批与授权执行。",
+      "A轨：复算 11/18 约 61.1%，5 待复核、2 缺状态。",
+      "A轨：另一班未知，审核负责人确认、授权技师登记。",
+      "B轨：复算 9/16 为 56.25%，4 初稿、3 未核日期。",
+      "B轨：质量主管批准摘要，授权文控登记，未证明可放行。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "9 月 8 日京时十三点至十五点，这班 18 份中正式出具 11 份，约 61.1%。5 份待复核，2 份缺状态，两类均不计入正式出具；上一班未知。由临床审核负责人确认分类，授权技师登记、记录欠件，不借交班单完成诊断性报告。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "9 月 8 日京时十三点至十五点，16 个批号中 9 个有对应正式报告，占 56.25%；4 个仅见初稿，3 个仍待核日期。统计只覆盖此时段台账。质量主管批准摘要使用、授权文控登记，已知报告范围不证明生产已放行。"
+  },
+  "tools": {
+    "title": "按眼下卡住的问题继续",
+    "summary": "比较记录复核、研究解释和质量管理活动；选中岗位后再核工作时间和作品。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "看看自己想做什么",
+        "ctaLabel": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "description": "分辨喜欢重复查证、分析资料还是现场复核。",
+        "purposeHint": "还在选方向时使用。"
+      },
+      {
+        "id": "career94",
+        "badge": "已挑出方向",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "对照工作方式和条件",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "description": "看自己能否接受医院班次或工区批次节奏。",
+        "purposeHint": "候选明确后使用。"
+      },
+      {
+        "id": "c1",
+        "badge": "名单还有第三岗",
+        "meta": "职业对比",
+        "tone": "roleA",
+        "title": "换一对职业继续看",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare",
+        "description": "换成食品质量工程或医学研究的相关岗位做对照。",
+        "purposeHint": "继续缩小岗位时使用。"
+      },
+      {
+        "id": "c2",
+        "badge": "准备聊具体岗位",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "留下可用的面试记录",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "description": "记下源材料、出具、授权和签收的四个问题。",
+        "purposeHint": "面试前使用。"
+      }
+    ],
+    "profileLinksLabel": "回看这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "临床检验技师",
+        "href": "/zh/career/jobs/medical-and-clinical-laboratory-technologists"
+      },
+      {
+        "label": "微生物学家",
+        "href": "/zh/career/jobs/microbiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision-1",
+      "question": "微生物学家能出临床检验报告吗？",
+      "answer": "仅靠研究头衔不能。非临床实验室不能向临床出具临床检验报告；医疗机构的诊断性报告有执业出具规定。食品质量研究的摘要和法定食品检验报告也分别核材料和签章。"
+    },
+    {
+      "id": "decision-2",
+      "question": "医院检验和食品质量 Offer 如何比收入？",
+      "answer": "各自先拆底薪、绩效、科室轮值或工区驻点，支付条件看书面 Offer。谈定级看是否负责质量复核、追溯判断与实际授权；如果只抄报表而不碰到主要交付，问清成长路线。同城同级用年保证、试用、班次、旺季补偿和报销另列后再比较。"
+    },
+    {
+      "id": "decision-3",
+      "question": "食品文件上标“正式”可以直接放行吗？",
+      "answer": "先核是不是这批、是不是适用该范围、是不是有效报告。企业负责人仍按批准程序确认放行。研究摘要可帮助定位缺件，不能取代出厂记录和组织决策。"
+    },
+    {
+      "id": "decision-4",
+      "question": "2026 年工具或 AI 能把初稿变成正式报告吗？",
+      "answer": "Excel 的 COUNTIF 可按已给状态汇总，清单可检查缺字段，批准的文本工具可以整理非敏感备注。现行版本、批号真实性和报告是否具备所需签章仍由人核，名称更工整不会改变权限。"
+    },
+    {
+      "id": "decision-5",
+      "question": "质量工作和微生物研究有什么交集？",
+      "answer": "可都需要识别证据范围、标准版本和结果限制。食品质量工作偏闭合当前有编号的材料，研究工作偏查某类问题可从材料得到什么结论。用人单位怎样分两者看招聘交件。"
+    },
+    {
+      "id": "decision-6",
+      "question": "没进过检验科，能用食品经历转岗吗？",
+      "answer": "食品质量能证明你的追溯与文书意识；申请临床岗位要另外核相应招聘专业、资格和机构带教。面试可以展示完全合成的状态记录，说明遇到缺件时会找到谁。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "china-mainland",
+      "title": "中国大陆原始资料与适用范围",
+      "links": [
+        {
+          "label": "医疗机构临床实验室管理办法",
+          "href": "https://wjw.wuxi.gov.cn/doc/2023/02/13/3881836.shtml",
+          "note": "第12、16–22条及质量管理。"
+        },
+        {
+          "label": "2026年度卫生专业技术资格考试通知",
+          "href": "https://www.huaihua.gov.cn/wsjkw/c100587/202512/73a23312619d4460a3685c7cd0e0645c.shtml",
+          "note": "怀化市2026年样本和附件目录。"
+        },
+        {
+          "label": "中华人民共和国食品安全法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6bff4ef87291497fa72949e1fc88efb5.html",
+          "note": "2025年修正，第51–52、84–86条。"
+        },
+        {
+          "label": "食品审核岗位招聘样本",
+          "href": "https://food.nwsuaf.edu.cn/zhdt/jyxx/2be6f1775f1349938e53af74a931a6e4.htm",
+          "note": "2026年样本，仅证明文件审核和追溯的相邻任务存在。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "全国行业工资代理。"
+        },
+        {
+          "label": "Excel COUNTIF 官方帮助",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/use-the-countif-function-in-microsoft-excel",
+          "note": "按状态计数能力。"
+        },
+        {
+          "label": "国家卫计委医学检验实验室设置与管理通知",
+          "href": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2016/12/20161221143101330.pdf#page=9",
+          "note": "仅独立设置的医学检验实验室。"
+        },
+        {
+          "label": "上海理工大学食品质量与安全系教研招聘",
+          "href": "https://rc.usst.edu.cn/2026/0506/c8947a361041/page.htm",
+          "note": "岗位性质、食品微生物方向、教学科研职责和博士学位要求。仅为一个雇主的在源样本，不外推。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天纸面作品",
+    "title": "四周纸面小档案：一份报告与一张批次卡",
+    "summary": "公开原件支持报告治理及追溯练习。模拟输入只用状态和文书，一周一步有独立复核点。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "临床检验技师",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "用公开报告原件做状态卡，分登记、复核和出具，逐个写在纸面能看见的特征。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "做一份两班组交接稿，两张记录有不同项目编号，审阅能区分证据已齐和仍待核。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做室间质量评价与当班审核的关系图，附哪些结论不能从评价报告外推，验收举一例。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做一页质量复查档案，留旧版和更正时间，读者按索引可找出三份证据。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "微生物学家",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "做模拟批号台账，预设六个批次的报告与凭证，标一份批号与日期不符的记录。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "用食品标准目录做法规索引，只列类别、版次与适用，不附任何实验方法。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做两种正式报告凭证的审核清单，对照法定责任和企业内部留痕两个层级。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做批次复核备忘录，说明正式报告、内部初稿和待确认文件的下一步，保留放行空项。"
+          }
+        ]
+      }
+    ]
+  }
+}

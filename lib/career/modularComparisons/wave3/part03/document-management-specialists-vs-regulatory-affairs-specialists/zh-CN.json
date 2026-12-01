@@ -1,0 +1,648 @@
+{
+  "pairId": "document-management-specialists-vs-regulatory-affairs-specialists",
+  "locale": "zh",
+  "title": "文档管理专员 vs 法规事务专员：文件已经批准，为什么申报包还是不能递交？",
+  "shortTitle": "文档管理专员 vs 法规事务专员",
+  "description": "用器械申报资料和退回补正场景区别文档管理专员与法规事务专员，附岗位、计薪、证照与试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一份检验报告，文控看它有没有进本批受控目录，注册专员看它的型号和版本能不能支持这次申报。前者交付能从编号追到原件的目录和变更记录，后者交付按事项编成的材料包、引用表与补正跟踪。一个适合喜欢搭资料秩序、处理版本例外的人，一个适合愿意读法规和技术证据、把附件错误追到责任部门的人。两个方向都可能碰器械文件，也分别有其他业务场景。",
+    "roleA": {
+      "badgeTitle": "文档管理专员",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "文档控制、数字档案与项目资料岗位可作为找工入口",
+      "keywords": "元数据、检索与受控版本"
+    },
+    "roleB": {
+      "badgeTitle": "法规事务专员",
+      "riasecLabel": "霍兰德 CEI",
+      "aliases": "公开产业目录可见注册事务专员和法规注册工程师样本",
+      "keywords": "材料编排与法规跟踪"
+    },
+    "interviewBoundaryTitle": "面试时核对交付物",
+    "interviewBoundaryQuestions": [
+      "请展示一个跨阶段都能查回的文件版本，以及系统迁移或过期版本如何处理。",
+      "法规条目变了或收到补正时，我是否负责写原因、重编附件，还是仅整理既有文档？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三来自费马职业兴趣的六维向量排序，用于描述活动偏好。胜任力、任职资格与实际录用另行核对。"
+  },
+  "topology": {
+    "title": "同一附件的两条查验链",
+    "summary": "文控把文件接得到、找得回、读得开做成记录。法规事务专员围绕一项具体申请，把产品型号、适用范围和申报要求绑定到不同附件。",
+    "ariaLabel": "文档管理专员与法规事务专员工作流",
+    "leftZoneTitle": "文档管理专员",
+    "leftSteps": [
+      {
+        "title": "收文件",
+        "detail": "确认形成者与原始编号"
+      },
+      {
+        "title": "分版本",
+        "detail": "记录批准状态、归档元数据"
+      },
+      {
+        "title": "做索引",
+        "detail": "按授权发布并保存追溯线索"
+      }
+    ],
+    "centerZoneTitle": "附件索引",
+    "upperBridge": {
+      "title": "文控提供底本",
+      "line1": "列出批准状态和源文件位置",
+      "line2": "保留分发和替代关系"
+    },
+    "lowerBridge": {
+      "title": "法规反馈缺件",
+      "line1": "按事项列缺口和责任部门",
+      "line2": "收到新版再核材料适用范围"
+    },
+    "rightZoneTitle": "法规事务专员",
+    "rightSteps": [
+      {
+        "title": "找清单",
+        "detail": "辨是首次、变更或延续"
+      },
+      {
+        "title": "配证据",
+        "detail": "逐项检查报告和附件引用"
+      },
+      {
+        "title": "跟补正",
+        "detail": "列责任人和生效版本"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看两种文件工作",
+    "summary": "审计说找不到批准记录时，重点是版本链。收到补正要求说报告型号与申请表不一致时，重点是申报证据。两种问题的纠错动作和转行准备各有一套。",
+    "roleAColumn": "文档管理专员",
+    "roleBColumn": "法规事务专员",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "交付物",
+        "roleA": "一份目录能用文件号定位原件、展开元数据、追到修订记录。迁移时另交差错表和处理结果，归档时附检测及移交记录。",
+        "roleB": "一份材料包能逐条标记清单要求、引用到产品技术要求或检验报告，补正表可追到缺口、来源部门及递交版本。团队复核时这两份材料互相定位。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "电子档案管理系统、办公自动化归档接口、质量文控平台和文件版本差异比对。处理扫描件时把页数、附件、分类等要素逐个核完再入库。",
+        "roleB": "国家药监局办事指南、立卷审查清单、版本差异比对和电子申报系统。资料整理之前先定位本次事项，否则看到一份旧表很容易套错。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "处理存量档案时可能连续在屏幕上查重复件、破损附件和遗失元数据。需要和形成部门反复确认时，大量时间花在说清缺什么，凭感觉补写会增加追溯风险。",
+        "roleB": "材料准备与回复取决于研发、检测和质量等部门提供证据。遇到截止日前仍缺附件的项目要持续沟通并上报，时间压力可能集中在递交或补正阶段。",
+        "defaultVisible": true
+      },
+      {
+        "id": "boundary",
+        "dimension": "签审与提交",
+        "roleA": "按授权登记、发布或做移交，批准与确认依据组织制度，文档系统的编辑权不等于内容签审权。归档时相关责任人确认检测结果。",
+        "roleB": "制作、检查并按授权递交资料，申请人或备案人承担资料真实性责任，审评及审批由相应机构负责。补正要求要和材料责任方一起确认。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与入行分水岭",
+        "roleA": "档案技术岗可看专业、职称及系统迁移要求，制造文控可带发布记录和操作权限案例。行政助理的收文经验若能展示索引与追溯，可以转成入行证据。",
+        "roleB": "器械招聘样本有本科加注册实务经历，也有校园注册工程师岗位要求相关专业硕士。已有产品或质量经验，可准备一份器械附件映射证明能读技术资料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "industry",
+        "dimension": "雇主与行业节奏",
+        "roleA": "组织档案部门、文控部门及需要交工程档案的单位可设这类职责。岗位可能对接日常审批、工程移交或整批迁移三种节奏，招聘词相同也要问清。",
+        "roleB": "器械制造、注册代理或其他受监管业务各有业务线。器械注册环节有首次申报、上市后变更、延续与审评补正，资料种类及负责人要随事项列清。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "能否跨到下一岗",
+        "roleA": "有了文控经历，先拿版本差异、批次追踪和整改闭环证明执行力。转注册事务要补判断哪条规则适用、报告支持哪项主张，以及怎么处理跨部门意见。",
+        "roleB": "积累一项完整业务，可以保留脱敏附件地图和补正逻辑，再往产品或事项独立负责走。转文控要单独补分类、访问控制和迁移验收。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "补正到达后，先区分版本冲突与证据缺口",
+    "summary": "一家模拟器械企业整理一次首次注册申报的补正回复。两个报告都能打开，状态和覆盖的器械型号却不同。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "审评意见请补足型号乙的报告依据。受控报告只覆盖型号甲，拟补充报告包含型号乙但还在复核。申报索引原先误把受控报告标为覆盖甲乙。",
+    "triggerCaveat": "模拟公司授权材料负责人确认报告，申请人指定人员递交补正。文控和法规专员各按权限完成内部动作，监管方判断补正是否充分。",
+    "rows": [
+      {
+        "stage": "查底本",
+        "roleLabel": "文档管理专员",
+        "tone": "roleA",
+        "verifiedFacts": "找到受控报告及其唯一文档号，并标注已登记型号。",
+        "openGaps": "草稿何时完成技术复核？",
+        "actionAndApproval": "提交版本差异给材料负责人，按授权状态维护清单。"
+      },
+      {
+        "stage": "查要求",
+        "roleLabel": "法规事务专员",
+        "tone": "roleB",
+        "verifiedFacts": "审评意见索要乙型号，现行报告与索引内容错配。",
+        "openGaps": "草案是否支持乙型号，技术结论待确定。",
+        "actionAndApproval": "写补正对照表和回复草案，请负责报告的部门核实覆盖范围。"
+      },
+      {
+        "stage": "收新件",
+        "roleLabel": "法规事务专员",
+        "tone": "roleB",
+        "verifiedFacts": "确认后新版报告与索引都指向乙型号的页。",
+        "openGaps": "尚待正式提交确认和后续审评结论。",
+        "actionAndApproval": "文控按授权登记，法规专员交附件包，申请人的获授权人员作正式递交。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接完成的验收条件",
+    "recoveryAcceptanceCriteria": "报告出处、版本、覆盖型号及引用页一致，文控登记并连回源文件，法规专员检查索引和回复均改正；材料负责人确认后由申请人授权人员递交。",
+    "defenseLayerNote": "补正可能要求更多证明。收到新意见时按意见项记录对应原文件、缺件和处理状态，重新核适用范围。"
+  },
+  "payAndCerts": {
+    "title": "两种专员的工资项与任职证据",
+    "summary": "做表格的两个人可能被分在不同职系。要比较的是实际工作与考核归属，比如档案移交数量、质量检查或器械材料能否站得住。",
+    "salaryHeading": "同一制造业门类只有行业参考值",
+    "salaryBody": "国家统计局2025年全国城镇单位分行业年平均工资是行业代理。制造业非私营单位113,594元、私营单位76,055元，均为同期全国人民币元每年，统计对象分别属于两类单位。若两岗都在器械制造业，行业统计没有两套岗位数，相减不能算出两类专员的工资差，也不能当作同城入职报价。\n\n文控可按固定月薪、归档或体系工作绩效、现场补贴列项。法规专员可按固定月薪、项目绩效和承担递交、补正的范围列项，注意完成内部包与正式审评结果是两个不同节点。实际固浮比、项目奖金及兑现条件以书面 Offer 为准。\n\n拿同城同级报价算第一年和第二年。第一年把试用折扣、保底薪数、确定补贴与预计工时单列；第二年把兑现要求与可转岗技能单列。一次性入职补贴、培训报销或实际交通费用不要当稳定固定工资计入两年。",
+    "certs": [
+      {
+        "name": "档案系列职称",
+        "officialScope": "档案专业体系分管理员、助理馆员、馆员、副研究馆员与研究馆员。",
+        "workplaceBoundary": "是专业评价及相应聘用的依据之一。文控岗位操作、归档确认和发放仍按本单位授权。",
+        "verificationTips": "对照所在地当期通知的年限、学历和聘用适用范围。",
+        "officialLinks": [
+          {
+            "label": "档案专业人员职称制度改革指导意见",
+            "href": "https://www.saac.gov.cn/daj/tzgg/202004/0fa809785abb4c8492d9e6338f93d8b3.shtml",
+            "note": "档案专业层级与岗位聘用边界"
+          },
+          {
+            "label": "2026年档案系列中、初级职称评审通知",
+            "href": "https://www.saac.gov.cn/daj/tzgg/202607/b3d1572c363f4dde81492c7fe2581ed9.shtml",
+            "note": "特定年度和组织范围的申报实例"
+          }
+        ]
+      },
+      {
+        "name": "注册与备案主体、递交权限",
+        "officialScope": "申请人或备案人对所提交资料的真实性负责。",
+        "workplaceBoundary": "注册专员可以编辑、内部复核及按授权办理，行政决定由主管部门作出。",
+        "verificationTips": "核申报事项指南、企业授权委托和账号权限分别给谁。",
+        "officialLinks": [
+          {
+            "label": "市场监管总局《医疗器械注册与备案管理办法》",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_568880e3ee344c45b38d073bba1c53ad.html",
+            "note": "申请人责任及变更注册、备案与其他变化的边界"
+          },
+          {
+            "label": "国家药监局第二类、第三类医疗器械变更备案",
+            "href": "https://zwfw.nmpa.gov.cn/web/taskview/11100000MB0341032Y100207205300001",
+            "note": "办事范围、材料目录与电子申报渠道"
+          }
+        ]
+      },
+      {
+        "name": "质量体系内审培训",
+        "officialScope": "苏州雇主相关样本列有内审员证书要求，新版生产质量规范另规定企业的体系和培训要求。",
+        "workplaceBoundary": "招聘偏好不等同于个人持证即可代表申请人，也不等同于行政准入。",
+        "verificationTips": "看职位公告是否列必备，并查单位安排审核、培训的适用条款。",
+        "officialLinks": [
+          {
+            "label": "国家药监局2026年施行的新版生产质量管理规范",
+            "href": "https://www.jxln.gov.cn/lnxxxgk/zcwjscbqt/202603/188c1c7f135b473c8744a022da66b9f5.shtml",
+            "note": "国家药监局公告及正文，地方政府转载"
+          },
+          {
+            "label": "苏州工业园区产业紧缺人才专业目录",
+            "href": "https://qytt.sipac.gov.cn/ecobrain/epservice/ndaservplat/Apps/kernel/index.php?s=%2FUpload%2FdownFileEx%2Fid%2FbdFxEHBNkkNsYIFCieqIPg",
+            "note": "2023 年注册事务专员及法规注册工程师样本，仅说明任务及偏好"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿书面条款对照",
+    "interviewChecklistQuestions": [
+      {
+        "label": "项目奖",
+        "question": "补正回复已获企业确认但审评还在进行，奖金落在哪个周期？"
+      },
+      {
+        "label": "职责等级",
+        "question": "初级岗位可以编整套索引，还是只依照样表整理附件？"
+      },
+      {
+        "label": "工时",
+        "question": "交件失败或临时补正须加班时，记录、调休或补贴怎样核算？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周作品，分别做一套可追溯库与申报包",
+    "summary": "完全使用公开文本和自编编号。把任务原件、检查规则、授权边界和作品结果放在同一份作品说明里。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "文档管理专员",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从电子档案管理办法选三项文档与元数据要求。为五份自写说明文建分类树，交一张可按资料号查回标题和形成时间的目录。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "从机关电子档案管理标准练移交。给模拟批次手动植入附件丢失、空白元数据和一项错目录，交完整性检查表，第三人能找到全部错误。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "对照档案行业标准目录选业务系统归档的规范入口，画字段从表单到归档目录的映射。给两个无法对齐的字段写人工处理方式。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "依据新版器械质量管理规范的文件要求创建工作说明书的改版日志。保留前后件和发放名单，测试清单能从新版逆查批准、旧版及收件对象。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "法规事务专员",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从注册申报资料要求分别抽技术要求、检验报告和申请表，做模拟附件索引。将全部链接回公示目录并记录哪些字段需要向材料部门确认。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "选首次注册，按公告附件五做两张表：一张列各章可复用的核对项，一张列首次申报非临床资料的三项要求。每项写原件位置和适用前提。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "用办法中的注册、变更及延续框架给自编器械场景做三条分支。每条输入不同，标记适用程序待查项、文件拥有者与目标交接人。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "按官网公开材料目录做一份补件修订包。编三个引用异常分别交给申请表、报告和附件三位负责人，复核后输出一页能逐项追到闭环证据的记录。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用招聘描述核对岗位",
+    "summary": "同样喜欢用表格，比较你更擅长修正版本流向，还是把技术证据接到适用规则。也看职位是否给新员工接触上下游。",
+    "skillsHeading": "看你能交什么",
+    "skillsOptions": [
+      {
+        "id": "lineage",
+        "track": "roleA",
+        "label": "从目录追原件",
+        "summary": "独立做一次编号、源部门和修订日期核对。",
+        "interviewQuestions": [
+          "谁检查归档索引错误如何纠正？"
+        ]
+      },
+      {
+        "id": "migration",
+        "track": "roleA",
+        "label": "发现迁移异常",
+        "summary": "练定位重复编号、缺附件、错归类。",
+        "interviewQuestions": [
+          "迁移前后按哪些维度核对？"
+        ]
+      },
+      {
+        "id": "check",
+        "track": "roleB",
+        "label": "把要求映射到附件",
+        "summary": "把三个材料点与证据位置、型号、适用日期绑定。",
+        "interviewQuestions": [
+          "本岗是否必须判断适用要求和缺口？"
+        ]
+      },
+      {
+        "id": "response",
+        "track": "roleB",
+        "label": "把一次补正拆成行动单",
+        "summary": "写明补正问题、材料拥有者和复核日期。",
+        "interviewQuestions": [
+          "谁能认定材料已经足以回应？"
+        ]
+      }
+    ],
+    "conditionsHeading": "看你愿意接受什么",
+    "conditionsOptions": [
+      {
+        "id": "time",
+        "track": "roleA",
+        "label": "愿意做重复精读",
+        "summary": "用一批模拟历史文件测自己能否连续查验。",
+        "interviewQuestions": [
+          "岗位主要做新文档还是迁移存量？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleA",
+        "label": "接受资料移交节点",
+        "summary": "如果职位涉及纸档和现场，核收件、扫描和跨部门签字的安排。",
+        "interviewQuestions": [
+          "会到车间或施工点收件吗？"
+        ]
+      },
+      {
+        "id": "chase",
+        "track": "roleB",
+        "label": "愿意追三类证据人",
+        "summary": "日常协作依赖技术负责人、质量部门和申报复核人。",
+        "interviewQuestions": [
+          "无法按时获得报告时谁确定缓报？"
+        ]
+      },
+      {
+        "id": "deadline",
+        "track": "roleB",
+        "label": "接受补正节点集中",
+        "summary": "先了解文书回复与其他项目并发时的协作及休息安排。",
+        "interviewQuestions": [
+          "审评补正遇到假期，谁值守收件？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请展示一个跨阶段都能查回的文件版本，以及系统迁移或过期版本如何处理。",
+      "法规条目变了或收到补正时，我是否负责写原因、重编附件，还是仅整理既有文档？"
+    ],
+    "crossTrackNote": "分别记录能做的任务与能接受的条件。把一条技能证据和一条未确认条件带到下一次面试。",
+    "offlinePrintHint": "可打印清单，在每项旁边记下证据、联系人与确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟把报告放回申报索引",
+    "summary": "任选一轨，先用纸笔写一张交接单，再展开核对。药监局公告的首次注册附件提供材料结构，以下材料已经列出全部题设条件。全程离线阅读或抄写。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "国家药监局医疗器械注册申报资料要求",
+        "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202307/t20230721_3204148.html",
+        "note": "国家药监局公告和附件，北京市政府转载"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "一家模拟器械企业为同一器械的甲、乙型号整理首次注册资料。公开目录作为材料结构参考，内部拟编的索引有三行：技术要求由研发负责、检验报告由质量部门负责、申请表由法规团队负责。前两项可问材料拥有者，表格整理不得直接改写报告。\n\n技术要求版本二为批准版且包含甲乙。检验报告版本一为批准版，仅覆盖甲。版本二覆盖甲乙但仍待质控复核。此前索引已把版本一写为覆盖甲乙。题设规定质量负责人确认最终报告，授权文控登记，法规专员编更正索引，申请人指定人员提交。两型号覆盖、状态及索引一致后才交授权人员。",
+    "taskA": {
+      "title": "文控轨 · 写版本交接条",
+      "instruction": "写三件事：现行版本和范围、草案和缺口、怎么拿到批准结果再登记。注明旧索引中哪句话不能继续保留，并告诉接件人何时才可转送递交。"
+    },
+    "taskB": {
+      "title": "法规事务轨 · 写补正关联表",
+      "instruction": "把两项专业材料分别与型号覆盖关联，找出错配与补件责任方。写清报告谁确认、文控怎么登记以及在什么条件下由谁递交材料。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：区分已批准的报告版本一仅覆盖甲和未复核的版本二。",
+      "共用：质量负责人确认，授权文控登记。两型号覆盖、状态及索引一致后由申请人指定人员递交。",
+      "A轨：明确技术要求批准版和范围，并指出需改正旧索引的位置。",
+      "A轨：描述旧版或登记动作怎样留下版本链。",
+      "B轨：把两项材料与覆盖型号分别对应。",
+      "B轨：补件交给质量部门，并写出复核后更正索引的动作。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "技术要求版本二是甲乙批准版。检验报告版本一已批准但仅覆盖甲，索引中的甲乙覆盖要撤回。版本二含甲乙，但仍需质量负责人复核确认。经获授权文控登记后，核定报告版本、两型号覆盖和索引一致，再交申请人指定人员提交，旧版留痕。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "技术要求二版已批准，覆盖甲乙。检验报告一版已批准，仅覆盖甲，旧索引错写甲乙；二版覆盖甲乙，待质控复核。请质量部门复核，质量负责人确认报告后由授权文控登记。我更正索引，核两型号覆盖、报告状态及索引一致后，由申请人指定人员递交。"
+  },
+  "tools": {
+    "title": "选一个下一步工具",
+    "summary": "希望继续比较不同领域时，可以先翻两个档案，留意文件系统、技术资料与法规三个关键词，再选择适合当下的工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣六维",
+        "meta": "方向未定",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "先梳理你愿意反复做的活动，用兴趣代码缩小职业探索范围。",
+        "purposeHint": "想先弄清自己偏好什么活动",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "职业测试",
+        "meta": "工作偏好",
+        "tone": "roleB",
+        "title": "职业测试 94",
+        "description": "已有目标岗位时，看看其中的工作方式和条件与你的偏好是否相符。",
+        "purposeHint": "想核对工作活动、工作方式与条件",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "更换候选",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "有第三个候选职业时，挑两岗并排查看任务和条件。",
+        "purposeHint": "已有另一个要比较的职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记下可验证的证据、还缺的材料和下一场面试要问的问题。",
+        "purposeHint": "已经有岗位信息，需要记录行动",
+        "ctaLabel": "填写探索记录",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "文档管理专员",
+        "href": "/zh/career/jobs/document-management-specialists"
+      },
+      {
+        "label": "法规事务专员",
+        "href": "/zh/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "法规专员跟文控如何判断哪份合同划算？",
+      "answer": "同城同级时，先选现金项写清楚的报价。把文控固定薪、质量绩效、档案整批交付奖励，或法规固定薪、递交节点奖和认可的加班补贴分开看；具体固浮比以书面 Offer 为准。职级校准时分别要求举证系统迁移和一次完整材料答复由谁独立负责。避开只能重命名文件或只跑签字的职位，确认是否有归档验收或事项编排职责。试用期、保底月数、项目奖触发与补贴按同比口径折成年总额。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年档案工具与 AI 能自动帮忙做材料吗？",
+      "answer": "可先让工具辅助索引、标记差异、列候选缺项。现行归档要求包含负责人员确认，法规专员还须核原件、适用要求、型号和报告覆盖的实际含义。用授权工具整理公开文书后，还要把生成内容逐条贴回原始附件；真实申报资料不要放入企业未批准的工具。"
+    },
+    {
+      "id": "docs",
+      "question": "文件进系统就是完成归档了吗？",
+      "answer": "进入工作资料库只证明收件。若属于归档范围，还须按组织规则验收分类、保管期限、元数据、完整性和内容可读性，再由相关责任人确认。归档结果能日后追查，与当前生产能否使用该版文件是两项可分别问清的责任。"
+    },
+    {
+      "id": "special",
+      "question": "两类专员都要会医疗器械法规吗？",
+      "answer": "器械注册岗要理解申报事项与技术依据。制造文控要知道公司质量文件怎么批准和发放，特别是哪些文书能给生产现场使用；做工程项目档案或机构数字档案可另有流程。看招聘描述时找文件生命周期和产品监管程序的具体动作。"
+    },
+    {
+      "id": "transition",
+      "question": "档案专业转注册，最能证明准备到哪里？",
+      "answer": "适合先做一份模拟附件地图，再投能跟随完整申报流程的位置。用公开原件把三个附件写到同一产品的相应要求，注明哪个信息要找研发确认，说明自己会处理差异。涉及签名、技术证据及授权的真实材料要遵守保密和资格边界。"
+    },
+    {
+      "id": "deficiency",
+      "question": "收到补正后，先追谁？",
+      "answer": "先区分监管意见要求哪一种证据，再回企业分工。若错在索引格式，法规专员可以编修索引并交复核；若错在报告覆盖范围，报告责任部门核证据，文控按规定维护新旧记录。两步闭环后再按授权交接正式材料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "documents",
+      "title": "电子归档、元数据与职称",
+      "links": [
+        {
+          "label": "国家档案局《电子档案管理办法》",
+          "href": "https://www.saac.gov.cn/daj/xzfgk/202412/41b270e9dfc44f48a09adcc5f4fe8296.shtml",
+          "note": "组织归档范围、元数据、检测及责任人确认"
+        },
+        {
+          "label": "《中华人民共和国档案法实施条例》",
+          "href": "https://app.www.gov.cn/govdata/gov/202401/25/511536/article.html",
+          "note": "电子档案系统衔接与归档要求"
+        },
+        {
+          "label": "国家档案局等《政务服务电子文件归档和电子档案管理办法》",
+          "href": "https://www.saac.gov.cn/daj/daxxh/202401/dc736a6b39e74868bf63e4a33d71269f.shtml",
+          "note": "仅适用政务服务，按办件与元数据归档"
+        },
+        {
+          "label": "国家档案局档案行业标准目录",
+          "href": "https://www.saac.gov.cn/daj/hybz/dabz_list.shtml",
+          "note": "含电子单套、ERP 文件归档等规范"
+        },
+        {
+          "label": "档案专业人员职称制度改革指导意见",
+          "href": "https://www.saac.gov.cn/daj/tzgg/202004/0fa809785abb4c8492d9e6338f93d8b3.shtml",
+          "note": "档案专业层级与岗位聘用边界"
+        },
+        {
+          "label": "2026年档案系列中、初级职称评审通知",
+          "href": "https://www.saac.gov.cn/daj/tzgg/202607/b3d1572c363f4dde81492c7fe2581ed9.shtml",
+          "note": "特定年度和组织范围的申报实例"
+        },
+        {
+          "label": "档案行业电子文件、电子档案管理标准原件",
+          "href": "https://www.saac.gov.cn/daj/tzgg/202011/c21324009e7e44b5ba8e140ebeb22507/files/88569c74a2454cb2b34b2e41edf8f242.pdf",
+          "note": "机关档案系统、移交、迁移和检测示例"
+        },
+        {
+          "label": "国家档案局《企业档案管理规定》",
+          "href": "https://www.saac.gov.cn/daj/xzfgk/202309/12176c4c839b4d8cb972724d67f10b37.shtml",
+          "note": "企业档案形成、归档验收和交接要求"
+        },
+        {
+          "label": "大余县制造业招工信息中的文控岗位",
+          "href": "https://www.jxdy.gov.cn/dyxxxgk/c145429gg/202606/c957d55652424130875c7919a6526fb2.shtml",
+          "note": "赣州制造业文控岗位存在样本"
+        }
+      ]
+    },
+    {
+      "id": "regulatory",
+      "title": "医疗器械注册资料和岗位样本",
+      "links": [
+        {
+          "label": "市场监管总局《医疗器械注册与备案管理办法》",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_568880e3ee344c45b38d073bba1c53ad.html",
+          "note": "申请人责任及变更注册、备案与其他变化的边界"
+        },
+        {
+          "label": "《医疗器械监督管理条例》",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_70607fc4160041a383e68ff6bfb2826f.html",
+          "note": "注册备案主体、申请资料及变更原则"
+        },
+        {
+          "label": "国家药监局医疗器械注册申报资料要求",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202307/t20230721_3204148.html",
+          "note": "国家药监局公告和附件，北京市政府转载"
+        },
+        {
+          "label": "国家药监局医疗器械首次注册申报资料要求及说明",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202307/W020230721536493134162.doc",
+          "note": "第 121 号公告附件五，含首次注册的监管信息、非临床资料等章节。"
+        },
+        {
+          "label": "国家药监局第二类、第三类医疗器械变更备案",
+          "href": "https://zwfw.nmpa.gov.cn/web/taskview/11100000MB0341032Y100207205300001",
+          "note": "办事范围、材料目录与电子申报渠道"
+        },
+        {
+          "label": "国家药监局2026年施行的新版生产质量管理规范",
+          "href": "https://www.jxln.gov.cn/lnxxxgk/zcwjscbqt/202603/188c1c7f135b473c8744a022da66b9f5.shtml",
+          "note": "国家药监局公告及正文，地方政府转载"
+        },
+        {
+          "label": "国家药监局生产质量管理规范检查指导原则",
+          "href": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20260915163938138.html",
+          "note": "新版实施及检查衔接"
+        },
+        {
+          "label": "苏州工业园区产业紧缺人才专业目录",
+          "href": "https://qytt.sipac.gov.cn/ecobrain/epservice/ndaservplat/Apps/kernel/index.php?s=%2FUpload%2FdownFileEx%2Fid%2FbdFxEHBNkkNsYIFCieqIPg",
+          "note": "2023 年注册事务专员及法规注册工程师样本，仅说明任务及偏好"
+        },
+        {
+          "label": "海南省器械审评中心2025年审评报告",
+          "href": "https://amr.hainan.gov.cn/himpa/HICDME/xwdt/202602/t20260214_4029696.html",
+          "note": "首次、变更、延续和发补，海南省辖案例"
+        },
+        {
+          "label": "医疗器械注册工程师招聘原帖",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/119479.html",
+          "note": "企业通过南开大学就业网发布，覆盖注册、补正和归档"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "工资统计口径",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2及表5，全国行业门类代理，单位人民币元每年"
+        }
+      ]
+    }
+  ]
+}

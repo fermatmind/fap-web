@@ -1,0 +1,570 @@
+{
+  "pairId": "search-marketing-strategists-vs-web-developers",
+  "locale": "zh-CN",
+  "title": "搜索营销策略师 vs 网页开发工程师：旧门店网址换了，谁决定跳哪、谁保证跳对？",
+  "shortTitle": "搜索营销策略师 vs 网页开发工程师",
+  "description": "对比搜索入口映射、网页路由实现和上线回归，弄清旧地址迁移如何分工。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "收藏里的老书店网页要搬家。两家店名字只差两个字，一个路口点错，用户就会跑去另一家。\n搜索营销策略师判断旧入口背后的搜索来意和业务优先级，并请门店负责人确认对应关系。网页开发工程师把批准的规则实现成路由、错误状态和回归测试。独立站迁域、商品页重做或内容模板改版都需要两边配合，因为接错用户与代码出故障是两个独立的验收问题。",
+    "roleA": {
+      "badgeTitle": "搜索营销策略师",
+      "riasecLabel": "霍兰德 ECI",
+      "aliases": "本地招聘样本：SEO 优化师",
+      "keywords": "盘点有用的旧地址"
+    },
+    "roleB": {
+      "badgeTitle": "网页开发工程师",
+      "riasecLabel": "霍兰德 CIA",
+      "aliases": "本地招聘样本：前端开发实习生",
+      "keywords": "实现路由与模板"
+    },
+    "interviewBoundaryTitle": "面试中核对实际权限",
+    "interviewBoundaryQuestions": [
+      "发布前，门店去留由谁确认，哪些自然入口和广告落地页会按各自数据列优先级？",
+      "网页开发负责路由、页面表现还是整条发布链？谁批准上线，谁可按回退条件执行？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三项可用来探索你愿意反复做的活动。实际胜任还取决于技能、工作条件和岗位授权。"
+  },
+  "topology": {
+    "title": "迁的是网页地址，留的是用户来意",
+    "summary": "把正在承接查询的页面和真实门店、产品或内容一一对齐。批准后才进开发。发布后先核技术响应，再在各自的时间尺度看搜索表现。",
+    "ariaLabel": "搜索营销策略师与网页开发工程师的分工协作图",
+    "leftZoneTitle": "搜索营销策略师",
+    "leftSteps": [
+      {
+        "title": "盘点有用的旧地址",
+        "detail": "从百度搜索资源平台和站内来源报表清出入口清单，同时核是否有活动物料、地图或广告在用。按查询和流量做优先级，别只看导出的URL字母顺序。"
+      },
+      {
+        "title": "写同意图映射",
+        "detail": "区分地址改了、业务实体合并或关闭后无去处。记录真实目的页、核实人和例外；canonical用于提示规范网址，用户是否被转到新页看重定向规则。"
+      },
+      {
+        "title": "布置搜索观察",
+        "detail": "对于符合条件的地址迁移，按百度改版工具要求准备对应关系和301。工具提交、引擎处理和后续展现分开记录；一般内容微调不走网站改版工具。"
+      }
+    ],
+    "centerZoneTitle": "旧入口与新页面",
+    "upperBridge": {
+      "title": "旧入口列表交开发",
+      "line1": "有确认人、业务实体和期望行为",
+      "line2": "歧义按阻断或例外留档"
+    },
+    "lowerBridge": {
+      "title": "回测结果交策略",
+      "line1": "有响应、目标地址和页面身份",
+      "line2": "站内成功先确认，外部搜索分窗观察"
+    },
+    "rightZoneTitle": "网页开发工程师",
+    "rightSteps": [
+      {
+        "title": "实现路由与模板",
+        "detail": "用现有路由或边缘规则承接获批映射，考虑长短路径与相似名称。页面主体、标题、canonical和导航引用需依实际规则对齐。"
+      },
+      {
+        "title": "做回归测试",
+        "detail": "用Git审查变更，在项目的TypeScript或其他技术栈写测试。分别核对应旧地址、预定的新址及真正无替代的页面，还可检查跳转链和相似名称误匹配。"
+      },
+      {
+        "title": "按发布流程读回",
+        "detail": "在测试环境复查响应、跳转目标和页面实体身份，留部署与恢复依据。上线后监测错误及性能，必要时以Core Web Vitals区分加载、交互和布局问题。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看两岗怎么工作",
+    "summary": "对比搜索入口映射、网页路由实现和上线回归，弄清旧地址迁移如何分工。",
+    "roleAColumn": "搜索营销策略师",
+    "roleBColumn": "网页开发工程师",
+    "expandButtonLabel": "展开其余2行",
+    "collapseButtonLabel": "收起后2行",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "核心交付",
+        "roleA": "旧址优先级、同意图映射、内容保留清单和迁移后观察表。停售商品或关闭门店另留去向依据，避免将旧访问笼统导向首页。",
+        "roleB": "代码、配置变更、测试及发布读回。迁移要验证旧请求预期、新页可访问和错误处理，不能把站点显示一张新模板视为所有入口合格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "雇主和项目周期",
+        "roleA": "品牌、电商、内容站或代理可有搜索策略岗。不同项目分别看目录整体迁移、新老商品去留、模板能否解释来意，以及高价值入口。",
+        "roleB": "独立站、平台研发与外包交付团队可有网页开发。同样叫前端，范围可能从组件到路由与服务端渲染；明确平台团队管到哪。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一线工具和材料",
+        "roleA": "搜索平台、落地页表、业务确认和迁移台账。URL映射既记目标，又记查询意图、未核状态及决策人，后续可以回看为什么保留。",
+        "roleB": "Git、路由、浏览器开发工具和测试输出。HTML、CSS、TypeScript或项目框架处理呈现与交互，用请求和端到端测试分别验证响应及任务。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "审批与发布边界",
+        "roleA": "向业务核门店或产品去留，向预算负责人核竞价入口变更。站长平台账号权限和生产路由修改权限分开，策略说明不能替代发布批准。",
+        "roleB": "在批准范围内实现并验证。合并、发版、生产观察和回退依实际团队分工。若发现新旧请求路径含义不明，保留并上报业务，不自行改实体归属。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "迁移后需要等待抓取和数据再累积，期间业务会问为什么访问还没恢复。要能解释页面状态和观察窗，并在多门店或多语言团队间持续核事实。",
+        "roleB": "发布前会集中跑测试，发布后需复看异常并可能回退。如果团队选择非高峰上线，核窗口、值守和补偿。持续修兼容和旧代码比从头搭新页面更磨耐心。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "展示有依据的入口优先级、不同旧址处理和读回计划。开发转策略可复用网站知识，再补查询分析、指标分母和业务谈判。",
+        "roleB": "职位可能要求计算机相关知识，实际学历以招聘为准。策略转开发先补路由、数据状态、版本管理和自动测试，拿能被人复跑的练习项目。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "职责去向",
+        "roleA": "可扩到技术SEO、内容增长或投放；越接近站点规则越需准确提出可验收需求，越接近广告越要把费用和受监管内容纳入判断。",
+        "roleB": "可深入前端架构、全栈或平台交付；先按实际产品核代码覆盖范围、测试深度和是否承担技术维护响应。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "三条老地址，不能一键送回首页",
+    "summary": "模拟连锁书店把门店目录从shops换到stores。策略核业务对应和入口优先级，开发用明确的HTTP预期防止相似地址被误跳。",
+    "triggerLabel": "触发信号：",
+    "triggerBody": "昨天的自然搜索点击数按旧地址是pine 60次、pine-east 30次、old-mill 10次，共100次。v2迁移单已确认前两家分别去pine-central和pine-east的新页，第三家关店且没有替代页，站内新旧地址前缀分别为/stores/和/shops/。",
+    "triggerCaveat": "昨日点击数为三条旧地址的模拟计数，另一个观察期不一定同分布。题面没有新址的实际搜索效果。",
+    "rows": [
+      {
+        "stage": "确定入口优先级",
+        "roleLabel": "搜索营销策略师",
+        "tone": "roleA",
+        "verifiedFacts": "三条合计100次点击，优先核pine及pine-east。保留两条各自的地址映射，old-mill按已核无替代保留移除处理。",
+        "openGaps": "发布后的新址展现和点击未知，不能把同一报告里的旧点击视为可无损转移的访问。",
+        "actionAndApproval": "门店运营确认业务对应，发布负责人批准v2，授权开发执行。策略交观察表，待验证后的数据再体现切换效果。"
+      },
+      {
+        "stage": "实现和回测",
+        "roleLabel": "网页开发工程师",
+        "tone": "roleB",
+        "verifiedFacts": "分别验证两个旧址301到对应新址，新页正确显示对应门店。old-mill本例要求404且不跳。",
+        "openGaps": "新址是否随后被搜索系统展示未知，平台处理进度不等于内部路由通过。",
+        "actionAndApproval": "仅由授权开发执行获批发布。若相似店名被合并跳转、关闭页误跳或新页身份不对，阻断发布或由负责人按流程批准后处理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样算交接完成",
+    "recoveryAcceptanceCriteria": "两条可替代旧址各只跳至对应新门店，状态码301与最终身份均核对；关闭页按本例返回404，不能去首页或同名店。技术结果写入v2读回，搜索观察另记同期口径和时段。",
+    "defenseLayerNote": "开发按实际项目核路由、内链、规范网址和需要更新的数据产物。策略按有关平台适用条件处理迁移申报，对是否重新抓取和展现单独记录。"
+  },
+  "payAndCerts": {
+    "title": "薪酬、考证和准入",
+    "summary": "先认清报酬按什么工作算，再核证书对目标岗位能起什么作用。",
+    "salaryHeading": "官方数据和同城报价怎么读",
+    "salaryBody": "国家统计局2025年城镇单位工资按人民币税前年平均发布。信息传输、软件和信息技术服务业与租赁和商务服务业是行业代理，同门类没有搜索策略与网页开发两个职位的两套数。即使同年同单位，规上宽岗位组和行业表覆盖不同，不能相减给出同城同级差额。\n\n搜索岗位可用固定月薪加渠道绩效、客户项目奖或获客考核。网页开发可能有岗位工资、项目交付绩效、技术职级奖金和适用的值守补贴。项目是否独立、发布后维护责任多久、考核面写不写风险处理，都值得在书面定级条件核对。具体固浮比以书面Offer为准。\n\n按同城同职级固定月薪乘保证发放月数，分列绩效基准、考核期和项目跨期给付。开发把非高峰发布、待命和补休列为工时成本，策略列客户复盘、渠道峰值或异时区沟通。税前年度额和投入时间分别比较。",
+    "certs": [
+      {
+        "name": "软考与前端技能",
+        "officialScope": "计算机技术与软件专业技术资格采用水平评价体系，具体报考和以证聘任按规定与单位条件。",
+        "workplaceBoundary": "网页开发可用路由、交互和测试证明技能。证书不能直接获得合并或生产发布权限；搜索岗位是否加分依职位。",
+        "verificationTips": "查软考考试规定和单位岗位说明，核对应级别怎样进聘用或职级评估。",
+        "officialLinks": [
+          {
+            "label": "软考暂行规定及实施办法",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html"
+          },
+          {
+            "label": "人社部目录发布及类别",
+            "href": "https://chinajob.mohrss.gov.cn/h5/c/2021-12-03/333839.shtml"
+          },
+          {
+            "label": "2021目录附件",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"
+          }
+        ]
+      },
+      {
+        "name": "网站服务许可和备案",
+        "officialScope": "互联网信息服务管理办法区分经营性许可与非经营性备案，范围看实际服务。",
+        "workplaceBoundary": "迁域可能涉及网站服务主体的信息核对。策略梳理入口，开发实现发布，运营实体按适用规则办理。",
+        "verificationTips": "向目标单位核主管部门及站点类型、办理角色与生产变更负责人。",
+        "officialLinks": [
+          {
+            "label": "工信部山东管局刊载互联网信息服务管理办法",
+            "href": "https://sdca.miit.gov.cn/zwgk/fgbz/art/2026/art_fea940f81f1d423e87101adf147ab979.html"
+          }
+        ]
+      },
+      {
+        "name": "搜索竞价的广告标识",
+        "officialScope": "竞价排名商品或服务有广告标识要求，按适用主体处理。",
+        "workplaceBoundary": "自然入口旧址映射可以与广告落地页变更同审，但预算和广告发布责任仍按业务授权。",
+        "verificationTips": "用广告办法核实际媒介和发布角色，再查谁能批准改投放入口。",
+        "officialLinks": [
+          {
+            "label": "市场监管总局72号令",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html"
+          },
+          {
+            "label": "2024可识别性指南",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2024/art_89824524f2804c5594e95408fbdf8602.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "谈薪时放到纸面核对",
+    "interviewChecklistQuestions": [
+      {
+        "label": "项目绩效怎么形成",
+        "question": "以路由实现并验收、搜索项目完成，还是以跨期结果发？什么算因依赖方导致延期？"
+      },
+      {
+        "label": "维护时间怎么计",
+        "question": "发布窗口记录、下班后的应答和切换回退各算哪类职责，是否按约定给补贴或补休？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟过一张旧址迁移单",
+    "summary": "任选入口排序或路由验收。百度公开说明可只读，题面字段齐全，不提交真实站点、不访问线上目标。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "离线题面：",
+    "factSummary": "模拟v2。昨日三条旧址自然搜索点击共100次：/shops/pine 60次，/shops/pine-east 30次，/shops/old-mill 10次。门店运营已核前两家分别去/stores/pine-central、/stores/pine-east，旧址预期301，新页须显示对应店（松树店和松树东店）；第三家已关且无替代，旧址预期404不跳。\n\n新址正式搜索表现未知。发布负责人批准v2，授权网页开发执行。遇到两家跳同页、关闭页误跳或目的页不匹配就先阻断。",
+    "publicLinks": [
+      {
+        "label": "百度网站改版工具",
+        "href": "https://ziyuan.baidu.com/rewrite/index"
+      },
+      {
+        "label": "IETF RFC 9110",
+        "href": "https://www.rfc-editor.org/rfc/rfc9110.html"
+      }
+    ],
+    "taskA": {
+      "title": "A轨 · 交搜索入口顺序",
+      "instruction": "写三条入口的优先级、具体去向和未知项，向发布团队说明确认、批准和执行。补上线后单列哪两类搜索观察。"
+    },
+    "taskB": {
+      "title": "B轨 · 写三条验收预期",
+      "instruction": "按照旧址顺序写返回和目的页身份。用点击体现先测谁，补明确哪些错误触发阻断，以及批准、执行和未知状态。 交接要让接手人辨明相似店名实际显示的标题，避免只看响应码便算通过。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨。共用两项加本轨两项，逐项通过。",
+    "rubricItems": [
+      "共用：写昨日60、30和10次点击，分母共100次；新址搜索表现未知。",
+      "共用：写门店运营确认对应、发布负责人批准v2、授权开发执行。",
+      "A轨：按点击排查，保留前两条真实映射与第三条无替代。",
+      "A轨：写上线后观察新址展现与点击，分开报告。",
+      "B轨：核前两条各自的301和目标身份，第三条404无跳转。",
+      "B轨：有同页、误跳或身份不对就阻断。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "昨天三条旧址的自然搜索共100次点击，松树店60次先查，松树东店30次随后，关店旧页10次也要核。保留/stores/pine-central和/stores/pine-east两条各自映射，关店确认无替代。门店运营确认，发布负责人批v2，授权开发执行。新址搜索表现未知，发布后分别观察展现和点击。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "昨日旧址有60、30和10次自然搜索点击，合计100次。按此顺序核前两条各返回301，分别到/stores/pine-central（显示松树店）和/stores/pine-east（显示松树东店）；关店旧页返回404且不跳。两家跳同页、关店误跳、身份不符即阻断。门店运营确认，发布负责人批v2，授权开发执行；新址搜索表现未知。核对实际页面标题留档。",
+    "rubricHeading": "分轨评分"
+  },
+  "checklist": {
+    "title": "选岗前的两张自查单",
+    "summary": "先用一份作品核对技能，再用岗位实际安排核对工作条件。分开勾选，方便带着证据去问招聘方。",
+    "skillsHeading": "能做的事",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "把旧入口接给正确业务",
+        "summary": "能用查询、站内链接和业务确认，与新页面一一对应。给例外留版本以及待核责任人。",
+        "interviewQuestions": [
+          "迁移清单里谁核实际门店，遇到活动已停但仍有入口怎么办？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "在离线项目写回归",
+        "summary": "用模拟路由或表格测试相似地址、空结果与正常响应，给审阅人留下可跑的最小材料。",
+        "interviewQuestions": [
+          "目标岗要自己写测试吗，合并前哪些条件使用自动检查？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "追踪一份发布读回",
+        "summary": "拿一份脱敏案例把代码、批准、版本、技术验收及后续外部观察区分开。",
+        "interviewQuestions": [
+          "上线后站内读回、外部抓取和下一次复盘分别由谁确认？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能接受的条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "能接受发布节奏",
+        "summary": "策略的观察可能跨周，开发需在窗口集中处理并等待验证完成。比较自己对哪类时延更有耐心。",
+        "interviewQuestions": [
+          "发布后多少时间有人值守，能不能轮换？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "能接受长期维护",
+        "summary": "流量高的旧页面即使无人愿碰，也得有人核历史规则和业务边界；修改要维护跨版本的可复现记录。",
+        "interviewQuestions": [
+          "这个团队的遗留页面由谁维护，是否有专门时间补测试？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "能承担协作延迟",
+        "summary": "地址对应和归因依赖其他人或平台。愿意留未知并继续跟进，比在汇报时给一个看似确定的数字更重要。",
+        "interviewQuestions": [
+          "目标岗能召集门店运营、开发和内容一起决定优先级吗？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "发布前，门店去留由谁确认，哪些自然入口和广告落地页会按各自数据列优先级？",
+      "网页开发负责路由、页面表现还是整条发布链？谁批准上线，谁可按回退条件执行？"
+    ],
+    "crossTrackNote": "两栏独立使用。条件与生活安排冲突时，先了解是否有替代团队或职责分配；技能缺口则用一份作品验证学习成果。",
+    "offlinePrintHint": "可以打印这份清单，在每项旁记下见过的岗位材料和还要确认的条件。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30天桌面作品",
+    "title": "用四周各做一条岗位作品线",
+    "summary": "以百度改版说明、HTTP语义和性能指标定义为材料。用离线表格或纸面模拟环境分别做搜索策略和工程交付。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "搜索营销策略师",
+        "badge": "管理或策略轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周 · 旧入口取证表",
+            "deliverable": "按百度改版公开说明选模拟站点目录，做新旧入口盘点。至少写一个保留、一个替换和一个待业务确认的条目，逐条说明来意。"
+          },
+          {
+            "weekLabel": "第2周 · 商品模板承接卡",
+            "deliverable": "从公开商品展示选规格、配送和服务信息做需求表。逐组定义入口人群、页面承接和读回信号，明确哪种改动不算网址迁移。"
+          },
+          {
+            "weekLabel": "第3周 · 报告口径演练",
+            "deliverable": "造一周无个人数据的搜索表，按日查页面展现、点击及站内会话，写分母与延迟，给两项可比和一项不可比结果。"
+          },
+          {
+            "weekLabel": "第4周 · 迁移观察计划",
+            "deliverable": "以不同活动路径拟一页迁移后复盘，列首日技术结果与后续外部报表时点，写清旧址未退场的多个可能原因。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "网页开发工程师",
+        "badge": "专业交付轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周 · 离线路由小本",
+            "deliverable": "按RFC状态语义做一个纸面网店路径表，固定两条永久迁移、一条已移除和一条参数不匹配时的预期。"
+          },
+          {
+            "weekLabel": "第2周 · 审查与回归表",
+            "deliverable": "为另一个小项目列版控差异、响应及页面身份。用至少一个名字相近的输入证明规则不会互相覆盖。"
+          },
+          {
+            "weekLabel": "第3周 · 性能验收卡",
+            "deliverable": "依Core Web Vitals公开定义拟加载、互动与布局三类检查点。交纸面样本，分别写实验环境读数和真实用户数据的证据限制。"
+          },
+          {
+            "weekLabel": "第4周 · 发布与回退说明",
+            "deliverable": "选一个模板迁移做模拟发布计划，列版本、批准和执行、预检及回退判据。以同伴能照说明复核完成为验收。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "按当前问题挑一个工具",
+    "summary": "兴趣仍不清楚、工作方式待比较、还要看别的岗位或准备面试，每个阶段都可以从对应入口开始。",
+    "profileLinksLabel": "查看两份职业档案",
+    "profileLinks": [
+      {
+        "label": "搜索营销策略师",
+        "href": "/zh/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "网页开发工程师",
+        "href": "/zh/career/jobs/web-developers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "60题",
+        "meta": "方向探索",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "整理自己愿意投入的活动，查看六维兴趣和三字组合。",
+        "purposeHint": "适合职业方向还未确定时。",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work",
+        "badge": "94题",
+        "meta": "工作偏好",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "从工作活动、方式和条件核对你看重什么。",
+        "purposeHint": "适合已经锁定方向、正在比较工作日的人。",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗",
+        "meta": "继续比较",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "换一对岗位，按同一问题读单岗信息。",
+        "purposeHint": "适合手上还有另一个备选岗位时。",
+        "ctaLabel": "换一对职业",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "记录",
+        "meta": "面试准备",
+        "tone": "accent",
+        "title": "职业兴趣探索工作表",
+        "description": "把一个任务证据和一项待核条件记成面试行动。",
+        "purposeHint": "适合已经列好目标单位时。",
+        "ctaLabel": "整理面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "营销已经给了新旧地址表，为何开发还要复核？",
+      "answer": "先看表里是不是每条旧址都有经业务确认的去向。实现时要处理相似地址、参数、无法访问的目标以及未替代旧址。核状态码和最终页面实体时，任一不符要回到同一版映射单。"
+    },
+    {
+      "id": "faq-2",
+      "question": "所有被下线的页都可以跳到站点主页吗？",
+      "answer": "先找有没有实质上对应的页面。有清楚替代才对应跳转；确认没有时，按业务和技术约定返回相应状态，保留必要去向说明。将不同来意一律跳主页会把真实缺口藏起来。"
+    },
+    {
+      "id": "faq-3",
+      "question": "两岗谈薪如何看岗位层级？",
+      "answer": "固定工资之外，策略看渠道项目、预算和获客考核，开发看项目交付、技术责任或上线值守。定级时分别核是否拥有入口与复盘决策、路由和发布责任。纯搬报表或只套模板的岗位难形成这些证据。把同城同级的保证月数、绩效触发及额外工时折到同一税前年。"
+    },
+    {
+      "id": "faq-4",
+      "question": "技术过关后，外部搜索为什么还报旧页？",
+      "answer": "先把测试结果和搜索系统状态分开。重定向证明旧请求按设定处理，搜索系统还会按平台实际进度抓取和更新。查运行状态、重要入口和数据延迟，再决定是否需补错误修复或继续观察。"
+    },
+    {
+      "id": "faq-5",
+      "question": "2026年工具能自动做网址迁移吗？",
+      "answer": "批量工具可整理URL和生成规则草案，测试框架可重复验证响应。两家店名太近、旧供应停止后无替代等业务决策仍需人工查实体。开发按批准版本实施，发布人核验收与回退条件。"
+    },
+    {
+      "id": "faq-6",
+      "question": "先学技术SEO还是网页开发？",
+      "answer": "想先回答用户为什么从这个入口来，可以练搜索意图、页面覆盖和验证指标。愿意做状态、执行与复现的，可先写路由、界面和回归测试。两份小作品比单看职位名称更能暴露你愿意长做的工作。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources-1",
+      "title": "搜索、迁移与网页协议",
+      "links": [
+        {
+          "label": "百度搜索资源平台官方指南",
+          "href": "https://ziyuan.baidu.com/doc/"
+        },
+        {
+          "label": "百度网站改版工具",
+          "href": "https://ziyuan.baidu.com/rewrite/index"
+        },
+        {
+          "label": "市场监管总局72号令",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html"
+        },
+        {
+          "label": "2024可识别性指南",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2024/art_89824524f2804c5594e95408fbdf8602.html"
+        },
+        {
+          "label": "IETF RFC 9110",
+          "href": "https://www.rfc-editor.org/rfc/rfc9110.html"
+        },
+        {
+          "label": "Chrome团队 Core Web Vitals",
+          "href": "https://web.dev/articles/vitals"
+        },
+        {
+          "label": "广东外语外贸大学刊载 SEO 优化师样本",
+          "href": "https://career.gdufs.edu.cn/index.php/web/Index/job-detail?id=3225",
+          "note": "该招聘聚焦海外站的关键词调研和页面优化，样本只证明职位与任务存在。"
+        },
+        {
+          "label": "Google Search Central 规范网址说明",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+          "note": "区分规范网址标注与永久重定向，用于Google平台机制。"
+        }
+      ]
+    },
+    {
+      "id": "sources-2",
+      "title": "岗位、考核和数据范围",
+      "links": [
+        {
+          "label": "河北工业大学天津前端实习",
+          "href": "https://career.hebut.edu.cn/home/correcruit/content/id/79539.html"
+        },
+        {
+          "label": "软考暂行规定及实施办法",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html"
+        },
+        {
+          "label": "人社部目录发布及类别",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2021-12-03/333839.shtml"
+        },
+        {
+          "label": "2021目录附件",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"
+        },
+        {
+          "label": "工信部山东管局刊载互联网信息服务管理办法",
+          "href": "https://sdca.miit.gov.cn/zwgk/fgbz/art/2026/art_fea940f81f1d423e87101adf147ab979.html"
+        },
+        {
+          "label": "个人信息保护法",
+          "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+        },
+        {
+          "label": "网络数据安全管理条例",
+          "href": "https://app.www.gov.cn/govdata/gov/202409/30/520076/article.html"
+        },
+        {
+          "label": "国家统计局",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+  "pairId": "fabric-and-apparel-patternmakers-vs-shoe-and-leather-workers-and-repairers",
+  "locale": "zh",
+  "title": "织物与服装制版工 vs 鞋类与皮革制作维修人员：两条带子都要改，哪条按纸样，哪条要查旧件？",
+  "shortTitle": "织物与服装制版工 vs 鞋类与皮革制作维修人员",
+  "description": "比较服装纸样、尺码放码与制鞋、鞋和皮革维修的交付、工作场所及准入。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "演出服的肩带要统一，旧皮包的提带却已经拉长。织物与服装制版工要从规格表和样衣定新版，让下一批能按同一纸样复做。鞋类与皮革制作维修人员在制鞋厂看鞋楦、材料和样鞋，在维修店看单件磨损、原固定点和替换约定。喜欢按样衣反复修版，先看制版；喜欢把鞋材或旧皮件做成能交付的实物，先看鞋与皮革。",
+    "roleA": {
+      "badgeTitle": "织物与服装制版工",
+      "riasecLabel": "霍兰德 RAC",
+      "aliases": "服装制版师、服装打版师、纸样师",
+      "keywords": "纸样、放码、样衣"
+    },
+    "roleB": {
+      "badgeTitle": "鞋类与皮革制作维修人员",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "制鞋工、鞋类修理工、皮具制作与修理人员",
+      "keywords": "鞋楦、皮革、维修"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "接手服装制版后会画基准码、跟试样，还是只按已批准纸样放码和排料？",
+      "鞋或皮革岗位具体做工厂加工还是顾客维修？样鞋由谁核，返修报价和客户同意谁留记录？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "两条带子各走什么交件",
+    "summary": "两条带子看起来相似，但制版用规格与实样，维修要追回原固定点和顾客同意。",
+    "ariaLabel": "织物与服装制版工与鞋类与皮革制作维修人员职责流程",
+    "leftZoneTitle": "织物与服装制版工",
+    "leftSteps": [
+      {
+        "title": "核规格",
+        "detail": "区分成品目标和纸样长度"
+      },
+      {
+        "title": "查样衣",
+        "detail": "记录面料、缝份和固定点影响"
+      },
+      {
+        "title": "交批准",
+        "detail": "等版房批、授权人发版"
+      }
+    ],
+    "centerZoneTitle": "新衣与旧包",
+    "upperBridge": {
+      "title": "服装纸样",
+      "line1": "说明成品尺寸与缝份",
+      "line2": "核实样后确认发版"
+    },
+    "lowerBridge": {
+      "title": "单件修理",
+      "line1": "说明损伤与替换范围",
+      "line2": "保留客户同意和验收"
+    },
+    "rightZoneTitle": "鞋类与皮革制作维修人员",
+    "rightSteps": [
+      {
+        "title": "收旧件",
+        "detail": "记两侧状态和现行工单"
+      },
+      {
+        "title": "核范围",
+        "detail": "复查固定点及客户书面同意"
+      },
+      {
+        "title": "交验收",
+        "detail": "授权接件员登记，客户依约验收"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看批量纸样、制鞋和单件维修",
+    "summary": "鞋厂与修理门店在人工、工具和验收来源上各不相同。面试先看衣、鞋、包三类实物里自己负责哪一种。",
+    "roleAColumn": "织物与服装制版工",
+    "roleBColumn": "鞋类与皮革制作维修人员",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "实际交付",
+        "roleA": "基准纸样、码段放码表、规格及缝份、样衣评审修改、发版与大货资料。纸样调整后把受影响的拼接点、面料和码段同步给样衣和生产人员。",
+        "roleB": "工厂依标准与工单交鞋用部件、鞋楦对应记录、样鞋或过程检验；维修交收件状态、旧件情况、报价、客户确认和修后验收。两种工作可能不在同一家雇主。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具和材料",
+        "roleA": "服装 CAD、规格表、样衣量测记录和纸样版号。虚拟样衣与放码工具可帮做版本，最后还要核实样、面料方向和关键尺寸。",
+        "roleB": "鞋厂读鞋楦编号、鞋材工单、规格及检验记录；皮革门店核照片、旧件、量尺、维修工单和类料。工具选用取决于工序，现场按要求培训。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实环境和劝退代价",
+        "roleA": "设计改款、面料批次变化或样衣返工可能让已放码纸样全部重核。交期近时要在多版之间查批注，面试问返样与加急如何计时。",
+        "roleB": "鞋厂作业受轮班、工位和量产节奏影响，需评估重复工序与职业防护。维修门店遇到旧皮革状态不明时要等配件和客户回签，可能无法先报确定完工时间。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "批准与验收",
+        "roleA": "纸样制版师起草，版房或产品负责人按单位要求复核。获批纸样仍需标它是样衣、报价还是大货可用版，避免先让车间用草稿。",
+        "roleB": "生产按批准工单与质检交件。维修先约定范围和费用，遇到需新换件或影响外观的变化依约确认，门店按服务流程交付，客户按约验收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与入行",
+        "roleA": "高校公开服装制版协助岗面向本科在学，高职专科培养另有制版助理及放码。独立版师还要用完整款式、样衣和修改记录展示能力。",
+        "roleB": "制鞋工2024年标准列普通受教育程度为初中毕业，用于职业技能标准的对象说明。东莞寮步用工的制鞋车工样本另列初中和工作经验，不能用一个工位推其他制鞋或修理岗位。鞋包维修看材料判断、工单和试做，2024制鞋标准不能直接套给顾客修理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "venue",
+        "dimension": "雇主及周期",
+        "roleA": "品牌版房、服装厂的样衣或技术团队、外贸打样和制版工作室。工时可能随上新、客户样衣确认和大货节点集中。",
+        "roleB": "鞋厂、皮革制品制造、品牌售后和独立维修门店。批量生产追工单、合格件和当班交接，维修按来件、配件和合同约定逐单安排。",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "转岗可用的作品",
+        "roleA": "制鞋或维修转服装可带材料与量测经验，再补版型、缝份、规格及放码。作品展示相邻码段变更后怎样核裁片与样衣。",
+        "roleB": "制版转鞋与皮革可带图样和精度管理，补鞋楦、结构用途和质检。做维修方向可补收件说明、方案、成本与修后交接，不把旧件直接当制作基准。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一件新衣和一件旧皮具都等着修订",
+    "summary": "同一项目交两个分开的记录，一条先定规格与纸样，一条先记录旧件和修复范围。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "新演出服要出同款；同事希望拿旧皮包的变长提带给两件事当基准。",
+    "triggerCaveat": "模拟题由版房负责人批准发版，门店负责人在证据和同意收齐后批准维修范围。",
+    "rows": [
+      {
+        "stage": "核规格",
+        "roleLabel": "织物与服装制版工",
+        "tone": "roleA",
+        "verifiedFacts": "成品要求与缝份可计算。",
+        "openGaps": "面料试样没复核。",
+        "actionAndApproval": "报版房负责人核对，批准之前保留草案。"
+      },
+      {
+        "stage": "核旧件",
+        "roleLabel": "鞋类与皮革制作维修人员",
+        "tone": "roleB",
+        "verifiedFacts": "损伤侧与完好侧相差可见。",
+        "openGaps": "原固定点、材料及同意。",
+        "actionAndApproval": "给客户说明范围和限制，店内按授权处理。"
+      },
+      {
+        "stage": "核交件",
+        "roleLabel": "鞋类与皮革制作维修人员",
+        "tone": "roleB",
+        "verifiedFacts": "周一十六点前交两份状态记录。",
+        "openGaps": "未批版和未核维修范围。",
+        "actionAndApproval": "两负责人分别审批，发版或登记留痕。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "新衣有正式纸样、对应试样及发放记录，皮具工单有固定点、原始状态、书面同意和验收字段。",
+    "defenseLayerNote": "成品尺寸、版片和旧件状态分别存档，同一个数字出现两次时先看它对应的是成品、纸样还是旧件。"
+  },
+  "payAndCerts": {
+    "title": "怎样比版房、制鞋厂和维修门店的报酬",
+    "summary": "工资首先看劳动关系及单位实际行业。个体维修营业额还要扣成本，与受雇工资分开看。",
+    "salaryHeading": "制造和居民修理只能作行业参照",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，制造业非私营单位113,594元、私营单位76,055元；居民服务、修理和其他服务业为70,226元、52,059元。表2/5的同期全国人民币元每年，单位和岗位覆盖各异，不算职业工资差。版房和鞋厂都归制造业时，两岗用同一张行业表，没有两套岗位工资数。受雇于维修门店时，按实际雇主门类选参照。个体工商户不在城镇单位统计内。\n\n版房岗位可列固定薪、打样奖、放码或款数考核和旺季工时。工厂制鞋可能按时或件计薪，再核合格件、返工、轮班与补贴；门店维修受雇可核底薪、提成和配件扣钱规则。实际固浮比和支付节点用书面 Offer 或合同。\n\n同城同级统一到第一年，把固定额、保底月数、试用、班次和节假日分开。计件需要算合格件按哪个标准，返样或重复维修是否重复计薪。自营店另算配件、租金、设备、退单和淡季，营业额不等于本人到手。",
+    "certs": [
+      {
+        "name": "服装制版技能等级",
+        "officialScope": "国家职业技能标准给出制版任务和技能评价依据。",
+        "workplaceBoundary": "证岗可作为能力证明，独立审版、发版和统筹权限依实际聘用。",
+        "verificationTips": "问目标方向是裁剪、放码、成型制版或样衣协调。",
+        "officialLinks": [
+          {
+            "label": "人社部服装制版师国家职业技能标准（2019版）",
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f3f490a0c.pdf#page=1",
+            "note": "PDF第5页1.3职业定义及1.4等级，第6至7页1.8.1申报条件"
+          },
+          {
+            "label": "山东工程职业技术大学服装制版师标准附件",
+            "href": "https://www.sdse.edu.cn/jxjyzx/info/1124/1188.htm",
+            "note": "院校备选入口，附件下载需验证码"
+          }
+        ]
+      },
+      {
+        "name": "制鞋工技能等级",
+        "officialScope": "2024版标准给出制鞋工职业与分级要求。",
+        "workplaceBoundary": "生产岗位可按训练和工位授权上岗。皮包单件维修需核实际材料和收件约定。",
+        "verificationTips": "查需要做的工序、用工方式与相应培训。",
+        "officialLinks": [
+          {
+            "label": "制鞋工国家职业技能标准（2024版）",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202402/W020240201347751304641.pdf",
+            "note": "职业范围及技能等级，标准不自动覆盖顾客维修"
+          },
+          {
+            "label": "重庆市职工职业技能培训目录（2024年）",
+            "href": "https://rlsbj.cq.gov.cn/ywzl/jnrc/zyjnpx/202405/t20240516_13210317.html",
+            "note": "同时列制版与制鞋技能培训"
+          }
+        ]
+      },
+      {
+        "name": "维修合同与服务验收",
+        "officialScope": "民法典承揽条款和消费者权益保护相关规定区分修理、服务约定与责任。",
+        "workplaceBoundary": "书面报价、扩大维修范围及返修要按约留材料。",
+        "verificationTips": "问收件、改报价和最终交付分别由谁确认。",
+        "officialLinks": [
+          {
+            "label": "北京市政府发布民法典",
+            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202006/t20200602_1913330.html",
+            "note": "物业服务合同第937、942、943条及承揽第770条"
+          },
+          {
+            "label": "消费者权益保护法公开正文",
+            "href": "https://fgw.sh.gov.cn/cmsres/e6/e67be45a01d141399cccdd5d014acf5d/cbea4dfd51eb08e7f1800a2b64ad3837.pdf#page=9",
+            "note": "第48、52条关于服务约定和损害责任"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "稿件",
+        "question": "打样、放码、返样和同款改做怎么计件？"
+      },
+      {
+        "label": "车间",
+        "question": "合格件怎么算，换班、返工和设备停班是否计薪？"
+      },
+      {
+        "label": "门店",
+        "question": "补配件和返修费用谁承担，客户收件时如何留验收？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周交一份纸样变更包或一份维修接件包",
+    "summary": "仅用虚设纸样和照片描述，不制作或修理真实鞋包。不用刀、胶、设备，互相复核一轮。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "织物与服装制版工",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "读服装制版官方标准，写一件虚设样衣的基准码、面料、标记和缝份。把成品尺寸与纸样长度分栏。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "给三种虚设尺码做纸面档差，选两处会影响相邻部件的变化。写试样和面料状态如何影响确认。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "模拟一次肩带改版，保留测量记录、客户批注、纸样号、样衣号和待确认字段。让同伴说哪份有效。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交一套基准版、放码表、样衣反馈及签认回执。用错一版的复核题验证其他人能否辨识，不裁实际面料。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "鞋类与皮革制作维修人员",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "看2024制鞋工标准的职业范围，把鞋厂样鞋与修理门店的纸面交件列两栏。制作无需真实顾客的旧鞋与旧皮包收件卡。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "对损伤描述、固定点、两侧量测、材料待查与报价分段。编辑一份只列已确认内容的维修工单。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "给同一件的问题换两次授权情况，记录未回确认、超出原报价和暂缓事项。请同伴依据工单找最下一步。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交纸面维修状态和客户验收栏；原件、报价、变更批准及最终核验顺序都查得出。用模拟资料实测字段完整性。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能看能否把板样或旧件做好交接。条件栏分别核返回改版、班次、接件与验收方式。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "measure",
+        "track": "roleA",
+        "label": "从规格做纸样",
+        "summary": "会说明成品、缝份和码段之间的量。",
+        "interviewQuestions": [
+          "该岗先负责哪个码段？"
+        ]
+      },
+      {
+        "id": "add",
+        "track": "roleA",
+        "label": "能按样衣意见改版",
+        "summary": "记录面料、实际量测和审批。",
+        "interviewQuestions": [
+          "谁决定大货版可下发？"
+        ]
+      },
+      {
+        "id": "old",
+        "track": "roleB",
+        "label": "能判断哪些旧件信息可用",
+        "summary": "核固定点、磨损和另一侧。",
+        "interviewQuestions": [
+          "工厂和门店用何种检验？"
+        ]
+      },
+      {
+        "id": "agree",
+        "track": "roleB",
+        "label": "能交清报价与接件",
+        "summary": "待顾客确认的变化单独留。",
+        "interviewQuestions": [
+          "超出原报价谁联系顾客？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "change",
+        "track": "roleA",
+        "label": "接受改版和加急",
+        "summary": "核每个码段是否重做。",
+        "interviewQuestions": [
+          "样衣退回几轮如何排？"
+        ]
+      },
+      {
+        "id": "delivery",
+        "track": "roleA",
+        "label": "接受忙季与接单波动",
+        "summary": "区分外贸样、品牌样和批量版。",
+        "interviewQuestions": [
+          "旺季版房是否加班？"
+        ]
+      },
+      {
+        "id": "factory",
+        "track": "roleB",
+        "label": "能适应实际工位",
+        "summary": "核轮班、防护和工具安排。",
+        "interviewQuestions": [
+          "鞋厂轮岗和培训多久？"
+        ]
+      },
+      {
+        "id": "shop",
+        "track": "roleB",
+        "label": "接受门店接件和返修",
+        "summary": "问配件、回执和客户复验。",
+        "interviewQuestions": [
+          "出现投诉谁负责和结算？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "接手服装制版后会画基准码、跟试样，还是只按已批准纸样放码和排料？",
+      "鞋或皮革岗位具体做工厂加工还是顾客维修？样鞋由谁核，返修报价和客户同意谁留记录？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟把新服装肩带和旧包提带分开",
+    "summary": "任选一轨。下述尺寸、版本、工序和授权均为模拟，标准原件只说明职业范围。读题即可，不剪材料、不用胶、不接设备。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "服装制版师国家职业技能标准（2019版）",
+        "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f3f490a0c.pdf#page=1",
+        "note": "PDF第5页1.3职业定义"
+      },
+      {
+        "label": "制鞋工国家职业技能标准（2024版）",
+        "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202402/W020240201347751304641.pdf",
+        "note": "职业范围及技能等级，标准不自动覆盖顾客维修"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周一十六点前回。演出样衣已确认规格乙版，肩带成品长二十厘米，每端缝份一厘米。旧包提带维修工单乙版，完好一侧固定点距二十二厘米，坏侧拉长量得二十五厘米。九点有丙版便签称两条都照二十五厘米做，未获批准。\n\n本题服装单独算含缝份版片长度；面料试样复核未回。版房负责人核复核并批新版，授权跟单员发版。旧包还缺固定点复查和客户书面同意；门店负责人批维修范围后，授权接件员登记，客户按约验收。两边未批准时只报状态。",
+    "taskA": {
+      "title": "制版轨 · 写含缝份的纸样回执",
+      "instruction": "交时限、两份乙版、丙稿、两边尺寸和缺项，算版片并给两条批准链。"
+    },
+    "taskB": {
+      "title": "维修轨 · 写旧件异常与待确认单",
+      "instruction": "交相同时点、尺寸、版本及各授权，说明二十五厘米只是什么证据。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周一十六点、两份乙版及九点丙便签未批；旧包二十二和二十五厘米各自来处。",
+      "共用：面料试样待回后版房批、授权跟单发；旧包固定点与客户书面同意待回后门店批、授权接件员登，客户验收。",
+      "A轨：二十加两个一厘米等于二十二厘米。",
+      "A轨：丙便签不可用作新肩带纸样。",
+      "B轨：二十五厘米只记录旧件拉长，不能直接成新件。",
+      "B轨：维修待两项证据和授权，现仅记录。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周一十六点前回，规格和维修工单乙版，九点丙稿未批。成品二十厘米，两端各一厘米，版片二十二厘米。旧包完好侧固定点二十二厘米、坏侧拉长二十五厘米。待面料试样，版房批、授权跟单发；门店待固定点复查和客户书面同意后批范围，授权接件员登记，客户验收。未批丙便签不可作纸样。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周一十六点前，规格及维修工单乙版有效，九点丙稿未批。新衣成品二十厘米，两端各一厘米，版片二十二厘米。旧包完好侧固定点二十二厘米、坏侧拉长后量得二十五厘米，只记变形，不作新件尺寸，待固定点复查及客户书面同意，门店批、授权接件员登记，客户验收。试样待回，版房批、授权跟单发。目前只报状态。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "比较你更想读服装规格还是从实物找故障。用档案核制版、工厂制鞋和门店维修，再把样品和合同问题记到工作表。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "织物与服装制版工",
+        "href": "/zh/career/jobs/fabric-and-apparel-patternmakers"
+      },
+      {
+        "label": "鞋类与皮革制作维修人员",
+        "href": "/zh/career/jobs/shoe-and-leather-workers-and-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "版师和鞋类技工的薪水怎么比？",
+      "answer": "选同城同级，拆版房固定、样衣奖与返样，加工拆时薪、计件和夜班，维修另核提成、配件和返修。按书面条款查固浮比。再问独立做版、验样或修理的定级要求，别把只收件或只录尺寸当独立能力。按保底、试用和真实工时折到一年。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年软件能直接给裁剪或皮具维修结论吗？",
+      "answer": "服装软件可辅助放码，支持 AI 的软件可按素材探索款式，最终须核面料与实样的规格。维修工具可辅助归类来件、记录报价和待查，不以照片判断内部损坏，实际范围按检查和约定确认。"
+    },
+    {
+      "id": "name",
+      "question": "服装打版也画图，能直接转制鞋吗？",
+      "answer": "周期里都要处理版形和实样，但衣身规格与鞋楦、受力部位和鞋品结构不同。先挑制造端还是维修端，再核其工具、材料、工序训练和质量证据。"
+    },
+    {
+      "id": "license",
+      "question": "制鞋证和维修岗位有什么关系？",
+      "answer": "制鞋工标准面向制鞋任务及技能评价，维修商店看能否识别材料、说明项目及复验。雇主要求的岗位资格和设备权限另核，购买服务的合约同样应明确。"
+    },
+    {
+      "id": "sample",
+      "question": "纸样改完是否就能做大货？",
+      "answer": "先查正式版、样衣测量、面料和关键尺码，再按单位要求让有权人员批准发给车间。修改稿、已通过样衣和获批大货资料三者应明确标状态。"
+    },
+    {
+      "id": "flow",
+      "question": "拿到一件已磨损的旧皮具就照样做吗？",
+      "answer": "原件可提供固定点、材料与磨损线索，要区分变形后的读数与可用基准。维修价格、外观取舍、换件范围和验收可留在受控工单上。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "craft",
+      "title": "制版、制鞋、维修与用人",
+      "links": [
+        {
+          "label": "人社部服装制版师国家职业技能标准（2019版）",
+          "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f3f490a0c.pdf#page=1",
+          "note": "PDF第5页1.3职业定义及1.4等级，第6至7页1.8.1申报条件"
+        },
+        {
+          "label": "山东工程职业技术大学服装制版师标准附件",
+          "href": "https://www.sdse.edu.cn/jxjyzx/info/1124/1188.htm",
+          "note": "院校备选入口，附件下载需验证码"
+        },
+        {
+          "label": "人社部解读2021版职业资格目录",
+          "href": "https://chinajob.mohrss.gov.cn/c/2021-12-03/333836.shtml",
+          "note": "水平评价改为技能等级认定，和准入分开"
+        },
+        {
+          "label": "制鞋工国家职业技能标准（2024版）",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202402/W020240201347751304641.pdf",
+          "note": "职业范围及技能等级，标准不自动覆盖顾客维修"
+        },
+        {
+          "label": "天津工业大学就业网服装制版师招聘",
+          "href": "https://jobs.tiangong.edu.cn/correcruit/content/id/54305.html",
+          "note": "具名雇主，本科在学的制版协助岗"
+        },
+        {
+          "label": "安庆职业技术学院服装设计与工艺培养方案",
+          "href": "https://www.aqvtc.edu.cn/_upload/article/files/fd/65/f48b5be942819af934ba3da30310/09a8c53f-193b-49e4-bf02-c010e9377ea7.pdf#page=3",
+          "note": "高职专科、制版助理与推档"
+        },
+        {
+          "label": "Style3D Studio 服装制版帮助",
+          "href": "https://help.style3d.com/studio/zh/1113/c7491/3d667",
+          "note": "放码档差与软件纸样版本"
+        },
+        {
+          "label": "重庆市职工职业技能培训目录（2024年）",
+          "href": "https://rlsbj.cq.gov.cn/ywzl/jnrc/zyjnpx/202405/t20240516_13210317.html",
+          "note": "同时列制版与制鞋技能培训"
+        },
+        {
+          "label": "山东服装职业学院服装制版岗位实训",
+          "href": "https://www.sdfzxy.edu.cn/jwc/info/1222/4892.htm",
+          "note": "院校培养，纸样、放码及样衣验证"
+        },
+        {
+          "label": "泉州职业技术大学服装相关实习",
+          "href": "https://www.qvtu.edu.cn/sam/info/1002/2487.htm",
+          "note": "具体实习机会，岗位范围依原件"
+        },
+        {
+          "label": "Style3D Studio V9 版本文档",
+          "href": "https://help.style3d.com/studio/44b9/8713",
+          "note": "工具版本说明"
+        },
+        {
+          "label": "北京市政府发布民法典",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202006/t20200602_1913330.html",
+          "note": "物业服务合同第937、942、943条及承揽第770条"
+        },
+        {
+          "label": "东莞寮步用工招聘信息",
+          "href": "https://www.dg.gov.cn/attachment/0/308/308292/4318573.pdf#page=53",
+          "note": "第53页企业样本，制鞋车工初中和3–5年"
+        },
+        {
+          "label": "消费者权益保护法公开正文",
+          "href": "https://fgw.sh.gov.cn/cmsres/e6/e67be45a01d141399cccdd5d014acf5d/cbea4dfd51eb08e7f1800a2b64ad3837.pdf#page=9",
+          "note": "第48、52条关于服务约定和损害责任"
+        },
+        {
+          "label": "人社部官方解释技能人才等级制度",
+          "href": "https://app.www.gov.cn/govdata/gov/202304/13/499144/article.html",
+          "note": "政府网公开技能资格和证书查验入口"
+        },
+        {
+          "label": "人社部转政府网技能标准查询",
+          "href": "https://app.www.gov.cn/govdata/gov/202106/03/472048/article.html",
+          "note": "国家职业技能标准查找入口"
+        },
+        {
+          "label": "广东省技师学院服装制版技能认定公告",
+          "href": "https://www.gdpt.edu.cn/a_32/2248",
+          "note": "院校技能等级评价实施例"
+        },
+        {
+          "label": "江苏省人社厅国家职业技能标准目录",
+          "href": "https://jshrss.jiangsu.gov.cn/art/2022/5/19/art_85534_10454317.html",
+          "note": "历史目录用于定位2019服装制版标准"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "统计口径",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

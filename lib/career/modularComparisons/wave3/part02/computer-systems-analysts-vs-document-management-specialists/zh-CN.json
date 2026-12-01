@@ -1,0 +1,631 @@
+{
+  "pairId": "computer-systems-analysts-vs-document-management-specialists",
+  "locale": "zh",
+  "title": "计算机系统分析师 vs 企业文档与知识管理专员：谁让同事找到生效版？",
+  "description": "制度已经发文，同事却搜到待批稿。比较系统分析师的流程、权限和验收交付，与企业文档和知识管理专员的版本、元数据及归档交接。再看两岗的工作条件、考证与离线作品。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "财务要用刚发的采购制度，搜索却把待批更正稿顶在前面。计算机系统分析师交查询权限和验收用例，企业文档与知识管理专员交版本规则、元数据和归档交接清单。",
+    "roleA": {
+      "badgeTitle": "计算机系统分析师",
+      "riasecLabel": "霍兰德 ICR",
+      "aliases": "招聘可搜系统分析师",
+      "keywords": "流程状态、访问控制、系统接口、用户验收"
+    },
+    "roleB": {
+      "badgeTitle": "企业文档与知识管理专员",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "招聘可查企业文档管理、文控管理及含分类和版本职责的岗位",
+      "keywords": "受控文件、版本、元数据、归档范围、档号"
+    },
+    "interviewBoundaryTitle": "面试先问清要交什么",
+    "interviewBoundaryQuestions": [
+      "分析岗能否跟一次文件流程变更从访谈到验收？谁确认查询边界，新人交哪份用例？",
+      "文控岗负责内部版本，还是兼做正式归档？谁定保管期限，谁核移交与接收清单？"
+    ],
+    "riasecBoundaryNote": "徽章按费马职业档案的六维兴趣向量取前三，原兴趣短码分别为 IC、CI。兴趣可用于选择先练哪类任务，不能判断职业胜任力、任职资格或录用结果。"
+  },
+  "topology": {
+    "title": "从一份内控制度到发文、查询和归档",
+    "summary": "同一个文件可以同时有业务状态和归档状态。内部工作资料按单位规则管理，电子文件描述载体与形成方式，进入归档范围的材料按适用要求办理归档。",
+    "ariaLabel": "左侧为系统流程和功能验收，右侧为文档控制与归档交接，中间分别核业务规则和文件证据。",
+    "leftZoneTitle": "系统分析",
+    "leftSteps": [
+      {
+        "title": "走查谁在用文件",
+        "detail": "核采购、财务和审核人的查询入口，找出会误用待批稿的操作路径。"
+      },
+      {
+        "title": "写清状态与权限",
+        "detail": "把待批、已发文、生效与撤回写成互相可核的业务状态和权限。"
+      },
+      {
+        "title": "组织系统验收",
+        "detail": "用合成账号和样本验搜索、直接访问及文件状态变更后的表现。"
+      }
+    ],
+    "centerZoneTitle": "交接记录分别证明两种状态",
+    "upperBridge": {
+      "title": "文控交规则",
+      "line1": "交分类、版本、适用读者、保存依据和应归档的材料范围。",
+      "line2": "把业务生效和归档入库分别记录，便于系统分开显示。"
+    },
+    "lowerBridge": {
+      "title": "系统交回执",
+      "line1": "交新旧入口表现、角色验证回执和归档接口的处理状态。",
+      "line2": "归档端的缺项与复核结果回写独立状态，留给形成部门追查。"
+    },
+    "rightZoneTitle": "文档与知识管理",
+    "rightSteps": [
+      {
+        "title": "控制发布版本",
+        "detail": "梳理文件类别、版本号、适用单位和生效规则，明确旧稿标识。"
+      },
+      {
+        "title": "整理应归档材料",
+        "detail": "对照归档范围和保管期限表，跟形成部门收集文件及元数据。"
+      },
+      {
+        "title": "核验并交接",
+        "detail": "把两部门检测、相关人员确认和档案部门审核结果逐项留存。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用八项工作细节对照职位",
+    "summary": "采购制度换版、质量文件修订和历史资料迁移都可能需要两岗。系统岗看后台状态能否落实到操作，文控岗看文件证据能否从形成追到目前版本。",
+    "roleAColumn": "计算机系统分析师",
+    "roleBColumn": "企业文档与知识管理专员",
+    "expandButtonLabel": "展开 3 行对照",
+    "collapseButtonLabel": "收起 3 行对照",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "核心交件",
+        "roleA": "交需求规格、流程图、接口和验收。采购文件换系统时，写明财务能看什么、搜索怎样排生效版，归档回执缺项怎样提示给负责的人。",
+        "roleB": "交分类表、版本台账、访问规则和归档交接清单。做制度换版时，把批准件、正在修订的副本及其适用范围放在同一份受控记录内。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与任务周期",
+        "roleA": "可看软件实施供应商和企业内部应用团队。流程改造从走访需求到试运行验收，稳定运行后还要跟踪字段、角色或接口变化产生的影响。",
+        "roleB": "可看企业文控、知识管理及档案业务团队。制度换版、资料交付和电子归档各有自己的交件与责任，面试要核岗位负责其中哪些环节。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "以 Visio 的 UML 活动图表示部门泳道，用权限矩阵和验收用例覆盖搜索、下载和旧链接。用例分别检查业务页面行为与档案端的回执。",
+        "roleB": "采用 SharePoint 时，可以用版本历史和内容审批表达文库状态。采用 Microsoft Purview 时，保留标签按配置起效。再对照本单位的归档清单核材料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "试运行可能安排驻场。系统分析师还要协调业务部门与技术团队，需求迟迟未确认时易反复修改规格。核工作时段、驻点周期和拍板机制。",
+        "roleB": "批量核旧版本、补材料和追签收要持续保持准确，一份缺失元数据会带来多轮沟通。核集中换版或移交节点的工作量、复核安排和支持时间。",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "批准、接收和授权",
+        "roleA": "分析师把状态、权限与系统行为整理进规格，由业务负责人确认业务规则。上线验收按项目分工办理，授权的管理员按批准范围配置访问。",
+        "roleB": "文控提出分类、版本和利用规则。纳入归档的电子文件按制度交接，形成部门承担收集整理，档案部门审核接收并确认期限，相关责任人确认检测。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行起点与学历",
+        "roleA": "做过实施、应用支持或测试，可以先交一个流程需求到验收的样本。需要何种学历和行业经验，按目标招聘条件核对，带能解释例外的作品。",
+        "roleB": "有过制度管理、信息资源管理或流程运营可做文控作品。已可见高学历管培样本，也要逐岗核学历及专业。转正式档案岗时补归档实务。",
+        "defaultVisible": false
+      },
+      {
+        "id": "exception",
+        "dimension": "遇到错误版本先查哪一步",
+        "roleA": "从账号角色、文件链接和搜索结果重放，查看待批状态为何进入财务可见范围。修复后按角色和入口核回归，旧端也做一次相同验证。",
+        "roleB": "从文件号、版本、生效时间和发布记录核同一文档的历史。发现元数据缺项时向形成部门追证，同时记录是否影响业务发布、移交或接收。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "长线积累",
+        "roleA": "从单部门查询练到跨部门审批和系统整合，积累变更、权限和验收证据。转文控时再补受控文件、分类体系与档案生命周期。",
+        "roleB": "从版本登记练到分类体系、跨部门规范和档案交接。转系统分析时，补角色路径、接口条件与业务验收，用系统结果证明规则能执行。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟交接：制度已发文，归档能直接通过吗？",
+    "summary": "一套采购制度刚换版，业务要让财务马上查到生效稿，档案部门还要检查归档材料。先各自核证据，避免把公开给指定岗位的权限混入档案接收结论。",
+    "triggerLabel": "眼前的工单：",
+    "triggerBody": "新稿已按公司流程签批、发文并生效，待批更正件则仍在流转。形成部门提交新稿后发现形成时间一栏无凭证。系统端和档案端分别记录现状。",
+    "triggerCaveat": "这里模拟公司采购制度。业务负责人确认发文和查询规则，形成部门补齐材料，形成部门与档案部门按适用要求检测。接收后由档案部门审核编档号。",
+    "rows": [
+      {
+        "stage": "核业务展示",
+        "roleLabel": "计算机系统分析师",
+        "tone": "roleA",
+        "verifiedFacts": "发文记录证明新稿已按设定发布，便于核财务的检索预期。更正稿仍是流转状态，应按已确认的访问矩阵限制可以看到的角色。",
+        "openGaps": "还要逐入口核同一文件的搜索、详情和直接访问表现。归档返回缺项时，要看业务页面是否仍保留已发文和待补材料两条独立记录。",
+        "actionAndApproval": "分析师按角色写用例并记录预期与结果。业务负责人确认展示规则，获授权系统管理员按批准范围配置，结果由业务代表验收。"
+      },
+      {
+        "stage": "核归档材料",
+        "roleLabel": "企业文档与知识管理专员",
+        "tone": "roleB",
+        "verifiedFacts": "适用单位归档范围表的电子文件应与元数据一并归档。形成部门对本部门文件负责，报送归档后由两部门清点登记并按要求检测。",
+        "openGaps": "形成时间与发文时间含义不同。先留缺项和证据位置，由形成部门回查可信记录。真实性、完整性、可用性、安全性分别保留检测结果。",
+        "actionAndApproval": "专员归集交接证据，形成部门补核元数据。两部门检测后由相关责任人确认，档案部门对接收材料审核、编制档号并确认保管期限。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "两条记录怎样分别验收",
+    "recoveryAcceptanceCriteria": "业务侧按已确认权限展示生效稿，待批件只在允许角色可见。归档侧补齐证据后再复测四性，经责任确认和档案部门审核后更新接收记录，两条状态均可查来源。",
+    "defenseLayerNote": "先用单位归档范围和保管期限表判定是否适用正式归档。普通工作副本按内部制度控版本、留痕、访问和处置。保留标签或文件夹名称只证明平台配置或位置。"
+  },
+  "payAndCerts": {
+    "title": "工资怎么看，证书用于哪个环节",
+    "summary": "系统分析可在项目交付和单位内部应用团队工作，文控也可随制造、服务或其他行业计薪。先认实际雇主、职责和定级，再看统计资料适不适合参照。",
+    "salaryHeading": "一个行业大组，无法拆出两岗薪资",
+    "salaryBody": "2025年全国规模以上信息传输、软件和信息技术服务业专业技术人员税前年均工资为275,504元。这是同年同市场同单位的行业大组代理，不能相减得出两岗差额，也不能套给其他行业文控。\n\n系统分析岗可按合同约定把固定薪资、项目验收奖与驻场补助分开。文控岗可拆固定薪资、文控或档案岗位津贴，以及制度推广、审核或文件交付绩效。实际固浮比以书面报价为准。\n\n同城同级用税前年额折算固定月薪、保证发薪月数和试用差额。再对照里程碑、绩效和额外驻点成本。档案职称是否有聘任及工资联动，单独留一栏核对。",
+    "certs": [
+      {
+        "name": "软考高级系统分析师",
+        "officialScope": "计算机技术与软件专业技术资格属于水平评价类，系统分析师在高级设置中。用人单位按岗位需要和有关规定聘任相应专业技术职务。",
+        "workplaceBoundary": "用考试科目查专业知识范围，用需求及验收作品说明工作能力。项目条件如果引用资格，另查适用人员、交件与执行范围。",
+        "verificationTips": "先查当年考试安排和报名地公告，再核目标单位是否用证书筛选、定聘或进入项目团队。业务系统发布权仍按岗位和系统授权查。",
+        "officialLinks": [
+          {
+            "label": "北京市人社局软考实务问答",
+            "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html"
+          }
+        ]
+      },
+      {
+        "name": "档案专业人员职称",
+        "officialScope": "档案专业人员职称制度评价档案专业人才，设初级、中级和高级，并按层级采用考试、评审等方式。具体办理和聘任看适用通知。",
+        "workplaceBoundary": "文控岗位是否纳入档案专业职务，取决于岗位设置和单位要求。职称是专业评价材料，依法归档、接收审核及档案权限仍按制度分工。",
+        "verificationTips": "核当地人社与档案主管部门当年申报条件、范围和方式。应聘时问评聘是否分开，哪些岗位要提交档案业务年限及代表性成果。",
+        "officialLinks": [
+          {
+            "label": "人社部、国家档案局档案专业人员职称制度指导意见",
+            "href": "https://www.saac.gov.cn/daj/tzgg/202004/0fa809785abb4c8492d9e6338f93d8b3.shtml"
+          }
+        ]
+      },
+      {
+        "name": "准入、签收与访问授权",
+        "officialScope": "查法定注册或准入要回适用资格目录和具体要求。对于这里的软考和档案职称，官方依据分别支持水平评价与专业技术人才评价。",
+        "workplaceBoundary": "业务签批、档案部门接收审核以及系统访问权限是不同职责。正式归档同时要查部门职责、责任人确认与本单位授权。",
+        "verificationTips": "对照单位发布制度、档案责任体系及访问规则。若招聘明列培训、持证或行业条件，查它服务于聘任、合同交付还是特定操作。",
+        "officialLinks": [
+          {
+            "label": "国家职业资格目录",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "三项报价核对",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定级",
+        "question": "独立负责需求验收，或管理分类和归档交接，分别如何计入岗位定级和调薪？"
+      },
+      {
+        "label": "绩效",
+        "question": "试用、项目延期和集中移交分别影响哪笔钱？发放周期和书面确认人是谁？"
+      },
+      {
+        "label": "时间",
+        "question": "试运行驻点、归档批次和加班怎么排，额外时间和交通成本怎么处理？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "可复核作品",
+    "title": "四周做出一套可验收的流程或文控交件",
+    "summary": "任选一轨，用公开指南和自己编写的制度、文件与角色。让同伴仅凭作品中的输入、版本、验证结果和责任安排，就能指出完成与仍待核的事项。",
+    "tracks": [
+      {
+        "id": "systems",
+        "title": "系统分析轨：费用政策改版",
+        "badge": "流程与验收",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "交泳道图。参照微软 Visio 活动图指南，画员工、财务和审批人三条泳道。让同伴指出新申请、退回补件和越权查看分别在哪里处理。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "交状态与权限表。选自编的两个版本和三类角色，区分待批、已发文和撤回。每种角色写明何时能查及预期结果，列出两个拒绝样本。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "交接口交接清单。用两种合成归档回执写字段定义、正常响应和缺项提示。检查材料退回后，已经确认的内部展示规则是否仍正确。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交用户验收包。给搜索、附件访问和兼容入口各一条用例，邀请同伴重放并记录结果。每个差异都能追到业务规则、版本和确认人。"
+          }
+        ]
+      },
+      {
+        "id": "documents",
+        "title": "文档管理轨：质量指导书维护",
+        "badge": "分类与交接",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "交分类和受控版本表。参照 SharePoint 的版本与审批概念，在纸面给三份合成指导书标草稿、批准版和旧版，让同伴查出生效记录。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "交归档范围决策表。依据企业文件材料归档范围规定列出两种模拟材料及理由，明确用哪类单位表确认期限，并把待确认项留在清单。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "交电子文件元数据包。参照归档规范，把形成、业务处理、版本和附件关系配到合成文件。让同伴能从文件号定位附件、形成部门和证据。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交移交与检测记录。设计缺一附件和形成时间待核两种情况，分别说明检测状态、补齐责任和接收条件。让同伴根据证据标出能否接收。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分别核对你的技能和工作条件",
+    "summary": "作品能说明你会做什么，面试案例能说明你愿不愿按这样的方式工作。把熟悉系统流程和愿承担现场协调分开，也把细致查证和能否承受批量核验分开。",
+    "skillsHeading": "可以演示的技能",
+    "skillsOptions": [
+      {
+        "id": "systems-test",
+        "track": "roleA",
+        "label": "把审批规则变成验收用例",
+        "summary": "拿一个自编政策变更写角色、操作、状态与预期。让同伴分别扮演经办人与只读者，用同一组编号复查搜索、直接打开和更正的结果。",
+        "interviewQuestions": [
+          "最近一次文档流程改版怎样验权限和状态？新人能写哪部分用例？"
+        ]
+      },
+      {
+        "id": "document-control",
+        "track": "roleB",
+        "label": "维护可追溯的文件版本",
+        "summary": "给自编文件设计版本命名、审批记录和旧稿可见范围。拿掉一条签批记录后，还能指出系统里哪个状态或证据会不足，交给谁补办。",
+        "interviewQuestions": [
+          "多处都出现相似文档时，如何追生效版本和访问边界？谁确认更正？"
+        ]
+      },
+      {
+        "id": "archive-check",
+        "track": "roleB",
+        "label": "归档清单能检查缺项",
+        "summary": "把是否在归档范围、保管期限依据、元数据和接收结果分别记录。请同伴抽一件合成材料追到形成部门和缺项，并找出补齐责任人。",
+        "interviewQuestions": [
+          "本岗位负责普通文控还是正式归档？形成、检测和接收由谁分工？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可以接受的日常条件",
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "track": "roleA",
+        "label": "实施和试运行时段",
+        "summary": "看调研和验收是否要配合现场日程。把驻场天数、外地差旅和旧系统切换后的支持时段记下来，按自己的通勤和协调负担作判断。",
+        "interviewQuestions": [
+          "需求调研、试运行和培训在哪办公？临时验收如何安排？"
+        ]
+      },
+      {
+        "id": "batch",
+        "track": "roleB",
+        "label": "集中核验是否有人复核",
+        "summary": "材料集中移交时，缺一项字段都可能带来重复整理。关注部门提供材料的周期、复核人数与工具支持，区分机械录入和能解决规则冲突的工作。",
+        "interviewQuestions": [
+          "集中移交时，录入、检测和退回分给谁？有无明确的复核人？"
+        ]
+      },
+      {
+        "id": "access",
+        "track": "roleB",
+        "label": "处理访问争议和使用请求",
+        "summary": "同事急着查文件时，也要保持现有的访问控制。核实管理人是否有清楚依据判断借阅、共享和撤回，避免靠临时口头说明承担持续协调。",
+        "interviewQuestions": [
+          "紧急查阅和旧版撤回谁批准，下班后请求怎么交接？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请用一份近期实际交件，说明这份工作的输入、输出、确认人和新人责任。"
+    ],
+    "crossTrackNote": "从文控转系统分析，可以保留最熟悉的版本实例，补用户路径与系统验收。从系统分析转文控，可以保留权限矩阵，补材料分类与保管期限依据。",
+    "offlinePrintHint": "面试前从两栏各选一个最想问的条件。把提供的工作实例、交件和责任写在一起，再标哪些已确认、哪些需要下一轮问到正式说明。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：生效版可以查，归档状态怎么写？",
+    "summary": "任选一轨，用这张离线卡写一份便签。题面为合成企业场景，公开原件用于核对文库审批功能和归档职责。纸上即可重放。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "国家档案局电子档案管理办法",
+        "href": "https://www.saac.gov.cn/daj/xzfgk/202412/41b270e9dfc44f48a09adcc5f4fe8296.shtml",
+        "note": "看第三章提交归档、检测、确认和接收审核。"
+      },
+      {
+        "label": "微软 SharePoint Server 的文档版本和审批",
+        "href": "https://learn.microsoft.com/en-us/sharepoint/governance/versioning-content-approval-and-check-out-planning",
+        "note": "可核版本和审批机制，访问预期按题面。"
+      }
+    ],
+    "factSummaryHeading": "离线题面：",
+    "factSummarySegments": [
+      {
+        "text": "采购制度甲版已签批发文并生效，财务和采购可看。乙版是尚未批准的更正件，仅采购可看。单位归档表已将甲版纳入范围。目前提交材料缺形成时间，已有发文时间。\n\n"
+      },
+      {
+        "text": "本例业务负责人确认展示，获授权系统管理员按批准规则配置。形成部门负责补凭证，两部门检测后由相关责任人确认，档案部门审核接收、编档号并确认期限。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨写业务验收便签",
+      "instruction": "记录甲、乙的状态、财务可查范围和甲的归档缺项。为财务搜索及访问乙版各写预期，再写谁确认展示、谁执行配置及为何暂记待补。"
+    },
+    "taskB": {
+      "title": "B轨写档案交接便签",
+      "instruction": "记录甲、乙状态、财务可查范围和归档缺项。写谁补元数据、两部门检测及接收责任，说明过检测后谁确认、谁给档号和保管期限。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，共用两项和所选轨两项都满足才通过。",
+    "rubricItems": [
+      "共用：区分已发文生效的甲与待批乙，财务只可看甲。",
+      "共用：甲应归档却缺形成时间，发文时间不能替填，当前待补。",
+      "A轨：财务搜索见甲，直接访问乙也应被拒绝。",
+      "A轨：业务负责人确认展示，获授权系统管理员配置。",
+      "B轨：形成部门补证，两部门检测四性，相关责任人确认。",
+      "B轨：档案部门审核接收、编制档号并确认保管期限。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "甲已发文生效，财务搜索见甲。乙是待批更正，财务直接访问也应被拒绝。请业务负责人确认展示，获授权管理员配置。甲在单位归档范围内，目前缺形成时间，发文时间不替填。验收记录把业务展示可用和归档待补分别登记，便于各自追进度。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "甲已发文生效，财务只可见甲，乙待批。甲应归档却缺形成时间，发文时间不替填，先记待补。形成部门补证，两部门检测真实、完整、可用、安全，由相关责任人确认，再由档案部门审核接收、编制档号并确认保管期限。"
+  },
+  "tools": {
+    "title": "按手头问题选下一步",
+    "summary": "还在找方向时先整理兴趣，两个方向都愿意试时盘点工作条件。有具体招聘材料后，可以直接比较岗位或用工作表记下要核的事情。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "找兴趣",
+        "meta": "霍兰德 60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "先找出愿意反复练的活动，再到职业档案核对它们对应怎样的交件和工作环境。",
+        "purposeHint": "用于梳理兴趣六维与三字代码。",
+        "ctaLabel": "了解职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核工作方式",
+        "meta": "职业测试 94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "有两个感兴趣的方向时，用题目盘点对工作方式、协作和环境的偏好，整理面试核查项。",
+        "purposeHint": "用于盘点工作活动、方式和条件。",
+        "ctaLabel": "梳理工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换两岗",
+        "meta": "职业对比",
+        "tone": "roleB",
+        "title": "自选两岗对比",
+        "description": "如果清单还包括应用支持或档案业务岗位，选两项放在一起看，先核对实际交件。",
+        "purposeHint": "用于对照两项职业选择。",
+        "ctaLabel": "选择两个岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "写下行动",
+        "meta": "职业探索工作表",
+        "tone": "roleA",
+        "title": "职业探索工作表",
+        "description": "把已经核对的交付、审批和工作时段写下来，完成后可复制、导出或打印继续对照。",
+        "purposeHint": "用于保留面试证据与行动。",
+        "ctaLabel": "填写工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "计算机系统分析师职业档案",
+        "href": "/zh/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "企业文档与知识管理专员职业档案",
+        "href": "/zh/career/jobs/document-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "两岗的薪资结构怎么比，什么经历能支持谈职级？",
+      "answer": "比底薪、验收或文控绩效及补贴，固浮以书面为准。查系统范围或文件体系责任如何定级调薪。避开只抄纪要或只扫描，核独立交件。同城同级折税前年额、试用差额、奖金及加班。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年，SharePoint 和 Copilot 能替团队批准文件吗？",
+      "answer": "SharePoint 按配置管理版本和审批状态，合规使用的 Word Copilot 可起草或摘要。业务负责人核准发文，形成部门和档案部门负责归档检测，责任人确认结果。"
+    },
+    {
+      "id": "scope",
+      "question": "内部制度或电子文件，什么时候按电子档案管？",
+      "answer": "先核单位的归档范围与期限表及适用要求。普通协作文档按内部文件规则控制。属于归档范围的电子文件经过手续归档，并符合来源、程序和要素要求，才作为电子档案管理。"
+    },
+    {
+      "id": "metadata",
+      "question": "已经批准发文的文件，缺元数据能靠文件属性补吗？",
+      "answer": "先请形成部门核原始业务凭证，并确认文件属性如何生成。表面时间字段可能描述录入、复制或修改。归档系统仍要分别记录缺项、检测与接收情况。"
+    },
+    {
+      "id": "permission",
+      "question": "做文档权限时，系统分析师与文控谁决定？",
+      "answer": "文控提出按类别、版本和用途区分的访问规则，系统分析师写成角色权限与验证路径。用人单位指定负责人确认后，由相应授权的人员配置和按范围复核。"
+    },
+    {
+      "id": "transition",
+      "question": "做过文控，转系统分析最先补什么？",
+      "answer": "先拿一次换版写成可重放的用户验收。保留真实的规则思路，用合成数据画审批、查询和例外的系统行为，说明谁确认需求、哪条用例能证明修订达标。"
+    },
+    {
+      "id": "titles",
+      "question": "档案专业职称和企业知识管理岗位有什么关系？",
+      "answer": "先核单位的用人场景。涉及正式档案专业职务时查评聘与对应材料。企业流程文件、知识库和版本治理岗位则先看交件范围，再核招聘是否明确列出职称。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "职业任务和国内岗位样本",
+      "links": [
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "15-1211.00 Tasks 支持系统分析与测试边界，限美国职业任务参考。"
+        },
+        {
+          "label": "O*NET Document Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1299.03#Tasks",
+          "note": "15-1299.03 Tasks 支持分类、检索和电子文档处理，限美国职业任务参考。"
+        },
+        {
+          "label": "上海政府采购网软件项目招标文件",
+          "href": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/f074bfba-b0a9-496f-b944-2c6c25d77bcb.pdf#page=46",
+          "note": "PDF 第 46 页岗位职责表系统分析师项，需求规格、业务衔接及试运行驻场为单项目样本。"
+        },
+        {
+          "label": "蓝月亮文控管理岗招聘",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/119953.html",
+          "note": "南开大学就业网刊载雇主材料，2026-10-21，文件分类、版本和状态管理及博士学历只适用此岗位样本。"
+        }
+      ]
+    },
+    {
+      "id": "archive-governance",
+      "title": "归档范围、部门职责和接收检测",
+      "links": [
+        {
+          "label": "中华人民共和国档案法",
+          "href": "https://www.saac.gov.cn/daj/yaow/202006/cfc8c422e68f4d3aae46389a3c470a5f.shtml",
+          "note": "现有归档范围及电子档案要求见第 13、14 和 37 条。"
+        },
+        {
+          "label": "电子档案管理办法",
+          "href": "https://www.saac.gov.cn/daj/xzfgk/202412/41b270e9dfc44f48a09adcc5f4fe8296.shtml",
+          "note": "国家档案局令第 22 号，2024-11-01 施行。第 2、3、10、14–19 条支持适用条件、形成部门职责、元数据、四性检测及接收审核。"
+        },
+        {
+          "label": "企业档案管理规定",
+          "href": "https://www.saac.gov.cn/daj/xzfgk/202309/12176c4c839b4d8cb972724d67f10b37.shtml",
+          "note": "国家档案局令第 21 号。企业职责见第二章，归档范围和电子文件分别查第 27、57 条。"
+        },
+        {
+          "label": "企业文件材料归档范围和档案保管期限规定",
+          "href": "https://www.saac.gov.cn/daj/xzfgk/202112/45c72942b02d499bb4b838a53d04184e.shtml",
+          "note": "国家档案局令第 10 号，归档范围、入档责任和期限应按适用情况核原条与附件。"
+        },
+        {
+          "label": "国家档案局企业归档范围与期限表编制审核答问",
+          "href": "https://www.saac.gov.cn/daj/qydagz/202608/ea36c3334c3949ffb1b4073bf4df4736.shtml",
+          "note": "2026 年答问及业务信息系统实施调查填报示例，区分系统接口和实际归档状态。"
+        },
+        {
+          "label": "电子档案管理系统基本功能规定",
+          "href": "https://www.saac.gov.cn/daj/tzgg/201801/8e1630c82c0844adba5ae562127bade0.shtml",
+          "note": "收集、整理、保存各章与四性检查功能，用于系统需求范围。"
+        },
+        {
+          "label": "GB/T 26162-2021 文件（档案）管理概念与原则",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=94FED0B4ED61D3E1A7BB3CDA4D97A288",
+          "note": "平台仅核标准元信息和现行状态，2022-07-01 实施。"
+        }
+      ]
+    },
+    {
+      "id": "tools-and-quals",
+      "title": "工具机制、专业评价及薪资口径",
+      "links": [
+        {
+          "label": "微软 Visio 创建 UML 活动图",
+          "href": "https://support.microsoft.com/zh-cn/visio/create-a-uml-activity-diagram",
+          "note": "流程、泳道和判定的示例。"
+        },
+        {
+          "label": "微软 SharePoint Server 文档版本和内容审批",
+          "href": "https://learn.microsoft.com/en-us/sharepoint/governance/versioning-content-approval-and-check-out-planning",
+          "note": "文档版本、内容审批与草稿可见功能，实际权限取决于平台设置。"
+        },
+        {
+          "label": "微软 Purview 保留策略和标签",
+          "href": "https://learn.microsoft.com/en-us/purview/retention",
+          "note": "区分策略与文件级标签，保存按已配置规则起效。"
+        },
+        {
+          "label": "微软 Word Copilot 起草功能",
+          "href": "https://support.microsoft.com/en-gb/word/copilot/draft-and-add-content-with-copilot-in-word",
+          "note": "支持起草和辅助编辑，工具和计划可用性看配置。"
+        },
+        {
+          "label": "微软 Word Copilot 摘要功能",
+          "href": "https://support.microsoft.com/en-gb/word/copilot/create-a-summary-of-your-document-with-copilot-in-word",
+          "note": "支持对文档生成摘要，不涉及档案审签。"
+        },
+        {
+          "label": "档案专业人员职称制度改革指导意见",
+          "href": "https://www.saac.gov.cn/daj/tzgg/202004/0fa809785abb4c8492d9e6338f93d8b3.shtml",
+          "note": "人社部发〔2020〕20 号，职称层级、评价和聘用机制。"
+        },
+        {
+          "label": "国家职业资格目录 2021 年版",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf",
+          "note": "专业技术人员职业资格第 36 项，计算机技术与软件专业技术资格为水平评价。"
+        },
+        {
+          "label": "软考暂行规定、实施办法及设置表",
+          "href": "https://jyzx.yunfu.gov.cn/api/stamperAddress/uploadedFiles/2025/08/04/ddff453070e244d991024b4415098c13.pdf#page=86",
+          "note": "国人部发〔2003〕39 号，支持系统分析师级别以及单位聘任边界。"
+        },
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资情况",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15 发布，表 7 信息传输、软件和信息技术服务业专业技术人员列，单位元。"
+        },
+        {
+          "label": "国家统计局 2025 年工资口径解读",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963706.html",
+          "note": "直接支付的劳动报酬涵盖工资、奖金、津补贴与个人代扣代缴部分。"
+        }
+      ]
+    }
+  ]
+}

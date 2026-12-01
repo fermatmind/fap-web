@@ -1,0 +1,607 @@
+{
+  "pairId": "procurement-clerks-vs-sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "locale": "zh-CN",
+  "title": "采购文员 vs 批发与制造业销售代表：都在跟单，谁管采购，谁管客户",
+  "shortTitle": "采购文员 vs 批发与制造业销售代表",
+  "description": "比较采购文员与批发和制造业销售代表的买方订单、卖方报价、渠道拜访、应收与提成，用一张修订报价试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "公司订了四十箱办公耗材，供货商说晚到十五箱，还要加一笔运费。买方有人要查预算与原采购单，卖方有人要核改报价能否兑现。\n\n采购文员从买方追请购、采购订单、到货和发票，确保每笔变化有依据。批发与制造业销售代表在卖方核商品、库存、报价和交付条件，跟进渠道与客户的退货、收款等事项。这里的销售代表指办公用品、快消和包装等普通商品的企业销售，专业技术和科学产品销售另有职业范围。\n\n如果愿意反复核数字、票货与审批版本，先试采购。若更想和客户谈交期、走门店、解释定价并承担业绩反馈，先试批发销售。",
+    "roleA": {
+      "badgeTitle": "采购文员",
+      "riasecLabel": "霍兰德 CER",
+      "aliases": "采购订单跟单；相关方向：执行采购",
+      "keywords": "请购、采购订单、收货差异"
+    },
+    "roleB": {
+      "badgeTitle": "批发与制造业销售代表",
+      "riasecLabel": "霍兰德 ECS",
+      "aliases": "业务代表、现代渠道部销售",
+      "keywords": "报价、分销订单、应收账款"
+    },
+    "interviewBoundaryTitle": "面试先问两份交付物",
+    "interviewBoundaryQuestions": [
+      "采购文员的权限到整理对账、通知异常还是发采购单？订单差异能否追到使用部门、仓库和财务？",
+      "销售实际负责企业客户、连锁渠道还是经销商？报价、折扣、账期和应收由谁决定和跟进？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字代码按本站六维向量取前三。它适合探索你愿意重复的任务，技能、学历和授权分别核对。"
+  },
+  "topology": {
+    "title": "同一件商品，从买方下单到卖方回款",
+    "summary": "采购侧要让业务需求、采购订单和收货能对账。销售侧则要让商品与报价、发货和应收能对账。双方可以共用一个交易编号，不能因此混用各自的审批与收款条件。",
+    "ariaLabel": "采购文员和批发与制造业销售代表职责与交接图",
+    "leftZoneTitle": "采购文员",
+    "leftSteps": [
+      {
+        "title": "核需求和采购条件",
+        "detail": "读请购单、产品规格、上限和需要日期，收保留有效期的报价。"
+      },
+      {
+        "title": "跟采购订单履约",
+        "detail": "在 ERP 记录订单、收货和验收差异，核单号与 SKU 是否对上。"
+      },
+      {
+        "title": "交凭据给下游",
+        "detail": "对照实际收货、发票和生效订单，把差异交采购主管或财务。"
+      }
+    ],
+    "centerZoneTitle": "报价版本和实际收发",
+    "upperBridge": {
+      "title": "销售出条件",
+      "line1": "明确货品、交货批次和费用",
+      "line2": "经批准后交可追溯报价"
+    },
+    "lowerBridge": {
+      "title": "采购回确认",
+      "line1": "回传最终订单版本与验收要求",
+      "line2": "退货或少到单列待核"
+    },
+    "rightZoneTitle": "批发与制造业销售代表",
+    "rightSteps": [
+      {
+        "title": "确认客户与商品",
+        "detail": "在 CRM 留联系人、渠道和需求，核 SKU、包装规格与库存。"
+      },
+      {
+        "title": "报价格和交付",
+        "detail": "说明有效期、折扣权限、账期与交期；需要时取得审批。"
+      },
+      {
+        "title": "跟踪履约及回款",
+        "detail": "接分销订单、发货和应收状态，记录退换货或活动费用。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "别只看跟单，先看你从哪一头交接",
+    "summary": "采购与批发销售都有货、款和系统，却考核不同结果。前五行先看任务和交易周期，展开后再看出勤、转岗和成长。",
+    "roleAColumn": "采购文员",
+    "roleBColumn": "批发与制造业销售代表",
+    "expandButtonLabel": "展开3行：工作代价、入门与去向",
+    "collapseButtonLabel": "收起工作代价、入门与去向",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "买方提交请购依据、有效采购订单、收货及发票差异。订单改版要写出谁提出变更、买方何时确认，以及实际收到的是什么。",
+        "roleB": "卖方准备报价、客户订单信息、交货跟踪和应收说明。分销业务可涉及门店或经销商，交付除了发货也可能包括促销执行和退换货。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具与材料",
+        "roleA": "ERP、请购单、采购订单、收货单、发票和差异表。三单匹配要按实际已收记录做，采购确认、验收和付款各有负责人。",
+        "roleB": "CRM、分销订单、SKU 价格表、折扣审批、发运、客户对账及应收账款记录。渠道岗还可能跟门店陈列、库存和活动执行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主和主赛道",
+        "roleA": "制造商、连锁经营单位、经销商内部采购或企业采购中心。消费品补货、通用办公用品和工厂间接采购的请购周期不同。",
+        "roleB": "消费品厂家、经销商、企业商用品批发供货，以及制造企业大客户团队。连锁渠道看终端执行，B2B 直供更依赖报价、履约和客户账款跟进。",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "责任与签审",
+        "roleA": "可以整理采购条件、通知订单差异并提交变更。超预算或改合同时，要回买方授权与合同流程，验收与付款也有独立控制。",
+        "roleB": "提出报价和供货条件，内部核折扣权限、账期和发运。客户要续账期或退货时，销售提交理由和事实，按卖方授权走审批。",
+        "defaultVisible": true
+      },
+      {
+        "id": "rhythm",
+        "dimension": "工作周期",
+        "roleA": "按采购申请、供应商交期、验收和关账跑；当到货调整影响业务时，先追需要日期和实际收货。小额多单也要留凭据。",
+        "roleB": "经销和连锁可能跟促销、门店和客户订货周期，企业直供随客户采购窗口及回款。订单已发、已签收和已回款要分别追。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作代价",
+        "roleA": "容易被急单、改单和仓库差错打断。有的岗位以内勤为主，月末可能集中对账。问是否能查源单和验收，有没有跨岗代班。",
+        "roleB": "若负责线路拜访或连锁门店，有交通、现场协调以及面临拒绝的成本。要核覆盖半径、调动、拜访频次和应收催办权。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与入门",
+        "roleA": "能把自制请购、订单、仓储记录和发票对齐，就能展示系统和文书基础。企业执行采购样本还会要求理解规格、跟供应商查交期。",
+        "roleB": "公开校园样本有业务代表与现代渠道部销售两种方向，学历要求各自不同。可用报价说明、分销订单和拜访复盘做作品，核品类要求。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "后续去向",
+        "roleA": "可走执行采购、供应商维护、采购数据支持或计划衔接。若转销售，利用买方需求经验，再补产品组合、拜访沟通与回款节奏。",
+        "roleB": "可走重点客户、渠道运营或销售管理。从销售转采购可带商品和条款比较，再补需求批准、三单匹配与供应商管理。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "供货条件变了，按两边批准版本交接",
+    "summary": "情景演练。一般耗材供货商确认库存不够，要改成分批送。第二批有额外运费，原合同与采购订单对费用和到货日已有约定。",
+    "triggerLabel": "交接触发点：",
+    "triggerBody": "客户在群里看到了拟改后的两批数量。销售还没核物流报价，买方采购预算仍以旧版本为准。",
+    "triggerCaveat": "演练先让两边各走审批。真实合同变更、代表权限及对外效力适用合同约定与法律，处理具体争议由有权人员办理。",
+    "rows": [
+      {
+        "stage": "写明修改条件",
+        "roleLabel": "批发与制造业销售代表",
+        "tone": "roleB",
+        "verifiedFacts": "在修订报价草案上列明同一 SKU、分批日期、费用、有效期和版本。",
+        "openGaps": "运费承担方、是否超折扣权限，仓库能否预留第二批。",
+        "actionAndApproval": "销售经理核变更条件，授权销售送正式报价，仓储负责确认可交，不提前许诺。"
+      },
+      {
+        "stage": "核需求和预算影响",
+        "roleLabel": "采购文员",
+        "tone": "roleA",
+        "verifiedFacts": "对照已批请购、原采购订单和报价草案，列追加费用与晚到数量。",
+        "openGaps": "末批是否超过使用期限，预算是否覆盖，以及合同变更需谁确认。",
+        "actionAndApproval": "预算负责人或采购授权人按范围批准，获授权经办人发新采购单或协助完成双方合同确认。"
+      },
+      {
+        "stage": "按新条件跟进实发与账",
+        "roleLabel": "批发与制造业销售代表",
+        "tone": "roleB",
+        "verifiedFacts": "双方保有旧版和书面确认，销售订单与发货条件一致。",
+        "openGaps": "实际签收、收货差异与应收状态分别待后续查验。",
+        "actionAndApproval": "经办人依批准的订单分批跟踪。买方仓储收货，卖方财务核应收和回款凭证。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "报价转成可执行订单的条件",
+    "recoveryAcceptanceCriteria": "采购订单、报价与双方批准的变更文件的批次、数量、日期、SKU、运费和付款条件一致，原版和最新生效版均可回查。分批交付后逐批记实际验收和应收，订单状态按实际进展变化。",
+    "defenseLayerNote": "卖方发出报价、买方发采购单和双方确认已有合同变更，是三个不同的工作节点。单方系统改价只更新该系统的记录。"
+  },
+  "payAndCerts": {
+    "title": "固定薪、提成与外勤补助放在一张表",
+    "summary": "买方履约支持和卖方销售可在同一行业。把统计行业、职位职责和提成核算拆开，才能比较个人收入和现金周期。",
+    "salaryHeading": "薪资先看数据口径和实际计薪",
+    "salaryBody": "国家统计局 2025 年城镇单位工资以元每年记录全国行业或规上岗位宽组。制造、批发零售均为行业代理，办事人员与社会生产服务和生活服务人员也是宽组。同年度同币种，可比较相应宏观口径，但缺同城同档的精确岗位数据。同业只一套数，不能相减得个人岗位差。\n\n采购文员可按固定工资、订单准确或及时类绩效和职务补助比较。一般商品销售可能另有销量、毛利或实收考核与渠道费用管理，先分保底和计提，写清退货、账期、折让怎么改变奖金。能收到货款和订单入账属于不同状态，具体固浮比以书面 Offer 为准。\n\n用同城同级书面条件算保证税前年薪和试用期保底。把交通、通讯、拜访费用报销与固定津贴分列。按低于目标、达标两种情景看月末或季度回款时点及奖金递延，比较年出勤、结算周期与被追回的条件。",
+    "certs": [
+      {
+        "name": "采购员职业技能等级",
+        "officialScope": "采购员国家职业标准给出职业定义、技能等级和评价要求。",
+        "workplaceBoundary": "考到等级可说明受评技能，买方批准、验收和付款各有权限。",
+        "verificationTips": "按当期人社标准、备案评价机构和目标企业的使用办法核。",
+        "officialLinks": [
+          {
+            "label": "采购员国家职业标准",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202312/W020231204655462151710.pdf#page=5",
+            "note": "职业技能等级和各等级要求"
+          }
+        ]
+      },
+      {
+        "name": "市场营销专业培养与职业类证书",
+        "officialScope": "教育部的市场营销教学标准列职业面向，含销售业务代表，并列相关职业类证书作为培养参照。",
+        "workplaceBoundary": "培训和技能证明可支持入门准备，卖方签约、信用、折扣和回款处理仍须按企业授权。",
+        "verificationTips": "查教学标准和用人单位是要市场营销能力、商品经验还是渠道实绩，再决定证书用途。",
+        "officialLinks": [
+          {
+            "label": "教育部市场营销专业教学标准",
+            "href": "https://hudong.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/zyjyzyjxbz_zz/zz_cjsmdl/cjsmdl_gsggl/202502/P020250207456285874767.pdf#page=1",
+            "note": "职业面向和培养标准"
+          }
+        ]
+      },
+      {
+        "name": "合同及双方代表权限",
+        "officialScope": "企业采购、销售内控都要求写清分工及审批权限；民法典规定合同协商变更的规则。",
+        "workplaceBoundary": "超内部折扣或账期申请和对外合同效力要分开判断。实务中按本单位流程留双方确认并在需要时交法务。",
+        "verificationTips": "读取当前报价、合同和用人单位的授权文件，确认谁发、谁改、谁作验收。",
+        "officialLinks": [
+          {
+            "label": "企业内部控制应用指引采购业务",
+            "href": "https://www.mof.gov.cn/gp/xxgkml/hjs/201005/P020100518351827137241.pdf#page=27",
+            "note": "请购、采购、验收、付款与供应商管理"
+          },
+          {
+            "label": "企业内部控制应用指引销售业务",
+            "href": "https://www.mof.gov.cn/gp/xxgkml/hjs/201005/P020100518351827137241.pdf#page=38",
+            "note": "销售、客户信用、交货、应收与退货"
+          },
+          {
+            "label": "民法典代理与合同变更",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_60fb3863b7364b759123a42d1df568ca.html",
+            "note": "职权范围、相对人保护与协商变更"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把待遇和责任落到岗位文件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "结算",
+        "question": "提成按下单、发货、毛利还是回款算？折让和退货在哪期扣回？"
+      },
+      {
+        "label": "采购定级",
+        "question": "跟单岗能独立核多少规格与单据，承担差异关闭会不会计入工资或绩效？"
+      },
+      {
+        "label": "工作成本",
+        "question": "跨区域拜访和仓库、门店处理异常，交通、加班和报销分别怎么结？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天双轨作品",
+    "title": "四周分别交一套买方和卖方作品",
+    "summary": "将官方内控、分销订单原件和公开岗位任务转成纸面作品，资料自制且不含真实客户信息。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "采购文员作品轨",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "用市场常见办公耗材自制三笔请购及每行规格，归档询价与同规格确认。任意抽一笔能还原预算、数量、要求到货日。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "做一套短装和多开票的三单对账数据。每条差异要能被核出，且写谁查仓库和谁处理发票。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "建供应商承诺版本表，做两次改期与一次退货演练。保持旧采购订单与新订单分开，注明哪份已批准。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交采购月末复盘，从原始单据核出已批准未到、已到未验和已验待票各一笔，附异常下手、关闭判据和查验日期。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "批发与制造业销售代表作品轨",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "选办公耗材、包装或一般食品等一类，做六个 SKU 的商品价格说明，写箱和件转换、有效期和报价边界。找人按表演算一单。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "参照公开分销单据做两家客户的订单夹，包含分送地点、不同送达窗和待折扣批准条件。发货版本、签收待核一眼可区分。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "以公开渠道职位任务设三个门店拜访情景，交路线与门店复盘。逐店写反馈、库存问题、后续截止日期和返访人。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "用自制发货、退货和收款记录做应收对账包，分开已签收、待收及已收到款。测试删除一张收款凭证后是否会误关应收。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分开核对单据能力和客户压力",
+    "summary": "有些人喜欢对照票货、也能沟通客户，但接受不了高频外勤。把技能与现场条件分开看。",
+    "skillsHeading": "技能可以用小作品验证",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "还原采购链",
+        "summary": "按编号核请购、采购订单、收货、发票和变更，指出差错该交给谁。",
+        "interviewQuestions": [
+          "采购文员能查到原始报价、仓库签收和财务处理结果吗？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "对外说明商品和报价",
+        "summary": "能用同一 SKU 说清箱规、价税、交货期限与差异，不越过自己的折扣权限。",
+        "interviewQuestions": [
+          "新人第一次做报价、退货或催收时，谁带教和审批？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "给交接留版本",
+        "summary": "能让同一笔订单对应双方确认，说明哪笔差异未解决、哪笔只是系统同步。",
+        "interviewQuestions": [
+          "销售系统和采购系统的更改历史由谁查？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件单独判断",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "接受跟单打断和关账",
+        "summary": "问晚到、催货、来票不符或者临时催开票时，团队如何排优先级。",
+        "interviewQuestions": [
+          "月末哪些问题必须当天完成，正常班次里是否留对账时间？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "适应跑客户和业绩反馈",
+        "summary": "确认门店拜访、响应时段与收款跟进是否与你的通勤和作息冲突。",
+        "interviewQuestions": [
+          "负责客户的区域跨度多大，有没有既定账款和退货处理支持？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "能承受浮动的不确定性",
+        "summary": "把销售回款延迟和采购绩效的他部门因素按书面规则算清。",
+        "interviewQuestions": [
+          "下单、验收、回款几个状态分别什么时候能计入薪酬？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "采购文员的权限到整理对账、通知异常还是发采购单？订单差异能否追到使用部门、仓库和财务？",
+      "销售实际负责企业客户、连锁渠道还是经销商？报价、折扣、账期和应收由谁决定和跟进？"
+    ],
+    "crossTrackNote": "观察你更想弄清钱要怎么付出去，还是怎么把钱跟回来。两类工作都需要有人读懂商品和版本，压力来自不同对象。",
+    "offlinePrintHint": "打印或复制时，把待补技能、无法接受的条件和需要问的人各记一列。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟写报价差异与改单回执",
+    "summary": "任选一轨用 5 分钟，只在纸上记录。先读材料，再写一张能交给下一位同事的短单。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "题面：",
+    "publicLinks": [
+      {
+        "label": "勤策分销订单字段说明",
+        "href": "https://help.qince.com/order/c0e3/02b0",
+        "note": "分销客户、商品、价格与交货字段"
+      },
+      {
+        "label": "企业内部控制应用指引采购业务",
+        "href": "https://www.mof.gov.cn/gp/xxgkml/hjs/201005/P020100518351827137241.pdf#page=27",
+        "note": "请购、采购、验收、付款与供应商管理"
+      }
+    ],
+    "taskA": {
+      "title": "A轨｜采购文员",
+      "instruction": "写买方差异单，算总额与原单差价以及首批缺箱数。给出当前采购单状态，写该找谁批准、谁可改。"
+    },
+    "taskB": {
+      "title": "B轨｜批发与制造业销售代表",
+      "instruction": "写带有效期的卖方修订报价要点，算新总额及首批缺箱数，列两批日期、数量和追加费用，写清谁批谁发并留客户确认项。"
+    },
+    "rubricTitle": "按交付检查",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，逐项看共用两项和本轨两项。所选轨道四项齐全即通过。",
+    "rubricItems": [
+      "共用：新总额和首批缺货数量算对。",
+      "共用：写明本轨批准及授权经办。",
+      "A轨：列原单与修订金额差，并保留旧单。",
+      "A轨：区分待批报价与已生效采购。",
+      "B轨：写全两批、运费和有效期。",
+      "B轨：保留买方对晚到和费用的确认。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "P20 原额 2000 元，V2 草案共 2060 元，多 60 元。5 月 8 日仅计划到 25 箱，对要求的 40 箱少 15 箱，拟于 5 月 12 日到。旧单继续留档且状态未改，提交采购主管核迟到和费用。获得批准及双方确认后，授权文员更新对应版本。差异单分开列原含税箱价和后批运费，注明该报价仍需确认。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "V2 草案有效至 5 月 7 日，5 月 8 日 25 箱，比客户所需少 15 箱，5 月 12 日补 15 箱。商品 2000 元加后批运费 60 元，共 2060 元。销售经理审批后由授权销售发出，保留买方对后批日期和运费的书面确认。商品每箱含税五十元，箱价沿用原单，分批数量合计四十箱。将有效期和费用随版本一起发出。",
+    "factSummary": "原件摘意：分销订单含客户、SKU、数量、价格和配送字段。企业采购内控把订单、验收及付款分给明确岗位。以下为纸面演练。\n\n采购单 P20 原订 40 箱纸，每箱含税 50 元，5 月 8 日一次到，免运费。售方报价 V2 草案改为 5 月 8 日 25 箱、5 月 12 日 15 箱，后批加含税运费 60 元，报价到 5 月 7 日有效。采购方要求 5 月 8 日全到。演练中卖方经理批 V2，授权销售发出；买方采购主管批准变更，获授权文员更新采购单。"
+  },
+  "tools": {
+    "title": "按当前问题选一个入口",
+    "summary": "现在更关心商品、岗位环境、另一组对照还是面试问题，选一个入口即可。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "探索兴趣",
+        "meta": "60 题",
+        "tone": "roleB",
+        "title": "霍兰德职业兴趣测试",
+        "description": "核自己更倾向按规定对单、维护关系或走访式任务。",
+        "purposeHint": "还在摸索方向时使用。",
+        "ctaLabel": "查看兴趣分布",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核对工作方式",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "梳理对客户联系、路途、非固定收入和月末对账的接受条件。",
+        "purposeHint": "感兴趣但拿不准实际环境时使用。",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare-careers",
+        "badge": "换一对岗位",
+        "meta": "双槽",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "如果还在考虑销售内勤、仓储或供应商管理，可另配一组真实职业。",
+        "purposeHint": "已有另一组候选时使用。",
+        "ctaLabel": "打开双槽对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "exploration-worksheet",
+        "badge": "记录行动",
+        "meta": "工作表",
+        "tone": "roleA",
+        "title": "职业兴趣探索工作表",
+        "description": "把一次报价或核单练习、一条权限问题和一个不能接受的工作条件存下。",
+        "purposeHint": "做完试做或面试准备时使用。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看单岗职业档案",
+    "profileLinks": [
+      {
+        "label": "采购文员职业档案",
+        "href": "/zh/career/jobs/procurement-clerks"
+      },
+      {
+        "label": "批发与制造业销售代表职业档案",
+        "href": "/zh/career/jobs/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "采购文员和批发销售代表，明明都做订单，区别在哪？",
+      "answer": "先问这张单从哪个方向进系统。买方采购由已批准需求转采购单，继续追到货与发票；卖方销售由客户需求转报价和销售订单，继续追交货和回款。能不能改价、确认账期或接受退货，要按各自角色的授权核。"
+    },
+    {
+      "id": "offer",
+      "question": "销售员说改报价了，采购文员能直接改订单吗？",
+      "answer": "内部先登记报价版本与差异，确认批准及双方约定后按授权改生效单据。对已签合同，变更应依双方协商与合同约定，条件没写清不能从一个系统的改价推定已同意。实际争议里的权限与对外效力须另由有权方判断。"
+    },
+    {
+      "id": "channel",
+      "question": "经销商销售和厂家大客户销售会做一样的事吗？",
+      "answer": "经销业务可看客户订货、地区配送、终端库存或拜访；大客户直供更要跟报价批次、交付时点、条款和应收。连锁渠道可能涉及促销执行和门店反馈。看岗位按区域、门店还是企业客户分配任务，决定作品和面试例子。"
+    },
+    {
+      "id": "pay",
+      "question": "采购文员和批发销售哪个更容易拿到高收入？",
+      "answer": "两岗没有精确同口径排名，固定、绩效和提成的发法先拆。买方看单据质量、供应商协作和异常关闭是否计入定级；卖方核客户级别、回款、毛利及退货是否改变计提。避开只抄采购单却接触不到验收，或只背销量却看不到退货与实收的岗位。同城相近级别并列保底、每期提成、差旅自付和工时，固浮按书面 Offer。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年进销存和 AI 能替我改单、报价或确认回款吗？",
+      "answer": "订单工具能登记客户、商品和交货字段，并汇总发退货与收款。采购对账工具可以对照订单、发票和实收数量。箱规、原报价、实际签收、折扣权限与到账要由经办人核实；AI 可辅助起草通知，正式改单和对外承诺由获授权人员确认。"
+    },
+    {
+      "id": "transition",
+      "question": "做采购文员转销售，之前的经验怎么用？",
+      "answer": "把采购侧熟悉的规格和验收条件用来提高报价质量。再练从客户用途反推 SKU 和配送条件，写一份分销订单和对账计划，说明价格变化由谁审批。反向转采购要练从需求、下单到收货的证据链，避免把卖方促销条件当作买方同意。"
+    },
+    {
+      "id": "education",
+      "question": "销售是否要先考证，采购要不要读商科？",
+      "answer": "选普通商品销售可以先按渠道和招聘条件核商品说明、拜访与订单能力。教育部的专业教学标准提供训练方向，当前具体招聘有各自学历与专业要求。采购作品先展示三单匹配和版本回溯，技能等级和企业授权分别查。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "buy",
+      "title": "企业采购、职业标准及工具",
+      "links": [
+        {
+          "label": "企业内部控制应用指引采购业务",
+          "href": "https://www.mof.gov.cn/gp/xxgkml/hjs/201005/P020100518351827137241.pdf#page=27",
+          "note": "请购、采购、验收、付款与供应商管理"
+        },
+        {
+          "label": "采购员国家职业标准",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202312/W020231204655462151710.pdf#page=5",
+          "note": "职业技能等级和各等级要求"
+        },
+        {
+          "label": "SAP Concur 三单匹配说明",
+          "href": "https://help.sap.com/docs/concur-invoice/concur-invoice-standard-edition-tools-guides/overview-8b622fd670891014bbdd65f9448c9095",
+          "note": "核对订单、收货数量和发票"
+        },
+        {
+          "label": "济南易恒采购执行岗位",
+          "href": "https://jobcareer.sdu.edu.cn/eweb/jygl/index.so?id=VrFfzZ3hYfEi28rtMmT7Mx&modcode=jygl_zpxxck&subsyscode=zpfw&type=ssoViewZpxx",
+          "note": "ERP、订单核对与来料异常"
+        }
+      ]
+    },
+    {
+      "id": "sale",
+      "title": "销售流程与用人样本",
+      "links": [
+        {
+          "label": "企业内部控制应用指引销售业务",
+          "href": "https://www.mof.gov.cn/gp/xxgkml/hjs/201005/P020100518351827137241.pdf#page=38",
+          "note": "销售、客户信用、交货、应收与退货"
+        },
+        {
+          "label": "勤策分销订单字段说明",
+          "href": "https://help.qince.com/order/c0e3/02b0",
+          "note": "分销客户、商品、价格与交货字段"
+        },
+        {
+          "label": "农夫山泉业务代表校园招聘",
+          "href": "https://career.tjcu.edu.cn/correcruit/content/id/14577.html",
+          "note": "渠道指标、线路拜访、库存和交付"
+        },
+        {
+          "label": "卡士乳业现代渠道部招聘",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/118185.html",
+          "note": "重点客户销售运营及订单、促销交付"
+        },
+        {
+          "label": "勤策交款交账公开流程",
+          "href": "https://help.qince.com/erp/1484/2a0d/6ce1/7562",
+          "note": "订单、退货、收款与费用记录供对账"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "合同与岗位培养",
+      "links": [
+        {
+          "label": "民法典代理与合同变更",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_60fb3863b7364b759123a42d1df568ca.html",
+          "note": "职权范围、相对人保护与协商变更"
+        },
+        {
+          "label": "教育部市场营销专业教学标准",
+          "href": "https://hudong.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/zyjyzyjxbz_zz/zz_cjsmdl/cjsmdl_gsggl/202502/P020250207456285874767.pdf#page=1",
+          "note": "职业面向和培养标准"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "国内工资统计",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资情况",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963707.html",
+          "note": "分行业表及调查范围"
+        }
+      ]
+    }
+  ]
+}

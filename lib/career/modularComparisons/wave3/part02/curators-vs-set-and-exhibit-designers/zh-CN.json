@@ -1,0 +1,668 @@
+{
+  "pairId": "curators-vs-set-and-exhibit-designers",
+  "locale": "zh",
+  "title": "策展人 vs 布景与展陈设计师：原件暂不上展，谁改展签，谁改展位？",
+  "description": "比较博物馆策展人与展陈设计师的选件、释文、借展和看展路线，含新版馆藏规则、两岗薪酬口径和五分钟纸面试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "馆方还没收到手稿借用回执，旧展板却把教学复制品写成了原件。策展人核来源和借展后改释文，布景与展陈设计师改位置图和观众能看到的复制品标识。",
+    "roleA": {
+      "badgeTitle": "策展人",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "可检索展览策划、陈列展览内容设计；按机构核藏品职责",
+      "keywords": "展览大纲、藏品档案、借展、释文"
+    },
+    "roleB": {
+      "badgeTitle": "布景与展陈设计师",
+      "riasecLabel": "霍兰德 AER",
+      "aliases": "可检索展陈设计、展馆设计、会展设计；舞台布景另核",
+      "keywords": "行走动线、展柜、展签、图纸版次"
+    },
+    "interviewBoundaryTitle": "问清入职会接哪一版文件",
+    "interviewBoundaryQuestions": [
+      "策展岗从哪个环节开始参与来源核实和展签撰写？外借回执、档案更新与展览备案各由谁管？",
+      "我会画展览的总平面、展柜对位还是图文版面？换展品后，谁确认最终版图纸和释文用的是同一张清单？"
+    ],
+    "riasecBoundaryNote": "按本站六维向量排序，策展为 CES、展陈设计为 AER。独立简码分别是 CES 和 A。兴趣帮助选一个想试的任务，胜任与授权还要看作品和机构分工。"
+  },
+  "topology": {
+    "title": "从藏品证据到观众看见的内容",
+    "summary": "博物馆专题展先要找出主题和展件能证明什么，再把内容放进展位与动线。艺术机构、商展和舞台也有内容与空间的协作，项目分别看作品权利、场地条件、观众任务或剧本要求。",
+    "ariaLabel": "策展与展陈设计的三步工作、内容发出和空间回件",
+    "leftZoneTitle": "策展侧｜找证据，写成展览",
+    "leftSteps": [
+      {
+        "title": "立题找证",
+        "detail": "从研究问题入手，检索藏品档案、公开文献和馆方记录，把已证与待查来源分开。"
+      },
+      {
+        "title": "选件并出释文",
+        "detail": "写展览大纲、清单和展签说明。借展候选、确认可用展件和复制品分别标记。"
+      },
+      {
+        "title": "把变更交审核",
+        "detail": "回核出借方、馆方保管与内容意见，提交释文和变更记录，供馆方组织审核及适用的展览备案。"
+      }
+    ],
+    "centerZoneTitle": "按同一展品号核内容和位置",
+    "upperBridge": {
+      "title": "策展岗发出内容包",
+      "line1": "展件依据和借展状态跟着编号",
+      "line2": "标原件、复制品和待确认的公开文字"
+    },
+    "lowerBridge": {
+      "title": "设计岗回交空间方案",
+      "line1": "附位置、展柜、动线和展签版次",
+      "line2": "策展岗确认内容，项目负责人审核文件"
+    },
+    "rightZoneTitle": "展陈侧｜让观众能读懂空间",
+    "rightSteps": [
+      {
+        "title": "给内容找位置",
+        "detail": "读场地底图和展览大纲，画出入口、停留点与观看顺序。对位展件和展签。"
+      },
+      {
+        "title": "复核展示条件",
+        "detail": "把馆方和出借方确认的条件落实在图纸和展具需求中。对未确认处留待核状态与替代位置。"
+      },
+      {
+        "title": "更新发图包",
+        "detail": "调整位置、图文和清单的引用，写清当前版和作废版，指定接收者并追踪回执。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八项工作差异",
+    "summary": "先看交付、工具、工作代价、雇主和权限；再展开三行，看学历和作品集、返工以及转行时补什么。",
+    "roleAColumn": "策展人",
+    "roleBColumn": "布景与展陈设计师",
+    "expandButtonLabel": "展开 3 行",
+    "collapseButtonLabel": "收起 3 行",
+    "rows": [
+      {
+        "id": "artifact",
+        "dimension": "核心交付物",
+        "roleA": "交选题、展览大纲、展件清单和释文依据。把借展条件、出处和未确认的叙述列出，让别人能从展签回到档案或文献。",
+        "roleB": "交比例平面、立面、参观动线、展柜对位和图文版面。用同一展件编号追到空间里的停留点、展柜和说明牌。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "用馆方可用的藏品档案、总登记或展览工作资料索引，配合版本表核名称、年代、来源和展签。公开图录只能支持实际核过的字段。",
+        "roleB": "用 AutoCAD 图层分开底图、展位、尺寸和动线；用 Illustrator 出图文校样。先让编号和版次对应，再核公开文字与视线位置。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "要找资料、反复改短文字，还要等借展、图像用权或同行复核。喜欢写完即交的人要考虑审读和多方往返，可能一段释文留到临展前仍待定。",
+        "roleB": "坐班画图之外，还有踏勘和设计交接。柜位或展件变一下，可能牵连地图、展签和图文。对驻场、改版和开幕前的时间安排要提前有预期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "机构、案源与周期",
+        "roleA": "可看博物馆的基本陈列、专题临展，或艺术机构的展览项目。研究议题、借展时间和项目合同各定一部分节奏。可问内容哪天锁定。",
+        "roleB": "可看文博项目的展陈团队、商业展示服务商或剧场制作方。文博有馆方审图与保护条件；商展看展期、客户；舞台还要核排练与换景。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁提出，谁批准",
+        "roleA": "策展人整理文本和借展材料，走机构流程。涉及更改藏品档案或办理借用，按现行制度由相应部门、馆方或主管机关处理。",
+        "roleB": "设计师交图和限制清单，复核图文对位。项目审核、文保条件、展柜安全及结构消防交相应责任方。图纸留出确认状态。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历、作品集与转行门槛",
+        "roleA": "文博或艺术等相关学习可帮助积累主题研究能力。投递按岗位学历条件准备。作品集给一段释文、引用与选件依据，让人能复查。",
+        "roleB": "展示艺术设计可训练空间和图文表达。作品集带尺寸、观众顺序、改前改后和接收对象。招聘要求回具体展馆、展陈公司或剧场核对。",
+        "defaultVisible": false
+      },
+      {
+        "id": "change",
+        "dimension": "什么改动会造成返工",
+        "roleA": "发现年代或来源根据不足，回查档案，改大纲内相关段落，列要同步给展签、讲解词、线上说明的文案。",
+        "roleB": "策展提交新版释文后，找同编号的版面和图。出新版时核替代位置、观众看到的标签和制作文件，留哪一版停止流转。",
+        "defaultVisible": false
+      },
+      {
+        "id": "route",
+        "dimension": "转岗时带什么走",
+        "roleA": "策展转展陈带研究与观众理解，补比例制图、节点交接和空间取舍。想做独立策展，要会说明研究、编辑和协调各项责任。",
+        "roleB": "展陈转策展可带展线和协同经验，补主题研究、出处核对和展件选择。先用一组公开素材作证明链，再画一张简单动线。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一个展件号，策展发什么，设计回什么",
+    "summary": "模拟一家具备相应备案的国有博物馆筹划小展。E14 是手稿主题的展件编号，关联拟借原件和明确标识的教学复制品。V1 把复制品写成原件，拟借原件的来源和借用回执仍待核。馆方请两岗交 V2。",
+    "triggerLabel": "内容与展位冲突：",
+    "triggerBody": "E14 清单写着待借原件，设计版次 V1 却把现有教学复制品当作原件。纸面对照发现入口展签文字也沿用旧版。新提案需同时定位内容、展位和待确认状态。",
+    "triggerCaveat": "编号、位置、审批授权和展件均为桌面合成。这里的教学复制品设定为已有且馆方确认可用，纸面练习不包括另行制作或实物操作。",
+    "rows": [
+      {
+        "stage": "先交展件状态卡",
+        "roleLabel": "策展人",
+        "tone": "roleA",
+        "verifiedFacts": "收到 E14 V1 位置图和旧展签。已有教学复制品可用于模拟纸面方案。",
+        "openGaps": "拟借原件的来源凭据待核，出借方回执尚未到。",
+        "actionAndApproval": "交 E14 V2 内容卡，原件标待核并暂停使用；复制品展签明示其身份。由馆方指定人员核来源与借用手续，把此次内容回执送设计岗。"
+      },
+      {
+        "stage": "再交空间改版",
+        "roleLabel": "布景与展陈设计师",
+        "tone": "roleB",
+        "verifiedFacts": "收到 E14 V2 内容卡，确认原件暂缓而复制品身份确定。",
+        "openGaps": "备选原件位置和条件需馆方保管与文保人员核定。",
+        "actionAndApproval": "回交 E14 V2 位置图，复制品放纸面入口位并配明示标识，保留内侧待审位。把动线和图文校样对位，标 V1 作废并送策展、馆方回审。"
+      },
+      {
+        "stage": "核同版后收件",
+        "roleLabel": "策展人",
+        "tone": "roleA",
+        "verifiedFacts": "接收 E14 V2 位置图、动线和样签。各件均能追到同编号。",
+        "openGaps": "原件仍待核；本轮没有馆藏档案更新和真实放行。",
+        "actionAndApproval": "策展按样签复核内容，馆方项目负责人确认纸面方案，指定接收人替换评审文件。对外展览备案与借用手续由馆方按各自规则核办。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "复核时要同时看到哪几张文件",
+    "recoveryAcceptanceCriteria": "E14 V2 的清单、位置图、动线和展签可以彼此定位。入口位只用已确认可用的教学复制品，标识清楚。内侧原件备选位标待审，V1 作废，馆方项目负责人和接收人分别留下评审与收件记录。",
+    "defenseLayerNote": "策展整理的是展览工作卡。若正式藏品信息要变更，由保管部门负责人确认，馆方法定代表人或主要负责人批准后按规定更新。"
+  },
+  "payAndCerts": {
+    "title": "工资怎样比，职称与馆方职责怎么分",
+    "summary": "同叫策展或展陈，可能进馆聘用，也可能跟设计服务项目。先确认劳动关系、项目范围和阶段验收，再比较收入。",
+    "salaryHeading": "对得上口径的书面条件才可横比",
+    "salaryBody": "国统2025年表7，全国规上企业文化、体育和娱乐业全体税前年均127,925元。同期同市场的行业参照没有两套岗位数；不能相减，也不代表公立博物馆岗位。\n\n馆方岗位可有固定工资和绩效，展陈公司岗位可有固定薪、项目绩效和适用的驻场待遇。独立合作看交付节点与项目费。固浮比例、发放和结算按各自书面约定。\n\n同城同级同聘用方式，先把合同保证薪按期数折全年，再单列变量和条件。一起核开幕或审图阶段工时、补休、差旅与自付成本；独立项目列全周期净收入。",
+    "certs": [
+      {
+        "name": "文物博物专业人员职称",
+        "officialScope": "国家指导意见对文博研究、保护、考古和利用等分类评价。陈列展示可落到文物利用方向。",
+        "workplaceBoundary": "馆员等职称用于专业评价与可能的岗位聘用。应聘、申报、聘任与借展批准分别核。",
+        "verificationTips": "查人社和文物部门本地当期通知、学历与成果要求，再核目标岗位是否纳入聘任。",
+        "officialLinks": [
+          {
+            "label": "文物博物专业人员职称制度改革指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138556.shtml",
+            "note": "人社部发〔2019〕122号，分类评价及文博职称基本标准。"
+          },
+          {
+            "label": "北京市文物博物专业职称实施办法",
+            "href": "https://www.beijing.gov.cn/zhengce/zczt/zcwjhb/zczdgg/fhyzc/202107/t20210702_2427278.html",
+            "note": "北京地区实施办法及专业职称条件。"
+          }
+        ]
+      },
+      {
+        "name": "展示设计相关职称与行业标准",
+        "officialScope": "上海年度工艺美术职称有展示设计相关专业组。文物行业形式设计规范属推荐性行业标准，核项目适用范围。",
+        "workplaceBoundary": "职称反映专业评价，图纸交接、专项技术与合同审核各按项目权限。地方申报不能外推到全国。",
+        "verificationTips": "查所在地申报专业组、业绩材料、项目合同的标准及签审要求。",
+        "officialLinks": [
+          {
+            "label": "上海 2026 年工艺美术中级职称评审通知",
+            "href": "https://rsj.sh.gov.cn/tzjjszwpstz_17413/20260713/t0035_1442326.html"
+          },
+          {
+            "label": "博物馆陈列展览形式设计与施工规范",
+            "href": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F26A12BB19E05397BE0A0AB44A",
+            "note": "国家标准平台 WW/T 0089—2018，推荐性、适用范围和实施日期。"
+          }
+        ]
+      },
+      {
+        "name": "借展、藏品与项目审核权限",
+        "officialScope": "现行文物保护法与馆藏管理办法明确相应单位职责；实际借展还看机构类型、藏品级别、协议及审批或备案。",
+        "workplaceBoundary": "策展可整理借展材料，设计可提报空间图。馆方按适用规则和授权处理借展、藏品档案与审签。",
+        "verificationTips": "分开问谁审核展件来源、谁签借用协议、谁核展柜条件和谁承担备案。",
+        "officialLinks": [
+          {
+            "label": "中华人民共和国文物保护法",
+            "href": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/fl/202503/P020250311572985338882.pdf#page=19",
+            "note": "2024 年修订，2025 年 3 月 1 日起施行；馆藏文物章的档案、借用、复制和审批。"
+          },
+          {
+            "label": "文化和旅游部博物馆藏品管理办法",
+            "href": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/bmgz/202608/t20260827_966974.html",
+            "note": "文化和旅游部令第15号，2026年11月1日起施行；第二、十二、二十六、三十三至三十六、四十八至四十九、六十二至六十三条。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "按合同节点谈职责与考核",
+    "interviewChecklistQuestions": [
+      {
+        "label": "策展侧",
+        "question": "新人可独立写单元大纲、跟借展和参加审稿吗？这些交付是否进入岗位定级？"
+      },
+      {
+        "label": "展陈侧",
+        "question": "我能从平面布置跟到完整设计包吗？审图返工、驻场和供应商对接如何排期和计报酬？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周纸面作品",
+    "title": "让同学从展签追到依据，从图纸找到展位",
+    "summary": "两轨用公开展览或自编素材做文件。仅写内容、图文与位置假设，保留哪些资料需要权利人或馆方另行确认。",
+    "tracks": [
+      {
+        "id": "curate",
+        "title": "策展轨｜给一个主题搭出材料链",
+        "badge": "内容与出处",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "挑一场公开展览作阅读对象，自己写一句核心问题和三条单元标题。让同学能从标题指出每段想讲什么。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "用三件有许可用途的公开图或自绘图为设计样本，做来源对照表。每行有编号、出处、可用范围与疑点。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "把一段合成资料写成两版展签，一版保留证据注记，一版给观众阅读。逐句标出原件或复制品措辞及待核项。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做一页模拟借展和替代方案状态表。每行写适用用途、复核人和何时切换，让同学判出哪项仍待确认。"
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "title": "展陈轨｜给一条参观顺序留版本",
+        "badge": "位置与版面",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "借公开项目的空间成果类型，自画一个展厅，为三段自写内容排入口、停留点和出口。让同学按图复述顺序。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "给四件合成展件画比例位置图，配一页可视面和说明牌索引。每一行能对到展位和展件编号。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "按相同位置图画一个展位立面和两版展签排版，让同学从草图指出哪版能同时看到标题和复制品标识。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "找同学模拟撤下一件展品并更换一条标题。交新版位置、流线和待核表，说明作废件和接收人。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分别核能力和工作条件",
+    "summary": "技能栏看能否提交可复核文件，条件栏看是否愿意长期面对等待与改稿。各选最想验证的一项。",
+    "skillsHeading": "可以拿哪份作品证明",
+    "skillsOptions": [
+      {
+        "id": "sources",
+        "track": "roleA",
+        "label": "让一段释文能回到出处",
+        "summary": "给一段说明加三条材料出处，标哪条确定、哪条待查，叫同学逐句找证据。",
+        "interviewQuestions": [
+          "新人会查馆藏档案还是先写释文？能参与原始资料复核吗？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "将借展状态写到清单上",
+        "summary": "自拟两项借展和一项替代展件，注明状态、条件和谁下一步回复。",
+        "interviewQuestions": [
+          "实际借展由谁联系、谁确认协议，谁把条件传给设计或文保？"
+        ]
+      },
+      {
+        "id": "route",
+        "track": "roleB",
+        "label": "把观看顺序画成可走的图",
+        "summary": "画三个停留点并标观看方向，按展件号让同学复述能读到哪段说明。",
+        "interviewQuestions": [
+          "先做定位图、图文版面还是展项深化？什么算交付齐全？"
+        ]
+      },
+      {
+        "id": "version",
+        "track": "roleB",
+        "label": "把内容修改追到图纸版次",
+        "summary": "让一条改名同时体现于平面索引、释文校样和发图表，标当前版和旧版去向。",
+        "interviewQuestions": [
+          "哪一版会发制作方？谁检查草稿与定稿的内容相同？"
+        ]
+      }
+    ],
+    "conditionsHeading": "哪类代价你愿意持续承担",
+    "conditionsOptions": [
+      {
+        "id": "waiting",
+        "track": "roleA",
+        "label": "能等审稿又继续推进文本",
+        "summary": "用纸面日历排研究、留空、释文修改和回执等待，圈出可自己推进的环节。",
+        "interviewQuestions": [
+          "展签和清单锁定是什么时候？资料没回时能先推进哪项？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "能接受同一段文字多轮审读",
+        "summary": "挑一段释文请两人复读，留争议项，把审读意见落成下一稿改动。",
+        "interviewQuestions": [
+          "开幕前的临时替换会牵连哪些内容？谁能给定稿？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "能接收多方反馈和节点压力",
+        "summary": "把踏勘、初图、图文和开幕排在一张计划上。标如果改展位，哪些资料要重新发出。",
+        "interviewQuestions": [
+          "驻场、跨城和临时改图按什么安排？制作或文保意见谁汇总？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否看一份可公开的旧展览文件，说明你们怎样处理一次展件或释文变更？"
+    ],
+    "crossTrackNote": "两岗都要把同一份内容传到展厅。你可以选一次练习对照，自己更想补一条展品证据，还是重画一段参观顺序。",
+    "offlinePrintHint": "可打印两栏，分别带一个作品问题和一个工作条件去访谈。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟纸面试做：给 E14 补齐原件和复制品标识",
+    "summary": "任选一轨。读卡一分钟、写回件三分钟、复核一分钟。所有编号、素材和权限均为合成，整题用纸笔。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "博物馆条例",
+        "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_27dc2eaa77ab480d84bfa38adf13e33b.html",
+        "note": "看陈列展览中的原件、复制品和文字说明。"
+      },
+      {
+        "label": "上海大学博物馆展览采购需求",
+        "href": "https://bidding.shu.edu.cn/sy/xtgg_detail.jsp?gglx2bh=KCGG_C&wid=202510280028396335",
+        "note": "看服务流程的展品编号、平面、参观动线与辅助展具交付。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "E14 是手稿主题的展件编号。V1 把教学复制品写成原件。拟借原件来源凭据待核，借用回执未到；现有教学复制品已确认可用于纸面方案。\n\n合成底图从入口位到内侧位。入口位可呈现复制品，内侧位只留原件备选，待馆方确认。现需出 V2，馆方项目负责人确认纸面版，指定文档接收人换旧评审包。来源与借用由馆方指定人员另核。全题只处理文本和图表。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨｜发修订内容卡",
+      "instruction": "用 E14 发新版内容卡，写拟借原件和教学复制品两种状态及用词。请设计岗回图、标识和版次，说明怎么核纸面回件。"
+    },
+    "taskB": {
+      "title": "B轨｜回交位置图说明",
+      "instruction": "用 E14 回新版位置、动线和标识。分别写入口位和内侧备选位，请策展复核样签和编号，请馆方核来源与借用。注明谁确认纸面版、谁换评审包。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，共用两项和本轨两项一并满足。",
+    "rubricItems": [
+      "共用：写明 E14，识别 V1 旧件和 V2 回件。",
+      "共用：馆方项目负责人确认纸面版，指定文档接收人换旧评审包。",
+      "A轨：原件待来源与借用确认，教学复制品用明示标签。",
+      "A轨：把内容卡发设计岗并索要 V2 位置、标识和版次。",
+      "B轨：入口位明确标复制品，内侧只保留待审原件备选位。",
+      "B轨：回交动线和样签，策展复核说明与编号，馆方指定人员核拟借原件来源和借用回执。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "E14 内容卡 V2，撤下 V1 把复制品称原件的旧说法。原件暂缓，来源凭据与借用由馆方指定人员核查；入口采用已确认可用的教学复制品，展签明确写出身份。发设计岗回交 V2 位置图、标识和版次。按展件号核用词后，馆方项目负责人确认纸面版，指定文档接收人换包。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "E14 位置说明由 V1 改到 V2。入口设教学复制品，样签明示；动线先读入口说明，再经过内侧待审的原件备选位。标旧版作废，动线和样签交策展核说明与编号。馆方指定人员另核来源凭据、借用回执，项目负责人确认纸面版，指定文档接收人换包。"
+  },
+  "tools": {
+    "title": "按这次还缺的决定选入口",
+    "summary": "想清活动偏好或工作条件，可以只选一项。已有投递对象，记一份作品和一个问题。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "定兴趣",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "看兴趣六维，整理自己想优先体验的活动。",
+        "purposeHint": "适合还在展览研究、空间设计或相邻方向间探索的人。",
+        "ctaLabel": "看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核条件",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "梳理对工作活动、方式和条件的偏好。",
+        "purposeHint": "适合纠结审稿等待、跨方协调和图纸现场节奏的人。",
+        "ctaLabel": "看工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换岗位",
+        "meta": "两岗对照",
+        "tone": "roleB",
+        "title": "职业对比工具",
+        "description": "把本页任一职业和你在投递的另一岗并排查看。",
+        "purposeHint": "适合把策展或展陈与另一真实候选岗位并排比较的人。",
+        "ctaLabel": "换一对职业",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "记行动",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "记录一个释文或图纸的交接问题",
+        "description": "记录试做选的展件、文件版次和想向招聘方核的一步。",
+        "purposeHint": "适合已经试过一轨或找到目标团队的人。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看两岗档案",
+    "profileLinks": [
+      {
+        "label": "策展人",
+        "href": "/zh/career/jobs/curators"
+      },
+      {
+        "label": "布景与展陈设计师",
+        "href": "/zh/career/jobs/set-and-exhibit-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "split",
+      "question": "博物馆策展人和展陈设计师都能改展览，怎么选？",
+      "answer": "更愿意重看证据、决定展件怎样解释，先看策展。更愿意改观众顺序、位置图或说明牌尺寸，先看展陈。遇到合岗，问谁确认释文、谁回交图纸、谁对接馆方审批，从交付物判断实际工作。"
+    },
+    {
+      "id": "pay",
+      "question": "拿到展馆和展陈公司的机会时，怎样比薪酬与成长？",
+      "answer": "先对齐固定工资、绩效和项目津贴，固浮比例以书面条款为准。博物馆聘用与展陈项目计费各有口径，核最低保证收入与发放节点。\n\n策展核大纲、独立研究和借展是否进入定级，展陈核整区设计和版本交接。长期只抄标签或改效果图的人，要问什么时候能接可独立验收的成果。\n\n把同城同级且聘用方式相同的条件折成税前全年保底，再比绩效门槛、驻场工时与差旅。项目制另核起付、验收和改稿怎么收费，把空档也算进去。"
+    },
+    {
+      "id": "digital",
+      "question": "2026 年排版和制图软件能替我处理哪些重复项？",
+      "answer": "策展可用获准的 Acrobat Pro 对比两版PDF，快速定位改过的字句。读到修改后，仍须回藏品档案和授权记录，核新说法是否能在这个展项公开。\n\n展陈可用 AutoCAD 2026 的图层分别检查展具和动线。换展位后要用新版展件清单、实测底图和样签核对，待馆方确认后才交下一环。"
+    },
+    {
+      "id": "label",
+      "question": "复制品可以放在哪，能不能用旧标签？",
+      "answer": "在博物馆陈列展览中，使用复制品或仿制品应当明示。标识要能与展品对应，位置按设计与馆方核定的条件。已备教学复制品的使用确认、文物藏品复制审批和拟借原件的借用手续分别查。旧标签若写原件，先更新文案和版面再发出。"
+    },
+    {
+      "id": "rules",
+      "question": "画廊、商业快闪和舞台布景，都要照博物馆办法走吗？",
+      "answer": "先核举办机构和对象。二〇二六年十一月一日起施行的《博物馆藏品管理办法》，适用于依法登记并在所在地省级文物行政部门备案的博物馆藏品管理。普通商展可借鉴清单方式。非国有机构举办展览若借用国有馆藏文物，另按文物保护法核批准。"
+    },
+    {
+      "id": "filing",
+      "question": "布置图审过了，博物馆就可以开场吗？",
+      "answer": "馆方还要核展览内容、适用的借用手续、开放条件及备案。《博物馆条例》要求博物馆在陈列展览开始十个工作日前，把主题、展品说明、讲解词等向举办地文物主管部门或其他有关部门备案。设计方案送审与展览备案各有材料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "government",
+      "title": "馆藏、借展和展览规则",
+      "links": [
+        {
+          "label": "文化和旅游部博物馆藏品管理办法",
+          "href": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/bmgz/202608/t20260827_966974.html",
+          "note": "文化和旅游部令第15号，2026年11月1日起施行；第二、十二、二十六、三十三至三十六、四十八至四十九、六十二至六十三条。"
+        },
+        {
+          "label": "文化和旅游部馆藏办法政策解读",
+          "href": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/zcjd/202608/t20260827_966973.html",
+          "note": "2026年版六章结构、生效和旧办法替换。"
+        },
+        {
+          "label": "中华人民共和国文物保护法",
+          "href": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/fl/202503/P020250311572985338882.pdf#page=19",
+          "note": "2024 年修订，2025 年 3 月 1 日起施行；馆藏文物章的档案、借用、复制和审批。"
+        },
+        {
+          "label": "博物馆条例",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_27dc2eaa77ab480d84bfa38adf13e33b.html",
+          "note": "第二条主体；第三十条原件、复制品明示和说明；第三十一条展览备案。"
+        },
+        {
+          "label": "国有馆藏一级文物借用管理通知",
+          "href": "https://wwj.beijing.gov.cn/bjww/362690/2024zcwj/743718166/2025072911112611130.pdf#page=1",
+          "note": "文物博发〔2025〕24号，国有馆藏一级文物借用；阅读时并核后续部令。"
+        },
+        {
+          "label": "博物馆展览内容设计规范",
+          "href": "https://wwj.beijing.gov.cn/bjww/362679/362686/543544798/2025030417325412940.pdf#page=7",
+          "note": "国家文物局 WW/T 0088—2018，适用范围、内容设计流程与成果。"
+        },
+        {
+          "label": "博物馆陈列展览形式设计与施工规范",
+          "href": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F26A12BB19E05397BE0A0AB44A",
+          "note": "国家标准平台 WW/T 0089—2018，推荐性、适用范围和实施日期。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "两岗工作成果、培训与职称",
+      "links": [
+        {
+          "label": "国家博物馆陈列展览业务范围",
+          "href": "https://www.chnmuseum.cn/gbgk/zzjg/",
+          "note": "陈列展览、研究与组织分工。"
+        },
+        {
+          "label": "一个展览的诞生",
+          "href": "https://www.mct.gov.cn/preview/special/9172/9175/202010/t20201013_876322.htm",
+          "note": "国博内容、形式设计与展览项目的机构案例。"
+        },
+        {
+          "label": "故宫博物院学刊展览主题立意与陈列设计研究",
+          "href": "https://www.dpm.org.cn/Uploads/File/2021/07/23/u60fa8ea27e50e.pdf#page=6",
+          "note": "策展人、释展人与设计师的职责和同一主题协同；作者研究。"
+        },
+        {
+          "label": "上海大学博物馆玉见文明特展采购需求",
+          "href": "https://bidding.shu.edu.cn/sy/xtgg_detail.jsp?gglx2bh=KCGG_C&wid=202510280028396335",
+          "note": "服务流程，展品编号、平面、动线、图纸与展具清单。"
+        },
+        {
+          "label": "南通博物苑新展馆采购需求",
+          "href": "https://wgxj.nantong.gov.cn/ntswgxj/upload/92546757-284a-4f54-943a-c262eb7ebb59.pdf#page=21",
+          "note": "艺术品展项与初步设计成果要求。"
+        },
+        {
+          "label": "教育部展示艺术设计专业教学标准",
+          "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_zk/zk_whysdl/whysdl_yssjl/202502/P020250207552345561338.pdf",
+          "note": "职业面向及培养规格。"
+        },
+        {
+          "label": "文物博物专业人员职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138556.shtml",
+          "note": "人社部发〔2019〕122号，分类评价及文博职称基本标准。"
+        },
+        {
+          "label": "北京市文物博物专业职称实施办法",
+          "href": "https://www.beijing.gov.cn/zhengce/zczt/zcwjhb/zczdgg/fhyzc/202107/t20210702_2427278.html",
+          "note": "当地职称评价与层级。"
+        },
+        {
+          "label": "上海 2026 年工艺美术中级职称评审",
+          "href": "https://rsj.sh.gov.cn/tzjjszwpstz_17413/20260713/t0035_1442326.html",
+          "note": "展示设计、传统工艺学科分组和年度申报条件。"
+        },
+        {
+          "label": "O*NET 策展人职业任务",
+          "href": "https://www.onetonline.org/link/summary/25-4012.00#Tasks",
+          "note": "美国职业任务参照，未借用美国许可或薪资。"
+        },
+        {
+          "label": "O*NET 布景与展陈设计师职业任务",
+          "href": "https://www.onetonline.org/link/summary/27-1027.00#Tasks",
+          "note": "美国职业描述的 Tasks。用于剧本、展位、制图与提交方案范围。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-tools",
+      "title": "工资口径与工具能力",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html",
+          "note": "表7文化、体育和娱乐业全体列127,925元，限全国规上企业税前年均，不作为公立馆薪酬。"
+        },
+        {
+          "label": "国家统计局单位就业人员平均工资算法",
+          "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202411/t20241128_1957598.html",
+          "note": "工资总额分项及平均就业人数分母。"
+        },
+        {
+          "label": "劳动合同法",
+          "href": "https://rsj.sh.gov.cn/cmsres/89/897868aff05241d4b088ff3db7f1b142/007c2cffa946772c6c52fe4e582c1fe3.pdf#page=31",
+          "note": "第十七条关于工时、报酬及社会保险约定。"
+        },
+        {
+          "label": "Adobe Acrobat Pro 比较 PDF",
+          "href": "https://helpx.adobe.com/acrobat/using/compare-documents.html",
+          "note": "2026 年 2 月更新，比较两个版本并输出差异。"
+        },
+        {
+          "label": "Autodesk AutoCAD 2026 图层",
+          "href": "https://help.autodesk.com/view/ACD/2026/ENU/?guid=GUID-FA005756-B8F5-4A78-988F-31335A68D77C",
+          "note": "对象组织及成组显示。"
+        },
+        {
+          "label": "Adobe Illustrator PDF 导出",
+          "href": "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/save-and-export-adobe-pdf-files.html",
+          "note": "顶层图层与分层 PDF 选项。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "pairId": "computer-systems-analysts-vs-database-administrators",
+  "locale": "zh",
+  "title": "计算机系统分析师 vs 数据库管理员：系统停了，谁定恢复标准？",
+  "description": "排班系统中断后，系统分析师把可接受停机和数据损失写成业务验收条件，数据库管理员交备份、权限和恢复证据。对照两岗的工作环境、转岗准备、薪资口径与证书，再用一份纸面工单试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "换班申请提交失败，下一班的人还在等排班。计算机系统分析师交恢复目标和业务验收用例，数据库管理员交备份与恢复演练证据，说明库能恢复到哪一刻。",
+    "roleA": {
+      "badgeTitle": "计算机系统分析师",
+      "riasecLabel": "霍兰德 ICR",
+      "aliases": "招聘可搜系统分析师",
+      "keywords": "需求规格、流程状态、恢复目标、业务验收"
+    },
+    "roleB": {
+      "badgeTitle": "数据库管理员",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "招聘可搜数据库管理员、DBA、数据库建立与维护工程师",
+      "keywords": "基础备份、WAL、数据库角色、恢复演练"
+    },
+    "interviewBoundaryTitle": "面试先问一份具体交付物",
+    "interviewBoundaryQuestions": [
+      "新人要写哪几条恢复验收用例，哪些班组参与，由谁确认？",
+      "能否接手一次备份复核或演练，谁看证据、谁批生产动作？"
+    ],
+    "riasecBoundaryNote": "徽章按费马职业档案六维兴趣向量取前三，原兴趣短码分别为 IC、CI。兴趣代码用于挑选愿意尝试的任务，不能判断职业胜任力、任职资格或录用结果。"
+  },
+  "topology": {
+    "title": "从恢复目标到可以签收的业务",
+    "summary": "在应用实施、数据库迁移和日常维护中，两岗都可能参加上线评审。系统分析师说清用户必须先恢复哪一步，数据库管理员说明什么证据足以支持本次数据库恢复。",
+    "ariaLabel": "左侧是业务流程、恢复目标和验收。右侧是备份归档、恢复取证和数据库权限核对。",
+    "leftZoneTitle": "系统分析：确定业务怎么继续",
+    "leftSteps": [
+      {
+        "title": "排出核心流程顺序",
+        "detail": "分清查班表、提交和审批换班，标出哪些环节挡住交接班。"
+      },
+      {
+        "title": "把损失和停机写成目标",
+        "detail": "把中断多久、可丢多少数据写成 RTO、RPO，请业务方确认。"
+      },
+      {
+        "title": "准备业务验收用例",
+        "detail": "写关键班表和重复申请等用例，保留预期与验收人。"
+      }
+    ],
+    "centerZoneTitle": "业务条件和数据库证据双向交接",
+    "upperBridge": {
+      "title": "业务向数据库交条件",
+      "line1": "交中断起算点、关键功能与时间目标。",
+      "line2": "标角色、时区、数据范围与补录规则。"
+    },
+    "lowerBridge": {
+      "title": "数据库向业务交证据",
+      "line1": "交备份、日志范围与可证实恢复点。",
+      "line2": "报未覆盖记录，供业务重放用例。"
+    },
+    "rightZoneTitle": "数据库管理：验证库能按什么条件恢复",
+    "rightSteps": [
+      {
+        "title": "确认备份与版本范围",
+        "detail": "核实例版本、方法、基础备份及预写日志 WAL 的可证范围。"
+      },
+      {
+        "title": "保留演练证据",
+        "detail": "分开登记备份结束、校验、恢复和业务验证时间。"
+      },
+      {
+        "title": "核角色与交接",
+        "detail": "查应用、只读和运维的角色用途，经授权后执行变更。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "从真实交件看两岗的八项区别",
+    "summary": "先看你要交哪份材料、为谁交、出了差异要跟到哪一步。若招聘说明书同时写需求和数据库运维，找出两个具体交件，再核对日常投入与值班由谁安排。",
+    "roleAColumn": "计算机系统分析师",
+    "roleBColumn": "数据库管理员",
+    "expandButtonLabel": "展开 3 行对照",
+    "collapseButtonLabel": "收起 3 行对照",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "核心交付物",
+        "roleA": "交需求规格、业务规则、接口边界和验收用例。比如排班流程新增跨部门代班，要写清谁能申请、何人审批、两部门各自看到何种状态。",
+        "roleB": "交数据库运行、备份恢复、权限和变更记录。比如排班库要升级，交接包要包含版本兼容检查、容量与时段核对、恢复证据及回归结果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "market",
+        "dimension": "行业与项目周期",
+        "roleA": "公开软件实施项目可见需求调研、规格编写与试运行配合。进入内部应用团队后，也可围绕流程迭代和系统换代积累从定义到验收的案例。",
+        "roleB": "制造企业的公开招聘可见运行监控、调优、备份恢复和访问管理。看目标团队的工作周期是上线交接、持续维护、版本迁移，还是几类兼有。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tooling",
+        "dimension": "一线工具与材料",
+        "roleA": "用 Visio 的 UML 活动图表达泳道和决策，用状态表、接口清单、验收记录把业务约定落到每个角色。一次改动要能对照到旧版边界。",
+        "roleB": "采用 PostgreSQL 时，可从 pg_stat_activity 看活动和等待线索，用备份清单及 pg_verifybackup 检查备份，再单列隔离恢复和业务验证证据。",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "实施项目可设驻场，需求冲突也可能带来多轮会议和确认。同一改动要兼顾一线和管理方，面试可问清试运行驻点、跨城差旅及争议如何结案。",
+        "roleB": "如果岗位承担生产轮值，告警和窗口变更会占用可支配时间，恢复检查也要持续集中注意。入职前核夜间轮值次数、备用人员、调休和升级方式。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "确认、审批与执行",
+        "roleA": "提出优先级和验收条件，记下业务方的取舍并组织验证。评审时带上真实用例和风险取舍，业务签收由项目指定负责人按约定办理。",
+        "roleB": "对可恢复范围与剩余缺口作技术说明，提交变更申请和验证结果。实际生产审批归组织流程指定人员，执行还需要与操作范围匹配的授权。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历和入行材料",
+        "roleA": "实施、测试和内部运营经验可整理成一份需求与验收包，交代业务怎么选、研发怎么接、测试如何判定。学历与年限看目标岗位的条件。",
+        "roleB": "国内雇主样本有本科及相关经验门槛，也会看 SQL、调优和备份恢复。转行先做一份可回查的离线证据包，说明哪些检查可以在支持岗先练。",
+        "defaultVisible": false
+      },
+      {
+        "id": "daily-failure",
+        "dimension": "同一故障先查什么",
+        "roleA": "页面报保存失败时，核用户步骤、当时回执与随后可见状态。把状态冲突变成可重复的用例，再定怎样才算修好，避免重试产生第二笔申请。",
+        "roleB": "核同一时间段相关的写入、等待和基础监控证据，确认哪些现象先后出现。先限定可证明的关系，再决定要不要继续查执行计划、资源或版本变化。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "长线发展和转岗成本",
+        "roleA": "向跨系统方案推进时，要积累优先级、依赖和业务切换记录。转 DBA 要补数据库运行与故障观察，尤其是备份方法、权限和演练证据。",
+        "roleB": "向数据库平台管理发展时，可积累版本、容量和恢复策略经验。转系统分析要补用户访谈、例外规则和业务验收，用用户结果讲清技术取舍。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟交接：排班库可读后，何时能开放换班？",
+    "summary": "一轮恢复可能先交出可查询的数据，再让业务确认能否接着工作。这里以排班服务为例，把恢复点证据、实际中断时间和开放申请的验收分开记录。",
+    "triggerLabel": "事故工单：",
+    "triggerBody": "演练里排班应用中断，恢复环境随后可查班表。临近故障前的一笔换班审批缺少对应证据，值班人员想开放新的申请。两岗先核允许缺多少数据，以及哪些流程达到了可用。",
+    "triggerCaveat": "题设业务负责人签收用例，恢复负责人审批，由获授权值班 DBA 执行。",
+    "rows": [
+      {
+        "stage": "解释业务影响",
+        "roleLabel": "计算机系统分析师",
+        "tone": "roleA",
+        "verifiedFacts": "已确认的核心业务用例包括查看当班名单和提交新申请。验收中另记录关键历史审批是否可见，避免把成功提交新单等同于历史已完整。",
+        "openGaps": "距故障最近的一笔审批还缺核对证据。需要确认它是否已经在旧库提交、是否可按规则补录，以及数据缺口对应哪些班组和正在进行的工作。",
+        "actionAndApproval": "分析师整理中断时长、可验证数据范围、补录条件和重复处理风险。业务负责人核对目标及关键用例，决定能否签收或继续临时排班流程。"
+      },
+      {
+        "stage": "提交恢复证据",
+        "roleLabel": "数据库管理员",
+        "tone": "roleB",
+        "verifiedFacts": "将备份任务标识、基础备份和 WAL 的覆盖证据、恢复结束时刻、可确认的记录标记分别登记，注明来源环境、目标实例版本和时区。",
+        "openGaps": "已恢复到哪个时点要有对应证据，尚未核实的临近故障标记留在工单。再看恢复后应用角色是否只得到预定权限，确保验收可在受控范围内完成。",
+        "actionAndApproval": "DBA 提交隔离恢复和差异记录，由恢复负责人审批方案。获授权的值班 DBA 完成指派的数据库侧动作，并把前后检查及执行时间交回工单。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "开放前逐项过验收",
+    "recoveryAcceptanceCriteria": "核恢复点达到经批准的目标，关键历史记录有证据，关键功能在目标时间内通过，应用角色权限通过检查。缺关键记录时保留当前限制，由责任人确认补救后复验。",
+    "defenseLayerNote": "《数据安全法》涉及数据处理者的管理与安全措施。工信领域办法对适用的数据处理者设权限管理要求，并对存储重要数据或核心数据规定容灾备份和定期恢复测试。"
+  },
+  "payAndCerts": {
+    "title": "薪资和考证各自影响哪些选择",
+    "summary": "系统分析和 DBA 都可属于单位的技术岗位。看收入时把项目责任、生产维护责任和时间负担落到录用条件，选证书时再核它与岗位、聘任或具体项目的关系。",
+    "salaryHeading": "行业背景有一套，岗位报价逐项算",
+    "salaryBody": "2025年全国规模以上信息传输、软件和信息技术服务业专业技术人员税前年均工资为275,504元。同年同市场同单位只有一套行业与岗位大组代理数据，无两岗数值可相减。\n\n实施型分析岗可按合同约定把固定月薪、项目验收奖金和驻场津贴分开。数据库岗可把固定月薪、运维绩效、轮值或夜间维护补偿分开。奖金规则和实际固浮比以书面报价为准。\n\n把同城同级的固定税前现金换算至同一年度，计入保证发薪月数及试用期比例。再对照奖金结算期、补贴、值班和出差，并单列股权等非保证现金项目。",
+    "certs": [
+      {
+        "name": "软考高级系统分析师",
+        "officialScope": "系统分析师列于计算机技术与软件专业技术资格高级类别。国家职业资格目录将该项专业技术资格列为水平评价，单位按规定和工作需要聘任。",
+        "workplaceBoundary": "备考可用于整理系统分析知识，也可对应招聘说明里的持证条件。需求确认和业务验收的签收权依项目分工办理，持证与签收分别核验。",
+        "verificationTips": "查中国计算机技术职业资格网的年度考试安排和当地报名公告。若招聘提到职称或指定证书，再核单位的聘任条件、层级和提交材料。",
+        "officialLinks": [
+          {
+            "label": "中国计算机技术职业资格网",
+            "href": "https://www.ruankao.org.cn/"
+          }
+        ]
+      },
+      {
+        "name": "软考中级数据库系统工程师",
+        "officialScope": "数据库系统工程师列于计算机技术与软件专业技术资格中级类别。同属水平评价，可用于查对应知识范围和聘任条件，单位按规定办理聘用。",
+        "workplaceBoundary": "应聘数据库维护岗时，可用它说明数据库基础，同时交能复核的备份或运行检查作品。日常查询、生产变更和恢复操作各看岗位授权。",
+        "verificationTips": "按报考地公告查当期开考情况、报名核验和发证。面试时核证书是筛选项还是定级条件，再问是否有目标数据库产品或演练经验要求。",
+        "officialLinks": [
+          {
+            "label": "北京人事考试服务频道软考问答",
+            "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html"
+          }
+        ]
+      },
+      {
+        "name": "数据库运行管理员 · 职业技能等级",
+        "officialScope": "2025年国家职业标准将数据库运行管理员列为独立职业，职业编码4-04-05-04。相应等级要求涵盖运行维护以及备份、恢复等工作内容，按标准和评价公告核对。",
+        "workplaceBoundary": "它可用于对照中国大陆相邻岗位的实操要求。软考属于专业技术水平评价，生产访问与恢复操作仍按单位角色和任务审批授予。",
+        "verificationTips": "查国家职业标准的职业定义、等级与相应工作要求，再分别问用人单位技能评价、任职条件和生产授权。",
+        "officialLinks": [
+          {
+            "label": "2025年数据库运行管理员国家职业标准原件",
+            "href": "https://www.osta.org.cn/api/sys/downloadFile/decrypt?fileName=4eNsZIOv3WFNDfbnldJHeA%2F2025%2F3%2F2%2F289d19d1c4d34aa296dad4a3a3e5020e.pdf#page=18"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿书面报价核三个问题",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定级责任",
+        "question": "分析岗独立负责哪些验收，数据库岗是否负责跨实例、升级或恢复？"
+      },
+      {
+        "label": "兑现节点",
+        "question": "项目延期、试用转正和运维绩效分别影响哪笔款项？"
+      },
+      {
+        "label": "额外时间",
+        "question": "给一项近期计划，驻场、夜间异常和维护窗口怎么补偿？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "离线作品",
+    "title": "任选一条线，做四周能被复查的作品",
+    "summary": "两条路线都用公开文档和自编材料。把输入版本、计算口径和完成条件放进作品，让同伴离线重放。数据库轨用合成清单、日志和记录进行桌面审查。",
+    "tracks": [
+      {
+        "id": "systems-analysis",
+        "title": "系统分析轨：请假与代班流程",
+        "badge": "流程和验收",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "交一张泳道图。参照微软 Visio 活动图样式，用合成故事画申请、批准和代班通知三段。让同伴从任一退回节点指出相关人员及下一步。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "交一页连续性需求。参照 AWS 恢复目标定义，为普通时段和交接班时段拟定时长和可接受数据缺口，各写一条业务影响，交给同伴扮演业务负责人确认。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "交带编号的验收清单。用合成申请单检查重试、权限和补录，每个用例要有输入、预期和实际记录。让同伴随机抽两条，用清单就能复核判断。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交试运行切换说明。写旧表与新系统的责任交接、历史补录和异常通知，再用三个自编事故卡检验何时继续临时流程、何时交负责人签收。"
+          }
+        ]
+      },
+      {
+        "id": "database-administration",
+        "title": "数据库管理轨：为课程预约库审查恢复证据",
+        "badge": "运行与恢复",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "交一页方法比较表。按 PostgreSQL 18 备份章节比较 SQL 导出、文件系统备份和连续归档。为两张自编需求卡选方法，并解释能覆盖什么恢复范围。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "交备份证据索引。参照 pg_verifybackup 文档，用自编清单记录版本、校验结果和缺项。让同伴把是否完成校验与是否验证业务数据分别判断。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "交角色与权限核对表。参照 PostgreSQL 角色文档，写课程预约应用、审阅和运维三个合成角色，列对象和访问用途。交给同伴指出一个多给的权限。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交离线恢复演练卷。用一份自编时间线和三条预约样本给出最后已证时点、缺失证据及开放条件。同伴能复算时间，并区分技术检查和业务验收。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用技能证据和工作条件各做一次判断",
+    "summary": "技能栏记录自己能拿出的证据，工作条件栏记录能承担的节奏。擅长查日志也可能无法承担夜间响应，擅长访谈也可以优先选择驻场安排适合的实施项目。",
+    "skillsHeading": "我能展示哪些工作",
+    "skillsOptions": [
+      {
+        "id": "a-spec",
+        "track": "roleA",
+        "label": "把业务时限变成验收条件",
+        "summary": "用一条熟悉的流程写清哪些功能须优先恢复、什么事件开始计时、由谁判断可以用。让同伴能根据一份自编工单核对是否达到目标。",
+        "interviewQuestions": [
+          "时限和数据缺口由谁定，新人从哪步独立跟验收？"
+        ]
+      },
+      {
+        "id": "b-evidence",
+        "track": "roleB",
+        "label": "对照备份和恢复演练证据",
+        "summary": "拿模拟记录解释备份成功、备份检查通过、恢复到达和应用可用各标志哪一步。每个结论标上支持它的证据和未覆盖的范围。",
+        "interviewQuestions": [
+          "最近如何复验数据时点、权限和业务读写？"
+        ]
+      },
+      {
+        "id": "b-roles",
+        "track": "roleB",
+        "label": "按用途检查数据库角色",
+        "summary": "画出应用、审阅和运维账号的角色关系，用一张变更单写目标对象、所需权限和复核内容，让同伴能辨别哪项能力超出岗位用途。",
+        "interviewQuestions": [
+          "新人先拿什么权限，临时维护权怎么批准和收回？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作节奏和责任边界",
+    "conditionsOptions": [
+      {
+        "id": "a-site",
+        "track": "roleA",
+        "label": "能承担实施期驻场",
+        "summary": "看现场工作是否集中在调研、施工交付后的系统试运行或业务培训等节点。核对连续多少天、办公地址、临时差旅和跨团队确认窗口。",
+        "interviewQuestions": [
+          "调研、试运行、紧急缺陷分别何时到现场？"
+        ]
+      },
+      {
+        "id": "b-schedule",
+        "track": "roleB",
+        "label": "接受轮值和维护窗口",
+        "summary": "先问排班表，再看告警到处理的实际规定。把需要立刻响应、由后备接手和等到维护窗口的事项分开，判断能否承受这样的休息节奏。",
+        "interviewQuestions": [
+          "夜间维护怎样轮换，无法当班结束时谁接手？"
+        ]
+      },
+      {
+        "id": "b-onboarding",
+        "track": "roleB",
+        "label": "确认有人复核早期操作",
+        "summary": "对刚进入数据库岗的人，工作压力也来自权限和交接不清。核实测试环境、可查手册、同事复核和演练机会，再判断能否稳步承担责任。",
+        "interviewQuestions": [
+          "有无可旁听评审和离线演练，哪份记录证明可接轮值？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请用一次上线或维护说明各方的交件、签收人与执行人。"
+    ],
+    "crossTrackNote": "愿意梳理业务例外，可先做系统验收。更想查数据点、版本和权限，可试 DBA 证据包，再核轮值责任。",
+    "offlinePrintHint": "把排班和演练条件带去面试，留一格记录待查证据。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：判断排班系统能否开放",
+    "summary": "任选一轨，用五分钟写一条工单结论。所有时间都是同日北京时间。下面是合成材料，可直接在纸上验算，原件用于核工具边界。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可以对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 18 基础备份校验",
+        "href": "https://www.postgresql.org/docs/18/app-pgverifybackup.html",
+        "note": "原文建议校验后另做恢复测试，并检查数据库行为和数据。"
+      },
+      {
+        "label": "AWS 架构指南的恢复目标",
+        "href": "https://docs.aws.amazon.com/zh_cn/wellarchitected/latest/framework/rel13-bp01.html",
+        "note": "对照恢复时间与可接受数据损失的定义。"
+      }
+    ],
+    "factSummaryHeading": "离线工单：",
+    "factSummarySegments": [
+      {
+        "text": "23:00 服务中断，恰有一条备份任务完成记录。隔离演练核实的数据点为 22:40，22:53 审批记录的检查证据未给。查班表和提交新申请两条用例在 23:25 通过。\n\n"
+      },
+      {
+        "text": "本例业务已确认 RTO 为 30 分钟、RPO 为 15 分钟。开放要求两项目标及关键审批核对均有证据。业务负责人签收用例，恢复负责人审批开放，获授权值班 DBA 执行数据库侧动作。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨计算时间并写业务签收意见",
+      "instruction": "从中断时刻算两项已证时间，与目标对比。把备份记录和待核审批分开，写用例结果与签收条件，并写当前是否能开放、由谁批准及执行。"
+    },
+    "taskB": {
+      "title": "B轨计算时间并列恢复证据",
+      "instruction": "从中断时刻算两项已证时间，与目标对比。写备份记录能证明什么、待补的审批和恢复证据，以及当前结论、开放批准人和执行人。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨。共用两项与所选轨两项须都满足。",
+    "rubricItems": [
+      "共用：用中断时刻算出两项时间，与各自目标对照并判断覆盖证据。",
+      "共用：登记待核审批，说明当前是否开放、批准人与授权执行人。",
+      "A轨：写已通过的两条业务用例和业务签收角色。",
+      "A轨：把备份任务完成与历史审批核对分开，写出补齐后再签收的条件。",
+      "B轨：区分备份任务完成与实际已核恢复点。",
+      "B轨：列出待补恢复点或日志证据及对审批记录的复核。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "23:00中断至23:25查班表和提交新申请通过，共25分钟，仅这两项满足30分钟恢复目标。已证恢复点22:40距中断20分钟，超出15分钟RPO。23:00只记录备份任务完成，22:53审批另核。补齐证据请业务负责人签收。暂缓开放，待恢复负责人审批后由获授权值班DBA执行。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "23:00中断至23:25两项用例通过，共25分钟，仅这两项满足30分钟目标。已证22:40恢复点距中断20分钟，超出15分钟RPO。23:00是备份任务完成时间。补核基础备份及WAL能否覆盖22:45或以后，22:53审批记录另核。暂缓开放，待恢复负责人批准后由获授权值班DBA执行。"
+  },
+  "tools": {
+    "title": "按当前的求职问题选一个入口",
+    "summary": "先按当前阶段选兴趣、工作方式、换岗对照或面试记录。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣方向",
+        "meta": "霍兰德 60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "看看沟通规则、核数据和安排任务这几类活动里更愿意练哪个。",
+        "purposeHint": "用于梳理职业兴趣与三字代码。",
+        "ctaLabel": "了解我的兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "职业测试 94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "比较沟通、工作节奏和环境偏好，拿一项条件面试求证。",
+        "purposeHint": "用于盘点工作活动、方式和条件。",
+        "ctaLabel": "梳理工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换一组比较",
+        "meta": "职业对比",
+        "tone": "roleB",
+        "title": "自选两个职业",
+        "description": "再选开发、实施或应用运维作对照，核工作产物和责任。",
+        "purposeHint": "用于对照自选两岗的差别。",
+        "ctaLabel": "选择两个岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "留下面试记录",
+        "meta": "职业探索工作表",
+        "tone": "roleA",
+        "title": "职业探索工作表",
+        "description": "把交件、审批流程和值班安排记下来，面试后可回查。",
+        "purposeHint": "用于记录求职证据和下一步。",
+        "ctaLabel": "填写工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗的完整职业档案",
+    "profileLinks": [
+      {
+        "label": "计算机系统分析师职业档案",
+        "href": "/zh/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "数据库管理员职业档案",
+        "href": "/zh/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "compensation",
+      "question": "两岗怎么比待遇，能凭什么谈更高职级？",
+      "answer": "先看各自怎么兑现。分析岗的底薪之外可有项目奖金或驻场津贴，DBA 可能有运维绩效或轮值补偿。把每项固浮比例与发放条件落到书面，再看哪笔钱跟项目或班次走。\n\n分析岗可拿独立负责的业务范围、上线验收和跨部门协调证明职责深度。DBA 可展示多实例责任、数据库版本迁移与演练质量，看单位是否以这些材料评职级和绩效。\n\n遇到只抄会议内容或只转发告警的职位，先问能独立拥有哪份需求或运行交件。同城同级比较时列固定税前年额、试用期折扣、保证及浮动奖金、补贴和额外值班或驻场小时。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年工具可以代做恢复检查或验收吗？",
+      "answer": "PostgreSQL 18 的 pg_verifybackup 可以检查基础备份的清单和完整性，GitHub Copilot 可以辅助起草合成验收用例中的代码片段。工具输出都要结合完整的业务要求复核。\n\nDBA 要依据实际演练核恢复点、隔离库内容及权限，系统分析师要把用户流程变成可验的条件和例外。业务签收、恢复方案审批和获授权执行仍各有责任人。"
+    },
+    {
+      "id": "save-error",
+      "question": "排班页面提示保存失败，先找系统分析还是 DBA？",
+      "answer": "先收集请求时点、页面提示与随后可见状态，能复现时由系统分析师整理用户路径与验收条件。如果同时间段出现写入、阻塞或运行异常，再让 DBA 对齐证据找断点。"
+    },
+    {
+      "id": "method",
+      "question": "SQL 导出和时间点恢复该怎么选？",
+      "answer": "要恢复导出的逻辑数据时，先确认那份快照覆盖的库和对象。目标是还原到特定时点时，按 PostgreSQL 文档检查基础备份和连续 WAL 证据，并在隔离环境验证。"
+    },
+    {
+      "id": "replica",
+      "question": "已经有备库，还要演练备份恢复吗？",
+      "answer": "要看故障类型。备库可支持接替服务，从历史时点恢复则要核备份和日志证据。把可接受的停机、所需数据时点、应用验收和记录保存分别写清，再设计演练。"
+    },
+    {
+      "id": "from-dba",
+      "question": "从 DBA 转系统分析，怎样展示已有经验？",
+      "answer": "挑一次自己处理过的技术问题，用脱敏或合成材料改写为用户步骤、受影响范围和验收用例。把技术根因讲完后补上业务负责人如何取舍，以及你怎么验证用户可以继续工作。"
+    },
+    {
+      "id": "from-analysis",
+      "question": "从实施转数据库运维，先做什么能让面试官复查？",
+      "answer": "先交一份离线运行检查和恢复证据包。用合成记录写版本、备份清单、数据点和待核事项，随后请同伴检查角色权限与交接条件。应聘时说清自己证明了哪个环节。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-roles",
+      "title": "两岗任务与中国大陆岗位材料",
+      "links": [
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "15-1211.00 Tasks，覆盖系统分析、系统测试与故障支持，适用美国任务参考。"
+        },
+        {
+          "label": "O*NET Database Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00#Tasks",
+          "note": "15-1242.00 Tasks，包含数据库变更、升级、监控与访问管理，适用美国任务参考。"
+        },
+        {
+          "label": "上海政府采购网软件项目招标文件",
+          "href": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/f074bfba-b0a9-496f-b944-2c6c25d77bcb.pdf#page=46",
+          "note": "PDF 第 46 页岗位职责表系统分析师项，支持需求规格与实施、试运行驻场的单项目实例。"
+        },
+        {
+          "label": "安华海洋智能装备岗位招聘需求",
+          "href": "https://marine.sysu.edu.cn/sites/default/files/2025-05/%E5%AE%89%E5%8D%8E%E6%B5%B7%E6%B4%8B-%E6%8B%9B%E8%81%98%E9%9C%80%E6%B1%8220250317.pdf#page=5",
+          "note": "中山大学海洋科学学院网站发布的企业招聘材料，第 5 页数据库建立与维护工程师职责和任职要求，支持深圳雇主样本。"
+        },
+        {
+          "label": "Microsoft Visio 创建 UML 活动图",
+          "href": "https://support.microsoft.com/zh-cn/visio/create-a-uml-activity-diagram",
+          "note": "设计图表小节介绍泳道、流程和判定节点。"
+        }
+      ]
+    },
+    {
+      "id": "backup-and-recovery",
+      "title": "恢复目标、PostgreSQL 18 与桌面练习载体",
+      "links": [
+        {
+          "label": "AWS 架构指南定义恢复目标",
+          "href": "https://docs.aws.amazon.com/zh_cn/wellarchitected/latest/framework/rel13-bp01.html",
+          "note": "REL13-BP01，恢复目标定义、业务影响以及利益相关方确认。"
+        },
+        {
+          "label": "AWS 数据库灾难恢复规范性指导",
+          "href": "https://docs.aws.amazon.com/zh_cn/prescriptive-guidance/latest/strategy-database-disaster-recovery/defining.html",
+          "note": "定义灾难恢复策略，说明应用与数据库组件共同决定工作负载的恢复表现。"
+        },
+        {
+          "label": "PostgreSQL 18 备份和恢复",
+          "href": "https://www.postgresql.org/docs/18/backup.html",
+          "note": "第 25 章首页，对照 SQL 导出、文件系统级备份、连续归档三类方法。"
+        },
+        {
+          "label": "PostgreSQL 18 SQL 导出",
+          "href": "https://www.postgresql.org/docs/18/backup-dump.html",
+          "note": "第 25.1 节说明一致快照及导出范围，支持区分导出与历史时点恢复。"
+        },
+        {
+          "label": "PostgreSQL 18 连续归档和时间点恢复",
+          "href": "https://www.postgresql.org/docs/18/continuous-archiving.html",
+          "note": "第 25.3 节说明基础备份和连续的归档 WAL 对恢复的要求。"
+        },
+        {
+          "label": "PostgreSQL 18 基础备份",
+          "href": "https://www.postgresql.org/docs/18/app-pgbasebackup.html",
+          "note": "pg_basebackup 描述，说明基础备份的对象及用途。"
+        },
+        {
+          "label": "PostgreSQL 18 备份校验",
+          "href": "https://www.postgresql.org/docs/18/app-pgverifybackup.html",
+          "note": "pg_verifybackup 描述区分清单及完整性检查与实际恢复测试。"
+        },
+        {
+          "label": "PostgreSQL 18 数据库角色",
+          "href": "https://www.postgresql.org/docs/18/user-manag.html",
+          "note": "第 21 章开头，说明角色、对象权限与成员关系。"
+        },
+        {
+          "label": "PostgreSQL 18 运行统计",
+          "href": "https://www.postgresql.org/docs/18/monitoring-stats.html",
+          "note": "第 27.2 节，活动、等待线索及其适用范围。"
+        },
+        {
+          "label": "PostgreSQL 18 版本升级检查",
+          "href": "https://www.postgresql.org/docs/18/pgupgrade.html",
+          "note": "pg_upgrade 文档中的兼容检查、升级前准备与相关限制。"
+        },
+        {
+          "label": "GitHub Copilot 官方功能说明",
+          "href": "https://docs.github.com/en/copilot/get-started/about-github-copilot",
+          "note": "功能说明支持代码辅助。本文只用于描述草拟工作，演练审批和运行判断由人承担。"
+        }
+      ]
+    },
+    {
+      "id": "mainland-pay-rules",
+      "title": "中国大陆薪资、资格与数据处理规则",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资情况",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15 发布。表 7 信息传输、软件和信息技术服务业的专业技术人员列，单位元。"
+        },
+        {
+          "label": "国家统计局 2025 年工资数据口径解读",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963706.html",
+          "note": "附注的劳动报酬口径，含工资奖金津贴等和个人代扣代缴部分。"
+        },
+        {
+          "label": "国家职业资格目录 2021 年版",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf",
+          "note": "专业技术人员职业资格第 36 项，计算机技术与软件专业技术资格为水平评价类。"
+        },
+        {
+          "label": "工信部所载计算机软件资格考试暂行规定与实施办法",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+          "note": "国人部发〔2003〕39 号。用于核级别、报考、聘任与实施办法，科目对应查资格设置表。"
+        },
+        {
+          "label": "北京市人社局 2026 年软考问答",
+          "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html",
+          "note": "查询考试专业和时间、当地报名与单独划线等实务，办理按报考地当年规定。"
+        },
+        {
+          "label": "《中华人民共和国数据安全法》",
+          "href": "https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_284b390b84484f10b0e43eeafaad0f6d.html",
+          "note": "第 27 条数据安全保护义务，按数据处理主体适用。"
+        },
+        {
+          "label": "《工业和信息化领域数据安全管理办法（试行）》",
+          "href": "https://www.miit.gov.cn/gyhxxhb/jgsj/wlaqglj/sjaq/art/2022/art_8aefad495b3940f8a3236eef1d83096c.html",
+          "note": "第 2、3 条核适用范围及主体，第 13 条权限管理，第 15 条存储重要和核心数据的备份及恢复测试。"
+        },
+        {
+          "label": "数据库运行管理员国家职业标准（2025年）",
+          "href": "https://www.osta.org.cn/api/sys/downloadFile/decrypt?fileName=4eNsZIOv3WFNDfbnldJHeA%2F2025%2F3%2F2%2F289d19d1c4d34aa296dad4a3a3e5020e.pdf#page=18",
+          "note": "人社厅发〔2025〕12号，职业编码4-04-05-04。核职业定义、技能等级与备份恢复等工作要求。国内相邻职业，保留本站固定身份。"
+        }
+      ]
+    }
+  ]
+}

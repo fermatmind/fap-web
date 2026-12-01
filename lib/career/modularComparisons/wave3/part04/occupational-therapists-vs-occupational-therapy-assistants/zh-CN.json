@@ -1,0 +1,505 @@
+{
+  "pairId": "occupational-therapists-vs-occupational-therapy-assistants",
+  "locale": "zh-CN",
+  "title": "作业治疗师 vs 作业治疗助理：记录交到谁手里，哪一步需要治疗团队复核",
+  "shortTitle": "作业治疗师 vs 作业治疗助理",
+  "description": "作业治疗师解释活动表现与复评，作业治疗助理准备、核对并报告。以大陆康复机构招聘、权限、轮班和纸面交班比较两岗。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "一叠备餐活动观察单刚交班：有人只记了“做完”，另一些带有条件和授权状态。作业治疗师要解释现有证据是否足以进入讨论，作业治疗助理要说明准备了什么、收到什么、哪一项还等复核。先分清谁能独立交观察判断、谁按授权整理证据，再选岗位。大陆助理岗位以用人单位真实安排为准。",
+    "roleA": {
+      "badgeTitle": "作业治疗师",
+      "riasecLabel": "霍兰德 SIR",
+      "aliases": "作业治疗、作业康复、康复治疗师的活动参与方向",
+      "keywords": "日常生活活动、功能评定、阶段复评、康复医师"
+    },
+    "roleB": {
+      "badgeTitle": "作业治疗助理",
+      "riasecLabel": "霍兰德 SCR",
+      "aliases": "本文固定职业为作业治疗助理，本地可检索康复治疗师助理及见习支持岗",
+      "keywords": "活动准备、授权记录、交班回执、异常回报"
+    },
+    "interviewBoundaryTitle": "面试时，把权限问具体",
+    "interviewBoundaryQuestions": [
+      "治疗岗关于活动的观察、报告和阶段复评各由谁完成，进入团队方案讨论需要哪类证据？",
+      "助理首季会拿书面的带教人、工作清单和异常上报方式吗，哪类记录只能由治疗岗位确认？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字码可帮助辨认工作兴趣，岗位胜任和授权还要看证据、经验与单位分工。"
+  },
+  "topology": {
+    "title": "一份日常活动观察怎样从接件走到复核",
+    "summary": "活动目标、观察条件、报告版本和分工会决定交接有没有用。综合医院由康复医师组织康复专业服务，用人单位实际授权决定每个人写哪种材料和接哪类工作。",
+    "ariaLabel": "作业治疗师和作业治疗助理两条工作链",
+    "leftZoneTitle": "作业治疗师",
+    "leftSteps": [
+      {
+        "title": "先说明观察对象",
+        "detail": "作业分析关注具体日常任务、当时情境、其他人怎样参与以及资料中还看不到什么。"
+      },
+      {
+        "title": "核阶段复评的记录",
+        "detail": "区分当前观察、过往报告和待补记录。给团队一个能定位差异的摘要。"
+      },
+      {
+        "title": "参加团队复核",
+        "detail": "写可支持的范围和下一环节，治疗方案与相关临床判断交所在团队有权人员审核。"
+      }
+    ],
+    "centerZoneTitle": "共同对象：活动与交班记录",
+    "upperBridge": {
+      "title": "治疗师给助理交件口径",
+      "line1": "写获批准的工作清单、观察字段与到期时间",
+      "line2": "标记哪些异常不在助理职责内"
+    },
+    "lowerBridge": {
+      "title": "助理交受控状态",
+      "line1": "说明已做登记、待复核和资料缺项",
+      "line2": "按责任人和约定时点交接"
+    },
+    "rightZoneTitle": "作业治疗助理",
+    "rightSteps": [
+      {
+        "title": "按批准要求接件",
+        "detail": "核承接内容、当班时段和必要资料，不凭在通讯群收到名称就拿到任何新的工作权限。"
+      },
+      {
+        "title": "把可见情况写完整",
+        "detail": "记实际收到的活动准备单、观察摘要和另一班待补内容。解释度未到的地方保留原状态。"
+      },
+      {
+        "title": "交回需要判断的问题",
+        "detail": "事实记录按约定传给指定治疗师或团队负责人；计划是否调整不由助理自行判断。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "从观察判断到助理支持的八项对照",
+    "summary": "默认五项先看实际产出、工具、授权、长期体感和节奏。展开查本地岗位差别、入行和下一步资格。",
+    "roleAColumn": "作业治疗师",
+    "roleBColumn": "作业治疗助理",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起延伸对照",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "defaultVisible": true,
+        "dimension": "核心交付件",
+        "roleA": "在权限内形成日常生活活动的观察、整理功能评定和阶段复评的材料，围绕参与与限制写出可供复核的比较。",
+        "roleB": "依据工作清单完成活动准备、核记录、物品流转和当班交接，报告完成状态与疑问。记录完整不等于受监督工作已通过专业判断。"
+      },
+      {
+        "id": "comparison-2",
+        "defaultVisible": true,
+        "dimension": "一线工具与材料",
+        "roleA": "任务观察表、康复记录系统、团队复评单、已批准的方案与变更回执。最关键是让不同人知道这份结论基于哪个场合。",
+        "roleB": "授权清单、任务交接表、资料编号、到期栏和审阅状态。遇同名表需核版本及所在班次，减少丢项。"
+      },
+      {
+        "id": "comparison-3",
+        "defaultVisible": true,
+        "dimension": "权限与复核",
+        "roleA": "治疗师在综合医院团队职责内参与评定、材料和专业服务，康复医师组织相关康复服务。资质、实际授权和批准人按部门职责。",
+        "roleB": "在已授范围内支持和登记，问题交指定带教治疗师或负责人。大陆见习职责不由译名或美国 OTA 规则决定。"
+      },
+      {
+        "id": "comparison-4",
+        "defaultVisible": true,
+        "dimension": "真实环境与劝退代价",
+        "roleA": "工作还包含看记录、补沟通和等团队决定。观察判断会被追问，反复回顾和多方解释耗时。",
+        "roleB": "连续准备与交接可能重复但容错低。即使工作量大，也要承受遇到缺授权就暂停确认，不能把进度压力给接手人。"
+      },
+      {
+        "id": "comparison-5",
+        "defaultVisible": true,
+        "dimension": "工作节奏",
+        "roleA": "项目可能按病例、病区和阶段复评安排。面对同一时段的团队沟通和档案任务，应核具体团队如何排。",
+        "roleB": "准备和记录可能跟着当班场次，也可能集中为文书支持。见习的轮转、排班和上报通道应从招聘说明和协议核准。"
+      },
+      {
+        "id": "comparison-6",
+        "defaultVisible": false,
+        "dimension": "典型单位与去向",
+        "roleA": "综合医院、专业康复机构、社区康复服务存在不同组织结构。先确认是哪类机构、是否是康复医学团队。",
+        "roleB": "宁夏医科大学附属中医医院 2026 见习招募列康复治疗师助理和康复治疗技术等相关专业。这是助理见习样本，不能外推为常设岗位或独立授权。"
+      },
+      {
+        "id": "comparison-7",
+        "defaultVisible": false,
+        "dimension": "入行与学习",
+        "roleA": "看康复治疗相关训练和机构用岗要求。面试可展示合成文书如何解释活动范围以及何时需要阶段复评。",
+        "roleB": "看见习、派驻、正式岗位及岗位培训是否包含明确带教。会登记和核台账可以展示，但不能当持有独立专业许可。"
+      },
+      {
+        "id": "comparison-8",
+        "defaultVisible": false,
+        "dimension": "转岗的分水岭",
+        "roleA": "从辅助岗已有证据习惯往治疗方向走，需要核教育、报考、岗位聘用和专业带教，再学结构化解释证据。",
+        "roleB": "了解临床理论的人转支持岗，需要接受工作指令、流转和反馈的交付边界；不能把原岗位权限带入当前机构。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "一次备餐活动观察单漏了复核回执",
+    "summary": "模拟某康复部门把一周观察摘要拿出来做交接质量核查。两岗收到的材料各有时段和状态，站位不同。",
+    "triggerLabel": "情境起点：",
+    "triggerBody": "有记录写的是“已登记”，同一份在另表里被填成“治疗已完成”。部分回执仍在带教岗；有同事打算直接把周报发完。",
+    "triggerCaveat": "用纸面状态练术语和权限，不安排真人、训练活动、临床评定或治疗。",
+    "rows": [
+      {
+        "roleLabel": "作业治疗师",
+        "tone": "roleA",
+        "stage": "把报告依据与状态分开",
+        "verifiedFacts": "记录有日期、来源和初次观察范围。",
+        "openGaps": "是否有批准的复评报告，不能从记录有无自行判断。",
+        "actionAndApproval": "治疗师写待核事项交团队复核者，获授权人员按批准状态更新。"
+      },
+      {
+        "roleLabel": "作业治疗助理",
+        "tone": "roleB",
+        "stage": "查未收的回执",
+        "verifiedFacts": "助理可核任务号、收到时间和准备单。",
+        "openGaps": "某项观察的复核还未找到指定人签认。",
+        "actionAndApproval": "助理交带教负责人核状态，再由授权助理登记补件，不自行重写专业结论。"
+      },
+      {
+        "roleLabel": "作业治疗师",
+        "tone": "roleA",
+        "stage": "说明未完成的分类",
+        "verifiedFacts": "技术组确认一处只是工作记录完整，另一处仍需专业复核。",
+        "openGaps": "上一班或外部活动没有足够材料。",
+        "actionAndApproval": "治疗师保留本观察窗口和限制，按实际职责上报。"
+      },
+      {
+        "roleLabel": "作业治疗助理",
+        "tone": "roleB",
+        "stage": "整理下一班接件",
+        "verifiedFacts": "观察单、质控和交班各有可用索引。",
+        "openGaps": "缺附件的事项不能直接改成关闭。",
+        "actionAndApproval": "助理写接件角色、更新日期和回执来源，团队负责角色确认后将文书交档。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "一张“已登记”不是专业完成回执",
+    "recoveryAcceptanceCriteria": "材料需要能回到任务、观察条件、班次和审阅状态。批准与执行分开；一个记录的签收可以证明接件，但不证明治疗计划获得新批准。",
+    "defenseLayerNote": "同一班有若干参与观察，不同班次、不同条件与没看到的动作要分别标注。这个细节决定了接手人是否被误导去找错问题。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与岗位准入",
+    "summary": "比较一个真正接触复评的治疗岗和一个支持岗位，要把雇主类型、班次安排与进入核心工作的机会一起核。",
+    "salaryHeading": "先问是宽组代理、可比口径，还是实际用工",
+    "salaryBody": "国家统计局 2025 年全国城镇单位就业人员年平均工资按单位类型和行业门类发布。若两个岗位都在卫生和社会工作、同单位类型，同期同市场和人民币年均口径下只有一套行业代理数，没有两套职业工资，不能相减为零差。不同类别的雇主也不能用总体均值推两职精准差。\n\n治疗岗可拆为固定薪、岗位津贴、班次补偿和书面绩效；助理可能是单位聘用、服务委托或有相应补贴的见习。至少区分劳动合同薪资和见习协议补贴，固定、浮动及当期保障以实际书面条件为准。\n\n同城同级比较确定发放的税前年额、保证月数、试用或见习起止与续任条款，再列走班、通勤、调休和奖金发放条件。若两份根本不同级或合同主体不同，先将这一点显式标在表里，不用工资表冲掉培训或到岗成本。",
+    "certs": [
+      {
+        "name": "康复医学治疗技术卫生资格",
+        "officialScope": "2026 全国卫生专业技术资格考试目录列初级（师）209 康复医学治疗技术。报考专业和任职还应查考区与所聘单位。",
+        "workplaceBoundary": "它是技术资格层级；没有把国内每个作业助理岗位变成国外同名职业的执照，也不发放机构执行权限。",
+        "verificationTips": "核当期报考、相应岗位聘用和要做的工作，分别问授权谁给和有效到哪一步。",
+        "officialLinks": [
+          {
+            "label": "2026卫生专业技术资格考试目录",
+            "href": "https://wjw.fujian.gov.cn/jggk/csxx/rsc/gzdt/202512/P020251212753866907793.pdf#page=14",
+            "note": "初级师209康复医学治疗技术。"
+          },
+          {
+            "label": "卫生部公报综合医院康复医学科建设与管理指南",
+            "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+            "note": "综合医院团队职责。"
+          }
+        ]
+      },
+      {
+        "name": "康复团队职责边界",
+        "officialScope": "综合医院康复指南包括功能评定和作业方向，并由康复医师组织专业服务。",
+        "workplaceBoundary": "治疗师、支持人员和审批人按机构实际配置。助理对哪类受控材料完成登记，与临床执行资格需分别核。",
+        "verificationTips": "应聘时核带教人、见习或聘用级别、临床职责和上报归口。",
+        "officialLinks": [
+          {
+            "label": "卫生部公报综合医院康复医学科建设与管理指南",
+            "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+            "note": "综合医院团队职责。"
+          },
+          {
+            "label": "宁夏医科大学附属中医医院助理见习招募",
+            "href": "https://www.nxmu.edu.cn/nxykdxhuiyizhongyi/info/1051/3073.htm",
+            "note": "仅为2026见习招聘样本。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用书面条件核对这份岗位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "带教是否计工时",
+        "question": "每周固定一段复核，还是要轮班后自行找人？写岗位培训是否付薪。"
+      },
+      {
+        "label": "独立产出如何计级",
+        "question": "能形成阶段观察、核文书或全程支持，分别是否计入任职或绩效？"
+      },
+      {
+        "label": "续任与费用",
+        "question": "见习期、续签和转岗条件有没有写进协议？夜班与跨点运输怎样计费用？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想练的技能，与你能接受的工作条件",
+    "summary": "一列核核对与交接能力，另一列核培训、班次与权限能否长期接受。分别给自己一个真实答案。",
+    "skillsHeading": "核对能否做出交付",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "做状态而非下结论",
+        "summary": "说清观察、记录和已复核各证据。",
+        "interviewQuestions": [
+          "首份材料谁检查？",
+          "什么状态还不能发？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "label": "抓住任务情境",
+        "summary": "看得出遇到的问题是在何时、哪个场合发生，有没有重复。",
+        "interviewQuestions": [
+          "团队如何定义观察范围？",
+          "你需要写哪类摘要？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "label": "会提交待解决记录",
+        "summary": "把状态、依据、接手人和下一日期写完整。",
+        "interviewQuestions": [
+          "何时需要上报而不是等？",
+          "辅助岗能否看回执？"
+        ]
+      }
+    ],
+    "conditionsHeading": "核对工作方式与代价",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "场次与轮值",
+        "summary": "连续协作时仍需要准确记录。",
+        "interviewQuestions": [
+          "是否有周末服务？",
+          "未登记完的时段算工时吗？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "label": "监督强度",
+        "summary": "先问团队规定怎样落实，避免把口头委托当授权。",
+        "interviewQuestions": [
+          "一位带教对应多少人？",
+          "谁替休假带教复核？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "label": "交班压力",
+        "summary": "岗位可能只见部分资料，但仍要如实保留未知。",
+        "interviewQuestions": [
+          "何时向下班接手？",
+          "行业工作室和医院安排如何不同？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请各举一份新人第一月独立交的文书及复核要求。",
+      "带教或治疗团队不在场时，碰到疑问该找谁？"
+    ],
+    "crossTrackNote": "资格、被授权范围、排班和带教都是可单独变化的条件。喜欢康复工作也可以优先选择规程、监督和支持稳定的团队。",
+    "offlinePrintHint": "把已有作品与待核的工作条件分别记下，便于看下一份岗位时对照。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟把当班准备和复评状态分开",
+    "summary": "任选一轨。模拟记录不涉及真人或评定动作；公报只核团队职责，题面决定角色和纸面规则。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "模拟6月17日北京时间09:00–12:00，复评册20条：书面复核12条、初记5条、状态未知3条。已复核的备餐观察单甲记录托盘位置已核，独立完成栏无记录。周报仅采用有书面复核的记录。"
+      },
+      {
+        "text": "备餐准备交班册16项：11项有接收回执、3项待转交、2项缺来源。同一观察单甲的准备项只签收带柄餐具清单，未注明摆放已完成。"
+      },
+      {
+        "text": "康复团队负责人确认 A 的可纳入状态，获授权治疗师登记；带教负责人确认 B 的交班状态，获授权助理登记。下一班覆盖未核。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "卫生部公报综合医院康复医学科建设与管理指南",
+        "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+        "note": "公报只用于核团队分工。"
+      },
+      {
+        "label": "教育部康复治疗技术专业教学标准",
+        "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_zk/zk_yywsdl/yywsdl_kfzll/202502/P020250207539797507117.pdf#page=4",
+        "note": "参考实务文书涉及的作业活动与言语工作范围。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨：写复评范围短笺",
+      "instruction": "写当班纳入率，说明甲可交接的托盘观察与独立完成状态，列缺项和确认、登记人。"
+    },
+    "taskB": {
+      "title": "B轨：写准备交班短笺",
+      "instruction": "写当班接收率，登记甲的餐具签收与摆放状态，列缺项、下一班和确认、登记人。"
+    },
+    "rubricTitle": "做完后检查每轨四项",
+    "rubricPassRule": "任选一轨，通过两项共用检查及所选轨两项。",
+    "rubricItems": [
+      "共用：写准确日期、北京时间、分母单位和当班覆盖。",
+      "共用：把未知与已确认分开，并注明批准和授权执行角色。",
+      "A轨：12/20=60%，区分初步五条、未知三条。",
+      "A轨：甲只交托盘位置记录，独立完成未知；康复负责人确认、授权治疗师登记。",
+      "B轨：11/16=68.75%，三待转交、两缺来源。",
+      "B轨：甲仅签收餐具清单，摆放未核；带教负责人确认、授权助理登记。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "6月17日北京时间09:00–12:00，复评册书面复核12/20＝60%，初记5条、未知3条。甲可交托盘位置记录，独立完成未知，不能判治疗成效；下一班未核。康复负责人确认、授权治疗师登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "6月17日北京时间09:00–12:00，准备册接收11/16＝68.75%，3待转交、2缺来源。甲仅签收带柄餐具清单，摆放未核，回执不能充当复评；下一班未知。带教负责人确认，授权助理登记。"
+  },
+  "tools": {
+    "title": "按眼下卡住的问题继续",
+    "summary": "用选岗工具核自己喜欢解释活动、支持交接，还是更在意带教、时间和岗位条件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "看看自己想做什么",
+        "ctaLabel": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "description": "把观察、沟通和受控文书活动变成兴趣线索。",
+        "purposeHint": "方向未定时使用。"
+      },
+      {
+        "id": "career94",
+        "badge": "已挑出方向",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "对照工作方式和条件",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "description": "核复评协调、轮值及带教安排是否能持续。",
+        "purposeHint": "已有目标机构时使用。"
+      },
+      {
+        "id": "c1",
+        "badge": "名单还有第三岗",
+        "meta": "职业对比",
+        "tone": "roleA",
+        "title": "换一对职业继续看",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare",
+        "description": "换另一种康复或记录支持岗进一步比较。",
+        "purposeHint": "岗位名称仍模糊时使用。"
+      },
+      {
+        "id": "c2",
+        "badge": "准备聊具体岗位",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "留下可用的面试记录",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "description": "记录工作清单、带教、期限和正式授权人。",
+        "purposeHint": "面试前使用。"
+      }
+    ],
+    "profileLinksLabel": "回看这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "作业治疗师",
+        "href": "/zh/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "作业治疗助理",
+        "href": "/zh/career/jobs/occupational-therapy-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision-1",
+      "question": "作业治疗助理能独立调整方案吗？",
+      "answer": "不能从岗位译名判断独立权限。综合医院有康复医师组织的流程，个人执行与批准还受所在机构分工。见习可辅助准备和文书，也需要可追溯的工作清单，偏离交指定的带教或团队。"
+    },
+    {
+      "id": "decision-2",
+      "question": "两岗比较收入最容易漏下什么？",
+      "answer": "治疗岗核固定薪、岗位或夜班补偿、绩效；助理核固定薪或见习补贴、班次与转合同条款，具体比例以书面文件为准。看晋级依据是否包含复评、复杂交接或质量复核，避开只搬资料而不能得到带教反馈的职位。同城同级折保证年额、试用、续任和夜班实际成本。"
+    },
+    {
+      "id": "decision-3",
+      "question": "康复治疗师助理就是本页的作业治疗助理吗？",
+      "answer": "招聘样本能说明国内有辅助见习类型，但不能证明两者完全相同。检查部门实际做哪些活动、有没有受监督的记录和明确的边界。海外同名岗位的独立范围不能直接套来。"
+    },
+    {
+      "id": "decision-4",
+      "question": "2026 年自动化或 AI 能替哪段流程？",
+      "answer": "Excel COUNTIF 能按标记统计已收回执，流程工具能提示状态缺栏。批准的文字工具可整理公开或合成摘要；是否达到专业复核、实际完成什么和谁可看患者资料，要由人核凭据与授权。"
+    },
+    {
+      "id": "decision-5",
+      "question": "想从辅助开始积累，怎样看团队有没有培养空间？",
+      "answer": "看是否有定期书面反馈、能否区分首季交付和下一阶段资格、一次出错能否复盘并补记录。只有临时监督而没机会回看证据的岗位，学到的可能仅是自保和速度。"
+    },
+    {
+      "id": "decision-6",
+      "question": "没有见习能投作业治疗岗吗？",
+      "answer": "先核目标单位的学历、具体岗位和临床训练。纸面作品可证明你知道记录什么、哪些判断必须移交；真实专业能力与用岗权限需要相应训练和组织验证。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "china-mainland",
+      "title": "中国大陆原始资料与适用范围",
+      "links": [
+        {
+          "label": "卫生部公报综合医院康复医学科建设与管理指南",
+          "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+          "note": "综合医院团队职责。"
+        },
+        {
+          "label": "教育部康复治疗技术专科教学标准",
+          "href": "https://hudong.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_zk/zk_yywsdl/yywsdl_kfzll/202502/P020250207539797507117.pdf#page=1",
+          "note": "第5节职业方向，不作岗位准入。"
+        },
+        {
+          "label": "2026卫生专业技术资格考试目录",
+          "href": "https://wjw.fujian.gov.cn/jggk/csxx/rsc/gzdt/202512/P020251212753866907793.pdf#page=14",
+          "note": "初级师209康复医学治疗技术。"
+        },
+        {
+          "label": "宁夏医科大学附属中医医院助理见习招募",
+          "href": "https://www.nxmu.edu.cn/nxykdxhuiyizhongyi/info/1051/3073.htm",
+          "note": "仅为2026见习招聘样本。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "行业及单位类型代理。"
+        },
+        {
+          "label": "Microsoft Excel COUNTIF 官方帮助",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/use-the-countif-function-in-microsoft-excel",
+          "note": "按状态计数，不代替审核。"
+        }
+      ]
+    }
+  ]
+}

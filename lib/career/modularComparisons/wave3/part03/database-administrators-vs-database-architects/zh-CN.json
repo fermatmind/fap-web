@@ -1,0 +1,697 @@
+{
+  "pairId": "database-administrators-vs-database-architects",
+  "locale": "zh",
+  "title": "数据库管理员 vs 数据库架构师：订单拆表迁移，谁定结构谁守切换",
+  "shortTitle": "数据库管理员 vs 数据库架构师",
+  "description": "用订单迁移、数据约束和恢复演练，对比中国大陆数据库管理员与数据库架构师的交付、审批、技能、薪酬和工作压力。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "旧系统把订单和商品写在同一个格子里，新系统要拆成两张表，结账又不能算重。有人决定数据该怎样表达，有人验证切换后服务还能正常，以及出现问题能否恢复。数据库架构师交模型、约束、迁移映射和验收用例；数据库管理员交运行证据、演练、备份和恢复结果。业务负责人确认业务含义，生产切换另由被授权的人批准和执行。",
+    "roleA": {
+      "badgeTitle": "数据库管理员",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "数据库运行管理员、数据库管理岗、DBA。",
+      "keywords": "PostgreSQL、变更窗口、回滚、恢复演练"
+    },
+    "roleB": {
+      "badgeTitle": "数据库架构师",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "数据库架构角色会参与研发与模型评审，具体头衔和责任看岗位。",
+      "keywords": "ER 图、主键、外键、DDL、迁移映射"
+    },
+    "interviewBoundaryTitle": "面试先核两件事",
+    "interviewBoundaryQuestions": [
+      "我会参与哪类数据库切换？哪位主管核演练套件、放行条件和回退预案？",
+      "新人第一次评审是写字段说明、出约束设计，还是负责一个完整数据模型？谁确认业务规则？"
+    ],
+    "riasecBoundaryNote": "两岗的向量前三均为 CIE。对有序记录、分析解题和协作推进的兴趣都可能出现，主要区别要看交付。 代码依费马岗位六维向量排序。它描述活动兴趣，胜任力、资格及录用由实际条件验证。"
+  },
+  "topology": {
+    "title": "订单迁移先分模型证据与运行证据",
+    "summary": "同一旧订单在新表里分成主单和商品行。应用要知道新旧身份如何映射，运行团队要知道切换时何时停止、继续或者按批准安排回退。",
+    "ariaLabel": "订单迁移先分模型证据与运行证据",
+    "leftZoneTitle": "数据库管理员核运行条件",
+    "rightZoneTitle": "数据库架构师核表结构",
+    "centerZoneTitle": "同一张旧订单表",
+    "upperBridge": {
+      "title": "运行侧交回",
+      "line1": "验证范围、恢复点和异常",
+      "line2": "结账应用能否使用候选"
+    },
+    "lowerBridge": {
+      "title": "设计侧下发",
+      "line1": "映射、主外键和计数标准",
+      "line2": "什么产出代表业务正确"
+    },
+    "leftSteps": [
+      {
+        "title": "约定演练输入",
+        "detail": "确认旧版、目标、时间窗和执行人。"
+      },
+      {
+        "title": "验证应用回读",
+        "detail": "核写入、查询与可恢复检查结果。"
+      },
+      {
+        "title": "反馈回退条件",
+        "detail": "区分事务内回滚和发布后的恢复。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "定义数据语义",
+        "detail": "确定订单和商品行的标识与粒度。"
+      },
+      {
+        "title": "挑选模型约束",
+        "detail": "核主键和外键能够拦截哪些错行。"
+      },
+      {
+        "title": "交付映射与用例",
+        "detail": "明确哪些旧行被拆分、拒收或重审。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "数据库运行与数据库设计的八项区别",
+    "summary": "业务库改造、旧库治理与系统上线都要处理结构和服务。两侧可能共用 SQL 和细节评审，工作压力来自不同的失败方式。",
+    "roleAColumn": "数据库管理员",
+    "roleBColumn": "数据库架构师",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "每天面对的工作对象",
+        "roleA": "面对数据库实例、访问连接、会话、容量、复制和备份恢复。生产迁移会看旧新对象的运行条件、切换窗口和交接，维护期要跟运行事件和定期演练。",
+        "roleB": "面对业务实体、字段含义、读写负载和应用约束。新业务与老系统改造的侧重点不同，先确认订单、订单明细和退款怎样分，哪些旧系统规则要继续保留。",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "交付物和验收口径",
+        "roleA": "交切换清单、恢复演练记录、监控观察与异常报告。备份记录之后要用演练证明可以读取指定对象并验证应用，接班能追到测试版、时间和不通过时的动作。",
+        "roleB": "交 ER 图、字段字典、主外键约束、DDL 变更说明与迁移映射。新表有行只能说明写入成功，还要验订单与商品行关系、数量、金额及例外数据如何安置。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "用 SQL 与 PostgreSQL 运行视图做观察，用备份工具或恢复记录核还原时间及测试结果。遇迁移要查变更单、运行和复制状态，区分复制到位、应用验收和项目批准。",
+        "roleB": "用 ER 图、DDL、测试 SQL、事务或导入夹具描述模型。主键用于标识唯一行，外键约束参照关系；并行两套结构时用字段映射和拒绝样本说明兼容和约束。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁复核、批准和切换",
+        "roleA": "提出或复核切换方案，按指定流程执行获批准的迁移、止步或恢复。连续写入开始之后，事务内回滚与恢复已发布系统的要求不同，两条处置各自要有证据和授权。",
+        "roleB": "对目标模型和约束作技术说明，需约定由业务和工程同事核语义和应用兼容。架构评审能接受一套结构，也要由变更流程另行确认何时发布、由谁执行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作环境和劝退代价",
+        "roleA": "工作包括集中看监控、恢复与交接，受窗口限制时可能要待命或夜间验证。最难受的时点可出现在指标不全但需要快速判断；问真实排班、告警交办和接班准则。",
+        "roleB": "案头评审和技术沟通可持续多个版本。业务对象变了，原来的兼容策略也得改。劝退点包括反复谈规则、追证据和为未来迁移成本作说明。查冲突由谁拍板，评审后谁补实现。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主和项目去向",
+        "roleA": "企业信息中心、平台运维与数据库服务商可安排 DBA。驻场支持和内部团队的切换权限、客户对象、恢复验收及一线值守会不同，问项目交付后谁保系统。",
+        "roleB": "业务研发、平台工程、软件实施可带数据库设计职责。新建系统看需求到架构评审，遗留改造看旧字段、双版本使用与最终退役，后续可能演进至数据架构或平台标准。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行和转岗准备",
+        "roleA": "吉林省高速公路集团的数据库管理岗要求统招本科及以上、计算机或数学相关专业、三年以上数据库开发维护管理经验。广西一项维护采购接受专科或同等学历，另要求计算机类中级认证及至少三年主流数据库维护经验。可用演练作品展示如何核回读。",
+        "roleB": "数据库架构师在中国大陆统一适用的学历门槛未核。华为云框架的相邻数据架构角色涉及数据建模、存储选型和跨团队协调。投关系库设计岗位可先用一套模型、边界数据和迁移映射，说明约束取舍、接口兼容和验收方法。",
+        "defaultVisible": false
+      },
+      {
+        "id": "hybrid",
+        "dimension": "什么情况下一个人兼两项",
+        "roleA": "数据库管理岗位可能同时考察关系型设计和性能调优。面试要划清只做运行评估、也负责改 DDL 还是直接参与业务设计；职责重叠也应能找到复核者。",
+        "roleB": "架构师可能参与变更执行与现场验证。岗位每天交模型、脚本、迁移报告还是全包，要按首份项目验收询问，不用“架构师”直接推出批准权。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟订单拆表：演练通过，业务对账却多出一行",
+    "summary": "迁移演练可以打开结账页面，客户也查得到历史订单。但重复导入一条商品行后，汇总金额被放大。此时数据库运行、模型约束和业务数字分别要检查。",
+    "triggerLabel": "发现明细行身份冲突：",
+    "triggerBody": "开发侧按订单号关联明细，有一条完全相同的明细被复制。候选模型没有阻止这次重复。运行侧能正常查询，附带快照无法证明报表金额准确。",
+    "triggerCaveat": "模拟安排为业务负责人认定哪些旧行代表有效商品，变更经理批准切换与回退，获授权 DBA 执行，架构师提交重审设计。",
+    "rows": [
+      {
+        "stage": "登记运行通过范围",
+        "roleLabel": "数据库管理员",
+        "tone": "roleA",
+        "verifiedFacts": "记录演练连接、查询、应用走查能通过，并指出金额预期与实际不符。",
+        "openGaps": "留存目标表版次、演练回读、变更日志和恢复点；补测试回退边界。",
+        "actionAndApproval": "向变更经理报告技术验证未全部完成，按批准安排保留旧版，不因页面可用自行切换。"
+      },
+      {
+        "stage": "定位重复明细",
+        "roleLabel": "数据库架构师",
+        "tone": "roleB",
+        "verifiedFacts": "确认旧订单映射到同一订单号，一条明细重复导致汇总受影响。当时的模型未给该行合适唯一性约束。",
+        "openGaps": "核旧数据真实粒度和可识别键，问业务负责人重复行究竟是两笔商品还是历史错误。",
+        "actionAndApproval": "提出按业务认定准备映射、隔离及模型差异，由评审和业务负责人确认，再提交切换证据。"
+      },
+      {
+        "stage": "复核是否放行",
+        "roleLabel": "变更经理",
+        "tone": "roleA",
+        "verifiedFacts": "模型、数据处理和回读证据使用同一转换批次，旧订单总额与新结构汇总可逐条复核。",
+        "openGaps": "如重复来源未清、恢复演练未证实或应用仍使用旧接口，就保留延期。",
+        "actionAndApproval": "获审批且符合生产窗口后，由获授权 DBA 执行，业务和应用人员分别验证页面及订单金额。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "达到什么条件才能再申请切换",
+    "recoveryAcceptanceCriteria": "订单号、明细标识和金额以同一批次检验，杜绝无对应主单和混入重复的候选明细。业务负责人确认新旧订单对照，运行方提供可复核恢复点和应用回读，变更经理再决定提交与否。",
+    "defenseLayerNote": "现场分工属模拟。真实变更要按单位的访问权限、数据库产品限制、写入状态和回退安排办理。"
+  },
+  "payAndCerts": {
+    "title": "薪酬和证照怎样影响选岗",
+    "summary": "比较运行岗位和数据库架构岗位时，把工作时间、设计取舍、变更责任与聘任条件放在一起核对。",
+    "salaryHeading": "先核统计口径，再拆计薪和 Offer",
+    "salaryBody": "国家统计局的 2025 年城镇单位就业人员工资是按行业与登记类型发布的人民币年平均工资。规模以上企业表另有专业技术人员等宽岗位类别，两者都不能拆出精确的数据库管理员和数据库架构师工资。同一软件与信息技术服务门类有同年度、同单位的行业参考，表里没有两套职名数。同一行业值不能相减算岗位差，跨行业结果也不用于职名高低。\n\n数据库管理员可按固定年薪、运维绩效与待命、窗口或驻场补偿约定，数据库架构师可有固定年薪与项目设计、交付或验收奖金。具体固浮比以书面 Offer 为准。切换窗口、方案反复评审与迁移后观察可能发生在不同的时段，记录工资要核是哪项职责和时间得到补偿。\n\n同城同级先对照发薪月数与固定税前年薪，另填值守、变更补偿和项目奖金的触发条件及兑现时间。对两边都记实际出差、故障窗口、评审额外工时和自付成本，再分别看正常月与高峰月。在客户现场工作时还要写清餐住和通勤支出归谁。",
+    "certs": [
+      {
+        "name": "软考数据库系统工程师",
+        "officialScope": "数据库系统工程师列在软考中级名称目录。按暂行规定，合格证书用于表明相应水平，单位可择优聘任相应专业技术职务。",
+        "workplaceBoundary": "招聘写数据库管理员或架构师，不意味着必须持同一张证。报名资格、证书、实际聘任和能否碰生产按不同文件核。",
+        "verificationTips": "查当年报考地考务、目标单位公告及岗位对证名的认可范围，确认职位是否写了必须项。",
+        "officialLinks": [
+          {
+            "label": "工信部软考暂行规定和实施办法",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+            "note": "人事部和信息产业部，2003 年，资格证和单位择优聘任。"
+          },
+          {
+            "label": "深圳市考试院 2026 年软考安排",
+            "href": "https://hrss.sz.gov.cn/szksy/zwgk/bmxx/content/post_12693780.html",
+            "note": "深人考发〔2026〕7号，上半年考试安排表列数据库系统工程师为中级；后续年度查当期考务。"
+          }
+        ]
+      },
+      {
+        "name": "采购项目认证与内部操作授权",
+        "officialScope": "公开数据库维护采购可列中级计算机认证和实际维护经历等服务条件。该要求属于对应项目。",
+        "workplaceBoundary": "有认证可满足某次招标或雇用要求，仍要在聘用后经过权限与变更管理。数据库架构评审、批准窗口与执行切换可由不同人完成。",
+        "verificationTips": "查项目原件、驻场条件和内部授权及审批链，分别找服务和系统负责人核。",
+        "officialLinks": [
+          {
+            "label": "广西政府采购数据库维护需求",
+            "href": "https://obs.gcy.zfcg.gxzf.gov.cn/guangxi-gov-open-doc/1024FPA/450103/10007301656/202512/375feda7-ac1a-475b-8b9c-cb584933be07.pdf#page=111",
+            "note": "驻场与非驻场样本，项目学历经验和中级认证仅适用该项采购。"
+          },
+          {
+            "label": "吉林国企数据库管理招聘样本",
+            "href": "https://gzw.jl.gov.cn/gqdt/qyzp/202103/t20210330_2310812.html",
+            "note": "数据库管理岗位列日常维护、迁移恢复，也有数仓技术，证明可有混合要求。"
+          }
+        ]
+      },
+      {
+        "name": "数据库运行职业分类",
+        "officialScope": "职业分类列数据库运行管理员。2025 年国家职业标准规定普通受教育程度为高中毕业或同等学力，技能评价从四级中级工至一级高级技师，按级另核申报条件。",
+        "workplaceBoundary": "职业技能评价、项目采购条件和招聘资格分别核。招聘可写数据库管理或 DBA，岗位文件和单位授权决定能做哪些数据库操作。",
+        "verificationTips": "拟报技能评价时查标准的对应级别；拟应聘时核学历、经历及能参与哪些变更，确认谁复核实际操作。",
+        "officialLinks": [
+          {
+            "label": "中国就业网《职业分类大典》数字职业目录",
+            "href": "https://chinajob.mohrss.gov.cn/c/2022-10-28/363398.shtml",
+            "note": "2022 年版大典数字职业目录第 69 项，数据库运行管理员 4-04-05-04。"
+          },
+          {
+            "label": "吉林国企数据库管理招聘样本",
+            "href": "https://gzw.jl.gov.cn/gqdt/qyzp/202103/t20210330_2310812.html",
+            "note": "数据库管理岗位列日常维护、迁移恢复，也有数仓技术，证明可有混合要求。"
+          },
+          {
+            "label": "数据库运行管理员国家职业标准（2025 年版）",
+            "href": "https://www.osta.org.cn/api/sys/downloadFile/decrypt?fileName=4eNsZIOv3WFNDfbnldJHeA%2F2025%2F3%2F2%2F289d19d1c4d34aa296dad4a3a3e5020e.pdf#page=5",
+            "note": "人社部、工信部，电子页 5–7，§1.4 职业技能等级、§1.7 普通受教育程度及 §1.9 分等级申报。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把岗位承诺落实到文件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "架构文件边界",
+        "question": "谁确认业务字段含义？本人要交模型图、SQL 变更、监测结果还是带有金额验收的映射文档？"
+      },
+      {
+        "label": "运行窗口安排",
+        "question": "最近一次切换的日期怎样定？值班补偿何时结，新人能否看恢复演练和真实回读记录？"
+      },
+      {
+        "label": "迁移结果考核",
+        "question": "设定是按项目、系统数还是风险等级评定？评审通过和上线成功是否分开记录？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用一次迁移看自己想做哪种交付",
+    "summary": "技能和工作条件两栏各选一项。两岗都用 SQL，把关注点放在可验收产出和实际责任。",
+    "skillsHeading": "我愿意练习的工作技能",
+    "skillsOptions": [
+      {
+        "id": "verify",
+        "track": "roleA",
+        "label": "把运行观察和验收标准对应起来",
+        "summary": "从合成测试记录找出时间、实例和应用用途，给出哪些可放行条件仍无证。",
+        "interviewQuestions": [
+          "一次迁移后是只看进程还是要核应用写入和金额？"
+        ]
+      },
+      {
+        "id": "restore",
+        "track": "roleA",
+        "label": "给恢复选项写证据",
+        "summary": "说明问题处于未提交事务、仍在切换还是已经运行，把相关证据交对应负责人。",
+        "interviewQuestions": [
+          "遇到发布后数据不对，谁能批准恢复并核新增写入？"
+        ]
+      },
+      {
+        "id": "model",
+        "track": "roleB",
+        "label": "画能表达真实业务的关系",
+        "summary": "把一张订单宽表拆成两种粒度，解释什么时候两行应同属一单。",
+        "interviewQuestions": [
+          "首份建模会给业务规则或只给旧表列名？"
+        ]
+      },
+      {
+        "id": "mapping",
+        "track": "roleB",
+        "label": "用例证明约束和映射",
+        "summary": "做一条孤立明细和一条重复样本，说明新模型希望怎样校验。",
+        "interviewQuestions": [
+          "设计被推翻时，谁能批准保留旧接口、谁要配合改数据？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的真实工作条件",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "接受值守与变更时间窗",
+        "summary": "记录普通月、窗口和待命有多少实际时段，区分在线待命与必须到场。",
+        "interviewQuestions": [
+          "需要临时留守时可以由谁接班，实际如何补偿？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "接受故障里保留未核状态",
+        "summary": "练提出暂停或退回依据、请求批准、给下一班保留完成与待办。",
+        "interviewQuestions": [
+          "谁签演练结果，责任分到应用还是服务器层？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "接受字段和业务含义反复审核",
+        "summary": "跟业务、开发和运维确认各自验收标准，愿意纪要说明选项与取舍。",
+        "interviewQuestions": [
+          "评审时若业务方意见冲突，用什么依据做最后选择？"
+        ]
+      },
+      {
+        "id": "compatibility",
+        "track": "roleB",
+        "label": "接受一次变更跨多个版本",
+        "summary": "画清旧接口与新表并存期和退役条件，核升级后对应用的兼容。",
+        "interviewQuestions": [
+          "能给一个已执行的兼容期限，说明何时下线旧字段吗？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能用上一次迁移回顾讲清楚谁出映射、谁验证还原和谁批停吗？"
+    ],
+    "crossTrackNote": "既想接触实际迁移，又享受模型讨论时，优先找能看到两种交付和验收的项目。再选自己最愿意承担的是长期运行、业务设计还是两边明确分摊的职责。",
+    "offlinePrintHint": "打印时可以分别记录技能意愿、可接受条件与招聘方的实际答复。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "两条作品路线",
+    "title": "三十天做出迁移演练或目标模型作品",
+    "summary": "用公开 PostgreSQL 手册和自己设计的订单，不碰线上系统。每周保存一份独立产物和让同伴复核的条件。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "数据库管理员",
+        "badge": "运行、演练与回退",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "按备份类别做一份演练材料索引，造两个时间点和三条表级记录，检查能否定位需要的恢复时点。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "用模拟迁移写一份应用回读检查，包含一次查询、一项控制总数和一个金额对照。另列均通过但仍无批准的前置状态。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "准备纸面窗口和两种回退场景。一个发生在提交前，一个发生在模拟上线后的写入期间。分别写要找的证据和批准人。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交运行复盘，包括失败信号、手头材料、角色和下一班可继续的步骤。请同伴检索旧版本的恢复点及一次对账结果。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "数据库架构师",
+        "badge": "模型、约束和映射",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "给合成购物订单画 ER 图和字段字典，写主键、外键、一行代表的对象与最少样本。让同伴画出两表一对多关系。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "做一份设计判断备忘录，比较两种标识策略与受影响接口。至少用一条重复和一条无主单明细说明选择原因。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "写新旧映射并记录无有效键的旧行如何隔离。给三笔订单对账，公布逐单明细数量和总金额作为验收。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一个可评审迁移设计，包含兼容窗口、验收示例、退回条件与未决业务问题。另一位读者可从旧行找到目标对象。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：两张表，哪一行过不了纸面验收",
+    "summary": "任选一轨，读题面与约束手册摘要后在纸上记录。无需软件、真实历史订单或任何数据库访问。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 18 表约束",
+        "href": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+        "note": "第 5.5 节，主键、唯一和外键约束。"
+      },
+      {
+        "label": "PostgreSQL 18 事务手册",
+        "href": "https://www.postgresql.org/docs/18/tutorial-transactions.html",
+        "note": "第 3.4 节事务、回滚与保存点。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "表约束官方手册中，主键值唯一且不能为空，外键要求明细引用一个存在的主表记录。事务手册说明未提交事务的变更可以整笔撤销，已完成切换后的恢复必须另有证据。"
+      },
+      {
+        "text": "\n\n模拟变更 V2。目标主表只有订单甲一行，明细键由订单号和行号组合。三条候选：甲一号二十元，甲二号三十元，乙一号四十元。题面标明明细均有行号，旧订单乙的主记录没有提供。三条是独立的纸面候选检查，不是单一事务的执行结果。"
+      },
+      {
+        "text": "\n\n没有切换批准、恢复点证据或应用回读记录。业务负责人核乙单真伪，变更经理批准切换，获授权 DBA 执行。架构师提交映射意见。"
+      }
+    ],
+    "taskA": {
+      "title": "DBA 轨 · 候选切换核对单",
+      "instruction": "给变更经理记通过约束的明细数、合计及被退回的记录。说明模拟缺哪份批准和谁执行，还缺哪份证据才能判断恢复。"
+    },
+    "taskB": {
+      "title": "架构轨 · 模型验收便笺",
+      "instruction": "据主外键判定哪几条可用、哪个材料缺失，给出允许通过的金额及明细身份。写下一步谁核业务、谁负责提交验收规则。"
+    },
+    "rubricTitle": "自检和双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：V2 三条候选明细中甲一与甲二是两条，合计五十元。",
+      "共用：乙一缺主单，候选不通过外键；乙单真伪未知。",
+      "A轨：尚无切换批准，需变更经理批准，获授权 DBA 执行，保留未批准状态。",
+      "A轨：要核已证实的恢复点和实际回读，不能从两条有效明细推恢复成功。",
+      "B轨：两条甲明细有不重复的订单号与行号组合，分别有甲作主单。",
+      "B轨：乙单真伪交业务负责人，架构师提交明细拒收和映射验收规则。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "变更 V2 三条纸面候选，甲一甲二两条通过，共五十元。乙一缺主单，外键不通过，乙单真伪未知。切换尚未批准，留待变更经理批准，获授权数据库管理员执行。是否能恢复仍要核恢复点和实际回读，两条明细通过不证明恢复。另留给接班。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "V2 的三条候选中，甲一、甲二共享同一订单号但明细行号各异，都引用已存在的甲单，两条合计五十元。乙一缺主单，外键不通过，真伪交业务负责人核，不能补造。架构师交拒收明细和映射验收规则，给实际迁移留待核状态。记录缺件。"
+  },
+  "tools": {
+    "title": "眼下选一个工具继续",
+    "summary": "选定最想尝试的下一步，继续核入行方向、值班或建模交付。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "看对结构化逻辑、证据排查、技术协调与业务讨论的兴趣分布。",
+        "purposeHint": "先判断哪些职业活动吸引你。",
+        "ctaLabel": "梳理职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "正在核工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "把窗口轮值、故障交接、反复开评审会和独立思考放到工作条件中比较。",
+        "purposeHint": "适合已有方向、想厘清工作方式与条件的人。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "还想换一对岗",
+        "meta": "两岗并排",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "手选这两个职业，或增加软件架构、数据库开发等另一份候选档案逐对看。",
+        "purposeHint": "适合手中已有另一个候选岗位的人。",
+        "ctaLabel": "手动选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备约面试",
+        "meta": "行动记录",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "把需要核的恢复点与模型证据记下来，准备问岗位主管和业务负责人。",
+        "purposeHint": "适合要把试做感受整理成面试证据的人。",
+        "ctaLabel": "记录下一步",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续读这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "数据库管理员",
+        "href": "/zh/career/jobs/database-administrators"
+      },
+      {
+        "label": "数据库架构师",
+        "href": "/zh/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "数据库管理员与数据库架构师最大的区别是什么？",
+      "answer": "数据库管理员优先保障运行和恢复，数据库架构师优先把业务需求写成可校验的数据结构。一份订单迁移中可以用两张清单比较：切换与回读看运行交付，关系、约束与映射看架构交付。二者都可能参与编写 SQL 或评审。"
+    },
+    {
+      "id": "transition",
+      "question": "数据库管理员转数据库架构师，先学什么？",
+      "answer": "优先补业务实体、数据粒度和变更契约。用两个关联表写出一条缺失主表记录如何被拒。再加旧版到新版的映射和事后校对。原有运行经验可帮助评审数据量、停机与恢复，但作品仍要说明设计为何符合业务。"
+    },
+    {
+      "id": "cutover",
+      "question": "架构师评审批准了模型，DBA 就能切换吗？",
+      "answer": "需要核独立的变更批准、执行人和验证证据。设计评审结论只覆盖模型。真实执行前按项目核切换窗口、权限、恢复点、应用回读和停止条件，生产系统开始接收新写入后还要考虑如何处理这些数据。"
+    },
+    {
+      "id": "pay",
+      "question": "数据库架构师和 DBA 的 Offer，怎么避免被总包误导？",
+      "answer": "先拆固定薪、方案验收奖、维护绩效与待命、夜间或驻场补偿，具体固浮比以书面 Offer 为准。核定级是否承认可重放的恢复演练、维护范围、独立模型评审或软考履历。留意一直轮值抄告警不碰验收，或只转录表字段拿不到业务评审反馈的岗位。最后在同城同级表单列税前年收入、保证发薪月数、年度实际夜间工时、奖金兑现节点与自付成本。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年数据库约束和 AI 生成 SQL 能省掉哪些工作？",
+      "answer": "数据库约束可让系统按既有规则检验主键和外键；软件也能提供执行与运行观测。生成式工具可供起草检查或变更说明，用之前要复核模型、兼容性和上线风险。业务语义、迁移验收与变更批准要由责任人决定，不能以可解析或可执行为发布依据。"
+    },
+    {
+      "id": "role-title",
+      "question": "同一职位写管理与设计，能不能兼做？",
+      "answer": "可以存在混合任务，先用真实一份职位说明和项目交付分别核。眼下如果负责台账和恢复，了解进入设计评审的机会；如果开发主导建模，又要参与夜间运行，先看谁实际承担值守、复核和紧急审批。"
+    },
+    {
+      "id": "first",
+      "question": "想少值夜班，应直接选数据库架构师吗？",
+      "answer": "把目标岗位的排班和发布责任对照再选。架构角色可以参与夜间迁移，DBA 也可能覆盖白天支持或项目设计。拿同一团队最近一次上线的实际窗口对比，问夜间必须出现哪些岗位，分别在什么时候离开。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "evaluation",
+      "title": "统计局、职业分类及软考",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026 年发布，表 2、5、7 的行业与宽岗位口径，不是两个职名均值。"
+        },
+        {
+          "label": "中国就业网《职业分类大典》数字职业目录",
+          "href": "https://chinajob.mohrss.gov.cn/c/2022-10-28/363398.shtml",
+          "note": "2022 年版大典数字职业目录第 69 项，数据库运行管理员 4-04-05-04。"
+        },
+        {
+          "label": "工信部软考暂行规定和实施办法",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+          "note": "人事部和信息产业部，2003 年，资格证和单位择优聘任。"
+        },
+        {
+          "label": "深圳市考试院 2026 年软考安排",
+          "href": "https://hrss.sz.gov.cn/szksy/zwgk/bmxx/content/post_12693780.html",
+          "note": "深人考发〔2026〕7号，上半年考试安排表列数据库系统工程师为中级；后续年度查当期考务。"
+        },
+        {
+          "label": "数据库运行管理员国家职业标准（2025 年版）",
+          "href": "https://www.osta.org.cn/api/sys/downloadFile/decrypt?fileName=4eNsZIOv3WFNDfbnldJHeA%2F2025%2F3%2F2%2F289d19d1c4d34aa296dad4a3a3e5020e.pdf#page=5",
+          "note": "人社部、工信部，电子页 5–7，§1.4 职业技能等级、§1.7 普通受教育程度及 §1.9 分等级申报。"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "中国大陆招聘、采购与岗位材料",
+      "links": [
+        {
+          "label": "吉林国企数据库管理招聘样本",
+          "href": "https://gzw.jl.gov.cn/gqdt/qyzp/202103/t20210330_2310812.html",
+          "note": "数据库管理岗位列日常维护、迁移恢复，也有数仓技术，证明可有混合要求。"
+        },
+        {
+          "label": "华为云采用框架的角色和职责",
+          "href": "https://support.huaweicloud.com/usermanual-caf/caf-usermanual-pdf.pdf#page=50",
+          "note": "PDF 第 50 页数据架构师，存储选型、集成、治理与跨部门协作。"
+        },
+        {
+          "label": "广西政府采购数据库维护需求",
+          "href": "https://obs.gcy.zfcg.gxzf.gov.cn/guangxi-gov-open-doc/1024FPA/450103/10007301656/202512/375feda7-ac1a-475b-8b9c-cb584933be07.pdf#page=111",
+          "note": "驻场与非驻场样本，项目学历经验和中级认证仅适用该项采购。"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "PostgreSQL 表约束、导入与事务",
+      "links": [
+        {
+          "label": "PostgreSQL 18 表约束",
+          "href": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "note": "第 5.5 节，主键、唯一和外键约束。"
+        },
+        {
+          "label": "PostgreSQL 18 COPY 手册",
+          "href": "https://www.postgresql.org/docs/18/sql-copy.html",
+          "note": "数据导入导出选项与列的对应位置。"
+        },
+        {
+          "label": "PostgreSQL 18 事务手册",
+          "href": "https://www.postgresql.org/docs/18/tutorial-transactions.html",
+          "note": "第 3.4 节事务、回滚与保存点。"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": "PostgreSQL 监控、备份和逻辑复制",
+      "links": [
+        {
+          "label": "PostgreSQL 18 统计与会话活动",
+          "href": "https://www.postgresql.org/docs/18/monitoring-stats.html",
+          "note": "第 27.2.3 节，每一服务器进程的当前活动。"
+        },
+        {
+          "label": "PostgreSQL 18 备份与恢复",
+          "href": "https://www.postgresql.org/docs/18/backup.html",
+          "note": "第 25 章，SQL 转储、文件级备份、连续归档。"
+        },
+        {
+          "label": "PostgreSQL 18 逻辑复制",
+          "href": "https://www.postgresql.org/docs/18/logical-replication.html",
+          "note": "第 29 章概览与限制入口。"
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": "混合岗位及迁移限制",
+      "links": [
+        {
+          "label": "北京市公开信息化运维采购样本",
+          "href": "https://swj.beijing.gov.cn/zwgk/zfcg/cghtgg/202005/P020200507729497204872.pdf#page=141",
+          "note": "2020 年，应用、数据库管理员一岗同时覆盖运行、迁移、备份和架构。"
+        },
+        {
+          "label": "达梦数据库管理系统职业技能等级标准",
+          "href": "https://pvc-e7031f9b-6522-11e9-883f-fa163e9e2c22.obs.cn-north-1.myhuaweicloud.com/prod%2Fimage%2F2021-03-31%2F6a710592ef5044239daf57a9d8c44085.pdf#page=6",
+          "note": "企业制定 2021 年版，数据库运维、管理与开发岗位群。"
+        },
+        {
+          "label": "PostgreSQL 18 执行计划手册",
+          "href": "https://www.postgresql.org/docs/18/using-explain.html",
+          "note": "第 14.1 节，估算与实际执行有区别。"
+        },
+        {
+          "label": "PostgreSQL 18 连续归档和恢复点",
+          "href": "https://www.postgresql.org/docs/18/continuous-archiving.html",
+          "note": "第 25.3 节，基准备份、归档与恢复。"
+        },
+        {
+          "label": "PostgreSQL 18 逻辑复制限制",
+          "href": "https://www.postgresql.org/docs/18/logical-replication-restrictions.html",
+          "note": "第 29.8 节，复制不会把 DDL 和数据库模式一并传播。"
+        },
+        {
+          "label": "O*NET 数据库管理员",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00#Tasks",
+          "note": "2026 年更新，美国职业任务参考：管理、测试、变更协调及性能。不用于中国工资、资格或聘用推断。"
+        },
+        {
+          "label": "O*NET 数据库架构师",
+          "href": "https://www.onetonline.org/link/summary/15-1243.00#Tasks",
+          "note": "2026 年更新，美国职业任务参考：数据结构和模型设计。不用于中国工资、资格或聘用推断。"
+        }
+      ]
+    }
+  ]
+}

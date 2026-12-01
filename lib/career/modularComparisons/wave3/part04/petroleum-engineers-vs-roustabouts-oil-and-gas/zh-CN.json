@@ -1,0 +1,538 @@
+{
+  "pairId": "petroleum-engineers-vs-roustabouts-oil-and-gas",
+  "locale": "zh-CN",
+  "title": "石油工程师 vs 油气场站作业辅助人员：到场标签和工程清单对不上，谁先留下证据",
+  "shortTitle": "石油工程师 vs 油气场站作业辅助人员",
+  "description": "石油工程师核井况资料、清单版本及变更，油气场站作业辅助人员核现场签入与物料交接。看岗位权限、准入、工时与纸面试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "物料登记表写着计划件号，交接表却出现另一个编号。石油工程师要核差异会不会影响工程文件，油气场站作业辅助人员要把眼前看到的标签和未签状态留给班组。一个交可审查的技术说明，一个交真实的当班记录。两份材料都可以提醒暂停办理，但不能替代现场作业许可。",
+    "roleA": {
+      "badgeTitle": "石油工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "油田工程技术、开发技术支持与油气服务工程方向",
+      "keywords": "井况资料、工程审核、项目版本、技术交接与批准"
+    },
+    "roleB": {
+      "badgeTitle": "油气场站作业辅助人员",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "井场或油气站场的班组辅助、物料支持、当班文书",
+      "keywords": "物料清点、标签、签认、班组交接、现场安全"
+    },
+    "interviewBoundaryTitle": "面试时，把权限问具体",
+    "interviewBoundaryQuestions": [
+      "技术岗首季交工程审查、井况资料分析还是只维护图表？差异需要谁确认并签发改版？",
+      "辅助岗是物料、班组文书还是其他实际工作？谁带教签入、谁审核差异，哪些工作另需作业许可和相应资格？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字码可帮助辨认工作兴趣，岗位胜任和授权还要看证据、经验与单位分工。"
+  },
+  "topology": {
+    "title": "从交接的差异件，到更新过的项目清单",
+    "summary": "同一编号的疑问会改变两种材料。班组解决发生了什么，工程团队解释改版有没有依据。交接把时间、版本及各自批准人交清楚。",
+    "ariaLabel": "石油工程师和油气场站作业辅助人员两条工作链",
+    "leftZoneTitle": "石油工程师",
+    "leftSteps": [
+      {
+        "title": "锁已批准的工程资料",
+        "detail": "井况资料及相关工程要求以版本索引为准，来源、日期和层级可回查。打开草稿不等于得到授权。"
+      },
+      {
+        "title": "解释差异影响",
+        "detail": "拿已知清单和现场回执做书面对照，列出变更是否可能影响项目范围，把未证实内容留为待补。"
+      },
+      {
+        "title": "用流程出下版",
+        "detail": "提交工程审核说明，有权项目责任人确认，授权人员更新资料并传给下一个班次。"
+      }
+    ],
+    "centerZoneTitle": "共同对象：有版本的物料交接单",
+    "upperBridge": {
+      "title": "班组向工程交证据",
+      "line1": "清单号、标签、收件单和未签状态",
+      "line2": "用最小必要材料，标记录时段"
+    },
+    "lowerBridge": {
+      "title": "工程向班组回复范围",
+      "line1": "哪份版本被认可以及还缺哪里",
+      "line2": "问题仍留在班组和项目双方的台账"
+    },
+    "rightZoneTitle": "油气场站作业辅助人员",
+    "rightSteps": [
+      {
+        "title": "在当班留真实标签状态",
+        "detail": "按已授工作核计划条目、收货材料和已有回执。分清现场见到、他人转述和资料没给。"
+      },
+      {
+        "title": "记录班组待办",
+        "detail": "对错标、清单缺项和人员签认缺失分列。用件号和时点把它交给接手人。"
+      },
+      {
+        "title": "按授权确认闭环",
+        "detail": "有权班组负责人核接件状态，授权记录人员回填；技术改版和生产作业许可仍按相应环节。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工程技术与场站辅助的八类工作证据",
+    "summary": "前五行先看交给谁、证据从哪来、谁批准、最耗时的摩擦和班次。展开核业内单位、入行门槛和迁移。",
+    "roleAColumn": "石油工程师",
+    "roleBColumn": "油气场站作业辅助人员",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起延伸对照",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "defaultVisible": true,
+        "dimension": "主交付件",
+        "roleA": "工程资料说明、版本差异、井况来源及供项目负责人审阅的意见。关注缺项是否改变允许范围。",
+        "roleB": "物料台账、班组交接、进场或签认状态和待处理差异。关注下一班能否查回真实标签与经办人。"
+      },
+      {
+        "id": "comparison-2",
+        "defaultVisible": true,
+        "dimension": "一线材料与记录工具",
+        "roleA": "工程文件库、受控图纸目录和差异台账可追现行批准版本。涉及发包工程，还要区分施工方案批准号与书面安全交底回执，交底收件不代替批准。",
+        "roleB": "班组用标签、到场记录、收件人回执和交接表找差异。物料到场或签收各有凭据；涉及承包场景的书面安全交底另有记录，辅助岗只在授权范围内核对。"
+      },
+      {
+        "id": "comparison-3",
+        "defaultVisible": true,
+        "dimension": "批准、执行与签认",
+        "roleA": "可提出技术建议和修订说明。方案批准、组织许可、现场执行不是工程师头衔赋予个人的权限。",
+        "roleB": "可按授权核对物料和交班；班组负责人确认状态。遇不同许可情境，需按实际任务核作业许可和证件，不应先代签。"
+      },
+      {
+        "id": "comparison-4",
+        "defaultVisible": true,
+        "dimension": "真实环境和劝退代价",
+        "roleA": "图纸、清单或工期多次变更时要做可回查说明。若含驻点或现场支持，案头和到场协调可能交替，返工压力显著。",
+        "roleB": "物料与现场辅助岗位可要早晚交班、长时间站立或在室外巡查物料。体力和沟通成本应以真实岗位劳动内容与防护安排核对。"
+      },
+      {
+        "id": "comparison-5",
+        "defaultVisible": true,
+        "dimension": "时间与节奏",
+        "roleA": "钻采或开发工程工作可按项目、评审、月度总结与变更推进。先问节点临近时是否跨工作地点支撑。",
+        "roleB": "有轮班或跨点支持时，多个待收件、签认和物流窗口可能堆在班末。考察是否有替班及班中接件规则。"
+      },
+      {
+        "id": "comparison-6",
+        "defaultVisible": false,
+        "dimension": "机构与方向",
+        "roleA": "油田和工程服务单位可设开发、钻采或项目技术岗位。中石化中原石油工程有限公司曾在校园招聘中列石油工程技术岗，这是一个雇主的招聘样本。",
+        "roleB": "场站运维、承包商班组和物资团队可能配辅助岗。在外委项目问清实际签约方、班组和谁能确认交接，不能把发包方的审批责任交给物料记录员。"
+      },
+      {
+        "id": "comparison-7",
+        "defaultVisible": false,
+        "dimension": "学历及入行",
+        "roleA": "中国石油大学（北京）有油藏、钻井、采油培养方向。上述校招样本列本科，专业含石油工程、油气田开发工程等；这是该雇主入口，社招应另查。",
+        "roleB": "职业院校油气开采的培养覆盖采油等方向，辅助岗还要核实际工种、应聘条件和进场带教；不是统一职业证。"
+      },
+      {
+        "id": "comparison-8",
+        "defaultVisible": false,
+        "dimension": "转岗分水岭",
+        "roleA": "从班组转工程，可把证据和交接做成作品，再补工程资料、专业教育与定性分析。",
+        "roleB": "熟悉技术文件的工程人员能理解哪里需要回问，但仍须补物料签收实际分工、权限、现场防护和班次体感。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "临时收件已经记上，工程差异却仍开着",
+    "summary": "模拟油气项目收件日。没有设备、处理动作或真实站点，只有匿名纸面工程与物料记录。两个角色分别保留理由。",
+    "triggerLabel": "情境起点：",
+    "triggerBody": "当班物料表出现和工程附件不同的标签。到场班次和附件日期已写，授权版本的确认回执尚未挂进工单。",
+    "triggerCaveat": "纸面核标签、版本和签认。不能由一道练习推出如何在井场作业。",
+    "rows": [
+      {
+        "roleLabel": "石油工程师",
+        "tone": "roleA",
+        "stage": "核工程附件",
+        "verifiedFacts": "找出当前批准版本及附件品类的状态，不补写已决定内容。",
+        "openGaps": "某项在汇总里是个旧版引用，是否沿用待核。",
+        "actionAndApproval": "工程师提交差异对照，由项目技术负责人核改版或补文件。"
+      },
+      {
+        "roleLabel": "油气场站作业辅助人员",
+        "tone": "roleB",
+        "stage": "记实际到场信息",
+        "verifiedFacts": "收件资料写了时刻和标签。",
+        "openGaps": "物料标签和批准清单有差异，人员签认也暂不完整。",
+        "actionAndApproval": "辅助人员保留签入状态及疑问，交班组负责人，授权人员记待交接。"
+      },
+      {
+        "roleLabel": "石油工程师",
+        "tone": "roleA",
+        "stage": "写清暂不能关闭的范围",
+        "verifiedFacts": "有一组一致可用的文书，其余在同一个差异单。",
+        "openGaps": "还缺负责单位批准的回执。",
+        "actionAndApproval": "工程团队批准本次说明后按授权共享可用字段，分清说明与施工许可。"
+      },
+      {
+        "roleLabel": "油气场站作业辅助人员",
+        "tone": "roleB",
+        "stage": "挂起并移交",
+        "verifiedFacts": "班组可将未结项交下一班，不必丢掉收货事实。",
+        "openGaps": "尚不能判工程资料是否修订或任务可开展。",
+        "actionAndApproval": "班组负责人核接件状态，授权辅岗登记，其他措施交相应审批链。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "按两层验收，不从数字跳到生产决定",
+    "recoveryAcceptanceCriteria": "工程线能见批准版、差异意见、修订决定与授权经办。班组线能见进场或物料事实、所据回执、未完成项和下一接手角色。有起点无签收要保留原状态，以免误判作业许可。",
+    "defenseLayerNote": "到场记录只说明观察到物件到场，签收另查授权人和回执。工程批准只表示对应版次的文件获准；现场作业另查该项许可。四项分别登记。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与岗位准入",
+    "summary": "工程岗位和辅助服务在薪资、短期项目、班次和工地地点上都可不同，先核雇主身份及合同条款。",
+    "salaryHeading": "行业不出双岗工资表， Offer 该怎样折算",
+    "salaryBody": "国家统计局 2025 年全国城镇单位年平均工资按单位类型与行业门类发布，采矿业相关数是行业代理，不是职业数。两岗同属一个门类和用人单位类型时，同期同全国市场人民币年均只有一套汇总，没有两套工资，也不能相减为零差。外委服务单位归其他行业时比较结果也只反映大类差异。\n\n工程岗可拆固定薪、项目阶段绩效、驻点补贴及差旅，辅助岗可拆固定或班次工资、场站津贴、轮休与补偿。外派和劳务服务的实际支付方需要核实。固定、浮动及计时方式以书面 Offer 或合同及实际雇主约定为准。\n\n同城同级比较全年税前保证额、试用期、项目空窗和跨点交通，再列轮休、夜班、驻点和不确定的绩效。确认加班、天气等待或出入场所需时间怎么计。不把报销当绩效或未确定的满班计成保证。",
+    "certs": [
+      {
+        "name": "特种作业范围与证件",
+        "officialScope": "应急管理部第19号令及2026特种作业目录要求，对列入目录的实际工作按适用规则培训、考核和取证。",
+        "workplaceBoundary": "岗位名称并不决定证件。进场交底、个人培训、持证、单位派工和现场许可分别核查。",
+        "verificationTips": "列出岗位实际任务和所在地，再核归属目录、当期资格，以及谁批准和安排。",
+        "officialLinks": [
+          {
+            "label": "应急管理部令第19号特种作业培训考核规定",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202512/t20251219_589179.shtml",
+            "note": "2026-06-01起，任务与证件。"
+          },
+          {
+            "label": "部门联合发布的特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "按具体工作核。"
+          }
+        ]
+      },
+      {
+        "name": "陆上油气安全管理",
+        "officialScope": "GB 42294—2022 是现行陆上石油天然气开采安全规程，确认范围与生效日期再使用。",
+        "workplaceBoundary": "安全规程管适用作业和主体，不给现场辅助岗位统一签审权，不代替雇主培训。",
+        "verificationTips": "问是否实际在陆上开采环境，先核现场安全培训、班组带教和许可路径。",
+        "officialLinks": [
+          {
+            "label": "陆上石油天然气开采安全规程 GB 42294—2022",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=76B98D6A798DD3E25695252971162AE6",
+            "note": "现行国标，陆上开采范围。"
+          }
+        ]
+      },
+      {
+        "name": "石油工程及油气开采教育",
+        "officialScope": "高校石油工程专业方向、职业教育油气开采面向不同岗位，帮助理解系科与发展路线。",
+        "workplaceBoundary": "学历、技能培训及实际任务权限各有条件。教育标准的岗位清单不是个人操作资格。",
+        "verificationTips": "核院校课程、招聘领域、具体工种和企业的带教安排，实际许可另查。",
+        "officialLinks": [
+          {
+            "label": "中国石油大学北京石油工程专业介绍",
+            "href": "https://career.cup.edu.cn/faculty/view/id/101001",
+            "note": "专业培养方向。"
+          },
+          {
+            "label": "教育部油气开采专业教学标准",
+            "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/zyjyzyjxbz_zz/zz_zyhjyaqdl/zyhjyaqdl_syytrql/202502/P020250207410706278668.pdf#page=1",
+            "note": "只核职业面向与教育方向。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用书面条件核对这份岗位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "承认哪种出勤",
+        "question": "驻点、现场、等候和跨站点是否按同一口径计薪，休期怎安排？"
+      },
+      {
+        "label": "项目时间和质量",
+        "question": "参与评审、台账闭环、出勤量或带教记录怎样进入绩效和下一岗位级别？"
+      },
+      {
+        "label": "雇主与期限",
+        "question": "书面员工身份属于油田技术单位、服务商还是承包方，试用与停项期间的固定薪怎么发？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想练的技能，与你能接受的工作条件",
+    "summary": "能力看能不能交还真实证据，条件看能不能接受地点、轮班和监督节奏。",
+    "skillsHeading": "核对能否做出交付",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "核工程版本",
+        "summary": "能说清现行附件、旧记录和待核状态。",
+        "interviewQuestions": [
+          "新人先翻哪套资料？",
+          "哪个角色确认当前版？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "label": "核现场信息",
+        "summary": "能留真实标签、接件时点和未实现的签认。",
+        "interviewQuestions": [
+          "班组日报的发布人是谁？",
+          "未登记完交给谁？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "label": "写可接手事项",
+        "summary": "工单要包含范围、证据和正确的待办人。",
+        "interviewQuestions": [
+          "能否看合成带教材料？",
+          "错误认定如何退回修订？"
+        ]
+      }
+    ],
+    "conditionsHeading": "核对工作方式与代价",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "驻场与轮休",
+        "summary": "确认离家、交通与固定休息是否可承受。",
+        "interviewQuestions": [
+          "排班周期是什么？",
+          "紧急调度找谁？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "label": "体力与环境",
+        "summary": "辅助岗位的搬运或外场支持要看实际劳动内容。",
+        "interviewQuestions": [
+          "在现场与仓储之间如何分配？",
+          "所需防护由谁提供？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "label": "安全与监督",
+        "summary": "工程现场的证件与进场条件需要组织安排。",
+        "interviewQuestions": [
+          "遇缺授权如何汇报？",
+          "安全、技术负责人如何协作？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "这份岗位出错时最难补的凭证是什么？",
+      "请说明一项不该由这个岗位直接决定的职责。"
+    ],
+    "crossTrackNote": "喜欢现场不代表接受任何班次；会做资料也不代表有现场执行资格。将真实约束分开记录。",
+    "offlinePrintHint": "把已有作品与待核的工作条件分别记下，便于看下一份岗位时对照。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟核对两个表，不替现场批准",
+    "summary": "任选一轨。数字为合成文书条目，不包括工作设备、运行数据或实际场站。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "模拟8月6日北京时间08:00–10:00。工程台账15条承包文件，9条同时有现行方案批准号及书面交底回执、4条仅旧版、2条缺版本。只计9条；前班材料未提供。"
+      },
+      {
+        "text": "同窗班组物料簿12条，8条标签和授权收件回执相符，2条标签不符，2条见到场但无签收来源。模拟只计标签与回执相符，不能证明现场作业获准。"
+      },
+      {
+        "text": "项目技术负责人确认工程可用范围、授权资料员登记；班组负责人确认交接、获授权辅助人员登记。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "陆上石油天然气开采安全规程 GB 42294—2022",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=76B98D6A798DD3E25695252971162AE6",
+        "note": "只用来核行业和组织范围。"
+      },
+      {
+        "label": "应急管理部令第19号特种作业培训考核规定",
+        "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202512/t20251219_589179.shtml",
+        "note": "只看任务、培训与证件层级。"
+      },
+      {
+        "label": "应急管理部油气增储扩能安全生产通知",
+        "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202012/t20201207_374127.shtml",
+        "note": "第二部分第三项明确承包商施工方案审批及书面安全技术交底，只核责任和文书。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨：写工程核版便签",
+      "instruction": "注明日期、时点、分母、当前有效率与两类缺项。列前班缺口和决定、经办角色。"
+    },
+    "taskB": {
+      "title": "B轨：写物料交班便签",
+      "instruction": "说明标签对照率、数量、缺项、时间分母和接件批准人与经办人，不能推作业许可。"
+    },
+    "rubricTitle": "做完后检查每轨四项",
+    "rubricPassRule": "任选一轨，通过两项共用检查及所选轨两项。",
+    "rubricItems": [
+      "共用：写日期、北京时间、分母单位和覆盖范围。",
+      "共用：分开确定和待补，明示批准及授权执行。",
+      "A轨：9/15=60%，4只见旧版、2无版本，前班未覆盖。",
+      "A轨：技术负责人确认、授权资料员登记。",
+      "B轨：8/12约66.7%，2标签不符、2无签收来源。",
+      "B轨：不从收件推许可，班组负责人确认、授权辅助人员登记。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "8 月 6 日北京时间八点至十点，本次工程附件 15 条，9 条有现行方案批准号及书面交底回执，可用率 60%。4 条只见旧版，2 条无版本，不能挪到已齐。前班资料未覆盖。项目技术负责人确认允许使用范围，授权资料员登记并保留两种欠件。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "8 月 6 日北京时间八点至十点，本班物料记录 12 条，8 条标签与授权收件回执相符，约 66.7%；2 标签不符、2 见到场但缺签收来源。这里只能写文书对照，不能推作业许可。班组负责人确认交接，获授权辅助人员登记并把两类差异移交。应把已见的标签差异和需要补来源的条目保留为两个状态，不代填任何签收。"
+  },
+  "tools": {
+    "title": "按眼下卡住的问题继续",
+    "summary": "先考虑偏爱工程分析还是实地支持。用四个入口分别核方向、工作条件、备选岗位和面谈。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "看看自己想做什么",
+        "ctaLabel": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "description": "理解对分析、动手支持和可靠记录的兴趣。",
+        "purposeHint": "方向未定时用。"
+      },
+      {
+        "id": "career94",
+        "badge": "已挑出方向",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "对照工作方式和条件",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "description": "比较驻点、轮休、环境与审批责任的接受度。",
+        "purposeHint": "职位缩到两三种时用。"
+      },
+      {
+        "id": "c1",
+        "badge": "名单还有第三岗",
+        "meta": "职业对比",
+        "tone": "roleA",
+        "title": "换一对职业继续看",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare",
+        "description": "再换一个油气开发技术或生产岗比较。",
+        "purposeHint": "需要校准头衔时用。"
+      },
+      {
+        "id": "c2",
+        "badge": "准备聊具体岗位",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "留下可用的面试记录",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "description": "带上任务、证书、班次和责任人的核对问题。",
+        "purposeHint": "面试前用。"
+      }
+    ],
+    "profileLinksLabel": "回看这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "石油工程师",
+        "href": "/zh/career/jobs/petroleum-engineers"
+      },
+      {
+        "label": "油气场站作业辅助人员",
+        "href": "/zh/career/jobs/roustabouts-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision-1",
+      "question": "油气场站辅助人员都要先拿特种作业证吗？",
+      "answer": "要核实际工作的目录归属。只做受控物料文书与承担列名特种作业不同；适用的培训、考核和证件按照当期主管部门规定。进场仍有用人单位安排。"
+    },
+    {
+      "id": "decision-2",
+      "question": "两岗薪酬和职级分别看哪些数字？",
+      "answer": "工程看底薪、项目与驻点，辅助看固定或班次、场站补助和轮休补偿，书面合同确认固浮。查是否能独立写差异说明或接班证据，这些是否计级；只跑腿交件、不参与核心核对的岗位要再问。用同城同级保证年额、试用、夜班和交通条件折算。"
+    },
+    {
+      "id": "decision-3",
+      "question": "现场的物料签收和工程确认是同一权限吗？",
+      "answer": "材料签收核到场事实，工程确认要看批准版本与职责。标签对得上也只能证明对得上，不能据此出任何施工或生产许可。"
+    },
+    {
+      "id": "decision-4",
+      "question": "2026 年自动化或 AI 能代替记录核对吗？",
+      "answer": "Excel COUNTIF 可按记录状态计数，文档工具可辅助标漏字段，批准的文本工具可整理公开摘要。标签真实性、用哪一版和作业能否审批都要有权人员查原凭据。"
+    },
+    {
+      "id": "decision-5",
+      "question": "从辅助岗到工程岗，先积累何种作品？",
+      "answer": "用合成的物料交班、版本变动和待批记录练证据说明，让读者看懂工程咨询需要什么。目标岗要求专业背景时，还要补工程教育和实际审阅经验。"
+    },
+    {
+      "id": "decision-6",
+      "question": "场站班组岗位会不会只搬东西？",
+      "answer": "看正式招聘的一班任务单。可能包含物料清点、记录和其他获授权的支持，也可能主要是仓储或行政。比较谁验收、现场监护和有没有交班反馈。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "china-mainland",
+      "title": "中国大陆原始资料与适用范围",
+      "links": [
+        {
+          "label": "陆上石油天然气开采安全规程 GB 42294—2022",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=76B98D6A798DD3E25695252971162AE6",
+          "note": "现行国标，陆上开采范围。"
+        },
+        {
+          "label": "应急管理部令第19号特种作业培训考核规定",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202512/t20251219_589179.shtml",
+          "note": "2026-06-01起，任务与证件。"
+        },
+        {
+          "label": "部门联合发布的特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "按具体工作核。"
+        },
+        {
+          "label": "中国石油大学北京石油工程专业介绍",
+          "href": "https://career.cup.edu.cn/faculty/view/id/101001",
+          "note": "专业培养方向。"
+        },
+        {
+          "label": "教育部油气开采专业教学标准",
+          "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/zyjyzyjxbz_zz/zz_zyhjyaqdl/zyhjyaqdl_syytrql/202502/P020250207410706278668.pdf#page=1",
+          "note": "只核职业面向与教育方向。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "行业代理。"
+        },
+        {
+          "label": "Microsoft Excel COUNTIF 说明",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/use-the-countif-function-in-microsoft-excel",
+          "note": "按现成字段计数。"
+        },
+        {
+          "label": "应急管理部油气增储扩能安全生产通知",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202012/t20201207_374127.shtml",
+          "note": "第二部分第三项明确承包商施工方案审批及书面安全技术交底，只核责任和文书。"
+        },
+        {
+          "label": "中石化中原石油工程有限公司校园招聘简章",
+          "href": "https://career.cup.edu.cn/campus/view/id/460539",
+          "note": "在中国石油大学（北京）发布的石油工程技术岗样本，包括本科和相关专业；招聘已结束。"
+        }
+      ]
+    }
+  ]
+}

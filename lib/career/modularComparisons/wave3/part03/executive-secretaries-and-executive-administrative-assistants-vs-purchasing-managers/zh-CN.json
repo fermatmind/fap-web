@@ -1,0 +1,661 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-purchasing-managers",
+  "locale": "zh",
+  "title": "高管秘书与行政助理 vs 采购经理：评审只剩二十分钟，谁排决策谁算采购代价",
+  "shortTitle": "高管秘书与行政助理 vs 采购经理",
+  "description": "比较执行行政助理和采购经理如何准备供应商评审，分清日程、含税成本、审批权限、工资和转岗。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "供应商昨晚改了报价，今天的评审还缩短十分钟。高管只想知道要不要继续谈，采购得先确认低价是不是漏了运费。高管秘书与行政助理交决策议程、会前包和待做事项。采购经理交可比报价、风险和建议，并按单位委托履行审批。看你更愿意把决定组织起来，还是承担选供应商前的比较责任。",
+    "roleA": {
+      "badgeTitle": "高管秘书与行政助理",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "也可见执行秘书、执行行政助理等名称。总经理助理、总裁助理可能涵盖会议、商务联络和推进决议。",
+      "keywords": "评审议程、会前简报、决策日志、跟踪台账"
+    },
+    "roleB": {
+      "badgeTitle": "采购经理",
+      "riasecLabel": "霍兰德 ECS",
+      "aliases": "储备采购经理偏培养，采购经理要看管理范围、品类和授权额度。",
+      "keywords": "询价单、采购需求、含税总成本、到货期、审批额度"
+    },
+    "interviewBoundaryTitle": "面试时各问一件具体的事",
+    "interviewBoundaryQuestions": [
+      "上一次负责人只给二十分钟，是谁决定先谈哪一项？新人要交一页简报还是管理整个日程？",
+      "谁能定义报价可比口径，谁能核验供应商到货？我在什么金额和品类下能批准？"
+    ],
+    "riasecBoundaryNote": "霍兰德代码取费马职业兴趣向量的前三维。它帮你发现偏爱的任务，技能、准入和工作授权还需单独核对。"
+  },
+  "topology": {
+    "title": "从供应商补件到能让负责人作判断",
+    "summary": "一页报告上要写清选择、报价依据、风险与审批能决定的范围，行政与采购交换已确认事项及待补问题。",
+    "ariaLabel": "从供应商补件到能让负责人作判断",
+    "leftZoneTitle": "高管评审时间",
+    "rightZoneTitle": "采购事实和条件",
+    "centerZoneTitle": "供应商评审",
+    "upperBridge": {
+      "title": "采购给会议的材料",
+      "line1": "统一口径、来源与风险",
+      "line2": "须等待的条件和权限"
+    },
+    "lowerBridge": {
+      "title": "行政给采购的回传",
+      "line1": "有效评审窗口与议题",
+      "line2": "谁确认、会后何时跟进"
+    },
+    "leftSteps": [
+      {
+        "title": "确认会议能决定什么",
+        "detail": "区分继续谈、下一轮评审、预算与最终合同，安排信息对应的人。"
+      },
+      {
+        "title": "压缩议题和材料",
+        "detail": "只把影响今天决定的内容移入简报，旧附件保留版次。"
+      },
+      {
+        "title": "跟踪下一步",
+        "detail": "记录继续补证或暂停的结论、负责人、期限及可发范围。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "统一需求",
+        "detail": "从交期、质量、规格与交付范围定义同样的报价口径。"
+      },
+      {
+        "title": "列差额及风险",
+        "detail": "按含税、交货条件等逐一对照，未证字段显式标注。"
+      },
+      {
+        "title": "给出建议及权限",
+        "detail": "在采购权限内写清推荐动作，签约和预算必须另按规则。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "支持决策和负责采购的八项差别",
+    "summary": "管理层办公室、制造直接采购与服务及零售采购有不同周期。评审会的组织者与供应条件的负责人可能不在同一级。",
+    "roleAColumn": "高管秘书与行政助理",
+    "roleBColumn": "采购经理",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "日常处理的事项",
+        "roleA": "高管办公室看会议优先级、参与人、出差和决策跟踪。业务请求多时，先识别负责人今天真能决定什么，再处理与其他行程的冲突。",
+        "roleB": "直接采购盯规格、价格、质量、备货和制造到货；间接采购还涉及服务范围与验收。零售偏货品质量与货架时效，比较字段随品类变化。",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "交付怎么算完成",
+        "roleA": "交可用的决策议程、会前简报和带责任人的行动台账。议题上墙不等于已审，决定和后续还要能从纪要回到主管与批准记录。",
+        "roleB": "交采购需求基线、比价、供应商评估、合同条款和风险建议。供应商台账可写实际履约与整改；合同与验收口径需与业务一起核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具和材料",
+        "roleA": "看共享日历、审批单、协同会议包和办公表格。设置明确的版本、阅读权限和未确认状态，回头能从决策日志找到来源。",
+        "roleB": "看询价单、订单、物料信息、供应商门户或采购系统，用表格核含税总成本与到货期。报价日期、运费、税和付款条件要能对回原件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁做商业承诺",
+        "roleA": "助理能按委托安排会议和整理材料，主持人与批准人要看授权。感谢供应商补件属于联络，确定额度、锁价或代表签合同应另核。",
+        "roleB": "采购经理负责比较、谈判和提出建议，采购签约与付款按实际审批额度、分工和流程。部分预算、验收和付款可能由财务、业务或质量分别担责。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作条件和劝退代价",
+        "roleA": "在多位负责人之间变更时间、催更新与追行动，较消耗协调精力。问晚间响应、出差和保密范围，尤其是否只有一人接所有临时任务。",
+        "roleB": "交付延期可能触发跨部门追料、供方沟通和现场审查，争议处理也占时间。问怎么分摊降本、质量、交期和供货中断的指标。",
+        "defaultVisible": true
+      },
+      {
+        "id": "teams",
+        "dimension": "雇主和工作周期",
+        "roleA": "总部会议、业务办公室或项目协同的节奏跟着决策周期走，行政支持可按岗位覆盖多个业务项目。主管是否允许独立做摘要和优先级梳理很关键。",
+        "roleB": "制造商可按需求预测与量产物料节奏采购，零售可按季节和货架，企业间接采购可按服务期。核职位的供应商组合、团队和年度目标。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历和入口",
+        "roleA": "泰坦通信的总裁助理样本要求统招本科及以上，列应届与有一至两年相关经验两条路径，任务含会议、日程和商务出行。其他雇主按公告。",
+        "roleB": "河南大张实业储备采购经理校招要本科及以上，任务含供应商评估及商品质量。成熟经理岗位要另外核相关经历、品类和采购额度。",
+        "defaultVisible": false
+      },
+      {
+        "id": "switch",
+        "dimension": "转岗补什么",
+        "roleA": "采购经验可迁到会前准备与跨团队推进，补管理层摘要、日历与权限控制。作品展示同一问题怎样进入议程、形成决定并被跟进。",
+        "roleB": "行政转采购可从供应商跟进或采购企划切入，补成本口径、合同条件和验收。做一次可追溯报价表，再用评审页解释为何不急着推荐。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟供应商评审：低报价不一定便宜",
+    "summary": "原定评审变成短会，业务只需要决定是否继续核条件。助理把该决定放进议程，采购保留报价的来源与未知。",
+    "triggerLabel": "评审可以开，采购结论还缺证据：",
+    "triggerBody": "报价口径原本不一致，且其中一家的到货承诺未确认。会前摘要不能把未核承诺写成事实。",
+    "triggerCaveat": "本模拟由办公室负责人确认议程；采购经理复核比较；评审负责人决定是否继续，不在本会批准预算、选商或签约。",
+    "rows": [
+      {
+        "stage": "用时间围绕决定",
+        "roleLabel": "行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "会议时段及现有议题可核，明确今天只问是否继续。",
+        "openGaps": "参加人和材料接收范围尚需核，保留临时选项。",
+        "actionAndApproval": "给办公室负责人复核议程，记录预算和选商不在本会处理。"
+      },
+      {
+        "stage": "把报价放同一口径",
+        "roleLabel": "采购经理",
+        "tone": "roleB",
+        "verifiedFacts": "能核供应商给的总价、税费及含运情况。",
+        "openGaps": "部分交期可能未承诺，不能用日常到货估计补值。",
+        "actionAndApproval": "给评审负责人一份差异说明和补证建议，不给对方承诺。"
+      },
+      {
+        "stage": "形成有边界的会后动作",
+        "roleLabel": "评审负责人",
+        "tone": "roleA",
+        "verifiedFacts": "可以决定是否继续评审和补要哪些资料。",
+        "openGaps": "预算、供应商定选和签约走独立正式流程。",
+        "actionAndApproval": "让获授权成员跟进，行政在会议记录保留两种状态。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样恢复下一轮比较",
+    "recoveryAcceptanceCriteria": "按同一到货位置、数量和税费确认报价来源。待补交期到齐后由采购经理复核，评审负责人再决定是否进入后续审批。",
+    "defenseLayerNote": "本场景为企业分工演练。政府采购项目还须按其适用制度执行。"
+  },
+  "payAndCerts": {
+    "title": "工资、证照与实际权限",
+    "summary": "办公室协调、制造供应与零售采买对应不同目标，按用人单位、品类与实际权责找同口径。",
+    "salaryHeading": "行业口径、计薪和年度折算",
+    "salaryBody": "国家统计局 2025 年中国大陆城镇单位年平均工资按表二非私营和表五私营列示，制造业为 113,594 元和 76,055 元，批发和零售业为 135,749 元和 69,622 元。年度与单位一致，可作行业代理；表七是规上宽岗位类别。两岗同公司时没有两套精确职名数，也不能把行业数相减当职名差。\n\n办公室按合同可拆固定薪、部门绩效和出差补偿。采购则可有固定薪和品类、项目交付或降本绩效，关心质量和交期是否同时计入。具体固浮比以书面 Offer 为准，供应商让价不是个人奖金。\n\n同城同级用税前年固定薪与发薪月数统一比较。把实际跟车间、核仓库或晚间在线协调的时间加到正常工时里，再按兑现日期、跨季项目和费用确认浮动与报销。",
+    "certs": [
+      {
+        "name": "采购岗位内部授权",
+        "officialScope": "财政部企业内控指引分别要求划分请购、审批、购买、验收和付款等职责与权限。",
+        "workplaceBoundary": "公司由自身制度及授权界定签审范围，采购职位或培训不直接授予签合同的权限。",
+        "verificationTips": "核对管辖品类、审批额度、授权记录、会签与离任授权撤回。",
+        "officialLinks": [
+          {
+            "label": "企业内部控制应用指引第 7 号采购业务",
+            "href": "https://kjs.mof.gov.cn/zhengcefabu/201005/P020230421440664863663.pdf#page=27",
+            "note": "第四条划分采购相关环节和审批权限；供应商及验收另有条款。"
+          },
+          {
+            "label": "财政部会计司采购内控解读",
+            "href": "https://kjs.mof.gov.cn/zhengcejiedu/201006/t20100611_322435.htm",
+            "note": "企业内部控制指引解读，采购计划、供应商、验收和付款分工。"
+          },
+          {
+            "label": "民法典代理规定",
+            "href": "https://tjca.miit.gov.cn/zwgk/zcwj/flfg/art/2020/art_20cf1a2e1b854924b5caa744c8045d1f.html",
+            "note": "第一百六十一至一百六十五条，代理权限与书面授权，系统账户功能不决定民事授权。"
+          }
+        ]
+      },
+      {
+        "name": "政府采购需求管理",
+        "officialScope": "财政部办法适用政府采购需求管理，由采购人组织需求、实施计划和风险控制。",
+        "workplaceBoundary": "企业采购与政府采购情形应按实际适用规则区分，政府采购办法不自动用于普通企业比价。",
+        "verificationTips": "先查采购人、资金、项目适用条件及谁真正承担审批。",
+        "officialLinks": [
+          {
+            "label": "财政部政府采购内部控制指导意见",
+            "href": "https://www.mof.gov.cn/gkml/caizhengwengao/wg2016/wg201609/201702/t20170209_2531790.htm",
+            "note": "财库〔2016〕99号，职责分工、委托代理、验收，限政府采购。"
+          },
+          {
+            "label": "财政部《政府采购需求管理办法》附件",
+            "href": "https://gks.mof.gov.cn/guizhangzhidu/202105/P020210510621177265265.pdf",
+            "note": "财库〔2021〕22 号附件，第二、六、二十七条，适用范围、需求和内审。"
+          }
+        ]
+      },
+      {
+        "name": "会议组织与材料权限",
+        "officialScope": "Outlook 的代理及更改会邀功能反映系统角色。",
+        "workplaceBoundary": "会议组织、参会人可见信息和商业决定的责任分别由单位确定。",
+        "verificationTips": "核可转发的附件、审批人和会议行动登记权限。",
+        "officialLinks": [
+          {
+            "label": "微软 Outlook 执行管理员与代理",
+            "href": "https://support.microsoft.com/zh-cn/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates",
+            "note": "代理管理会议与委托权限；适用新版 Outlook 的文档场景。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿真实岗位条件来核",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定级依据",
+        "question": "新人要能查到什么采购或会议证据才可独立交付，绩效如何记录？"
+      },
+      {
+        "label": "外勤节奏",
+        "question": "供应商审厂、出差或晚间追料和高管应急响应怎样分配与补偿？"
+      },
+      {
+        "label": "权限范围",
+        "question": "同一评审后你们在哪个系统批准合同、预算和对外说法？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "挑一件自己愿意长期负责的东西",
+    "summary": "先从会议包和比价单各找一个实物。有机会试做时，一次只对照自己的输出与真实招聘要求。",
+    "skillsHeading": "我愿意练的工作技能",
+    "skillsOptions": [
+      {
+        "id": "agenda",
+        "track": "roleA",
+        "label": "写一页决策议程",
+        "summary": "保留主持、时间、待决定和非议题四栏。",
+        "interviewQuestions": [
+          "会议范围临时改变谁来复核？"
+        ]
+      },
+      {
+        "id": "minutes",
+        "track": "roleA",
+        "label": "把决议变成行动",
+        "summary": "给每条后续写负责人、截止期和证据。",
+        "interviewQuestions": [
+          "行动逾期会由谁复核？"
+        ]
+      },
+      {
+        "id": "price",
+        "track": "roleB",
+        "label": "核同口径报价",
+        "summary": "用两份演练报价单统一税、运、规格和数量。",
+        "interviewQuestions": [
+          "采购以谁的成本字段为准？"
+        ]
+      },
+      {
+        "id": "terms",
+        "track": "roleB",
+        "label": "记录供货与验收风险",
+        "summary": "给交付和质量两项未知写责任人和补件期限。",
+        "interviewQuestions": [
+          "谁负责验收服务类合同？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "breaks",
+        "track": "roleA",
+        "label": "接受紧急改期",
+        "summary": "先核响应范围和临时代理。",
+        "interviewQuestions": [
+          "晚间请求由谁值守？"
+        ]
+      },
+      {
+        "id": "office",
+        "track": "roleA",
+        "label": "能追多方进度",
+        "summary": "估算跨部门催反馈的投入和摩擦。",
+        "interviewQuestions": [
+          "有常规的督办沟通渠道吗？"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "接受到现场核实",
+        "summary": "考虑供应商、车间与交期积压。",
+        "interviewQuestions": [
+          "出差周期如何预测？"
+        ]
+      },
+      {
+        "id": "targets",
+        "track": "roleB",
+        "label": "接受指标准备",
+        "summary": "关注降本、质量和交期是否同时复盘。",
+        "interviewQuestions": [
+          "跨部门项目延期按什么规则算绩效？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我能独立决定的是会前顺序、购买条件还是正式批准？",
+      "哪些资料可以合规地改编成作品？"
+    ],
+    "crossTrackNote": "同时喜欢协调与采购的人，可以看集团采购运营或项目行政，核是否能参与真正的需求和供应商复盘。",
+    "offlinePrintHint": "打印后用演练供应商、金额和项目号写判断和面试确认结果。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "三十天做出会议支持包或采购核对包",
+    "summary": "选一轨用公开采购内控资料与合成项目。每周留成品、输入与可回查的完成标准。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "高管秘书与行政助理",
+        "badge": "管理支持",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "造三项决策冲突与四位参与者，做带优先级和审批角色的模拟日历。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "整理三种材料的版本及可见权限，交一份一页简报并能追两处数据。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做出口头讨论的模拟决策日志和四项行动，标负责人、时间和等待项。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一包新版议程、会议记录和交接说明，让同伴说出哪些事还没获批。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "采购经理",
+        "badge": "采购管理",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "列工业物料或服务的演练需求基线，写用途、规格、数量、交期及两项验收条件。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "做三家供应商的报价比较，逐项做同一税费与到货口径，给缺失项标未知。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "交风险表与补证清单，分别写质量、承运、履约与来源验证。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "写模拟采购建议，附审批分工和费用核查，不做真实召标或交易。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：二十分钟采购短会，两份报价怎么比",
+    "summary": "任选一轨，把时间和成本算成纸面核对单，约五分钟。不联系供应商，不操作采购系统。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "企业内部控制应用指引第 7 号采购业务",
+        "href": "https://kjs.mof.gov.cn/zhengcefabu/201005/P020230421440664863663.pdf#page=27",
+        "note": "第四条划分采购相关环节和审批权限；供应商及验收另有条款。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "财政部内控指引区分请购、审批、购买、验收和付款。本题借用这种分工，金额、时间和角色均为模拟，两个报价采用同一规格、数量与地点，列人民币含税总价。"
+      },
+      {
+        "text": "\n\n评审 Q4 由三十分钟缩为二十。甲报价单 P2 为九千八百元，运费已含，到货已确认。乙的 P3 报九千四百元，另有六百元含税运费，到货日期未答复；报价都仍在有效期。"
+      },
+      {
+        "text": "\n\n办公室负责人核议程，采购经理核比较表并跟进乙交期，评审负责人只决定是否继续评审，并由获授权会议记录人登记。预算、选商、签约均不在本会办理。"
+      }
+    ],
+    "taskA": {
+      "title": "行政轨 · 二十分钟议程",
+      "instruction": "算少了几分钟，写报价可比结果和缺项，分配二十分钟并注明议题、批准及记录边界。"
+    },
+    "taskB": {
+      "title": "采购轨 · 条件比较单",
+      "instruction": "同算会议差值，列两家含税到货总价与差值，写交期未知及补证人，留本会权限。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：Q4 少十分钟；甲 P2 九千八百元含运，乙 P3 九千四加六百为一万元，乙贵二百元。",
+      "共用：甲到货已确认，乙到货未知；本会只能决定是否继续，费用批准、选商及签约不在本会。",
+      "A轨：写足二十分钟的分配，交办公室负责人复核议程。",
+      "A轨：评审负责人决定是否继续；获授权会议记录人登记。",
+      "B轨：写比较同规格和数量，保留报价号及运费，采购经理复核并负责跟进乙交期。",
+      "B轨：明确评审负责人只决定是否继续，记录由获授权会议记录人完成。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "Q4 三十缩二十，少十分钟。甲 P2 九千八百元含运，乙 P3 九千四百元加六百元是一万元，乙贵二百元。甲到货已确认，乙未知。用五分钟读材料、十分钟核报价与缺项、五分钟决定是否继续，交办公室负责人复核。评审负责人只作这项决定，授权记录人登记，本会不批预算、选商或签约。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "Q4 少十分钟。按同规格、数量和到货点，甲 P2 含运九千八百元且到货已确认；乙 P3 九千四百元加六百元运费为一万元，贵二百元，到货仍未知。采购经理复核并跟进乙交期。评审负责人只决定是否继续，授权记录人登记。预算、选商与签约均不在本会。"
+  },
+  "tools": {
+    "title": "按现在的求职问题选工具",
+    "summary": "在这一轮核清岗位后，用一个工具记下自己的选择。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在定方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "辨认自己更偏管理支持、商业比较、谈判还是有结构的记录。",
+        "purposeHint": "先辨认想反复做的任务。",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "对照工作条件",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "费马职业测试",
+        "description": "核对跨部门响应、现场访问和交期压力是否合适。",
+        "purposeHint": "核对自己能接受的工作方式。",
+        "ctaLabel": "探索工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "备选不止这两个",
+        "meta": "双岗对比",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "可把采购专员、办公室秘书或供应链分析加进新一组对照。",
+        "purposeHint": "把还在犹豫的两个职业放回同一张表。",
+        "ctaLabel": "换一组职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备下一次面试",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "职业兴趣探索工作表",
+        "description": "保留一份拟提问的授权或成本口径，不写真实报价。",
+        "purposeHint": "留下一项要核对的证据或提问。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "高管秘书与行政助理",
+        "href": "/zh/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "采购经理",
+        "href": "/zh/career/jobs/purchasing-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "采购经理和总经理助理会一起做评审，区别是什么？",
+      "answer": "助理保证有决定者、议题与材料，采购经理验证报价、需求和供应条件，并给出建议。两岗对同一场会负责的结果不同。"
+    },
+    {
+      "id": "transfer",
+      "question": "从行政支持转采购经理可以直接跳吗？",
+      "answer": "行政经验可支持协调和归档。先用报价、交期、质量和审批练一份小作品，看目标岗位是储备岗还是要求独立管理品类与团队。"
+    },
+    {
+      "id": "gov",
+      "question": "企业采购和政府采购按同一套需求办法吗？",
+      "answer": "财政部政府采购需求管理办法适用于政府采购需求管理。普通企业还需看合同、内控制度与项目是否受其他规则约束。"
+    },
+    {
+      "id": "pay",
+      "question": "采购绩效和办公室工资怎么比较？",
+      "answer": "固定薪、降本或采购项目奖、行政绩效和现场补偿分项核，具体固浮比以书面 Offer 为准。确认独立负责品类或辅助决策能否用于定级，警惕只录订单或只排会。同城同级核全年保薪、交期峰值工时、出差成本以及奖金口径。"
+    },
+    {
+      "id": "auto",
+      "question": "2026 年表格和 AI 能自动推荐一家供应商吗？",
+      "answer": "表格可验证输入和按统一字段排列，生成工具可以草拟比较说明。漏项、报价有效期、证据授权和签约仍由相应人员核查，缺失交期不能自动补实。"
+    },
+    {
+      "id": "time",
+      "question": "采购经理真的需要出差吗？",
+      "answer": "现场审核或紧急交付项目可以安排出差，品类和团队差异明显。预先看采购预算、现场经手人与备援规则，办公室方向另核响应与差旅。"
+    },
+    {
+      "id": "decision",
+      "question": "最低含税报价可以直接选吗？",
+      "answer": "先核比较是否把运费、质量、交期、服务、付款等用同一口径处理。符合需求的判断、选商批准和最终签约各按权限走。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "用人样本和角色边界",
+      "links": [
+        {
+          "label": "钰霖知识产权总经理助理招聘",
+          "href": "https://career.buct.edu.cn/resource/public/upload/2025/12/16/1765868261-8658432a5c-88b5-8be0-3363-236b4633f2fe.pdf#page=4",
+          "note": "2026 校招，电子页 4 总经理助理职责和任职要求，本科及以上、专业不限及语言条件。"
+        },
+        {
+          "label": "泰坦通信总裁助理招聘",
+          "href": "https://career.neusoft.edu.cn/attachment/neusoft/ueditor/file/20251203/2974_%E6%B3%B0%E5%9D%A6%E9%80%9A%E4%BF%A1-%E5%85%A8%E8%81%8C%E5%B2%97%E4%BD%8D.pdf#page=5",
+          "note": "第五项总裁助理，日程、会议、商务出行；统招本科及以上与应届/经验路径。"
+        },
+        {
+          "label": "河南大张实业储备采购经理招聘",
+          "href": "https://zhjyb.zua.edu.cn/module/position_details/id-471600/nid-4990",
+          "note": "2026-11-24 发布，本科及以上的洛阳校招储备岗，职责含供应商评价和商品质量。"
+        },
+        {
+          "label": "京东方供应链管理岗位招聘",
+          "href": "https://jobcareer.sdu.edu.cn/eweb/jygl/index.so?id=VnEnMcucgCar4W5idmKBFt&modcode=jygl_zpxxck&subsyscode=zpfw&type=ssoViewZpxx",
+          "note": "职位 (5)，本科毕业或硕士毕业，采购专员与采购企划等入门工作样本。"
+        },
+        {
+          "label": "O*NET 高管秘书与行政助理任务",
+          "href": "https://www.onetonline.org/link/summary/43-6011.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        },
+        {
+          "label": "O*NET 采购经理任务",
+          "href": "https://www.onetonline.org/link/summary/11-3061.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "工资和采购制度",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表 2 和表 5 同年分行业及非私营、私营，表 7 规上宽岗位组。"
+        },
+        {
+          "label": "企业内部控制应用指引第 7 号采购业务",
+          "href": "https://kjs.mof.gov.cn/zhengcefabu/201005/P020230421440664863663.pdf#page=27",
+          "note": "第四条划分采购相关环节和审批权限；供应商及验收另有条款。"
+        },
+        {
+          "label": "财政部会计司采购内控解读",
+          "href": "https://kjs.mof.gov.cn/zhengcejiedu/201006/t20100611_322435.htm",
+          "note": "企业内部控制指引解读，采购计划、供应商、验收和付款分工。"
+        },
+        {
+          "label": "财政部政府采购内部控制指导意见",
+          "href": "https://www.mof.gov.cn/gkml/caizhengwengao/wg2016/wg201609/201702/t20170209_2531790.htm",
+          "note": "财库〔2016〕99号，职责分工、委托代理、验收，限政府采购。"
+        },
+        {
+          "label": "民法典代理规定",
+          "href": "https://tjca.miit.gov.cn/zwgk/zcwj/flfg/art/2020/art_20cf1a2e1b854924b5caa744c8045d1f.html",
+          "note": "第一百六十一至一百六十五条，代理权限与书面授权，系统账户功能不决定民事授权。"
+        },
+        {
+          "label": "劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "第十七条列工作时间、劳动报酬等必备条款。"
+        },
+        {
+          "label": "人社部劳动合同示范文本",
+          "href": "https://rsj.ezhou.gov.cn/hdjl/xzzq/202205/t20220523_469368.html",
+          "note": "鄂州人社转载 2022 示范文本，工作时间、劳动报酬和全日制适用用法。"
+        },
+        {
+          "label": "财政部《政府采购需求管理办法》附件",
+          "href": "https://gks.mof.gov.cn/guizhangzhidu/202105/P020210510621177265265.pdf",
+          "note": "财库〔2021〕22 号附件，第二、六、二十七条，适用范围、需求和内审。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "文档及数据验证",
+      "links": [
+        {
+          "label": "微软 Outlook 执行管理员与代理",
+          "href": "https://support.microsoft.com/zh-cn/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates",
+          "note": "代理管理会议与委托权限；适用新版 Outlook 的文档场景。"
+        },
+        {
+          "label": "微软 Outlook 更改会议",
+          "href": "https://support.microsoft.com/en-us/outlook/calendar/change-an-appointment-meeting-or-event-in-outlook",
+          "note": "组织者可修改已创建的会议并发送更新。"
+        },
+        {
+          "label": "微软 Office 版本历史",
+          "href": "https://support.microsoft.com/zh-cn/office/collab-files/view-previous-versions-of-office-files",
+          "note": "Microsoft 365 的版本历史仅适用于存放在 OneDrive 或 SharePoint 的文件。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "数据类型、数值范围、下拉与输入规则。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "pairId": "computer-network-support-specialists-vs-telecommunications-engineering-specialists",
+  "locale": "zh",
+  "title": "网络技术支持专员 vs 电信工程专员：先帮用户恢复，还是跟项目验收？",
+  "shortTitle": "网络技术支持专员 vs 电信工程专员",
+  "description": "同一班收到楼内掉线和新设备到货消息，用两份纸面材料对照恢复工单、通信工程验收、进网许可与职业水平。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "办公楼接入改造交付前，二层报掉线，设备到了，验收清单却缺版号。网络技术支持专员核用户影响和恢复，电信工程专员核链路、设备及哪版资料可用于验收。",
+    "roleA": {
+      "badgeTitle": "网络技术支持专员",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "可对照企业内部 IT 支持、网络运维和现场技术支持。标题写技术支持时，查清它处理的是用户终端、接入网络还是运营商交接。",
+      "keywords": "网络工单、端口记录、计数器、业务恢复"
+    },
+    "roleB": {
+      "badgeTitle": "电信工程专员",
+      "riasecLabel": "霍兰德 CRI",
+      "aliases": "通信设计师、通信网络设计工程师有相邻任务。招聘可偏运营商项目、政企专网或设计协作，先看是否交勘查、规格、联调和验收。",
+      "keywords": "链路拓扑、设备台账、光功率记录、验收清单"
+    },
+    "interviewBoundaryTitle": "面试先认清交付对象",
+    "interviewBoundaryQuestions": [
+      "收完同一层的掉线工单，谁能确认业务恢复？若问题可能涉及专线，哪位供应商或运营商联系人接手？",
+      "设备到货型号对得上但清单版本缺失，谁核准设计和物料变更，谁有权签收验收？"
+    ],
+    "riasecBoundaryNote": "本站兴趣向量前三位为网络支持 CIR、电信工程 CRI，O*NET 独立简码也分别为 CIR 和 CRI。兴趣表示任务偏好，不能代替能力、资格或录用判断。"
+  },
+  "topology": {
+    "title": "从工单走到恢复，从设计走到验收",
+    "summary": "相同的端口编号可以出现在两个流程里。用户侧用它标记某次故障的影响范围；工程侧用它说明设备和链路是否与批准的设计一致，各自依靠不同记录。",
+    "ariaLabel": "区分用户故障恢复与通信工程方案验收",
+    "leftZoneTitle": "用户侧 · 恢复工单",
+    "leftSteps": [
+      {
+        "title": "锁定报障范围",
+        "detail": "先记录楼层、受影响业务、报障时间和现场设备提示。需要移交运营商时，把确认和待核的范围一起给沟通窗口。"
+      },
+      {
+        "title": "核对状态出处",
+        "detail": "把端口和状态记录挂到同一设备与版本。接口计数器取两次读数时，先确认观察对象和统计口径能否比较。"
+      },
+      {
+        "title": "留下恢复记录",
+        "detail": "让接手同事能看到复验的是哪一项业务、什么时间和谁确认。工程侧还在核版本时，可先处理已验证的用户问题。"
+      }
+    ],
+    "centerZoneTitle": "可回查的交接材料",
+    "upperBridge": {
+      "title": "给工程方",
+      "line1": "交现场设备标识、报障时间和范围。",
+      "line2": "已知、待核和是否恢复分别写明。"
+    },
+    "lowerBridge": {
+      "title": "给支持方",
+      "line1": "交批准后的设备与链路版本。",
+      "line2": "注明何时移交运营，以及谁接后续工单。"
+    },
+    "rightZoneTitle": "电信工程 · 勘查到交付",
+    "rightSteps": [
+      {
+        "title": "设计前核现场",
+        "detail": "在项目安排下汇总点位、链路和机房资料，标出图纸与现场记录的差异。将未确认条件附在设计输入里，供负责人审查。"
+      },
+      {
+        "title": "设备和版本对表",
+        "detail": "将采购明细、设备台账与设计图编号对应。需要进网许可的设备另核许可与型号，项目自己的设计和到货确认各留记录。"
+      },
+      {
+        "title": "联调结果入卷",
+        "detail": "在适用的项目验收清单中保留现场联调与原始记录，比如相关链路的光功率记录。通过条件按批准文件，由授权人验收。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看两岗怎么分工",
+    "summary": "接同一栋楼的工作也可能有两份不同交付。面试时要核自己的责任止于用户恢复，还是包括规格、版本、现场协调与工程验收。",
+    "roleAColumn": "网络技术支持专员",
+    "roleBColumn": "电信工程专员",
+    "expandButtonLabel": "展开其余2行",
+    "collapseButtonLabel": "收起这2行",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "主要交付物",
+        "roleA": "交工单、受影响的楼层或用途、设备和端口快照、恢复复验及升级联系人。等业务确认期间也要留待核范围和进度。",
+        "roleB": "交勘查资料、链路拓扑、设备及物料版本、联调记录和验收清单。图纸、到货和验收意见各要能追到同一项目的原件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与载体",
+        "roleA": "用 Jira Service Management 的事件时间线整理用户报障、接口状态摘要和接手人。没有来源的截图先标待核。",
+        "roleB": "可用支持数据关联的 Visio 版本整理链路拓扑和设备台账，也可用表格对照图号和清单。现场联调凭据要回查原件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "授权和签认",
+        "roleA": "按工单权限更新报告。若归属或口径超越当班范围，将证据交网络负责人；变更和恢复确认分别由组织授权的人负责。",
+        "roleB": "按合同和项目分工准备技术核对材料。设计变更需有审批，验收结论由项目授权角色签认，进网许可则由主管部门依法核发。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "行业与去向",
+        "roleA": "企业内部 IT、运营商面向客户的服务团队、集成商的现场支持都可有网络支持工作。看岗位是接单还是负责一定范围的服务。",
+        "roleB": "可在运营企业、通信设计院或政企项目团队跟设计、工程协作与验收。专网、楼宇布线和公用网项目的要求需各看材料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "现场与劝退代价",
+        "roleA": "用户掉线可能打断例行工作，等现场人员或供应商回复时还要维护工单。无法接受待命或走访的话，面试先核交班和现场范围。",
+        "roleB": "工程岗可能需要外出勘查或随项目协调多个窗口，图纸和设备不符时资料会返工。若抗拒出差、驻场和交付延期，先核安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗",
+        "roleA": "招聘可关注计算机、通信和现场支持经验。能把接口状态和用户影响写成可追溯工单，有助于说明做过哪一段工作。",
+        "roleB": "有面向本科及以上通信、电子信息等专业的设计岗样本。网络支持如果想转，可先补图纸和物料对照以及验收归档。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "下一阶段会多负责什么",
+        "roleA": "从接工单走到维护一类服务，可参与复盘、更新资产记录和协调其他团队。面试核复杂故障由谁承接，自己是否能复查结论。",
+        "roleB": "从整理勘查材料走到负责一个工程包，可能需要联络设计、施工与验收角色。看机会能否接到变更原因、评审结果和交付记录。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一项接入改造遇到掉线和验收缺项",
+    "summary": "纸面模拟。园区改造单G17把A楼二层接入和B区待换设备列入同一工程包。支持台交二层工单；工程组收同号材料，回签审过的设计和设备版本。",
+    "triggerLabel": "两份合成材料：",
+    "triggerBody": "G17当日10:00、10:15，A楼二层P07快照写接收错误18和21，缺设备标识与版本。工程包另记B区到货X7，采购清单D4，验收表缺版。",
+    "triggerCaveat": "G17能把两项证据放进同一个工程包。原因与物理链路对应仍待核；数值可相减，是否来自同一接口、同一口径和连续计数要查各自原件。",
+    "rows": [
+      {
+        "stage": "用户工单",
+        "roleLabel": "网络技术支持专员",
+        "tone": "roleA",
+        "verifiedFacts": "两份快照的纸面差值为三，同一个端口标签可能来自不同记录。现有材料只报告 A楼二层掉线，未核其他楼层受影响情况。",
+        "openGaps": "补设备标识、系统版本和计数是否连续的原记录，再看差值可否作为同一接口的增量。A楼二层业务恢复也需独立复验。",
+        "actionAndApproval": "支持员向工程资料负责人交G17下的时点、点位、影响范围和复验状态。授权支持员按回包补齐对应资料及复验，网络负责人凭复验回执审批关单。"
+      },
+      {
+        "stage": "到货验收",
+        "roleLabel": "电信工程专员",
+        "tone": "roleB",
+        "verifiedFacts": "G17工程包内实物标签记X7，采购清单为D4，验收表没有版号。材料只证明到货标签和清单已存在，验收依据与端口对应仍须核。",
+        "openGaps": "核受控设计、物料版本与验收表的对应关系。是否涉及公用网且属于进网许可范围也待核，不能凭 X7 标签判断适用性。",
+        "actionAndApproval": "资料负责人收下同号影响摘要，核设计、采购、验收及端口映射。受控资料齐全后回送支持台，标注实核与待核项。工程验收由获授权人员签认。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样交接才有凭据",
+    "recoveryAcceptanceCriteria": "支持台按G17关联工程回包，凭二层业务复验结果、时间和确认人关单。工程验收另核同版设计、采购和验收材料，确需许可时核许可后由授权人签认。",
+    "defenseLayerNote": "交付清单限制能对外承诺的范围。用户复验通过只说明相应业务恢复；受控清单对齐仍须工程签认。到货与恢复都不能替代适用的进网许可。"
+  },
+  "payAndCerts": {
+    "title": "薪酬用相同单位，许可看适用主体",
+    "summary": "同一组报障或现场工程，雇主可能按班组也可能按项目考核。对照合同前先明确工作地点、是否驻场、交付边界和工资给付方式。",
+    "salaryHeading": "一格行业工资，不能拆成两岗价差",
+    "salaryBody": "中国大陆2025年规上信息传输、软件和信息技术服务业专业技术人员税前年均275,504元。此处只用同年、同市场、同一岗位大组的一格代理数，不能相减。归组须按单位和职责核对。\n\n网络技术支持可有固定月薪、轮值津贴，电信工程项目可有固定薪、驻场补贴和阶段绩效。固定与浮动比例，以及津贴是否持续发放，都看书面 Offer。\n\n同城同级先列固定月薪乘承诺发薪月数，再加可保证给付。目标绩效、加班或调休、一次性款项各自标条件。试用期差额和差旅报销单列。",
+    "certs": [
+      {
+        "name": "设备进网许可 · 公用网设备边界",
+        "officialScope": "进网许可覆盖实行该制度的公用电信网相关设备，按设备类别和适用目录核验。生产企业申请，经主管部门审查后依法核发。",
+        "workplaceBoundary": "工程专员可核设备型号和许可凭据。企业申请、主管部门发证与项目人员核对验收资料各自独立，许可凭据也不能替代工程验收。",
+        "verificationTips": "查2024年修订办法、目录适用情况和改革通告，再核供货资料。",
+        "officialLinks": [
+          {
+            "label": "工信部电信设备进网管理办法",
+            "href": "https://www.miit.gov.cn/gyhxxhb/jgsj/cyzcyfgs/bmgz/xxtxl/art/2024/art_416e5b8aa84341658e4301c99405e7ae.html"
+          },
+          {
+            "label": "工信部进网许可改革通告",
+            "href": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tg/art/2023/art_f5ced4d394724181888e58b12f67a5fb.html"
+          }
+        ]
+      },
+      {
+        "name": "通信专业技术人员职业水平证书",
+        "officialScope": "初级与中级有职业水平考试。报考条件按级别、学历和工作经历核；传输与接入（有线）等专业类别可对照当年考区公告。",
+        "workplaceBoundary": "单位可按岗位需要从获证人员中择优聘任。项目设计审签、现场或验收权限另按职责和授权，职业水平证书用于个人评价。",
+        "verificationTips": "查当地当期科目和报考条件，并核单位聘任办法。",
+        "officialLinks": [
+          {
+            "label": "通信职业水平评价暂行规定",
+            "href": "https://hunca.miit.gov.cn/zwgk/rcrs/art/2026/art_6657f87b39a546ab9fc18a77b3a0e01b.html"
+          },
+          {
+            "label": "天津2026年通信考试通知",
+            "href": "https://tjca.miit.gov.cn/zwgk/zyjnjd/art/2026/art_fe4a7e97e5194d6da2caaf271e7c724a.html"
+          }
+        ]
+      },
+      {
+        "name": "软考 · 中级网络工程师",
+        "officialScope": "属于计算机技术与软件专业技术资格水平考试。资格可用作单位按需要聘任相应专业技术职务的参考，录用条件看目标岗位。",
+        "workplaceBoundary": "对口网络岗位可能看证书基础，也要看工作证据。现场操作与网络变更的授权，由岗位和项目安排决定，不能靠证书取得。",
+        "verificationTips": "用工信部暂行规定和考区公告核级别、报名要求及聘用方式。",
+        "officialLinks": [
+          {
+            "label": "工信部软考规定",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html"
+          },
+          {
+            "label": "上海2026年下半年考务通知",
+            "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "确认两项写进合约的事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "通信项目",
+        "question": "跨地勘查、到货核对和验收分别如何计工时，驻场补贴从哪一天算？"
+      },
+      {
+        "label": "用户支持",
+        "question": "哪个时段算轮值，超出班次的用户回访由谁接，补偿按津贴、加班还是调休？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30天纸面作品",
+    "title": "四周从记录做到可交接的材料",
+    "summary": "支持轨用合成工单和厂商记录说明。工程轨用公开验收资料和自拟设备清单。两份作品都可以离线做，给复核人留版本及判断出处。",
+    "tracks": [
+      {
+        "id": "support",
+        "title": "用户网络与工单",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做楼层影响表。自拟三组报障反馈，分别写地点、业务、收到时间与已见事实，让同学指出哪些范围仍无法确认。保留每条反馈编号。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "写设备记录来源卡。为两份合成快照标设备名、版本、端口、记录时间和口径。留一个待核项，请旁人解释是否还能比较读数。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "写一份渠道移交单。根据两张空白模拟回执，设计交内部团队或服务方的交接字段，标谁接单、多久更新、哪些内容未知。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "整理一页闭环复盘。选另一组自拟复验结果，写已核服务、确认人和复查日期，请同学按编号找回工单、回执和遗留事项。"
+          }
+        ]
+      },
+      {
+        "id": "engineering",
+        "title": "通信工程资料与验收",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做设计输入图。用合成点位表画出链路和设备关系，标图纸版号、尚未确认的点位与记录归属，请同学找两条可追溯路径。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做物料版本台账。给模拟图纸与采购清单各两版，录设备型号、对应页和批准状态，指出一处需要责任人复核的替换记录。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "写适用性说明。对照进网管理办法与改革通告，用两个假想用途分别写待核类别、是否接公用网和证据需求，保留一处未定项。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "编一页交付目录。用合成联调摘要和待签验收单做索引，标双方责任、文件版本和验收条件。复核人能按目录区分到货与通过。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "手里的技能与能承受的条件",
+    "summary": "一栏写能交出的东西，一栏写能接受的工作方式。擅长辨认设备材料也可能不想长期驻场；善于接用户工单也可能希望少轮值，分开记录。",
+    "skillsHeading": "我有哪种成果可以展示",
+    "skillsOptions": [
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "记录用户影响",
+        "summary": "能把一句全楼掉线拆成点位、业务、具体时间与范围。面对只有截图的说法，知道要查哪份来源，以及怎样标注还没得到的反馈。",
+        "interviewQuestions": [
+          "团队最少要拿到什么证据才能把工单交给其他班组？"
+        ]
+      },
+      {
+        "id": "revision",
+        "track": "roleB",
+        "label": "解释版本差异",
+        "summary": "能把实物型号、设计图和到货清单分别标版本，查出同名文件是否对应。把差异写成有责任人的待核项，交接时能定位原件。",
+        "interviewQuestions": [
+          "项目用什么记录保存设备替换与设计变更，谁复核？"
+        ]
+      },
+      {
+        "id": "acceptance",
+        "track": "roleB",
+        "label": "组织验收材料",
+        "summary": "能把准备、联调凭据、未通过项和最终签认串在同一份目录。第三方读到目录时能看出材料状态、复核人和下一个沟通窗口。",
+        "interviewQuestions": [
+          "新人会参与验收材料整理，还是只能接到签认后的结论？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我愿意接受哪些工作条件",
+    "conditionsOptions": [
+      {
+        "id": "interrupt",
+        "track": "roleA",
+        "label": "被用户故障打断计划",
+        "summary": "工单量变动时可能要反复说明进展，并处理等待其他团队的事项。结合目标岗位，考虑能否接受值守时段、出行范围和回访节奏。",
+        "interviewQuestions": [
+          "夜间用户掉线时由谁接入，跨班怎么分配未结工单？"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "接受项目出差或驻场",
+        "summary": "通信工程的资料整理和现场勘查可能落在不同地点，要先核一段项目周期实际去哪些现场，以及住宿与出行由谁安排。",
+        "interviewQuestions": [
+          "这个岗位近一个交付周期有几次驻场或异地验收？"
+        ]
+      },
+      {
+        "id": "changes",
+        "track": "roleB",
+        "label": "接受验收延期与返工",
+        "summary": "项目已经排了验收，如果设备与图纸仍对不上，材料还要复核。想清楚自己是否愿意持续追多个责任方，直到拿到可使用版本。",
+        "interviewQuestions": [
+          "版本冲突导致窗口延后时，谁调整排期，资料由谁复查？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请用一份脱敏的工单或交付目录说明新人先负责哪一段，谁复核。",
+      "遇到设备资料缺版时，有权决定下一步的角色是哪一位？"
+    ],
+    "crossTrackNote": "从网络支持转工程，可把证据留痕迁到物料台账，再补图纸阅读和验收方案。工程转支持，则练用户复验和服务窗口里的快速交接。",
+    "offlinePrintHint": "记录证据时写来源和日期。面试条件分栏写，方便拿两份岗位核对。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：一个端口和一份验收表",
+    "summary": "任选一轨，用纸笔出一张交接单。先看两份模拟材料里各缺什么，再写你负责的结论和接手人。按下方材料即可完成。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Cisco 接口计数说明",
+        "href": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/12027-53.pdf#page=19",
+        "note": "核 Rcv-Err 定义随设备平台变化。"
+      },
+      {
+        "label": "综合布线系统工程验收规范",
+        "href": "https://gdca.miit.gov.cn/cms_files/filemanager/1702071902/attach/20224/951b4c2ea5a345e08fabf4f5153f7803.pdf#page=14",
+        "note": "只读器材与设计资料对应的原则。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummary": "同日合成记录。A楼二层有人报业务掉线，标为 P07 的 10:00 与 10:15 两份快照分别写累计接收错误 18 和 21，缺设备标识、系统版本及连续性记录。没有恢复回执。\n\nB区到货标签写 X7，采购清单为 D4，验收表缺版号。未给公用网用途和设备类别。本题指定网络负责人审批结单，授权支持员登记；资料负责人核版本，项目授权验收人签认。",
+    "taskA": {
+      "title": "A轨 · 写用户侧复验单",
+      "instruction": "写两份记录能确认什么，算读数差，说明能否确认真实增量、两处关联和许可范围。写验收表缺项，并补恢复凭据、审批人与登记人。"
+    },
+    "taskB": {
+      "title": "B轨 · 写到货资料问题单",
+      "instruction": "写两份记录能确认什么，算读数差，说明能否确认真实增量、两处关联和许可范围。写验收表缺项、谁核材料、谁凭什么签认。"
+    },
+    "rubricTitle": "沿所选路线核对",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成共用各项和本轨各项。每轨四项。",
+    "rubricItems": [
+      "共用：写出两时点读数与算术差，缺设备、版本和连续性时不确认真实增量。",
+      "共用：写 X7、D4 和验收缺版，设备许可范围及两处关联均待核。",
+      "A轨：恢复未验，留 A楼二层的业务复验结果、时间和确认人。",
+      "A轨：网络负责人审批结单，授权支持员登记。",
+      "B轨：先由资料负责人核设计、采购和验收版本是否对应。",
+      "B轨：项目授权验收人凭对齐材料和适用许可依据签认。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "A楼二层 P07 两份快照 10:00 为 18、10:15 为 21，纸面差 3，设备、系统版本与连续性未核，增量待定。B区 X7 到货，采购 D4，验收缺版；两处关联和许可范围待核。A楼恢复未验，需补二层业务复验结果、时间及确认人。网络负责人审批结单，授权支持员登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "A楼二层 P07 快照 10:00 为 18、10:15 为 21，纸面差 3，设备、系统版本和连续性未核，增量待定。B区到货 X7、采购 D4，验收表缺版；两处关联和许可范围待核。请资料负责人核齐设计、采购与验收版本，项目授权验收人核对齐的材料，适用时另核许可凭据，再决定是否签认。"
+  },
+  "tools": {
+    "title": "用一个工具继续缩小选择",
+    "summary": "兴趣还不清楚时先选想试的活动。手里已经有两份职位时，可直接对照条件或把值班、驻场与签认权限写成面试问题。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣方向",
+        "meta": "60题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "梳理自己更愿意追用户反馈、整理拓扑资料还是钻研设备规格，再据此选择下一份纸面作品。",
+        "purposeHint": "为想试的活动排序",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "工作条件",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "已经想做通信或网络时，可核工作方式与条件偏好。读职位描述时把响应、协作和驻场分开看。",
+        "purposeHint": "核工作方式偏好",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "两岗并排",
+        "meta": "职业工具",
+        "tone": "roleA",
+        "title": "换一组相邻方向",
+        "description": "若同时在看网络管理员、用户支持或其他工程岗位，可以比较岗位要交的成果与现场要求。",
+        "purposeHint": "再对两种职业",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "行动记录",
+        "meta": "职业工具",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "把面试关心的沟通窗口、现场安排和验收范围记下来。面试后给每个决定留一个可回查的依据。",
+        "purposeHint": "记录面试所得",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗完整档案",
+    "profileLinks": [
+      {
+        "label": "网络技术支持专员",
+        "href": "/zh/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "电信工程专员",
+        "href": "/zh/career/jobs/telecommunications-engineering-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "first",
+      "question": "电信工程也要排障，和网络支持差在哪？",
+      "answer": "先看工作做到哪一步。支持线重点留当前影响与恢复记录，工程线还要核项目依据、后续规格和验收。当岗位兼两块时，问对方怎样分别确认两种交付。"
+    },
+    {
+      "id": "pay",
+      "question": "哪岗报价更高？轮值和驻场怎样折算？",
+      "answer": "岗位名不能决定工资。网络岗可能按固定薪加轮值补贴，工程岗可能按固定薪加驻场或项目绩效。各项是保底还是浮动，以书面 Offer 为准。\n\n核定级时，网络侧看服务覆盖和独立复验是否被计入，工程侧看设计协调与验收责任是否被计入。只做催单、抄物料编号的岗位，要核能否接触核心记录。\n\n把同城同级的全年保底、目标达标额、经常性补贴放在同一表里。单列试用期、超班补偿和跨城成本，差旅报销和一次性补助也分别标明。"
+    },
+    {
+      "id": "software",
+      "question": "2026年，哪些资料活可交给软件或 AI？",
+      "answer": "Jira Service Management 可以展开工单活动时间线。Visio 支持相应模板和数据功能时可把设备信息关联到图形，供支持和工程团队整理。\n\n已获许可的 Word Copilot 可先整理长文档的关键点。版本能否对上、计数可否比较、是否需要设备许可及谁签验收，都须回到原始材料和授权流程核定。"
+    },
+    {
+      "id": "product",
+      "question": "电信设备都要办进网许可吗？",
+      "answer": "先看是否接入公用电信网以及是否落在适用目录。相关类别包括电信终端、无线电通信和网间互联设备。私有网络项目也要核具体用途，不能只看设备名字。\n\n工信部改革通告对固定电话终端、传真机等十一种设备停止受理新的进网许可，仍涉及相应产品标准和监管。目录变化、设备许可与工程签收要分别核对。"
+    },
+    {
+      "id": "cert",
+      "question": "通信职业水平证书会直接给项目签字权吗？",
+      "answer": "不会自动授予。证书可用于个人水平评价和单位择优聘任。签设计或验收材料仍看项目职责、授权与适用要求，设备进网许可证则按产品和企业申请来核。"
+    },
+    {
+      "id": "change",
+      "question": "网络支持想转通信工程，作品先做什么？",
+      "answer": "先做一个能回查版本的设备或链路资料包。把以前擅长写的工单时间线迁到物料和设计对照，再补漏项说明、验收清单及需要确认的角色。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "public-network",
+      "title": "中国大陆公用网、进网许可与工程资料",
+      "links": [
+        {
+          "label": "司法部国家行政法规库《电信条例》",
+          "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=1623",
+          "note": "2016年第二次修订，核第53–55条和许可目录、主管部门与生产企业。"
+        },
+        {
+          "label": "工信部2024年《电信设备进网管理办法》",
+          "href": "https://www.miit.gov.cn/gyhxxhb/jgsj/cyzcyfgs/bmgz/xxtxl/art/2024/art_416e5b8aa84341658e4301c99405e7ae.html",
+          "note": "2024年修订，第2–8条核范围、目录、主体与材料，第9条核审查发证。"
+        },
+        {
+          "label": "工信部进网许可制度改革通告",
+          "href": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tg/art/2023/art_f5ced4d394724181888e58b12f67a5fb.html",
+          "note": "工信部信管函〔2023〕14号，第一部分核不再受理审批的十一种设备及继续监管。"
+        },
+        {
+          "label": "工信部新型进网许可标志解读",
+          "href": "https://www.miit.gov.cn/jgsj/xgj/gzdt/art/2023/art_01cef91645cf4148b60d10494e18b33e.html",
+          "note": "核许可标志、设备型号及生产企业的记录核对。"
+        },
+        {
+          "label": "广东省通信管理局公开的综合布线系统工程验收规范",
+          "href": "https://gdca.miit.gov.cn/cms_files/filemanager/1702071902/attach/20224/951b4c2ea5a345e08fabf4f5153f7803.pdf#page=14",
+          "note": "GB/T 50312-2016，PDF第14页器材检验与设计文件对应；限相关布线工程。"
+        },
+        {
+          "label": "住建部通信管道工程施工及验收标准公告",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2019/art_17339_240031.html",
+          "note": "GB/T 50374-2018，仅供区分工程标准和个人证书。"
+        }
+      ]
+    },
+    {
+      "id": "roles-and-pay",
+      "title": "岗位、工资与职业水平",
+      "links": [
+        {
+          "label": "O*NET 网络技术支持",
+          "href": "https://www.onetonline.org/link/summary/15-1231.00",
+          "note": "Tasks 和 Interests，网络支持记录和 CIR 简码。美国职业参考。"
+        },
+        {
+          "label": "O*NET 电信工程专员",
+          "href": "https://www.onetonline.org/link/summary/15-1241.01",
+          "note": "Tasks 和 Interests，规格、系统升级与 CRI 简码。美国职业参考。"
+        },
+        {
+          "label": "绩溪县2026年9月企业招聘",
+          "href": "https://www.cnjx.gov.cn/OpennessContent/show/3827904.html",
+          "note": "本地企业 IT 支持、网络与供应商协调任务样本。"
+        },
+        {
+          "label": "中国通信建设集团设计院第二分公司招聘",
+          "href": "https://math.qhnu.edu.cn/info/1082/3223.htm",
+          "note": "青海师范大学发布，2026-04，核设计、施工协调、验收配合与专业条件。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7相应行业专业技术人员列为275,504元，附注核税前与岗位分类。"
+        },
+        {
+          "label": "湖南省通信管理局转载的通信职业水平评价规定",
+          "href": "https://hunca.miit.gov.cn/zwgk/rcrs/art/2026/art_6657f87b39a546ab9fc18a77b3a0e01b.html",
+          "note": "国人部发〔2006〕10号；第11–13、22条核报考、证书、单位择优聘任。"
+        },
+        {
+          "label": "天津2026年通信初中级考试通知",
+          "href": "https://tjca.miit.gov.cn/zwgk/zyjnjd/art/2026/art_fe4a7e97e5194d6da2caaf271e7c724a.html",
+          "note": "当地当年报名条件、专业类别及考试安排。"
+        },
+        {
+          "label": "黑龙江2026年通信工程高级职务任职资格评审通知",
+          "href": "https://hljca.miit.gov.cn/bsfw/gsgg/art/2026/art_a16497d239e54e57835a497a39f7afc6.html",
+          "note": "用于区分地方职称评审与初中级水平考试，限本地公告。"
+        },
+        {
+          "label": "工信部软考资格暂行规定",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+          "note": "核第9–11条的证书与用人单位聘任分工。"
+        },
+        {
+          "label": "上海2026年下半年软考通知",
+          "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html",
+          "note": "考试附件核中级网络工程师。"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "界面与材料工具原件",
+      "links": [
+        {
+          "label": "Atlassian 事件时间线",
+          "href": "https://support.atlassian.com/jira-service-management-cloud/docs/what-is-the-incident-timeline/",
+          "note": "核工单活动历史和时间标记。"
+        },
+        {
+          "label": "Cisco 交换机端口和接口问题说明",
+          "href": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/12027-53.pdf#page=19",
+          "note": "PDF第19页 Rcv-Err 条目列平台口径差异；这里只用于判断读数是否可比。"
+        },
+        {
+          "label": "Microsoft Visio 设备关联数据说明",
+          "href": "https://support.microsoft.com/zh-cn/visio/create-a-detailed-network-diagram-in-visio-linked-to-external-data",
+          "note": "核详细网络图与设备数据关联、适用版本。"
+        },
+        {
+          "label": "Microsoft Word Copilot 文档摘要",
+          "href": "https://support.microsoft.com/zh-cn/word/copilot/create-a-summary-of-your-document-with-copilot-in-word",
+          "note": "核文档摘要能力与授权环境。"
+        }
+      ]
+    }
+  ]
+}

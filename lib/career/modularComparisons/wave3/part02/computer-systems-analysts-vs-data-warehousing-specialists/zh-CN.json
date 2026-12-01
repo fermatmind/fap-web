@@ -1,0 +1,641 @@
+{
+  "pairId": "computer-systems-analysts-vs-data-warehousing-specialists",
+  "locale": "zh",
+  "title": "计算机系统分析师 vs 数据仓库专家：你想定规则还是管供数？",
+  "description": "同一张订单日报，计算机系统分析师确定业务口径和验收用例，数据仓库专家负责建模、调度和对账。比较工作条件、入行准备、考证与薪资口径，再选一轨用五分钟纸面试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "早会说昨天接了十单，报表却显示十二单。计算机系统分析师跟门店确认什么算一单，数据仓库专家追查一单多件在哪一步被多算，再把修正交给下游核对。",
+    "roleA": {
+      "badgeTitle": "计算机系统分析师",
+      "riasecLabel": "霍兰德 ICR",
+      "aliases": "招聘可搜：系统分析师",
+      "keywords": "需求规格、流程状态、接口边界、用户验收"
+    },
+    "roleB": {
+      "badgeTitle": "数据仓库专家",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "招聘可搜：数据仓库工程师、数据仓库开发工程师",
+      "keywords": "事实表、维度表、数据血缘、ETL、批次对账"
+    },
+    "interviewBoundaryTitle": "面试先问清第一份交付物",
+    "interviewBoundaryQuestions": [
+      "新人能跟一项需求走到用户验收吗？谁定例外、谁审批范围变更？",
+      "遇到源字段变更，谁查数据血缘、谁批准补跑、新人交什么对账记录？"
+    ],
+    "riasecBoundaryNote": "徽章按费马职业档案六维兴趣向量取前三，独立兴趣简码为 IC、CI。兴趣可帮你挑想试的活动，岗位胜任、报考和录用须另核。"
+  },
+  "topology": {
+    "title": "从业务要求到可检查的数据",
+    "summary": "两岗可以在系统实施、内部数字化和企业数据平台上相遇。先看需求有没有可验收的定义，再看供数有没有可复查的证据。新系统上线时，这两条线可以并行推进。",
+    "ariaLabel": "左侧为计算机系统分析，右侧为数据仓库，两侧通过确认后的口径与可核对的结果交接。",
+    "leftZoneTitle": "系统分析：确定系统该怎么表现",
+    "leftSteps": [
+      {
+        "title": "画清业务流程",
+        "detail": "对照门店、客服和财务对完成状态的定义，画出受理、取消、退款。"
+      },
+      {
+        "title": "把争议写成条件",
+        "detail": "写明输入、显示、缺字段和变更生效日期，等业务方确认。"
+      },
+      {
+        "title": "组织用户验收",
+        "detail": "用正常单和边界样例验收，保留预期、实测和业务签收。"
+      }
+    ],
+    "centerZoneTitle": "两岗用同一批样例交接",
+    "upperBridge": {
+      "title": "从定义到映射",
+      "line1": "交口径版本、日期起止、粒度、时区和例外。",
+      "line2": "缺少源字段定义时注明影响范围和待确认人。"
+    },
+    "lowerBridge": {
+      "title": "从对账到验收",
+      "line1": "交覆盖截止、刷新时点和差异说明。",
+      "line2": "验收沿用确认版本，改规则时保留生效日期。"
+    },
+    "rightZoneTitle": "数据仓库：持续交出可核对的数据",
+    "rightSteps": [
+      {
+        "title": "先定一行代表什么",
+        "detail": "分别标订单和明细的粒度与主键，再添门店和商品维度。"
+      },
+      {
+        "title": "建设装载与调度",
+        "detail": "用 ETL 处理输入，留下血缘、依赖和覆盖时段。"
+      },
+      {
+        "title": "对账后交付",
+        "detail": "查唯一、关联、汇总和迟到，再交批次对账记录。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "两份招聘说明书，八个地方最值得对照",
+    "summary": "先对照交付、落脚行业、工作工具和真实工作条件。看到一个职位横跨两条线时，进一步问两类交件分别由谁评审、各占多少时间，遇到同一上线截止日由谁排优先级。",
+    "roleAColumn": "计算机系统分析师",
+    "roleBColumn": "数据仓库专家",
+    "expandButtonLabel": "展开 3 行对照",
+    "collapseButtonLabel": "收起 3 行对照",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "核心交付",
+        "roleA": "交需求规格、流程状态和验收用例。连锁门店改退货时，要写明原单查找、审批状态和异常提示，让实施与测试人员能从同一份定义重放。",
+        "roleB": "交模型、源到目标字段映射、任务依赖和对账记录。改退货分析时，要能沿订单、退货单和门店维度把报表中的退款指标追到原始记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与项目阶段",
+        "roleA": "看软件项目供应商和企业内部系统团队的岗位。系统更换、接口联调与试运行有不同交件，面试可让团队拿一个项目介绍交接如何发生。",
+        "roleB": "看企业数据平台、行业数据团队和数据项目服务商。新建数仓重在接源与建模，已有平台也有指标改版、历史回填和质量治理工作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "用 Visio 的 UML 活动图表达泳道、顺序与分支，再用状态表和验收用例记录权限、异常提示与验收预期。流程图和用例要能对应到同一条规则。",
+        "roleB": "用 PostgreSQL 查重和对账，以 Airflow 描述调度与补跑。采用阿里云 DataWorks 的团队还可用数据地图查支持的表级或字段级血缘。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "有项目样本把驻场安排到了实施和试运行阶段。做这类岗要承担反复确认和会议协调的时间成本，重点问驻场周期、出差范围和需求返工的确认机制。",
+        "roleB": "数据迟到或下游看板失准时，交付可能卡在既定发布窗口。关注长时间查数、盯批次的消耗，并核对告警时段、值班表、补偿与交接方式。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "验收与发布责任",
+        "roleA": "分析师整理选项、影响和验收证据，推动有授权的业务负责人定规则。遇到取消状态归属争议，先记待决和受影响用例，保留确认记录。",
+        "roleB": "数仓专家核模型、对账，并提交补跑或发布建议。批次谁放行看团队约定，生产操作还要匹配系统权限，发布前后均应留下可复查的记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与入行分水岭",
+        "roleA": "实施、测试或运营经验可以转成作品。挑一条做过的流程，说明异常、接口和验收证据。涉及学历或项目年限时，以目标招聘资格为筛选条件。",
+        "roleB": "地方人才目录中的成熟数据仓库开发样本列出本科与项目经验。初入行可以从报表供数或数据集成练起，先交一张可重算、可解释的表。",
+        "defaultVisible": false
+      },
+      {
+        "id": "failure",
+        "dimension": "故障会追到哪一层",
+        "roleA": "追到哪条业务规则与系统行为第一次出现分歧，核对变化影响哪些用户、接口及用例。能说明为什么暂时保留旧规则也是可审的交付。",
+        "roleB": "追到首个出现差异的源快照、转换或装载批次。隔离异常后，用主键检查、前后行数和指标核对证明同一业务区间重跑结果一致。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "长线积累",
+        "roleA": "从单流程验收练到跨部门系统改造，逐步积累有决策记录的范围、依赖和切换案例。看晋升岗位是否仍能接触业务方并承担需求评审。",
+        "roleB": "从一段装载练到一套主题模型，再接触模型治理和调度可靠性。看下一档岗位是否要承担多个下游的数据契约、历史修正或交付质量。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟交接：早会前发现订单日报多算",
+    "summary": "这次模拟把诊断拆成业务版本与供数批次两条线。先让门店知道目前能看到哪一天、按哪版规则统计，再分别核查报表上的订单数量与源系统的记录。",
+    "triggerLabel": "看到的问题：",
+    "triggerBody": "日报加入商品明细后，同一订单可能随商品展开成多行。上游又准备调整取消状态字段，页面仍只标一个更新时间。测试台把数量偏高和字段待确认记成两件事。",
+    "triggerCaveat": "模拟角色的权限仅见于本例。刷新完成与订单事件时间分别记录。",
+    "rows": [
+      {
+        "stage": "定位业务口径",
+        "roleLabel": "计算机系统分析师",
+        "tone": "roleA",
+        "verifiedFacts": "旧版按已确认状态和业务日期统计，同一订单的多条商品明细只计一单。",
+        "openGaps": "新字段是否与旧取消状态一一对应、何时起算、已发布历史是否要一并修订，均由业务方确认。会议中先记录影响哪些报表和用例。",
+        "actionAndApproval": "分析师提交字段对照和口径验收用例，业务负责人确认版本、生效日和历史范围。需要通知门店时，把提示文案和当前适用口径一并确认。"
+      },
+      {
+        "stage": "隔离并核对批次",
+        "roleLabel": "数据仓库专家",
+        "tone": "roleB",
+        "verifiedFacts": "结合同一源快照核对订单主键和展开行数，追到第一个改变粒度的关联步骤。保留运行标识、源快照与目标分区，让同事可以沿记录复查。",
+        "openGaps": "新取消值的业务含义待核。查受影响日期、源快照是否齐全及是否已有成功批次。",
+        "actionAndApproval": "数仓专家提交隔离重算、对账与差异证据。数据负责人批准目标批次后，获授权的发布员更新下游，并留下所用快照和发布时刻。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "恢复展示前要验哪些结果",
+    "recoveryAcceptanceCriteria": "业务规则经确认，受影响日期用已确认版本复算，订单计数与源快照去重结果一致。同一输入试算两次得到相同结果，且报表同时显示数据覆盖截止与刷新完成时间。",
+    "defenseLayerNote": "系统验收核正常、取消和跨日的业务预期。数仓验收核主键、日期范围、行数和复跑输出，用记录留下两道独立检查的结论。"
+  },
+  "payAndCerts": {
+    "title": "薪资怎么算，考证能解决什么",
+    "summary": "先把合同收入和岗位定级拆开，再考虑证书对目标岗位有没有用。准备转行时，可以先找一份同城、同级别的招聘说明书，圈出给定级的交付要求和正式任职条件。",
+    "salaryHeading": "一条行业数据，两套岗位报价看交件",
+    "salaryBody": "国家统计局表中，2025 年全国规模以上信息传输、软件和信息技术服务业专业技术人员税前年均工资为 275,504 元。同年同市场只有一套行业与岗位大组数据，不能相减得出两职差额。\n\n固定月薪对应合同约定的职责。给项目奖金的系统实施岗可按里程碑及验收核算，驻场补贴另看安排。数仓岗可把质量、履约或平台绩效纳入奖金考核，值班补贴单列。固浮比看书面录用条件。\n\n把同城同级的税前固定现金换成年额，逐项核对发薪月数、试用比例和奖金的可兑现条件。再另记驻场、夜间值班、补休及通勤成本，把股权和其他非保证收入列在另一栏。",
+    "certs": [
+      {
+        "name": "软考高级：系统分析师",
+        "officialScope": "计算机技术与软件专业技术资格属于水平评价类。系统分析师为高级资格，证书可用于对应的专业技术职务聘任条件核对，聘任由用人单位按规定和工作需要办理。",
+        "workplaceBoundary": "方向与需求、方案、评审相关。若目标岗位明列该证，可核它用于招聘筛选、单位聘任还是某个项目的人员要求。业务验收仍由组织指定人员按项目流程办理。",
+        "verificationTips": "到中国计算机技术职业资格网核对当年考期、资格名称和报考地，再看属地考试机构的报名公告。准备应聘时另请单位说明是否把资格用于聘任定级。",
+        "officialLinks": [
+          {
+            "label": "国家职业资格目录",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"
+          }
+        ]
+      },
+      {
+        "name": "软考中级：数据库系统工程师",
+        "officialScope": "数据库系统工程师是计算机技术与软件专业技术资格的中级类别之一，属于同一水平评价制度。它能作为专业知识与对应聘任条件的佐证。",
+        "workplaceBoundary": "面试数仓岗时，将该证和模型、装载、质量检查作品一起说明。证书持有人能否操作某个生产平台，还取决于单位分配的岗位职责和系统权限。",
+        "verificationTips": "先到官方考试入口查当年的该科安排，再逐条核属地报名条件。应聘前看岗位是否关心数据库基础、特定产品技能或可演示的数仓工程经验。",
+        "officialLinks": [
+          {
+            "label": "北京人事考试服务频道软考问答",
+            "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html"
+          }
+        ]
+      },
+      {
+        "name": "注册准入与单位授权",
+        "officialScope": "本次核到的是计算机技术与软件专业技术资格的水平评价和用人单位聘用规则。涉及注册准入、法定签章或特定项目资格时，需要另有适用的依据。",
+        "workplaceBoundary": "日常需求确认、生产变更审批和平台执行权限，各自由实际单位或合同的责任安排确定。招聘表写着持证优先时，先核它适用的人员和交件。",
+        "verificationTips": "从国家职业资格目录核资格类别，再看目标单位的聘任说明和项目文件。把报考资格、持证、项目签收和实际生产操作权限分开查。",
+        "officialLinks": [
+          {
+            "label": "国务院客户端职业资格查询说明",
+            "href": "https://app.www.gov.cn/govdata/gov/202207/19/487487/article.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到录用说明后核三处",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定级",
+        "question": "职位对需求范围、独立建模或生产责任有什么要求，哪些实际交付计入定级和绩效？"
+      },
+      {
+        "label": "合同",
+        "question": "月薪、保证发薪月数、试用折扣和绩效兑现条件分别怎样写，延迟验收时算哪一期？"
+      },
+      {
+        "label": "时间",
+        "question": "能否按近期一个窗口说明驻场、值班、轮换、补休和交通成本怎样处理？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "可复核作品",
+    "title": "用四周完成一条可演示的工作链",
+    "summary": "任选比较感兴趣的一轨，用公开文档和自编样本做一套可分享的作品。对照周末验收条件，让同学或面试官仅凭作品中的版本、输入和输出就能复查。",
+    "tracks": [
+      {
+        "id": "systems",
+        "title": "系统分析轨：店内退货系统",
+        "badge": "需求与验收",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "交退货流程图。参照微软 Visio 活动图的泳道与判定，用自编门店案例标出顾客、柜员和主管三条泳道。让同学沿图异步重放正常退货和拒收两条路径。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "交退款接口清单。给自编接口写输入、响应及失败信息的含义，把重复提交与原单缺失各写一条期望。清单和流程图中的状态能逐个对上。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "交变更记录。以新增部分退货为例，写两种规则、各自影响的页面和报表，记录同伴扮演业务方所作的选择，以及哪些原有用例需要重测。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交验收包。选正常、例外、跨日三种退货样本写预期，找同伴照卷记录实际结果。让复核者从一条未达预期的记录反查到规则版本和处理负责人。"
+          }
+        ]
+      },
+      {
+        "id": "warehouse",
+        "title": "数仓轨：门店库存分析",
+        "badge": "建模与供数",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "交星型模型图。参照微软星型架构指南，把自编的库存快照与门店、商品维度分开，标出粒度和键。用合成行证明同店同商品同日只有一个快照。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "交字段映射和质量表。参照 PostgreSQL 约束文档，在六条合成记录里分别放入重复键、无匹配维度和空数量。为每条异常标出所在步骤和预期处理。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "交桌面补跑方案。参照 Airflow 的历史区间补跑说明，给两个缺失日期和一个已成功日期标出本次范围、源版本和目标。写出复跑同一日期时数量保持一致的判定。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交一页供数说明与对账表。用上两周结果补齐血缘、覆盖截止、异常记录和下游字段。由同伴抽查一个门店的一天，从汇总数反推到合成源行并复算。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先查能不能做，再查想不想这样工作",
+    "summary": "技能栏用已有作品自查，工作条件栏用最近一次真实项目做面试核对。你可能同时接受两岗的工作内容，却对持续驻场或夜间值班有不同取舍，两个答案各自留档。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "s-spec",
+        "track": "roleA",
+        "label": "把争议写成可测规则",
+        "summary": "选一个业务方说法不一致的流程，写出条件、需要谁决定和改变后会影响谁。让同事照规则说明至少一个正常例和一个异常例的结果。",
+        "interviewQuestions": [
+          "最近一项需求从原始材料走到哪个验收用例，新人负责哪步？"
+        ]
+      },
+      {
+        "id": "s-model",
+        "track": "roleB",
+        "label": "讲明模型中每行的对象",
+        "summary": "准备一个小型事实表和两张维度表，给每张表写一句一行代表什么，并用边界记录证明关联后维持预期规模或者能解释行数变化。",
+        "interviewQuestions": [
+          "新人试用期能否跟完一张表的映射、对账和交付？"
+        ]
+      },
+      {
+        "id": "s-recon",
+        "track": "roleB",
+        "label": "保留可复查的批次证据",
+        "summary": "给一份合成装载记录写明源版本、覆盖日期、键值质量和计算结果。让同伴只拿这份材料就能描述该批次做过什么以及还差哪项证据。",
+        "interviewQuestions": [
+          "最近一次补跑怎么核输出，批次对账必须留哪些字段？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "c-site",
+        "track": "roleA",
+        "label": "现场配合与沟通时间",
+        "summary": "如果岗位服务多个实施方，把预计驻场天数、工作时段、离开现场后的交接方式记下来。对照自己可接受的通勤、出差频率与连续现场时长。",
+        "interviewQuestions": [
+          "实施和试运行分别在哪办公，驻场、访谈和验收怎样安排？"
+        ]
+      },
+      {
+        "id": "c-watch",
+        "track": "roleB",
+        "label": "发布窗口与值班边界",
+        "summary": "把自动告警、人工处理时间和次日补跑能力分开核对。关心夜间作息时，也要问是否有轮值替补、下游通知规则和交班后接手的人。",
+        "interviewQuestions": [
+          "跨班告警谁接、谁决定立即处理，新人需要做哪些演练？"
+        ]
+      },
+      {
+        "id": "c-support",
+        "track": "roleB",
+        "label": "能否留出建模和质量改进时间",
+        "summary": "如果现有工作大头是临时取数，追问重复需求能否沉淀成表与质量规则。核实有人接紧急报表时，数仓团队能否按计划改进数据模型。",
+        "interviewQuestions": [
+          "一周临时取数、模型建设和故障处理分别占多少时间？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请用一项交件说明起始材料、确认人、交付时间和新人责任。"
+    ],
+    "crossTrackNote": "两边都感兴趣时，问最近一次项目复盘。拿需求验收或持续供数的责任、权限和支援边界，对照自己想长期做的工作。",
+    "offlinePrintHint": "面试准备时把交件、审批人和工作时段记在纸上，空出一栏写证据。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：给订单日报贴一条可复查的结论",
+    "summary": "任选一轨，五分钟交一张纸。下面的离线卡已经给齐数据、权限和已知缺口。公开文档用于对照计数与刷新语义，答题时直接用纸面信息即可。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 18 聚合表达式",
+        "href": "https://www.postgresql.org/docs/18/sql-expressions.html#SYNTAX-AGGREGATES",
+        "note": "对照按输入行计数和按不同非空键计数的区别。"
+      },
+      {
+        "label": "PostgreSQL 18 物化视图刷新",
+        "href": "https://www.postgresql.org/docs/18/sql-refreshmaterializedview.html",
+        "note": "对照视图结果更新的语义，业务事件时间由题面另定。"
+      }
+    ],
+    "factSummaryHeading": "离线题面：",
+    "factSummarySegments": [
+      {
+        "text": "合成样本只含 11 月 30 日北京时间零点起至次日零点前的已受理订单。订单号均非空。甲、乙各有两条明细，其余八个订单各一条。源快照齐全，试算刷新在次日八点完成。\n\n"
+      },
+      {
+        "text": "旧版只按订单事件时间和订单号统计。这批按旧版可复算，拟切换的新取消字段仍无确认映射。本例业务负责人批准新口径，数据负责人批准批次，获授权发布员执行。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨：写一条业务验收便签",
+      "instruction": "填旧版订单数和展开行数，写清事件时间范围和刷新时间分别表示什么。用甲单写一条验收预期，再写新字段为何须等确认，由谁确认及何时可验。"
+    },
+    "taskB": {
+      "title": "B轨：写一条批次对账便签",
+      "instruction": "填旧版订单数和展开行数，分别标注事件时间范围和刷新时间。交代按哪个键计数、怎样验证同输入重跑一致，并写出新字段未确认时怎样隔离与放行。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨。共用两项与所选轨两项都满足才通过。",
+    "rubricItems": [
+      "共用：同时给出去重后的订单数与展开行数，名称对应各自对象。",
+      "共用：区分北京时间的订单事件范围与试算刷新完成时间。",
+      "A轨：用甲单写出一单两条明细时的订单计数验收预期。",
+      "A轨：写清新取消字段待业务负责人确认，确认后才按新口径验收。",
+      "B轨：按订单号去重，写明同一快照重跑应得到相同订单计数。",
+      "B轨：隔离未确认映射，数据负责人放行批次，授权发布员执行。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "旧版验收预期十个订单，展开后十二行。甲有两条明细，在订单数里贡献一单。订单事件范围为北京时间十一月三十日零点起至次日零点前，次日八点仅表示试算刷新完成。新取消字段映射记待决，由业务负责人确认定义与生效范围，再按确认后的规则补齐用例和验收。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "旧版十二条明细按非空订单号去重为十单，同一快照重跑仍应为十单。事件范围为北京时间十一月三十日零点起至次日零点前，刷新次日八点完成。隔离新取消字段逻辑，等业务负责人确认映射后再对账，请数据负责人批准批次，由获授权发布员执行。"
+  },
+  "tools": {
+    "title": "现在该做的下一步",
+    "summary": "还在选方向就看活动兴趣，已有岗位再核工作方式，准备面试可直接记交件和核查条件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣方向",
+        "meta": "霍兰德 60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "找出你愿意反复做的活动，再挑一项感兴趣的职业任务。",
+        "purposeHint": "用于了解兴趣六维与三字代码。",
+        "ctaLabel": "看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "职业测试 94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "整理工作活动、工作方式和条件偏好，选一项带去面试核。",
+        "purposeHint": "用于梳理工作活动、方式与条件。",
+        "ctaLabel": "核对工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换一对岗位",
+        "meta": "职业对比",
+        "tone": "roleB",
+        "title": "自选两岗对比",
+        "description": "把数据工程师或实施顾问等另一候选加进来，比较交付和权限。",
+        "purposeHint": "用于把两项职业选择摆在一起。",
+        "ctaLabel": "选择两个岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "记录面试行动",
+        "meta": "职业探索工作表",
+        "tone": "roleA",
+        "title": "填写探索工作表",
+        "description": "锁定职位后，集中记下交付、工作时段和需要核的证据。",
+        "purposeHint": "用于整理面试问题与下一步行动。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续查看单岗的任务和准备路径",
+    "profileLinks": [
+      {
+        "label": "计算机系统分析师职业档案",
+        "href": "/zh/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "数据仓库专家职业档案",
+        "href": "/zh/career/jobs/data-warehousing-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "两岗同城怎么比收入，什么经历能支持谈职级？",
+      "answer": "先按岗位兑现条件比钱。实施型系统分析岗可把底薪、验收奖金和驻点补助拆开，数仓岗可拆底薪、平台绩效和约定的轮值补偿。每笔浮动的比例和到账条件以书面报价为准。\n\n谈系统分析职级时，拿需求跨部门的范围、上线切换和验收责任作证。谈数仓职级时，拿独立负责的模型、质量规则和供数可靠性作证，再核公司是否把这些纳入晋升及奖金评定。\n\n为了避免只抄纪要或只导数的岗位，要求对方指出新人能独立维护的一份正式交件。同城同级比较时列固定税前年额、试用期损失、保底与浮动、补贴、额外驻点或值班时数。"
+    },
+    {
+      "id": "automation",
+      "question": "到 2026 年，Airflow、PostgreSQL 和 Copilot 能代做哪些步骤？",
+      "answer": "Airflow 可创建历史日期补跑任务，PostgreSQL 可按既有查询定义刷新物化视图。满足启用条件时，Power BI Copilot 可据语义模型起草报表。\n\n业务负责人仍须确认取消、退款等规则。数仓人员验证同输入重跑结果、数据覆盖和差异，再由有权限的人发布。报表起草、批次运行与验收应分别留证。"
+    },
+    {
+      "id": "lock-interface",
+      "question": "业务分析师想转数仓，第一件作品做什么？",
+      "answer": "先做一张有人会用、你能重算的主题表。挑熟悉的业务流程，画一个订单事实表，再给建模粒度、源字段到目标字段的映射和一份对账单。作品能复核会比展示图表截图更具体。"
+    },
+    {
+      "id": "move-to-analysis",
+      "question": "写过 SQL，要怎么证明自己也能做系统分析？",
+      "answer": "选一次自己查过的差异，先还原用户原本要做的决定，再写业务状态、异常路径和用户验收预期。把你负责分析的部分和实际负责批准或实现的人写进交接记录。"
+    },
+    {
+      "id": "mixed-jd",
+      "question": "招聘写数据分析又写数仓，如何判断是不是兼岗？",
+      "answer": "看绩效要交什么。要写模型和任务、处理源表变更并负责对账，就有数仓职责。还要解释指标变化和交分析结论，便有分析职责。请招聘方描述这两份交件发生冲突时谁排期。"
+    },
+    {
+      "id": "refresh-clock",
+      "question": "仪表盘显示刚刷新，就能拿来做当天决定吗？",
+      "answer": "先核它覆盖到什么时间。以导入型 Power BI 为例，语义模型的数据刷新和报表视觉对象刷新是不同环节。业务判断前还要看源数据截止点、所用时区及迟到数据的处理约定。"
+    },
+    {
+      "id": "first-certificate",
+      "question": "想入行先备考软考，还是先做一份作品？",
+      "answer": "目标单位明确用软考筛选或聘任时，先查类别和当年报名安排。目标职位看交付能力时，先准备一份能复核的需求验收包或模型对账单，再按面试反馈补证书或工具能力。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "职业任务与中国大陆岗位样本",
+      "links": [
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "15-1211.00 的 Tasks 与 Summary。用于识别系统分析、测试、系统支持的职业边界，适用美国职业任务参考。"
+        },
+        {
+          "label": "O*NET Data Warehousing Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1243.01#Tasks",
+          "note": "15-1243.01 的 Tasks。用于识别来源映射、装载转换、模型和质量工作，适用美国职业任务参考。"
+        },
+        {
+          "label": "上海政府采购网软件项目招标文件",
+          "href": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/f074bfba-b0a9-496f-b944-2c6c25d77bcb.pdf#page=46",
+          "note": "PDF 第 46 页岗位职责表，系统分析师项包含需求调研、业务梳理、规格和项目实施及试运行驻场安排，为单项目实例。"
+        },
+        {
+          "label": "华为云招聘详情",
+          "href": "https://www.huaweicloud.com/lab/data/talented.html",
+          "note": "杭州、西安数据仓库工程师样本，岗位职责与要求包括建模、ETL、元数据和质量，说明该分工存在。"
+        },
+        {
+          "label": "广州市海珠区数字经济紧缺核心产业人才目录",
+          "href": "https://www.haizhu.gov.cn/bmml/pzgwh/content/post_9001505.html",
+          "note": "2023 年目录第 30 行数据仓库开发工程师，另有第 26 行高级 ETL 工程师。用于本地职名和成熟岗位要求。"
+        }
+      ]
+    },
+    {
+      "id": "model-and-workflow",
+      "title": "建模、供数和软件功能原件",
+      "links": [
+        {
+          "label": "国家标准 GB/T 45803-2025",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=71384EFE6C3998903A1455692F3754FC",
+          "note": "现行统一架构建模语言国家标准元信息，2025-12-01 实施。用于标准身份。"
+        },
+        {
+          "label": "国家标准 GB/T 36073-2025",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=22559F9C7BF9EAC6A3927223FE33CE20",
+          "note": "现行数据管理能力成熟度评估模型元信息，2026-07-01 实施。用于数据管理标准背景。"
+        },
+        {
+          "label": "Microsoft Visio 创建 UML 活动图",
+          "href": "https://support.microsoft.com/zh-cn/visio/create-a-uml-activity-diagram",
+          "note": "设计图表小节，支持泳道、顺序、分叉与条件判定的作品要求。"
+        },
+        {
+          "label": "Microsoft Learn 星型架构指南",
+          "href": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "note": "Star schema overview，区分维度、事实、关联和粒度。"
+        },
+        {
+          "label": "PostgreSQL 18 聚合表达式",
+          "href": "https://www.postgresql.org/docs/18/sql-expressions.html#SYNTAX-AGGREGATES",
+          "note": "4.2.7，支持按输入行与不同非空值计数的区分。"
+        },
+        {
+          "label": "PostgreSQL 18 约束",
+          "href": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "note": "5.5 的唯一约束、主键与外键小节，用于数仓作品的质量检查。"
+        },
+        {
+          "label": "PostgreSQL 18 创建物化视图",
+          "href": "https://www.postgresql.org/docs/18/sql-creatematerializedview.html",
+          "note": "Description 说明查询结果的物化与查询定义的保留。"
+        },
+        {
+          "label": "PostgreSQL 18 刷新物化视图",
+          "href": "https://www.postgresql.org/docs/18/sql-refreshmaterializedview.html",
+          "note": "Description 与 Parameters 支持刷新和 MAINTAIN 权限语义。试做审批为编辑设定。"
+        },
+        {
+          "label": "Apache Airflow 3.4.0 Backfill",
+          "href": "https://airflow.apache.org/docs/apache-airflow/3.4.0/core-concepts/backfill.html",
+          "note": "Backfill 与 Control over data reprocessing，支持选择时间范围与重处理条件。"
+        },
+        {
+          "label": "阿里云 DataWorks 查看血缘信息",
+          "href": "https://help.aliyun.com/zh/dataworks/user-guide/view-lineages",
+          "note": "数据地图查看血缘关系及对各数据源支持的说明，用于表级和字段级血缘的工具边界。"
+        },
+        {
+          "label": "Microsoft Learn 区分 Power BI 的刷新类型",
+          "href": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/refresh-data",
+          "note": "Power BI 刷新类型，区分导入型语义模型的数据刷新和报表视觉对象刷新。"
+        },
+        {
+          "label": "Microsoft Learn 使用 Copilot 创建与编辑报表",
+          "href": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-create-reports",
+          "note": "创建步骤及 Considerations and limitations。支持报表页面草拟能力与启用边界。"
+        },
+        {
+          "label": "Microsoft Learn 为 Copilot 优化语义模型",
+          "href": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-evaluate-data",
+          "note": "Measures and KPIs 以及 Date columns，支持业务关键度量经人工审核与区分日期含义。"
+        }
+      ]
+    },
+    {
+      "id": "cn-pay-and-qualification",
+      "title": "中国大陆薪资代理及资格分类",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资情况",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15 发布，表 7 信息传输、软件和信息技术服务业的专业技术人员列，单位元。"
+        },
+        {
+          "label": "国家统计局解读 2025 年城镇单位工资数据",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963706.html",
+          "note": "工资概念及含奖金、津补贴和个人代扣代缴部分的口径，用于区分税前统计和实际到账。"
+        },
+        {
+          "label": "国家职业资格目录 2021 年版",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf",
+          "note": "专业技术人员职业资格第 36 项，计算机技术与软件专业技术资格列为水平评价类。"
+        },
+        {
+          "label": "云浮市公共就业服务网站收录软考暂行规定及实施办法",
+          "href": "https://jyzx.yunfu.gov.cn/api/stamperAddress/uploadedFiles/2025/08/04/ddff453070e244d991024b4415098c13.pdf#page=86",
+          "note": "国人部发〔2003〕39 号的考试规定与资格设置表，支持两科级别以及用人单位聘任边界。"
+        },
+        {
+          "label": "北京市人事考试服务频道 2026 年软考问答",
+          "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html",
+          "note": "考试时间查询和报名属地等问答。办理条件以报考地当年官方公告为准。"
+        }
+      ]
+    }
+  ]
+}

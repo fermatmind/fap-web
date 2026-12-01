@@ -1,0 +1,656 @@
+{
+  "pairId": "fabric-and-apparel-patternmakers-vs-fashion-designers",
+  "locale": "zh",
+  "title": "织物与服装制版工 vs 时装设计师：样衣抬手发紧，谁改版片谁定廓形",
+  "shortTitle": "织物与服装制版工 vs 时装设计师",
+  "description": "从外套样衣的抬手问题出发，比较服装制版与时装设计在纸样、材料、试穿、入行和薪酬上的差异。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "外套站着看很合身，一抬手腋下却勒住。团队还要求保留已经确定的肩部轮廓。织物与服装制版工要查袖窿、袖片及松量，交可复试的纸样。时装设计师要确定外观、面料与使用场景，判断试穿效果还能不能实现设计。看你更想反复核尺寸和拼合，还是在造型、穿着与材料之间做取舍。",
+    "roleA": {
+      "badgeTitle": "织物与服装制版工",
+      "riasecLabel": "霍兰德 RAC",
+      "aliases": "版师、服装制版师与打版岗位多项任务相交，先看是基础版、放码还是工业样衣。",
+      "keywords": "纸样、净样、缝份、放码、排料、袖窿"
+    },
+    "roleB": {
+      "badgeTitle": "时装设计师",
+      "riasecLabel": "霍兰德 ARE",
+      "aliases": "服装设计、款式设计或产品设计助理可能从设计图到试装或从单品到系列。",
+      "keywords": "廓形、面辅料、款式图、样衣规格表"
+    },
+    "interviewBoundaryTitle": "面试时各问一件具体的事",
+    "interviewBoundaryQuestions": [
+      "能否看到本季一件成衣的基础版、后续放码和返修证据？我能独立负责哪一层？",
+      "这一岗位最先为谁做款式，谁定不可改的廓形和面料成本，什么时候复审样衣？"
+    ],
+    "riasecBoundaryNote": "霍兰德代码取费马职业兴趣向量的前三维。它帮你发现偏爱的任务，技能、准入和工作授权还需单独核对。"
+  },
+  "topology": {
+    "title": "同一件样衣，要同时过结构和造型两关",
+    "summary": "先在同版样衣上标出动作、位置与设计意图，制版交可复试的结构方案，设计核外观与穿着能否并存。",
+    "ariaLabel": "同一件样衣，要同时过结构和造型两关",
+    "leftZoneTitle": "版片与拼合",
+    "rightZoneTitle": "款式与造型",
+    "centerZoneTitle": "同一样衣和试穿动作",
+    "upperBridge": {
+      "title": "制版回给设计",
+      "line1": "试版的改动与位置",
+      "line2": "哪些约束会影响后续复试"
+    },
+    "lowerBridge": {
+      "title": "设计回给制版",
+      "line1": "需保持的外观、面料与用途",
+      "line2": "仍可调整的尺寸或结构"
+    },
+    "leftSteps": [
+      {
+        "title": "读款式和结构",
+        "detail": "对到款式规格表，找净样、缝份、拼合标记与受力区域。"
+      },
+      {
+        "title": "交试版差异",
+        "detail": "标改哪个版片、用哪个版本和目标动作，区分基准和方案。"
+      },
+      {
+        "title": "把复试落回档",
+        "detail": "核试穿后再决定是否改母版、放码、排料与生产准备。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "固定设计意图",
+        "detail": "说明目标客群、使用动作、廓形、面料和原版需保留的元素。"
+      },
+      {
+        "title": "界定可变条件",
+        "detail": "表明调整结构是否允许，检查新方案不影响外观与产品要求。"
+      },
+      {
+        "title": "审同版样衣",
+        "detail": "复核活动性、廓形及面料表现，给技术和产品发布角色留意见。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "制版和时装设计的八项差异",
+    "summary": "品牌成衣开发、工业制版和小量订制可共享样衣，却有不同组织分工。先辨制作可核的版片与确认造型方向各由谁负责。",
+    "roleAColumn": "织物与服装制版工",
+    "roleBColumn": "时装设计师",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "平时处理的对象",
+        "roleA": "按款式图与规格做净样、纸样和样衣核对。先看版片轮廓和拼接位置，版型成立后才考虑多尺码放码及排料。",
+        "roleB": "看款式系列、穿着场合、颜色、面辅料、目标成本。设计方向确定后把廓形与细节写到规格，让制版和样衣间能落地。",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "可验收的产出",
+        "roleA": "交各版片、拼合点、缝份、放码表及版号。另一名同事能按记录追原版和改法，样衣确认前保留试版身份。",
+        "roleB": "交款式图、面料方案、样衣规格表与试装意见。评审能查款式要保留的轮廓、尺寸指标和动作表现，确认修改取舍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具和材料",
+        "roleA": "用尺、纸样、人台或服装 CAD 处理版型。数字版也要标单位、尺码、活动量、拼点及面料方向，保留软件中基准和修改版。",
+        "roleB": "用款式平面图、色卡、实物面料、工艺资料及三维样衣看轮廓。画得出的造型还要讨论面料、工艺、试穿与生产，软件不决定定版。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁能决定什么",
+        "roleA": "把试穿反馈变成可核的版片变更，技术负责人按流程确认能否试版。涉及量产纸样、尺码组和排料时，另核产品正式放行。",
+        "roleB": "设计师可提出保留的外观与换料建议，样衣能否定版取决于团队的技术和产品确认。设计稿批准、试版和最终量产是分开的步骤。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "环境和劝退代价",
+        "roleA": "版片反复核尺寸、肩袖配合、拼合点与用料，可能在站立看样与电脑前校版间切换。问一个款要经过几轮看样、改版和复试，以及是谁帮你复核。",
+        "roleB": "系列节点密集时会反复选面料、试装和改款，设计方向还可能被成本或材料交付打断。看采购、样衣与商品团队能否给清楚反馈，旺季怎样补班。",
+        "defaultVisible": true
+      },
+      {
+        "id": "teams",
+        "dimension": "典型雇主与项目周期",
+        "roleA": "成衣厂技术部侧重工业放码与量产资料，品牌样衣房侧重试版，小批量或订制按订单核个体尺寸。核岗位主要做哪段和谁签试穿。",
+        "roleB": "品牌团队可做单品或系列，服装贸易的设计开发还看客户资料与成本，订制或舞台款可从个别外观和动作反推面料。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历和转行分水岭",
+        "roleA": "湖北策马服装实业资深版师样本要求大专及以上、服装设计或相关专业，并要求平面制版基础与制版软件。其他版师或入门岗位单独核。",
+        "roleB": "同一企业的服装设计师样本要求本科及以上、服装设计相关专业。另有蕉内产品设计助理校招看服装设计或纺织相关，本科条件限该雇主。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "怎样迁移经验",
+        "roleA": "设计转制版从款式和面料经验出发，补结构、净样、缝份与放码。用同一张样衣反馈展示你如何找到结构原因或保留未知。",
+        "roleB": "制版转设计可借合体和面料限制的经验，补客群、系列和外观表达。拿一组模拟款式画出面料与轮廓取舍，解释为何可量产。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟样衣评审：外观符合，抬手动作还过不了",
+    "summary": "用同一版样衣记录动作和发生位置，设计说明哪些外观必须保留，制版解释能在哪块版片试改。",
+    "triggerLabel": "试版证据还未写齐：",
+    "triggerBody": "静止肩线达到原要求，抬手时腋下拉紧；面料批次的回弹没有复核，不能从一次试穿决定直接改肩线。",
+    "triggerCaveat": "本模拟由版房技术负责人复核试版方案，设计负责人核外观，产品负责人批准放行，获授权的样衣人员做实物复试。",
+    "rows": [
+      {
+        "stage": "提出结构核查",
+        "roleLabel": "制版工",
+        "tone": "roleA",
+        "verifiedFacts": "核样衣号、当前版次与袖窿袖片配合，保留初版规格。",
+        "openGaps": "还需要实物动作及面料条件的证据。",
+        "actionAndApproval": "写试版方案给版房技术负责人复核。"
+      },
+      {
+        "stage": "明确外观不能随意变",
+        "roleLabel": "时装设计师",
+        "tone": "roleB",
+        "verifiedFacts": "款式规格要求保留肩部廓形。",
+        "openGaps": "需要新版动作和外观同一条件复试。",
+        "actionAndApproval": "设计负责人核外观，规定运动表现仍须做实。"
+      },
+      {
+        "stage": "批准进入下一步",
+        "roleLabel": "产品负责人",
+        "tone": "roleB",
+        "verifiedFacts": "记录可追版号、材料、复试动作和两边意见。",
+        "openGaps": "无法保持原外观或动作仍受限时，继续待试。",
+        "actionAndApproval": "复试完成且技术与设计条件均满足后，才批准放行。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样恢复样衣评审",
+    "recoveryAcceptanceCriteria": "试样、纸样、面料批次与动作记录可回查，先分别复核活动性与肩部外观。两边给认可后才能进入产品批准。",
+    "defenseLayerNote": "纸面只写版片与验收条件。真实量体、制样和试穿由实际机构安排。"
+  },
+  "payAndCerts": {
+    "title": "工资、证照与实际权限",
+    "summary": "版房技能、款式开发与产品量产贡献进入不同考核，薪资比较先校准业务类型和交付内容。",
+    "salaryHeading": "行业口径、计薪和年度折算",
+    "salaryBody": "国家统计局 2025 年中国大陆城镇单位人民币年均工资表二、表五，制造业非私营 113,594 元、私营 76,055 元，批发和零售业分别 135,749 元、69,622 元。表七为规上宽岗位分类。同年同单位可对照行业参照，两岗若在同一成衣单位也没有两套职名精确数，不能把行业相减当岗位差。\n\n版房按合同可有固定薪、按合同约定计酬（按款或按件）、质量与返工绩效。时装设计岗位可有固定薪、系列开发或产品节点奖，也可能按合约约定业务奖励。具体固浮比以书面 Offer 为准，个人提成与样衣生产成本分账。湖北策马服装实业的同批招聘中，资深版师为 8,000–15,000 元/月、12 薪，服装设计师为 7,000–10,000 元/月，未列发薪月数。这份单一雇主公告的岗位级别不同，不能推算同级或全国薪资差、实际到手收入或设计师年薪。\n\n同城同级统一税前固定年薪、保证月数，另外列旺季改版、试装、面料季和次轮时间。把新品未投产时的绩效触发条件、调休、材料与工具自费项目放同一张年度表。",
+    "certs": [
+      {
+        "name": "服装制版师技能评价",
+        "officialScope": "人社发布服装制版师国家职业技能标准，用于职业工作与技能水平评价，含制版工具和相应的技能等级。",
+        "workplaceBoundary": "级别和技能证明可用于评价，企业量产放行由内部技术和产品流程确定。",
+        "verificationTips": "查发证、等级与考评范围，带可回查的版片和修版例。",
+        "officialLinks": [
+          {
+            "label": "服装制版师2019年版标准全文",
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f3f490a0c.pdf#page=5",
+            "note": "PDF 第 5 页，1.2 职业编码 6-05-01-01，1.3 职业定义，1.4 技能等级；第 3 章为工作要求。"
+          }
+        ]
+      },
+      {
+        "name": "设计和工艺培养",
+        "officialScope": "院校服装设计与工艺培养可覆盖成衣结构、服装 CAD 和款式设计，并列制版师与服装设计师等就业方向。",
+        "workplaceBoundary": "教学目标、岗位学历要求和企业样衣审批有独立边界。",
+        "verificationTips": "查岗位从看款、设计规格还是跟样衣入手。",
+        "officialLinks": [
+          {
+            "label": "上海中侨职业技术大学服装设计与工艺",
+            "href": "https://www.shzv.edu.cn/zs/info/news-16001.html",
+            "note": "2026 年高职专业介绍，成衣结构、服装 CAD、立体裁剪及岗位方向。"
+          },
+          {
+            "label": "湖北策马服装实业招聘",
+            "href": "https://fashion.wtu.edu.cn/info/1069/17581.htm",
+            "note": "2026-05-14 公告“资深版师”“服装设计师”两岗位的薪资待遇与任职要求。前者 8,000–15,000 元/月、12 薪；后者 7,000–10,000 元/月，未列发薪月数。"
+          }
+        ]
+      },
+      {
+        "name": "样衣、尺码与软件权限",
+        "officialScope": "CLO 厂商文档说明可在工具中管理版片与尺寸。",
+        "workplaceBoundary": "会操作制版、放码或模拟功能，仍要由用人机构确认试版、试穿、发布。",
+        "verificationTips": "拿可读的版号与尺寸工况记录来查能参与哪些步骤。",
+        "officialLinks": [
+          {
+            "label": "CLO 官方试穿记录与版片修改示例",
+            "href": "https://www.clo3d.com/explore/how-ai-turns-fit-notes-into-pattern-edits-clo",
+            "note": "按 Pattern Drafter 版片与普通 2D 版片分工具，改后重新模拟。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿真实岗位条件来核",
+    "interviewChecklistQuestions": [
+      {
+        "label": "评价限度",
+        "question": "技术有权确认试版还是量产？每轮返工是否记在岗位考核？"
+      },
+      {
+        "label": "设计作品",
+        "question": "第一季是做系列设计、单款改款还是只做图，哪些产出进入绩效？"
+      },
+      {
+        "label": "工时和材料",
+        "question": "样衣密集期与淡季排班怎么调，外采购样或材料有没有报销？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分开记录爱做的工作和能接受的工作节奏",
+    "summary": "先选一件能留下产出的任务，再问版房或设计组真实的返修与放行要求。",
+    "skillsHeading": "我愿意练的工作技能",
+    "skillsOptions": [
+      {
+        "id": "pieces",
+        "track": "roleA",
+        "label": "对照袖片和袖窿",
+        "summary": "纸面描出净样、拼合标记和版本，保留结构待核项。",
+        "interviewQuestions": [
+          "新人能查看完整领袖结构吗？"
+        ]
+      },
+      {
+        "id": "grading",
+        "track": "roleA",
+        "label": "做简化放码表",
+        "summary": "用合成尺码差说明不同围度的受控变化。",
+        "interviewQuestions": [
+          "版房什么时候锁基础版？"
+        ]
+      },
+      {
+        "id": "style",
+        "track": "roleB",
+        "label": "说清不可变的造型",
+        "summary": "用款式图给肩部轮廓与可变区域做标注。",
+        "interviewQuestions": [
+          "面料变了，谁能最终调整款式方案？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "写样衣意见",
+        "summary": "分开静止、动作和面料三类证据，交一份复试建议。",
+        "interviewQuestions": [
+          "谁确认活动性，谁确认设计外观？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "iterations",
+        "track": "roleA",
+        "label": "接受多轮核尺寸",
+        "summary": "问遇到错版、缺拼点时如何留档和修回。",
+        "interviewQuestions": [
+          "每周的试版与返修由谁分派？"
+        ]
+      },
+      {
+        "id": "workroom",
+        "track": "roleA",
+        "label": "接受近样衣间工作",
+        "summary": "考虑电脑、人台与版房时间分配。",
+        "interviewQuestions": [
+          "忙季能否保证复核时间？"
+        ]
+      },
+      {
+        "id": "season",
+        "track": "roleB",
+        "label": "适应系列开发节点",
+        "summary": "想清外部面料、商品方向和设计的等待。",
+        "interviewQuestions": [
+          "是否参与上新前的跨部门评审？"
+        ]
+      },
+      {
+        "id": "tradeoff",
+        "track": "roleB",
+        "label": "接受设计需反复协调",
+        "summary": "评估造型要求变化和样衣反馈产生的返工。",
+        "interviewQuestions": [
+          "改方向后谁决定优先改哪款？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "发版前谁复核纸样、样衣号、尺码组及布料条件？",
+      "设计方向变化后，改版意见最终写进哪份表？"
+    ],
+    "crossTrackNote": "对结构和造型都感兴趣，可以从样衣开发交叉岗判断。看能否参与实际试版和一次完整的款式评审。",
+    "offlinePrintHint": "打印用演练样衣号和样例尺寸，记下一轮可查看的版片或设计交付。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "用三十天做结构试版档案或款式设计档案",
+    "summary": "参照公开职业及工具文档，使用练习尺码与样例面料资料。每周摆出一个独立、可互查的作品。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "织物与服装制版工",
+        "badge": "版房技术",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "做一页示意外套版片图，标净样、缝份、拼点及对称关系，用合成规格验算。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "交三个尺码的放码记录，指出同部位的尺寸增量并说明哪处设为零。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "给一个纸面拼合差异写结构候选方案，标一处原因未知和试穿需要检查的动作。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交试版包与排料示意，含版号、各片身份、尺寸条件和两次评审记录。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "时装设计师",
+        "badge": "产品设计",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "以一种自拟穿着场景做两张款式图，写使用动作、用户需求和构图要求。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "为两种面料写颜色、手感、活动性和成本的比较卡，保留未知技术参数。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一张样衣规格表，把四个必须保留的款式特征和可改区分开。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交系列款式的一页评审和修订意见，注明哪些试装状态支持决定而哪些还缺证。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：抬手前后的缺口，谁复核什么",
+    "summary": "任选一轨，约五分钟用演练尺寸和试穿状态写记录。不用实际面料、真人或制版设备。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "服装制版师2019年版标准全文",
+        "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f3f490a0c.pdf#page=5",
+        "note": "PDF 第 5 页，1.2 职业编码 6-05-01-01，1.3 职业定义，1.4 技能等级；第 3 章为工作要求。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "人社职业技能标准把操作专用工具或软件制作版型列入服装制版师工作。下面的尺码、动作、版本和权限都是模拟，不提供制衣标准尺寸。"
+      },
+      {
+        "text": "\n\n外套样衣 J6 用纸样 V1，目标抬手高度九十厘米，实测只能到八十四厘米。静止时肩线符合款式要求，抬手时腋下紧。新版试片 V2 尚未复试，同一面料批次的回弹结果未知；设计要求维持原肩部轮廓。"
+      },
+      {
+        "text": "\n\n版房技术负责人复核试版方案，获授权样衣人员实施复试；设计负责人复核肩部轮廓。技术与设计均确认达标后，产品负责人方可批准放行。现在试版待证。"
+      }
+    ],
+    "taskA": {
+      "title": "制版轨 · 结构差异卡",
+      "instruction": "算动作差，列准备复核的版片拼合位置、需要补证的条件及当前放行状态。"
+    },
+    "taskB": {
+      "title": "设计轨 · 试穿评审意见",
+      "instruction": "也算动作差；写必须保留的外观、复试动作和面料条件，并注明谁能批准。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：J6 的 V1 目标九十厘米、实测八十四厘米，差六厘米；静止肩线达标，抬手腋下紧。",
+      "共用：V2 未复试，面料回弹未知，保留原肩部廓形及试版待证。",
+      "A轨：制版写袖窿与袖片拼合点，交版房技术负责人复核，复试由获授权样衣人员实施。",
+      "A轨：技术与设计都确认达标才由产品负责人批放行。",
+      "B轨：设计写同一抬手指标、肩部廓形和回弹证据，交设计负责人复核外观。",
+      "B轨：需由获授权样衣人员实施复试；技术与设计均确认达标后，产品负责人方可批准放行。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "J6 的 V1 抬手八十四厘米，离九十厘米目标差六厘米。静止肩线达标，抬手腋下紧。V2 尚未复试，面料回弹未知，保留原肩部廓形，当前试版待证。标出袖窿与袖片的拼合点，交版房技术负责人，获授权样衣人员复试。技术、设计均确认达标后才由产品负责人批准放行。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "J6 的 V1 静止肩线达标，抬手腋下紧，八十四厘米距目标九十厘米差六厘米。V2 未复试，面料回弹未知，试版待证。保留原肩部廓形，把同样抬手指标和面料证据列为复试项，获授权样衣人员实施，设计负责人复核外观。技术和设计都确认达标后，产品负责人方可放行。"
+  },
+  "tools": {
+    "title": "按现在的求职问题选工具",
+    "summary": "跟随你正关注的样衣、造型或入行条件选一项。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在定方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "梳理精确制作、款式构思、材料处理和展示相关兴趣。",
+        "purposeHint": "先辨认想反复做的任务。",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "对照工作条件",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "费马职业测试",
+        "description": "对照制版返工、设计评审和开发周期的适合度。",
+        "purposeHint": "核对自己能接受的工作方式。",
+        "ctaLabel": "探索工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "备选不止这两个",
+        "meta": "双岗对比",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "还可把样衣工、产品开发或服装工艺岗放到另一组对照。",
+        "purposeHint": "把还在犹豫的两个职业放回同一张表。",
+        "ctaLabel": "换一组职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备下一次面试",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "职业兴趣探索工作表",
+        "description": "记录一个想核实的样衣归口、作品要求或工作节奏。",
+        "purposeHint": "留下一项要核对的证据或提问。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "织物与服装制版工",
+        "href": "/zh/career/jobs/fabric-and-apparel-patternmakers"
+      },
+      {
+        "label": "时装设计师",
+        "href": "/zh/career/jobs/fashion-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "服装版师和时装设计师都要看样衣，怎么看出分工？",
+      "answer": "制版的证据是版片和动作怎么落实到尺寸与结构；设计的证据是廓形、面料和用途能否实现。看岗位的最终验收是版片、规格还是产品表现。"
+    },
+    {
+      "id": "shoulder",
+      "question": "抬手紧就该放宽肩线吗？",
+      "answer": "先核紧绷位置、动作、纸样版本和面料条件。肩线外观若有约束，制版和设计可分别提出试版与复试要求，先确认是否还有证据欠缺。"
+    },
+    {
+      "id": "training",
+      "question": "服装制版师技能证书就是岗位准入吗？",
+      "answer": "技能标准支持分级评价，招聘可参考相应能力和作品。雇主是否要求证书、学历和品类经验要查岗位，企业确定谁能发版。"
+    },
+    {
+      "id": "pay",
+      "question": "两个岗位的计件和项目奖怎么比较？",
+      "answer": "固定薪、按款或质量绩效、设计项目奖、样衣节点和返工补偿分开，具体固浮比以书面 Offer 为准。核独立交版或主导款式是否计入定级，避开只描线或只抄色卡。策马样本只列资深版师的发薪月数，设计岗年薪待核。同城同级统一全年发薪月数，加入旺季工时、样衣项目的奖励兑现和自付成本。"
+    },
+    {
+      "id": "auto",
+      "question": "2026 年服装 CAD 和 AI 能替代样衣核对吗？",
+      "answer": "CLO 官方示例说明制版工具可按测量记录编辑版片，部分起版功能可给初稿。面料表现、实物活动性、目标廓形和量产交付仍需按团队流程复核。"
+    },
+    {
+      "id": "learn",
+      "question": "做设计还需要懂结构吗？",
+      "answer": "需要理解结构对廓形、动作与成本的影响，深度取决于分工。能把想保留的轮廓和要通过的动作写进规格，比单独说明用过软件更方便别人复核。"
+    },
+    {
+      "id": "move",
+      "question": "从制版转设计要准备什么？",
+      "answer": "保留一份可回查的结构和试版记录作底，再补款式图、目标使用场景、面料与造型取舍，形成同一小系列中的两三个设计选择。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "设计、版房与雇主样本",
+      "links": [
+        {
+          "label": "湖北策马服装实业招聘",
+          "href": "https://fashion.wtu.edu.cn/info/1069/17581.htm",
+          "note": "2026-05-14 公告“资深版师”“服装设计师”两岗位的薪资待遇与任职要求。前者 8,000–15,000 元/月、12 薪；后者 7,000–10,000 元/月，未列发薪月数。"
+        },
+        {
+          "label": "蕉内产品设计助理招聘",
+          "href": "https://www.scfai.edu.cn/xsc/info/1015/21612.htm",
+          "note": "2027 届，第 6 项产品设计助理，本科相关专业与成衣品类样本。"
+        },
+        {
+          "label": "潍坊市进出口有限公司服装制版师招聘",
+          "href": "https://jobs.tiangong.edu.cn/correcruit/content/id/54305.html",
+          "note": "本科在学、配合设计改版与样衣。"
+        },
+        {
+          "label": "旷达科技服装设计师招聘",
+          "href": "https://jobs.tiangong.edu.cn/correcruit/content/id/56655.html",
+          "note": "2026 年秋，工艺单、试装、改版及与版师对接，限具名样本。"
+        },
+        {
+          "label": "泉州职业技术大学刊载艾德服饰招聘",
+          "href": "https://www.qvtu.edu.cn/sam/info/1002/2487.htm",
+          "note": "2026-04-27，泳装和运动面料下的版师与设计雇主案例。"
+        },
+        {
+          "label": "浙江理工大学就业网制版岗位",
+          "href": "https://jyb.zstu.edu.cn/job/view/id/472346",
+          "note": "服装制版师校招，专业包括服装设计与工程等。"
+        },
+        {
+          "label": "O*NET 织物与服装制版工任务",
+          "href": "https://www.onetonline.org/link/summary/51-6092.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        },
+        {
+          "label": "O*NET 时装设计师任务",
+          "href": "https://www.onetonline.org/link/summary/27-1022.00#Tasks",
+          "note": "美国职业任务旁证，仅用于分工。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "统计、职业技能和服装培养",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表 2 和表 5 同年分行业及非私营、私营，表 7 规上宽岗位组。"
+        },
+        {
+          "label": "人社部服装制版师国家职业技能标准",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2019-11-28/232698.shtml",
+          "note": "2019 年版，职业编码 6-05-01-01，职业定义、技能等级和制版工作。"
+        },
+        {
+          "label": "服装制版师2019年版标准全文",
+          "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f3f490a0c.pdf#page=5",
+          "note": "PDF 第 5 页，1.2 职业编码 6-05-01-01，1.3 职业定义，1.4 技能等级；第 3 章为工作要求。"
+        },
+        {
+          "label": "上海中侨职业技术大学服装设计与工艺",
+          "href": "https://www.shzv.edu.cn/zs/info/news-16001.html",
+          "note": "2026 年高职专业介绍，成衣结构、服装 CAD、立体裁剪及岗位方向。"
+        },
+        {
+          "label": "广东省技师学院服装制版师认定",
+          "href": "https://www.gdpt.edu.cn/a_32/2248",
+          "note": "面向该学院毕业班，技能等级认定具体的教学安排。"
+        },
+        {
+          "label": "江苏工程职院服装设计与工艺专业",
+          "href": "https://frgcxy.jcet.edu.cn/info/1031/19142.htm",
+          "note": "针织与服装版型分支的培养及课程，限本校专业。"
+        },
+        {
+          "label": "劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "第十七条列工作时间、劳动报酬等必备条款。"
+        },
+        {
+          "label": "劳动法计件报酬条款",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_d9aa750028b14b99a776cb93726a360d.html",
+          "note": "第三十七条计件劳动定额和报酬，劳动关系按适用法律。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "服装号型、制版工具与样衣",
+      "links": [
+        {
+          "label": "CLO 官方试穿记录与版片修改示例",
+          "href": "https://www.clo3d.com/explore/how-ai-turns-fit-notes-into-pattern-edits-clo",
+          "note": "按 Pattern Drafter 版片与普通 2D 版片分工具，改后重新模拟。"
+        },
+        {
+          "label": "国家标准《服装号型 男子》题录",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=EC87D6B2262ABDCFD055989D2C9DCC9F&refer=outter",
+          "note": "GB/T 1335.1-2008；题录支持号型标准和适用对象，练习数字为模拟。"
+        },
+        {
+          "label": "国家标准《服装号型 女子》题录",
+          "href": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=220299CC07916ACAB86D71CB568BE36E",
+          "note": "GB/T 1335.2-2008 现行题录，限号型与适用对象。"
+        }
+      ]
+    }
+  ]
+}

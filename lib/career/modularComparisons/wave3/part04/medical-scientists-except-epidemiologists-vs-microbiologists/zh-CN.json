@@ -1,0 +1,568 @@
+{
+  "pairId": "medical-scientists-except-epidemiologists-vs-microbiologists",
+  "locale": "zh-CN",
+  "title": "医学科学家 vs 微生物学家：四周结果与一周质量摘要，能写成同一句结论吗",
+  "shortTitle": "医学科学家 vs 微生物学家",
+  "description": "医学科学家核终点与随访范围，食品质量方向的微生物学家核批次摘要与文件版本。比较研究交付、授权、就业门槛和薪酬。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一张四周随访表配了一张第一周的食品质量摘要，两张都细致，却不能合成一个四周的解释。医学科学家先确认终点和参与者范围，负责食品质量材料的微生物学家先确认批次与文件覆盖。本页医学科学家不含流行病学家，微生物一侧以食品文书研究为例。两者都研究证据，但手里的分母和批准用途未必对应。",
+    "roleA": {
+      "badgeTitle": "医学科学家",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "医学研究、临床科研方法、健康研究项目",
+      "keywords": "研究终点、伦理审查、随访时间窗、研究摘要"
+    },
+    "roleB": {
+      "badgeTitle": "微生物学家",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "微生物学家的食品质量与公开资料研究方向",
+      "keywords": "批号、版本日志、样本覆盖、质量复核、证据适用"
+    },
+    "interviewBoundaryTitle": "面试时，把权限问具体",
+    "interviewBoundaryQuestions": [
+      "这里做的是健康研究问题与方案，还是阶段数据复核？我会负责终点和口径选择，还是只执行已经批准的计划？",
+      "微生物岗位交给研究组的是证据解释、质量文书，还是依法承担正式报告？跨批次、跨版本的限制写到哪里，由谁确认？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字码可帮助辨认工作兴趣，岗位胜任和授权还要看证据、经验与单位分工。"
+  },
+  "topology": {
+    "title": "把两份摘要的分母写在图标题里",
+    "summary": "医学科学家的终点对应已定义的人群与随访窗口。食品质量文件的批号、覆盖和版本回答另一类问题。它们可以并列推进，存在联结时要先确认授权与可比证据。",
+    "ariaLabel": "医学科学家和微生物学家两条工作链",
+    "leftZoneTitle": "医学科学家",
+    "leftSteps": [
+      {
+        "title": "确定研究问题",
+        "detail": "方案写终点、纳入、随访时间窗和退出或缺记录的定义。不能只因后期有一张表而改变问题。"
+      },
+      {
+        "title": "核审查与适用范围",
+        "detail": "把研究方案和伦理回执对版，确认是当前版本，跨机构使用时看适用协议。"
+      },
+      {
+        "title": "交研究摘要",
+        "detail": "分别写已收资料、覆盖多少、缺项及适用人群。报告里的解释只跟能对回的证据。"
+      }
+    ],
+    "centerZoneTitle": "共同交付：一页多来源研究汇报",
+    "upperBridge": {
+      "title": "研究组交可解释的人群范围",
+      "line1": "写终点、设计与时间窗口",
+      "line2": "标清不可作单独决策的结论"
+    },
+    "lowerBridge": {
+      "title": "食品质量组交已核批次范围",
+      "line1": "给版本、批号和已经复核的报告类型",
+      "line2": "保留超出摘要的待核条目"
+    },
+    "rightZoneTitle": "微生物学家",
+    "rightSteps": [
+      {
+        "title": "确定文书是哪一批",
+        "detail": "读取已有的批号台账、合规标识与报告适用标准版本。研究解释可围绕公开文件展开。"
+      },
+      {
+        "title": "按覆盖出说明",
+        "detail": "明确哪些批次、哪一周、这一字段的来源。同期汇总不等于同一批，更不能补出不存在的对应关系。"
+      },
+      {
+        "title": "正本与发布权限分开",
+        "detail": "研究者向项目组提交证据说明，质量负责人确认材料用途。正式法定报告与出厂判断由相关主体负责。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "从选题到审稿比较两条研究路径",
+    "summary": "关键不是谁报告更多，而是各自需交出哪份可追溯材料。默认五行先看作品、工具、批准、环境及协作节奏。",
+    "roleAColumn": "医学科学家",
+    "roleBColumn": "微生物学家",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起延伸对照",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "defaultVisible": true,
+        "dimension": "交付物",
+        "roleA": "按研究方案形成终点定义、项目阶段说明、研究数据口径和研究报告。最有用的段落说清能回答的健康问题及证据限制。",
+        "roleB": "形成公开资料综述、食品质量文件说明、批次与版本的对照表。研究者应解释引用范围，把不在摘要里的批号留下未知。"
+      },
+      {
+        "id": "comparison-2",
+        "defaultVisible": true,
+        "dimension": "一线工具与材料",
+        "roleA": "研究方案、数据字典、伦理审查、随访台账及版本日志。把资料获得方式、状态和分析版本放入同一索引。",
+        "roleB": "国家食品安全标准目录、批号追溯、公开质量文件和质量复核单。报告标题重复时用版本记录、批号及签章件分辨。"
+      },
+      {
+        "id": "comparison-3",
+        "defaultVisible": true,
+        "dimension": "权限和签审",
+        "roleA": "研究人员准备或提交方案，伦理委员会决定有关审查事项；实际处理与发布按批准范围和机构制度。科研岗位不自动取得临床诊疗权限。",
+        "roleB": "角色可解释已有研究和质量资料。对适用食品安全法的机构检验，认证、指定检验人和签章按责任体系核，企业放行仍分开。"
+      },
+      {
+        "id": "comparison-4",
+        "defaultVisible": true,
+        "dimension": "真实环境与劝退代价",
+        "roleA": "研究结论可能因随访遗漏、审核变更或跨机构迟报要重写。若不愿处理多轮等待和文字反馈，不能只看发表机会。",
+        "roleB": "解释食品质量材料要重复查同批、同版本和来源批准。同名文件在多个单位流转时会花精力追旧档，着急交决定容易遗漏限制。"
+      },
+      {
+        "id": "comparison-5",
+        "defaultVisible": true,
+        "dimension": "协作与节奏",
+        "roleA": "方案、研究协作、复核及报告依里程碑推进。遇到须审查变更时，新分析等正式意见再启动。",
+        "roleB": "科研档案可按阶段更新，食品质量支持可按批次、供方与审阅窗口推进。问岗位要承担文件复核还是独立研究。"
+      },
+      {
+        "id": "comparison-6",
+        "defaultVisible": false,
+        "dimension": "机构与去向",
+        "roleA": "可在高校、医疗卫生机构和研究服务团队找到不同分工。以北大临床医学高等研究院招聘说明研究、统计、数据支持可以拆分，不能推广频率。",
+        "roleB": "高校食品微生物教研的成果可包括课程和研究。上海理工大学食品质量与安全系曾公开招这类岗位，同时承担本科与研究生教学和食品微生物研究。食品企业质量研究与食品合规岗位另看批号和文书追溯。"
+      },
+      {
+        "id": "comparison-7",
+        "defaultVisible": false,
+        "dimension": "入行分水岭",
+        "roleA": "医学科研岗位看学科、成果、设计独立性和沟通能力。试读一个公开伦理材料，能展示如何核报告范围。",
+        "roleB": "上述教研岗位要求食品、生物、预防医学等相关专业博士，不能推广到企业。做食品质量方向的作品可用合成批号和审核状态示范如何解释证据覆盖，按目标岗核培训、学历和记录经验。"
+      },
+      {
+        "id": "comparison-8",
+        "defaultVisible": false,
+        "dimension": "转岗如何补",
+        "roleA": "从质量方向可带走严格的版本意识，还要补研究对象、终点、伦理和如何向团队解释设计限制。",
+        "roleB": "从医学研究可带来综述、复核和项目沟通，再学食品文件的批号、有效版本与正式报告边界。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "季度汇报要接一张只覆盖首周的摘要",
+    "summary": "模拟某机构准备一页合作汇报。医学项目的汇总四周都出过状态，食品组的质量摘要目前只有第一周。主管要求把两份材料并列，并核能否共享。",
+    "triggerLabel": "情境起点：",
+    "triggerBody": "研究数据的周窗与质量文书的版本写在各自文件里。两组只有纸面概要，无参与者和批号的一对一证据。",
+    "triggerCaveat": "所有数字只是文书覆盖率，不涉及疾病、诊疗、试验条件或任何处理。",
+    "rows": [
+      {
+        "roleLabel": "医学科学家",
+        "tone": "roleA",
+        "stage": "研究线明确当期终点",
+        "verifiedFacts": "批准版本描述哪项随访指标会进汇报。",
+        "openGaps": "各周可见份数不同，无法推出失访者结果。",
+        "actionAndApproval": "研究者起草范围说明，主要研究者按批准方案核口径，授权文稿员回填。"
+      },
+      {
+        "roleLabel": "微生物学家",
+        "tone": "roleB",
+        "stage": "食品线核批号与范围",
+        "verifiedFacts": "有一张首周的质量复核摘要，列明已具文件的条目。",
+        "openGaps": "后三周与其是否可比未知。",
+        "actionAndApproval": "微生物学家给出处和局限，质量负责人核同意用的范围，文控人员登记。"
+      },
+      {
+        "roleLabel": "医学科学家",
+        "tone": "roleA",
+        "stage": "记录交集仍未知",
+        "verifiedFacts": "周窗有交集但资料对象不同。",
+        "openGaps": "没有可用的同一单位对应和跨周证据。",
+        "actionAndApproval": "医学研究员保留不可合并意见，涉及新增用途的资料按机构流程另报。"
+      },
+      {
+        "roleLabel": "微生物学家",
+        "tone": "roleB",
+        "stage": "分开出稿与签章",
+        "verifiedFacts": "两组各自的原始文书可作为说明。",
+        "openGaps": "联合汇报无需代替任何法定报告或正式发布。",
+        "actionAndApproval": "研究负责人和质量负责人分别确认允许使用的材料，经办人按授权发内部稿。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "能在同一页出现，不等于能做关联",
+    "recoveryAcceptanceCriteria": "两张图各自写分母、单位、时间、审批状态与读者用途。有相同文书时也不跨对象合并。只有举得出获准且同口径的配对信息，才另谈合并分析是否可行。",
+    "defenseLayerNote": "临时需要给其他部门看时，可以用已批准的最少字段达成沟通。原始身份、受控材料和不在已批准使用范围的内容不取用。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与岗位准入",
+    "summary": "研究团队给岗位报酬与行业样本的统计并不等价。先读不同职能的合同，再看名义相同的钱何时拿到。",
+    "salaryHeading": "不同行业、项目津贴和定级可否比较",
+    "salaryBody": "国家统计局 2025 年全国城镇单位就业人员年平均工资是全国行业门类与单位类型的代理，不能当医学科学家或微生物学家的单岗数字。两岗同在科研与技术服务业等同门类同类型时只看到一套数，没有两套职业工资。行业表同年、同全国市场、人民币年均也不能直接相减为双岗差。\n\n医学科研可拆固定薪、合同确定津贴与阶段项目奖；食品质量或研究岗可拆固定薪、年度或批次绩效与现场津贴。高校和企业的合同期限、项目失败后的浮动处理、专业岗位等级安排未必相同，按书面 Offer 确认比例和条件。\n\n同城同级比较税前保证年额、试用期、项目奖励的兑现日及最低保证。食品岗另列到厂交通和旺季补偿，医学研究另列经费期限和跨院协调成本。需要自己先垫的差旅另放一行，固定收入不要混入未来未获批津贴。",
+    "certs": [
+      {
+        "name": "医学研究的伦理审查",
+        "officialScope": "公开公报说明涉及人的医学研究初始材料和修改送审，以及机构合作使用数据的范围。",
+        "workplaceBoundary": "这是项目审批和单位责任，和研究员的受聘学历、职称不是一个层级；也不发放个人临床诊疗权限。",
+        "verificationTips": "向用人组问项目属于哪类、哪些批准涵盖你所接手的工作，核对应版本回执。",
+        "officialLinks": [
+          {
+            "label": "涉及人的生命科学和医学研究伦理审查办法",
+            "href": "https://www.nhc.gov.cn/bgt/c100257/202305/c4ffbee411f84edb83b8e19681d9882c/files/1733795771237_39944.pdf#page=29",
+            "note": "初审、变更和资料用途适用条件。"
+          }
+        ]
+      },
+      {
+        "name": "食品检验资质和检验人责任",
+        "officialScope": "食品安全法规定适用场景的机构资质认定、指定检验人及签章，以及企业出厂记录义务。",
+        "workplaceBoundary": "食品企业研究、文件解释和机构出具法定报告各有主体；研究岗位头衔不能直接获取出厂批准权。",
+        "verificationTips": "核目标岗属于研究、质量或法定检验，问机构权限和个人日常交付。",
+        "officialLinks": [
+          {
+            "label": "中华人民共和国食品安全法",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6bff4ef87291497fa72949e1fc88efb5.html",
+            "note": "第51–52及84–86条，记录、签章与生产责任。"
+          }
+        ]
+      },
+      {
+        "name": "食品质量相邻岗位能力",
+        "officialScope": "公开招聘有要求读适用标准、追溯和写复核材料的岗位实例。",
+        "workplaceBoundary": "这只是目标雇主的学历或从业能力筛选，不是对所有微生物研究者的统一资格。",
+        "verificationTips": "拿一份目标岗位介绍，区分研究问题、自有企业质量治理与第三方审核。",
+        "officialLinks": [
+          {
+            "label": "食品质量审核岗位招聘样本",
+            "href": "https://food.nwsuaf.edu.cn/zhdt/jyxx/2be6f1775f1349938e53af74a931a6e4.htm",
+            "note": "相邻食品审核的工作要求，不能外推。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用书面条件核对这份岗位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "项目付款日",
+        "question": "项目、发文、奖金和聘期分别由谁确认，延期后如何处理？"
+      },
+      {
+        "label": "岗位级别",
+        "question": "组织把课题设计、共同分析、正式文书签审或质量复核的哪项计入级别？"
+      },
+      {
+        "label": "附带成本",
+        "question": "跨院协作与跨厂区核件怎样算工时，差旅、现场补偿及调休从哪里查？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想练的技能，与你能接受的工作条件",
+    "summary": "先核是否能讲清一份材料适用哪条证据线，再问自己承受不承受真实环境。",
+    "skillsHeading": "核对能否做出交付",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "定义终点",
+        "summary": "读得出指标、目标人群和时间点彼此的关系。",
+        "interviewQuestions": [
+          "项目是否让新人参与方案？",
+          "录用先看哪种作品？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "label": "解释文书覆盖",
+        "summary": "不把批号相似、周窗相同当成来源同一。",
+        "interviewQuestions": [
+          "谁维护版本记录？",
+          "报告归档怎么确认材料齐？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "label": "写清限制",
+        "summary": "让下一位读者知道哪句话不能从现有证据得出。",
+        "interviewQuestions": [
+          "最难审阅的是哪个口径？",
+          "遇到批准范围不清谁帮忙核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "核对工作方式与代价",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "审阅周期",
+        "summary": "科研关注稿件和审批，质量关注批次和归档。",
+        "interviewQuestions": [
+          "季度如何排？",
+          "多个项目并行优先处理什么？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "label": "线下沟通",
+        "summary": "研究需要跨团队资料沟通时，企业质量可能要关注工点；频率看岗位。",
+        "interviewQuestions": [
+          "到场要求怎样？",
+          "有否固定复核时间？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "label": "权限约束",
+        "summary": "能看到汇总不一定能拿到原始或获准共享。",
+        "interviewQuestions": [
+          "哪类字段对岗位开放？",
+          "谁能放行文书？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "两岗各自的第一份独立交付是什么？",
+      "这份证据到了其他部门，还需要谁确认用途？"
+    ],
+    "crossTrackNote": "想练可复核的记录，两条路线都可做纸面作品。技能证据和工作环境的实际偏好单独记。",
+    "offlinePrintHint": "把已有作品与待核的工作条件分别记下，便于看下一份岗位时对照。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟题：四周摘要和首周材料覆盖到哪",
+    "summary": "任选一轨做汇报脚注。题面只含文书计数，政策原件供核权限，不能从两个比例推因果。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "模拟 10 月汇报，时间为北京时间。研究组四周计划随访状态表 50 份，收齐 39 份、7 份仍可追件、4 份未获状态；仅有总体接收数，没给逐周数或个体结果。"
+      },
+      {
+        "text": "食品质量组第一周台账有 20 批，12 批有已复核摘要、5 批仅有初稿，3 批状态未核。后三周无汇总，批号与随访没有对应表。纸面只允许分别陈述覆盖。"
+      },
+      {
+        "text": "题设权限：主要研究者核研究汇报，授权文稿员执行；质量负责人确认食品资料范围，授权文控员登记；对外申请另走审批。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "涉及人的生命科学和医学研究伦理审查办法",
+        "href": "https://www.nhc.gov.cn/bgt/c100257/202305/c4ffbee411f84edb83b8e19681d9882c/files/1733795771237_39944.pdf#page=29",
+        "note": "查项目与数据用途。"
+      },
+      {
+        "label": "中华人民共和国食品安全法",
+        "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6bff4ef87291497fa72949e1fc88efb5.html",
+        "note": "查食品记录的责任范围。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨：研究汇报脚注",
+      "instruction": "给接收率、分母与时间，写两类欠项及不能推导的结论，列谁复核谁登记。"
+    },
+    "taskB": {
+      "title": "B轨：食品文书脚注",
+      "instruction": "给首周复核覆盖率和另外两种状态，说明后三周及与随访之间的限制，列谁确认谁登记。"
+    },
+    "rubricTitle": "做完后检查每轨四项",
+    "rubricPassRule": "任选一轨，通过两项共用检查及所选轨两项。",
+    "rubricItems": [
+      "共用：写模拟 10 月北京时间及统计对象、单位和分母。",
+      "共用：区分未知与已知，写审批人和获授权经办。",
+      "A轨：39/50 为 78%，分开七份待追、四份未知。",
+      "A轨：没有逐周或个体结果，不能和食品证据成对推结论。",
+      "B轨：12/20 为 60%，五批初稿、三批待核。",
+      "B轨：只覆盖首周，后三周和与随访对应关系未知。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "模拟10月京时，四周计划50份状态表，39份收齐即78%，7份待追、4份未知。未给逐周分布和个体结果，也无与食品批号的对应，不能解释两个序列的关系。主要研究者核研究脚注，授权文稿员登记，外发另审批。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "模拟10月京时第一周，20批中12批已有复核摘要，占60%；5批只有初稿，3批待核。后三周没有汇总，批号与随访无对应证据。质量负责人确认可用范围，授权文控员登记，脚注不用于对外作正式质量结论。"
+  },
+  "tools": {
+    "title": "按眼下卡住的问题继续",
+    "summary": "更偏研究问题、证据核查还是质量闭环，可在职业探索前先分清。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "看看自己想做什么",
+        "ctaLabel": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "description": "辨认设计、分析、归档活动各自的兴趣。",
+        "purposeHint": "方向未定时摸底。"
+      },
+      {
+        "id": "career94",
+        "badge": "已挑出方向",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "对照工作方式和条件",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "description": "把研究等待和批次复核的真实条件放在一起比。",
+        "purposeHint": "准备投递时使用。"
+      },
+      {
+        "id": "c1",
+        "badge": "名单还有第三岗",
+        "meta": "职业对比",
+        "tone": "roleA",
+        "title": "换一对职业继续看",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare",
+        "description": "可换成临床检验或统计相邻岗进一步选择。",
+        "purposeHint": "还有第三方向时使用。"
+      },
+      {
+        "id": "c2",
+        "badge": "准备聊具体岗位",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "留下可用的面试记录",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "description": "记录课题审批、批次证据与岗位签批各归何人。",
+        "purposeHint": "要面试时使用。"
+      }
+    ],
+    "profileLinksLabel": "回看这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "医学科学家",
+        "href": "/zh/career/jobs/medical-scientists-except-epidemiologists"
+      },
+      {
+        "label": "微生物学家",
+        "href": "/zh/career/jobs/microbiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision-1",
+      "question": "四周随访和首周质量数据能放一张图吗？",
+      "answer": "可在同一页并列并分别注明时间、对象和分母。有足够同口径关系证据时，才可能提出联合比较。只给首周质量摘要不能解释后三周变化。"
+    },
+    {
+      "id": "decision-2",
+      "question": "医学科研和食品质量方向怎么比薪酬？",
+      "answer": "先拆底薪、项目津贴和绩效，或企业固定薪、质量绩效和驻点补偿，固浮按书面 Offer。定级可查独立设计、证据复核深度及参与审批责任。只有抄文书无法接触研究问题或批号复查的工作，不利于积累核心交付。同城同级比较保底年额、试用、驻点和奖励结算日。"
+    },
+    {
+      "id": "decision-3",
+      "question": "研究伦理批复能替代食品材料复核吗？",
+      "answer": "各有作用范围。伦理审批核适用的人体研究项目和数据用途，食品报告要追已准用的文件与批次。遇到跨机构共享还要对齐协议和权限。"
+    },
+    {
+      "id": "decision-4",
+      "question": "2026 年自动化可帮哪些证据工作？",
+      "answer": "Excel 的 COUNTIF 能按给定状态计数，文控工具可按版本标识提示缺件。经批准文本工具可帮整理公开或合成摘要。是否同一批、同一窗口、同一分母及有权使用，仍要由人核回凭证。"
+    },
+    {
+      "id": "decision-5",
+      "question": "同样学过生物或医学，如何解释两岗的求职作品？",
+      "answer": "医学侧展示获准问题的设计与局限，食品质量侧展示批次范围和文件版本。可用同一份模拟时间结构做两个作品，用不同评审界限展示迁移能力。"
+    },
+    {
+      "id": "decision-6",
+      "question": "做食品方向一定是生产一线吗？",
+      "answer": "看单位把工作放在哪条链。有的招聘要独立汇总公开资料或解释质量文书，有的要求审阅供方并到场。有“微生物”字样并不能确定工作现场和负责范围。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "china-mainland",
+      "title": "中国大陆原始资料与适用范围",
+      "links": [
+        {
+          "label": "涉及人的生命科学和医学研究伦理审查办法",
+          "href": "https://www.nhc.gov.cn/bgt/c100257/202305/c4ffbee411f84edb83b8e19681d9882c/files/1733795771237_39944.pdf#page=29",
+          "note": "初审、变更和资料用途适用条件。"
+        },
+        {
+          "label": "中华人民共和国食品安全法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6bff4ef87291497fa72949e1fc88efb5.html",
+          "note": "第51–52及84–86条，记录、签章与生产责任。"
+        },
+        {
+          "label": "食品质量审核岗位招聘样本",
+          "href": "https://food.nwsuaf.edu.cn/zhdt/jyxx/2be6f1775f1349938e53af74a931a6e4.htm",
+          "note": "相邻食品审核的工作要求，不能外推。"
+        },
+        {
+          "label": "北大临床医学高等研究院招聘",
+          "href": "https://rsc.bjmu.edu.cn/rczp/jfxz/fe1cfdefffc840038c0676a59376692e.htm",
+          "note": "2026 岗位分工示例。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "行业代理。"
+        },
+        {
+          "label": "Microsoft Excel COUNTIF 官方帮助",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/use-the-countif-function-in-microsoft-excel",
+          "note": "按给定状态计数。"
+        },
+        {
+          "label": "上海理工大学食品质量与安全系教研招聘",
+          "href": "https://rc.usst.edu.cn/2026/0506/c8947a361041/page.htm",
+          "note": "岗位性质、食品微生物方向、教学科研职责和博士学位要求。仅为一个雇主的在源样本，不外推。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天纸面作品",
+    "title": "四周练两条证据说明",
+    "summary": "只从公开审查规定、食品文件治理和自己合成的材料练文书；验收不要求真人资料或生物材料。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "医学科学家",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "写一页健康研究问题，定终点、四周窗口和分母，按伦理公报列提交与批准。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "做随访摘要覆盖表，设已收、待追和未知三类，使他人能按状态复算。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做研究方案前后差异索引，标变更申请和回复所对应的版次，不延用旧回执。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "写双来源汇报，核两组没有共同单位时哪三句话应删，另写可读的限制段。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "微生物学家",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "做食品文书目录，给合成批号配摘要、正式报告标记与出处。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "做标准版本卡，以目录的适用范围为基准，记录被替代版和当前版，不收录操作性内容。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做首周复核统计表并保留后三周未覆盖，另外展示未核与初稿如何区分。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做质量解释一页纸，限定使用范围、签审、执行与后仍要处理的缺件。"
+          }
+        ]
+      }
+    ]
+  }
+}

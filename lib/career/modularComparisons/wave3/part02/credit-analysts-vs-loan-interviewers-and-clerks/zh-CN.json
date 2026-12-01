@@ -1,0 +1,654 @@
+{
+  "pairId": "credit-analysts-vs-loan-interviewers-and-clerks",
+  "locale": "zh",
+  "title": "信用分析师 vs 贷款面签与信贷文员：六月流水缺了，谁补件，谁判断还得起？",
+  "description": "同一份贷款申请缺月又缺回执。比较信用分析与信贷文书的交接、权限、薪酬和入行证据，用五分钟写一份纸面回件。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "申请档案里有六份流水，细看两份都来自五月，偏偏一笔还款在六月到期。信用分析师得说明缺月怎样影响还款判断，贷款面签与信贷文员得把重复件、真正缺的附件和核验回执对上。",
+    "roleA": {
+      "badgeTitle": "信用分析师",
+      "riasecLabel": "霍兰德 CEI",
+      "aliases": "可检索信贷风险分析、授信审查；逐岗核岗位授权",
+      "keywords": "贷前调查、现金流、风险评价、审批权限"
+    },
+    "roleB": {
+      "badgeTitle": "贷款面签与信贷文员",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "可检索贷款受理、信贷文书与面签支持；按岗位核阶段",
+      "keywords": "身份确认、借款合同、附件索引、资料留痕"
+    },
+    "interviewBoundaryTitle": "投递前查清交接的上一步和下一步",
+    "interviewBoundaryQuestions": [
+      "缺关键月份时，分析岗能出截至当前的风险意见吗？退给哪个经办，下一次复核怎样认最新版？",
+      "文书岗会负责客户身份确认、签约见证或资料归档的哪一段？遇到重复件或缺回执，谁改清单、谁签收？"
+    ],
+    "riasecBoundaryNote": "本站六维向量前三和独立简码分别同为 CEI、CES。兴趣可以帮助选试做。胜任和授权要看作品证据与机构分工。"
+  },
+  "topology": {
+    "title": "从受理包到风险意见，再回补件",
+    "summary": "以中国大陆银行业金融机构的个人贷款为主线。资料可用、风险评价完成、授信获批和借款合同已签，分别有自己的证据。这里先追审批前的一次退补，再看批准后需要接回什么。",
+    "ariaLabel": "信用分析和信贷文书的六步工作和双向退补",
+    "leftZoneTitle": "信用分析｜评估偿债证据",
+    "leftSteps": [
+      {
+        "title": "读清单和凭据",
+        "detail": "确认借款用途、资料覆盖期间、金额单位与收入来源，分清材料已收到和内容已验证。"
+      },
+      {
+        "title": "写风险评价",
+        "detail": "把可核收入、支出与到期还款对在一个期间。写现有意见、失去的比较和补件原因。"
+      },
+      {
+        "title": "交授权流程",
+        "detail": "复核新增材料和差异，更新版本并送有权审批岗位。跟踪退件状态。"
+      }
+    ],
+    "centerZoneTitle": "一份申请编号，两次回件",
+    "upperBridge": {
+      "title": "文书把受理包送分析岗",
+      "line1": "附申请版本、核验状态与异常回执",
+      "line2": "索引按材料本身的月份和来源"
+    },
+    "lowerBridge": {
+      "title": "分析岗退回有理由的补件单",
+      "line1": "注明缺口怎样影响偿债证据",
+      "line2": "文书用新版回执回复并保留历史"
+    },
+    "rightZoneTitle": "贷款面签与信贷文书｜让档案可回查",
+    "rightSteps": [
+      {
+        "title": "受理并核字段",
+        "detail": "按业务授权核对申请字段及附件范围，标时间、材料版本、身份确认和签收状态。"
+      },
+      {
+        "title": "按编号退补",
+        "detail": "把重复、错期、缺签或待核写进附件索引，补件到后记录来源和收件状态，再回给分析岗。"
+      },
+      {
+        "title": "按流程签约与归档",
+        "detail": "批准后用获准文本安排签约环节，由相应签署人确认。对合同、签收和影像的对应关系留痕。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八项工作差异",
+    "summary": "先看交付、工具、工作代价、机构和谁有权限。展开三行看作品怎么准备、退补怎样发生和转岗补什么。",
+    "roleAColumn": "信用分析师",
+    "roleBColumn": "贷款面签与信贷文员",
+    "expandButtonLabel": "展开 3 行",
+    "collapseButtonLabel": "收起 3 行",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "核心交付物",
+        "roleA": "交财务或收支分析、偿债风险意见和待补项。审查人应能追到每个数字的原件、期间和口径，知道补件会改变哪条依据。",
+        "roleB": "交申请清单、附件索引、核验与异常回执。分清收到了几份、各覆盖哪期、哪份是重复件、哪个人或系统确认过。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "用 Excel 整理可核收支和到期表，按月聚合并留公式；用原件和附件索引交叉核对。数据缺月时保留标记，另列能复核的范围。",
+        "roleB": "用机构获准的受理、影像与档案系统核版次和签收状态。对允许处理的 PDF 可对比页内变化；身份或签署结果回获准流程核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "condition",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "工作有连续读账、集中赶报告和补件后重算。一个入账定义改动会影响多项汇总。有些岗位还要跟经办核现场调查记录和异常证据。",
+        "roleB": "工作有预约、顺序核件、接待和重复录入，也可能要在多个状态间回查。客户改期或影像不清会打断处理，周期按机构和产品安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主、业务类型与节点",
+        "roleA": "可看银行风险、授信审查、贷前分析团队。个人经营贷款和消费贷款读申请人的收支证据，公司流动资金贷款另看资金周转和期限。",
+        "roleB": "可看银行受理或信贷运营团队，分清柜面、集中运营、线上影像和面签支持。准备不同合同版本时，先核是否跨产品或渠道。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "权限与责任",
+        "roleA": "在授权分工下形成、提交并修订风险评价。个人贷款审批实行审贷分离和授权审批。批准、签合同和发放各走相应流程。",
+        "roleB": "核文件与流程状态，按要求移交或协助签约；本人或有权签署人完成签署。经办签收自己的工作，不代签借款人栏。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历、训练与转行门槛",
+        "roleA": "应聘时核目标岗位学历和财会能力要求。带一页有单位、期间、缺口和审批边界的风险说明，比只放图表更能展示职责。",
+        "roleB": "拿一套合成资料做前后两版索引，加工单号、版本、异常、接收人和时间。面试核岗位是否还含客户面谈及签约安排。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rework",
+        "dimension": "遇到错期和补件",
+        "roleA": "错期可能掩盖偿债高峰。保持原有观察范围，把新增文件的作用写在风险意见里，再更新受影响的数字和结论。",
+        "roleB": "逐件标重复或缺失，保留原上传记录，依法依流程取得新材料。让分析岗看到新清单和旧异常分别处于什么状态。",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "转岗时补哪份证据",
+        "roleA": "往信用审查深处走可练行业与账款周期；转到文书可带证据判断，补案件状态、合同版本和受理签收规则。",
+        "roleB": "转到信用分析可以带资料回查习惯，补现金流、到期债务和理由链；留在信贷运营可练异常升级、归档核查和流程质检。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一次退补怎样从面签支持回到分析岗",
+    "summary": "合成个人经营贷款 C31，题设要求一至六月共六个月资料。面签与信贷文员角色在这次交接只负责受理文书段。名为六月的文件内页仍是五月，征信授权签收状态为空。六月有一笔单月还款。",
+    "triggerLabel": "这次退补的触发点：",
+    "triggerBody": "原提交六份影像。附件索引映射到实际月份时只有五个月，签收栏也未确认。先保存 V1 的收件与重复记录，再由文书把核验状态、附件索引和异常回执交分析岗。",
+    "triggerCaveat": "编号、文档和职责是合成桌面示例。全案仍在贷前，征信授权回执与借款合同签署分别记录。实务中按贷款产品、机构流程和岗位授权执行。",
+    "rows": [
+      {
+        "stage": "文书先交受理包",
+        "roleLabel": "贷款面签与信贷文员",
+        "tone": "roleB",
+        "verifiedFacts": "C31 的 V1 有五个月有效月份，两件实际为五月。征信授权签收状态为空。",
+        "openGaps": "缺六月原始凭据，授权收妥与否要查原记录。",
+        "actionAndApproval": "交 V1 索引和异常回执，位置写到六月文件名、内页实际月份和空白字段。留原上传记录，状态保持待核。"
+      },
+      {
+        "stage": "分析岗出具退补单",
+        "roleLabel": "信用分析师",
+        "tone": "roleA",
+        "verifiedFacts": "收到 C31 V1 核验和异常回执。可描述前五个月，六月还款不能和前五月均入账直接比较。",
+        "openGaps": "待核六月入账、可用现金与到期还款相同期间的证据。",
+        "actionAndApproval": "把 C31 补件要求交文书岗，写明缺月影响，避免推断六月缺口；资料复核后形成新版意见给授权审批人。"
+      },
+      {
+        "stage": "文书回复并回交",
+        "roleLabel": "贷款面签与信贷文员",
+        "tone": "roleB",
+        "verifiedFacts": "收到 C31 分析补件单，确定须查六月凭据和征信授权签收。",
+        "openGaps": "尚未收到合格补件或签收凭据。",
+        "actionAndApproval": "回交 V2 受理回执，逐项标待补或待核，明确原件取用与收件责任。待材料到后按授权核验并登记。经办不代签，也不把签收标成通过。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什么时候可以把档案重新送分析",
+    "recoveryAcceptanceCriteria": "六月凭据的主体、期间、来源和索引对上，重复五月件仍可查。征信授权签收按机构规则查到凭据才更新。分析岗收到同编号新索引，能按相同期间重算并留旧版。审批由贷款人有权岗位决定，合同签署另按获准流程。",
+    "defenseLayerNote": "若只有资料索引改动、实质证据仍缺，分析意见继续标出缺口及影响。收件人可以确认收到，授信审批还在后续。"
+  },
+  "payAndCerts": {
+    "title": "工资怎么横比，证书和岗位授权怎么读",
+    "summary": "优先对比同城同级的银行岗位。名称中都带“信贷”时，仍要读风险职责、经办指标和合同主体。",
+    "salaryHeading": "行业年均与两份书面岗位条件",
+    "salaryBody": "国家统计局2025年表2，全国城镇非私营单位金融业税前年均211,164元，属同年同市场行业汇总。同门类没有两套岗位数字，不能相减。\n\n分析岗可按固定薪和审查绩效拆解，文书岗可看固定薪、流程质量绩效和适用的排班待遇。考核及固浮比例按各自书面录用条件和劳动合同确定。\n\n同城同级同用工先按合同薪资月份算保证年薪，绩效另列触发条件。把试用待遇、排班、加班补休、社保和交通成本放到同一年税前口径旁边逐项核对。",
+    "certs": [
+      {
+        "name": "银行业专业人员职业资格",
+        "officialScope": "国家职业资格目录中的水平评价类。初级和中级有不同报考条件，个人贷款科目与岗位任务可以对照。",
+        "workplaceBoundary": "是专业学习及单位定级可参考的证据。岗位是否要求、授信权限和面签职责回机构书面安排。",
+        "verificationTips": "用银行业协会当期简章核条件和科目，再核招聘是否把证书列为条件、偏好或入职后学习。",
+        "officialLinks": [
+          {
+            "label": "国家职业资格目录",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf#page=11",
+            "note": "银行业专业人员职业资格所在行，属水平评价。"
+          },
+          {
+            "label": "银行业专业人员职业资格考试报名简章",
+            "href": "https://www.china-cba.net/Uploads/ueditor/file/20260403/69cf6b7a0e083.pdf",
+            "note": "2026 年上半年初级与中级报名条件。"
+          }
+        ]
+      },
+      {
+        "name": "银行岗位授权与征信查询",
+        "officialScope": "贷款风险评价岗位与授权审批依贷款人制度。向征信机构查询个人信息依法核同意、用途及相关规定。",
+        "workplaceBoundary": "系统收件、核身份、查征信、审查和审批可以属于不同岗位。岗位名和培训记录各有边界。",
+        "verificationTips": "逐项确认可收件、核验、送审或查询哪些资料，申请记录由谁复核，后续从哪里回查。",
+        "officialLinks": [
+          {
+            "label": "个人贷款管理办法",
+            "href": "https://xy.xinji.gov.cn/article-details/zyzcfg/0814e822-3b79-44be-8e1c-07af50117b16",
+            "note": "辛集政府转载监管总局令 2024 年第 3 号全文，第十九至二十一条。"
+          },
+          {
+            "label": "征信业管理条例",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f06d5be45fcf464abe3fbdb9b2b3b37c.html",
+            "note": "第十八条，向征信机构查个人信息的书面同意、用途与法定例外。"
+          }
+        ]
+      },
+      {
+        "name": "当面签约、电子签名和经办权限",
+        "officialScope": "个人贷款按适用的签订方式留痕。按电子签名法满足条件的可靠电子签名具相应法律效力。",
+        "workplaceBoundary": "签约按产品和机构授权开展，经办只能记录自己履职的确认。法定或合同签署主体按适用流程签署。",
+        "verificationTips": "核所办产品是否要求当面、是否符合电子银行签订条件，以及经办身份确认、影像和签收范围。",
+        "officialLinks": [
+          {
+            "label": "个人贷款管理办法",
+            "href": "https://xy.xinji.gov.cn/article-details/zyzcfg/0814e822-3b79-44be-8e1c-07af50117b16",
+            "note": "金管总局令2024年第3号第二十六条，核当面签订、录音录像及适用的电子银行签订例外。"
+          },
+          {
+            "label": "中华人民共和国电子签名法",
+            "href": "https://ynca.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_a6ec461de9174d6b87ef092d15615652.html",
+            "note": "2019 年修正，第十三、十四条的可靠签名条件与效力。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把两类岗位的考核放在明处",
+    "interviewChecklistQuestions": [
+      {
+        "label": "信用分析",
+        "question": "独立写风险意见、复核复杂案件会影响定级吗？只做材料汇总的时间占多大？"
+      },
+      {
+        "label": "信贷文书",
+        "question": "会负责异常回执闭环和签约核验吗？经办量、错漏率、夜间或周末支持分别怎么计？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周自选作品",
+    "title": "搭一套能被回查的纸面档案",
+    "summary": "只用合成申请材料和公开字段练习。两轨可相互盲读，分别留一份能复算的风险稿和一份能追到来源的版本记录。",
+    "tracks": [
+      {
+        "id": "risk",
+        "title": "信用分析轨｜从原始记录写出风险理由",
+        "badge": "可复算",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "按公开个人贷款规则，自拟两套月度收支和义务。留时间、单位和出处，核读者能追到三笔数字。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "用同一虚拟申请画未来三个月到期图，写一项还款较集中的压力假设。列式并标哪些钱只是假设。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "另造一份公司经营样本，看应收账期、经营支出和现有融资。交一页观察，按企业报告与自拟行项目对照。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "给同学看前后两份材料，要求其圈出意见改变的证据。交一版更新说明和指向有权审批岗位的送审页。"
+          }
+        ]
+      },
+      {
+        "id": "files",
+        "title": "信贷文书轨｜从文件名追到业务状态",
+        "badge": "可回查",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "借公开流程字段，自拟受理索引，给每份附件标内容、期间、主体和编号。读者能按任一编号找到对应记录。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "自造一份身份确认进度和两个签收样例，分开申请资料、征信授权和借款合同。分别写状态、凭据和可核岗位。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "用自拟合同文本做版本对照卡，标两处变化由谁回查、哪份作废。用纸面模拟，经办只记录自己核对的环节。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "给同学一条退补意见，回交索引、旧异常和新回执。随机抽一项，能指到原版、核验人及下一手。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分别核能力和可接受的日常",
+    "summary": "技能栏要作品证据，条件栏要工作节奏。分别选你最想查的一项。",
+    "skillsHeading": "能交什么给下一环",
+    "skillsOptions": [
+      {
+        "id": "period",
+        "track": "roleA",
+        "label": "能复核同一期间的数据",
+        "summary": "用合成资料把收入、支出和到期还款各标期间。写出哪个数字漏了就会改变结论。",
+        "interviewQuestions": [
+          "有疑问的月份能看原凭据吗？谁负责回查来源？"
+        ]
+      },
+      {
+        "id": "logic",
+        "track": "roleA",
+        "label": "说清哪项资料限制判断",
+        "summary": "给一个已核发现和一个待核点，写清补哪一件会改善什么判断。",
+        "interviewQuestions": [
+          "退补报告能引用自己的理由吗？分析意见的复核次数如何记录？"
+        ]
+      },
+      {
+        "id": "packet",
+        "track": "roleB",
+        "label": "用索引找得到附件",
+        "summary": "留一份带原件内容与状态的三行索引。让同学按编号找出异常记录，而后指出所用版本。",
+        "interviewQuestions": [
+          "新进件有附件索引规范吗？缺失和无效材料用什么状态？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "用回执写出谁接手",
+        "summary": "分开收件、核验与签署状态。让同学从一张纸读出谁可以确认哪一步。",
+        "interviewQuestions": [
+          "受理、签约协助和放款前核查是同一岗位还是不同组？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能接受哪些工作条件",
+    "conditionsOptions": [
+      {
+        "id": "steady",
+        "track": "roleA",
+        "label": "能在截止时点前反复重算",
+        "summary": "用一次三资料改版模拟拉锯，标能够准时给出哪部分和哪些仍待分析。",
+        "interviewQuestions": [
+          "集中审件高峰的反馈时限如何安排？临时重算由谁配合？"
+        ]
+      },
+      {
+        "id": "pace",
+        "track": "roleB",
+        "label": "能在预约和材料缺项间切换",
+        "summary": "把来访改约、拍摄件不清、等待签收三个中断排进模拟日程。核哪一项最消耗你。",
+        "interviewQuestions": [
+          "是否有集中预约或错峰支持？客户当日无法签收转谁跟进？"
+        ]
+      },
+      {
+        "id": "repeat",
+        "track": "roleB",
+        "label": "愿意长期保留回查记录",
+        "summary": "设想重复核索引、来源、签收及旧版。检查你会不会为赶速度漏记一个确认状态。",
+        "interviewQuestions": [
+          "异常件的计量和追补怎样算工时？流程质检查看何种记录？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否看一份无客户信息的退补样例，说明系统状态和有权责任人在哪里查？"
+    ],
+    "crossTrackNote": "文书经验最容易迁移的是证据回查，接着补财务判断。分析经验可迁移的是判断材料作用，转到文书要补申请、审批、签订和归档每步的状态管理。",
+    "offlinePrintHint": "可打印两栏，在每栏圈一个会做的动作和一个准备现场核的条件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟纸面试做：给 C31 回一份退补件",
+    "summary": "任选一轨。读题一分钟、写回件三分钟、最后一分钟复核。资料、金额与权限均为合成，只需要纸笔。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "个人贷款管理办法",
+        "href": "https://xy.xinji.gov.cn/article-details/zyzcfg/0814e822-3b79-44be-8e1c-07af50117b16",
+        "note": "看个人贷款的调查、风险评价和授权审批，再对照签约及其单独要求。"
+      },
+      {
+        "label": "北京公积金审核交接表",
+        "href": "https://gjj.beijing.gov.cn/web/zwgk61/2024zcwj/436433464/436433467/436438963/2024090618505256827.pdf#page=17",
+        "note": "仅参考交接人、时间和状态字段，题面为个人经营贷。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "C31 的 V1 要一至六月流水。前五个月经核实的入账依次为 10,000、12,000、11,000、13,000、14,000 元。名为六月的附件实际是五月副本。六月另有已记录的到期还款 16,000 元，当月入账与支出未知。\n\n文书已把 V1 索引和异常回执交分析岗，征信授权签收栏为空，无签收凭据。分析意见交有权审批岗。题内文书收补件，复核后回分析岗，记录更新到 V2。全案在贷前，尚未签借款合同。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨｜给文书写退补意见",
+      "instruction": "算有效月份的入账均值，写分母和单位。说清六月能否判断，列待补和回件要求，写明下一步谁审批。出稿前核对总额、覆盖月份和是否推出了题外判断。"
+    },
+    "taskB": {
+      "title": "B轨｜给分析岗写文书回执",
+      "instruction": "写明五个有效月和重复件。回复补六月原件与核授权签收的两个状态，注明索引怎样更新，以及谁签谁的字。让接收人能按旧索引逐项回查。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨。共用两项与本轨两项全满足，才算完成。",
+    "rubricItems": [
+      "共用：同一申请 C31，能找到 V1 和本次 V2 回件。",
+      "共用：指出六月附件实为五月，正确指派下一个接收人。",
+      "A轨：写清有效分母、月均单位，六月判断待补。",
+      "A轨：向文书补六月流水及当月支出，注明有权岗审批。",
+      "B轨：保留重复件记录，标六月待补、授权签收待核。",
+      "B轨：回件交分析岗，经办不代签客户栏。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "C31 分析退补 V2，依据文书索引 V1。六月附件是五月副本。前五个月合计 60,000 元，除以 5，月均入账 12,000 元。六月有16,000元到期还款，但入账和支出未知，暂不能判断该月偿债。请文书补六月流水和当月支出凭据，再回分析岗复算；复算前留待评价状态，审批交贷款人有权岗。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "C31 文书回执 V2 引用 V1，实际覆盖一至五月。六月文件名的附件实为五月副本，保留原记录并标重复；六月原件待补，征信授权签收无凭据，标待核。合格文件收到后按日期与来源更新索引，连同异常回执交分析岗。经办只签自身流程栏，不代客户签。"
+  },
+  "tools": {
+    "title": "还差哪份证据，就选一项工具",
+    "summary": "方向不定先选活动偏好，岗位已定就用工作表记下要核的交接。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "定兴趣",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "看兴趣六维，整理自己想优先体验的活动。",
+        "purposeHint": "适合想辨明自己更愿意分析数据、核文件还是做其他活动的人。",
+        "ctaLabel": "看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核条件",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "梳理对工作活动、方式和条件的偏好。",
+        "purposeHint": "适合在独立审查、按节点追补与客户安排之间难取舍的人。",
+        "ctaLabel": "看工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换岗位",
+        "meta": "两岗对照",
+        "tone": "roleB",
+        "title": "职业对比工具",
+        "description": "把本页任一职业和你在投递的另一岗并排查看。",
+        "purposeHint": "适合把其中一岗和你看到的另一份职位并排理解的人。",
+        "ctaLabel": "换一对职业",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "记行动",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把退补样例变成面试问题",
+        "description": "记一份做过的风险稿或索引，以及想查哪个状态由谁确认。",
+        "purposeHint": "适合已经试过一轨或找到目标团队的人。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看两岗档案",
+    "profileLinks": [
+      {
+        "label": "信用分析师",
+        "href": "/zh/career/jobs/credit-analysts"
+      },
+      {
+        "label": "贷款面签与信贷文员",
+        "href": "/zh/career/jobs/loan-interviewers-and-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "duplicate",
+      "question": "流水一共六份，为什么还要写“缺六月”？",
+      "answer": "有效月份按内容和期间数。六份中若两份都来自五月，只能证实一至五月的覆盖。文书标六月待补并保留重复记录；分析师分开写有效月描述与六月待评价的影响。审批时应能回查依据及后续补件。"
+    },
+    {
+      "id": "pay",
+      "question": "两份都叫信贷岗，工资和发展怎样比较？",
+      "answer": "先看保证薪、流程或审查绩效及排班津贴，固浮比例以书面录用条件为准。若有试用折扣、值班补休或审批高峰期的临时工时，另列计薪条件。\n\n分析岗核独立风险意见、复杂案件与复核质量是否计入定级。文书岗核异常闭环、合同核对和质检。一直只录数字或上传影像，查能否接到核心成果。\n\n同城同级同用工按同一年度对照税前保证额、绩效触发条件和预期工时。社保、通勤和试用差额分开登记，保留调薪所用书面指标。"
+    },
+    {
+      "id": "digital",
+      "question": "2026 年软件能帮我找错件或重复项吗？",
+      "answer": "能帮忙标出需检查的材料。Excel 可用条件格式标出重复值，分析岗仍要核它是否为同一笔、同一月。Acrobat Pro 可比较两版 PDF，文书岗据此定位字段变化，再核原件、身份确认和签收动作。文件差异和签名状态分属不同证据。"
+    },
+    {
+      "id": "signature",
+      "question": "面谈能走视频，就可以视频或线上代签吗？",
+      "answer": "面谈和签约分开核。用于个人住房的贷款不走这里的视频面谈例外，其他符合规定的个人贷款可按业务需要，在贷款人自有平台视频面谈并保存影像。\n\n合同原则上当面签并录音录像。非个人住房用途、金额不超过20万元人民币时，可按规定经电子银行签订。经办只核记录，由应签主体本人或有权签署人签署。"
+    },
+    {
+      "id": "receipt",
+      "question": "征信授权回执空白，先把系统状态标齐再提交可以吗？",
+      "answer": "有凭据再更新。把空白标待核，回查本人同意、查询用途和机构留痕。个人征信查询按适用征信规则和机构权限执行。签收状态不能用文书补字代替，也与贷款获批、合同签订分别核对。"
+    },
+    {
+      "id": "transition",
+      "question": "从贷款文书转信用分析，最值得补哪一段？",
+      "answer": "先学会把附件内容变成一个可验证的判断。可以用三个月合成收支和一张还款表写一段范围明确的风险意见。以同期间数据说明一处缺口、一个可能影响和一项退补，再请同学按索引复算。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "rule",
+      "title": "个人贷款流程与授权依据",
+      "links": [
+        {
+          "label": "金融监管总局个人贷款管理办法发布页",
+          "href": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1151064&generaltype=1&itemId=4214",
+          "note": "总局令 2024 年第 3 号，调查和审批。"
+        },
+        {
+          "label": "个人贷款管理办法",
+          "href": "https://xy.xinji.gov.cn/article-details/zyzcfg/0814e822-3b79-44be-8e1c-07af50117b16",
+          "note": "同文全文，第十三至二十一条、第二十六至三十条。"
+        },
+        {
+          "label": "征信业管理条例",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f06d5be45fcf464abe3fbdb9b2b3b37c.html",
+          "note": "第十八条，向征信机构查个人信息的书面同意、用途与法定例外。"
+        },
+        {
+          "label": "中华人民共和国电子签名法",
+          "href": "https://ynca.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_a6ec461de9174d6b87ef092d15615652.html",
+          "note": "2019 年修正，第十三、十四条的可靠签名条件与效力。"
+        },
+        {
+          "label": "人民银行征信业务管理办法",
+          "href": "https://credit.jms.gov.cn/373/55794.html",
+          "note": "人民银行令〔2021〕第 4 号同文，第二十三条查询同意和约定用途。"
+        },
+        {
+          "label": "中华人民共和国个人信息保护法",
+          "href": "https://gzca.miit.gov.cn/zwgk/zcwj/zcfg/art/2021/art_98dffb76ef944db68c10194618c72559.html",
+          "note": "第六、十三、十七、二十三条；目的最小化及向其他个人信息处理者提供信息。"
+        },
+        {
+          "label": "建设银行个人消费额度贷款业务介绍",
+          "href": "https://wealth.ccb.com/chn/home/personal/grdk/grxfldkyw/grxfdk/index.shtml",
+          "note": "申请调查、审批后签合同、发放，限该产品示例。"
+        },
+        {
+          "label": "北京住房公积金个人住房贷款审核交接表",
+          "href": "https://gjj.beijing.gov.cn/web/zwgk61/2024zcwj/436433464/436433467/436438963/2024090618505256827.pdf#page=17",
+          "note": "附件3 第17页，交接人、时间、签字及状态。仅借字段形态。"
+        }
+      ]
+    },
+    {
+      "id": "tasks",
+      "title": "行业任务、机构和会计资料",
+      "links": [
+        {
+          "label": "O*NET 信用分析师",
+          "href": "https://www.onetonline.org/link/summary/13-2041.00#Tasks",
+          "note": "美国职业分类的财务分析、比率与风险报告，供任务范围对照。"
+        },
+        {
+          "label": "O*NET 贷款面试与文书职业任务",
+          "href": "https://www.onetonline.org/link/summary/43-4131.00#Tasks",
+          "note": "2026 年职业任务，文件核验、资料访谈及送审，仅用作任务参考。"
+        },
+        {
+          "label": "重庆银行社会招聘启事",
+          "href": "https://gzw.cq.gov.cn/gqzp/202412/t20241209_13871829.html",
+          "note": "2024 年总行金融市场部授信业务审查岗，风险评估与审查报告的单岗样本。"
+        },
+        {
+          "label": "浦发银行总行社会招聘启事",
+          "href": "https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20250304/ecbe908818cd40079a4576414855cf2f.html",
+          "note": "2025 年总行授信管理岗位样本，说明存在学历、经历和岗位层级条件。"
+        },
+        {
+          "label": "华商银行个人综合消费贷说明",
+          "href": "https://cmbcn.icbc.com.cn/cn/column/1438058793715253400.html",
+          "note": "该产品的收入、用途与其他申请资料示例。"
+        },
+        {
+          "label": "企业会计准则第31号现金流量表",
+          "href": "https://cwfwpt.ggj.gov.cn/zcfg/qykjzd/202306/P020230620618855468299.pdf#page=2",
+          "note": "财政部准则第五至九条，现金流入、流出及经营活动。仅用于企业样本。"
+        },
+        {
+          "label": "国家职业资格目录",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf#page=11",
+          "note": "银行业专业人员职业资格所在行，属水平评价。"
+        },
+        {
+          "label": "银行业专业人员职业资格考试报名简章",
+          "href": "https://www.china-cba.net/Uploads/ueditor/file/20260403/69cf6b7a0e083.pdf",
+          "note": "2026 年上半年初级与中级报名条件。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-tools",
+      "title": "工资口径与软件能力",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html",
+          "note": "表2 城镇非私营单位金融业行，2025 年人民币年平均工资。"
+        },
+        {
+          "label": "国家统计局单位就业人员平均工资算法",
+          "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202411/t20241128_1957598.html",
+          "note": "工资总额分项及平均就业人数分母。"
+        },
+        {
+          "label": "劳动合同法",
+          "href": "https://rsj.sh.gov.cn/cmsres/89/897868aff05241d4b088ff3db7f1b142/007c2cffa946772c6c52fe4e582c1fe3.pdf#page=31",
+          "note": "第十七条关于工时、报酬及社会保险约定。"
+        },
+        {
+          "label": "Excel 查找与标记重复值",
+          "href": "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates",
+          "note": "条件格式可突出重复项，后续由人复核。"
+        },
+        {
+          "label": "Adobe Acrobat Pro 比较 PDF",
+          "href": "https://helpx.adobe.com/acrobat/using/compare-documents.html",
+          "note": "2026 年 2 月更新，比较两个版本并输出差异。"
+        }
+      ]
+    }
+  ]
+}

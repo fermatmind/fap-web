@@ -1,0 +1,619 @@
+{
+  "pairId": "computer-network-support-specialists-vs-information-security-analysts",
+  "locale": "zh",
+  "title": "网络技术支持专员 vs 信息安全分析师：掉线和登录告警，该接哪张单？",
+  "shortTitle": "网络技术支持专员 vs 信息安全分析师",
+  "description": "掉线和登录告警出现在重叠时段，比较网络工单与安全研判的交接、关闭依据、软考和中国大陆薪酬口径。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "早班同一台收银设备两条状态被记成离线，值班群里又弹出登录告警。网络技术支持专员核受影响点位和恢复证据，信息安全分析师核缺了哪段身份记录、要不要升级。",
+    "roleA": {
+      "badgeTitle": "网络技术支持专员",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "可对照网络运维、网络运营中心值班和内部 IT 支持的职责。总部运维跟区域现场支持都可能接网络工单，具体维护范围要看职位。",
+      "keywords": "网络工单、接口状态、服务复验、跨班交接"
+    },
+    "roleB": {
+      "badgeTitle": "信息安全分析师",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "可对照安全运营、SOC 分析和网络安全风险评估方向。运营岗位可能看告警，风险评估岗可能跟等保测评与整改，先看工作成果。",
+      "keywords": "告警时间轴、事件升级、日志留痕、权限审批"
+    },
+    "interviewBoundaryTitle": "面试先问关单依据",
+    "interviewBoundaryQuestions": [
+      "网络告警消失后，哪位用户或业务负责人需要确认可用？未恢复的点位由谁接下一班？",
+      "登录告警缺身份日志时，谁能查看补证、谁决定事件升级、谁按预案对外报告？"
+    ],
+    "riasecBoundaryNote": "本站兴趣向量前三位均为 CIR，O*NET 独立简码为网络支持 CIR、安全分析 CI。兴趣提示偏好，处理证据的能力、资格和录用条件要分别看。"
+  },
+  "topology": {
+    "title": "一条看能否使用，一条看安全证据",
+    "summary": "网络运营中心可关注服务可用性和接口状态，安全运营中心可关注日志、告警与风险。一个团队可以同时值守，两种结论仍应各有证据和确认人。",
+    "ariaLabel": "网络支持的服务恢复与安全分析的告警研判如何交接",
+    "leftZoneTitle": "网络支持 · 连通性证据",
+    "leftSteps": [
+      {
+        "title": "确认影响",
+        "detail": "把报障写成服务、点位、时间和用户所见。监控显示离线时，先记是哪个观察对象；其他点位有没有影响，等记录补齐再判断。"
+      },
+      {
+        "title": "按时间放工单",
+        "detail": "将接口状态与用户反馈按发生和收到时间分开记录。能看到历史记录时也要核对应服务范围，设备显示在线只回答设备状态。"
+      },
+      {
+        "title": "交恢复凭据",
+        "detail": "把复验对象、结果、时间和确认人留在工单。部分点位已经恢复时，可报告已核范围，把剩余事项移交，不把全网一起结单。"
+      }
+    ],
+    "centerZoneTitle": "共享必要事实",
+    "upperBridge": {
+      "title": "网络交给安全",
+      "line1": "给事件编号、重合时段和影响范围。",
+      "line2": "把不知道的部分与可共享摘要一起交。"
+    },
+    "lowerBridge": {
+      "title": "安全交给网络",
+      "line1": "给待核的时间范围与需关注的服务。",
+      "line2": "按权限回传证据，分别维护关闭状态。"
+    },
+    "rightZoneTitle": "安全分析 · 告警证据",
+    "rightSteps": [
+      {
+        "title": "建告警时间轴",
+        "detail": "写告警来源、出现时间、覆盖对象和记录版本。面板聚合出来的告警条数用于说明看到什么，也要注明身份日志覆盖了哪里。"
+      },
+      {
+        "title": "写出还缺什么",
+        "detail": "把告警、登录结果和影响判断分栏。若缺身份日志，只记目前无法验证的时间段、待补的记录类型及可访问它的责任团队。"
+      },
+      {
+        "title": "升级与通知",
+        "detail": "把当前发现、可能的影响和仍未知的关系交安全事件负责人。由有权人员按组织预案决定下一步，并记录通知范围和时间。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "从证据、职责和工作节奏选岗",
+    "summary": "如果两份招聘都写监控和告警，先问交付哪一类记录。写恢复工单、判断风险和跟等保整改需要不同的资料，权限与签审也要单独核对。",
+    "roleAColumn": "网络技术支持专员",
+    "roleBColumn": "信息安全分析师",
+    "expandButtonLabel": "展开其余2行",
+    "collapseButtonLabel": "收起这2行",
+    "rows": [
+      {
+        "id": "evidence",
+        "dimension": "下班前要交什么",
+        "roleA": "交网络工单、受影响点位、已确认的接口状态和服务复验。其他区域或时间没有数据时要标明，下一班才能继续补原始记录。",
+        "roleB": "交告警时间轴、风险研判摘要、日志缺项和事件升级建议。把告警与已确认事件分开，清楚写出结论支持到哪里、下次由谁复核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具",
+        "roleA": "用 Jira Service Management 的事件记录保存时间线，附经授权的链路与接口状态摘要。复验凭据要能对应原工单的筛选范围。",
+        "roleB": "在采用 Microsoft Sentinel 的团队，可用告警记录和事件视图梳理时间，再核身份日志是否覆盖。平台汇集线索，分析师读证据。",
+        "defaultVisible": true
+      },
+      {
+        "id": "duties",
+        "dimension": "权限和签审",
+        "roleA": "按网络权限读状态、接单并留复验证据。遇到跨范围处置或变更应交网络负责人审批，再由岗内获授权人员负责执行与留痕。",
+        "roleB": "按权限读日志并提出升级或进一步核验建议。事件负责人作内部决定，对外报告则由依法负有义务的主体按授权和实际流程办理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "workplaces",
+        "dimension": "雇主和方向",
+        "roleA": "企业内部 IT、网络运营团队或现场支持服务商可设此类岗位。内部职位可能兼终端支持，服务商岗位可能要按客户分别整理工单。",
+        "roleB": "独立安全运营团队、受托安全服务团队和自有信息化部门可设类似方向。只看名称无法分辨日常是看告警还是做风险评估与等保整改。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "环境和劝退代价",
+        "roleA": "报障会占掉例行维护的时间，跨站点时还可能要协调用户和下一班。若你在意作息，先核夜间待命、驻场与未结单接手规则。",
+        "roleB": "同类告警要反复核实，日志权限又可能分属不同人。若难以接受不完整信息下做条件判断，先问值班、升级时限及意见被驳回后谁复核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与作品",
+        "roleA": "有招聘会核计算机、通信或相关经历，也看能否说明一段连通性事件和复验。展示合成工单时，让面试官能追第一条和最后一条记录。",
+        "roleB": "学历因方向而异，有风险评估岗位要求硕士，不能推到所有安全运营岗。作品可用合成日志说明缺项、事件分级依据和通知责任。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "换方向时补哪块",
+        "roleA": "从转派工单走到独立交接一个服务范围，需要把时间、状态与用户影响连起来。面试时核能否参加复盘，还是只负责分派。",
+        "roleB": "从逐条读告警走到能写事件判断与风险清单，需要区分证据强度与责任流程。想走治理方向，再核能否参与等保整改的跟踪。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一个早班，为何有两张待核单",
+    "summary": "下面是合成早班记录。收银点位出现两次离线状态，同班也收到登录告警。两份摘要的统计对象与时段不同，先按各自的观察范围记账。",
+    "triggerLabel": "两份值班摘要：",
+    "triggerBody": "收银甲台在九点至九点二十分有十二条状态记录，里面两条为离线。安全台在九点十分至九点三十分收到五条告警，三条是登录类。九点十五至九点二十分的身份日志缺失。",
+    "triggerCaveat": "两份摘要的时段有重合，判断掉线与登录告警有无关联仍要补证。离线记录占比描述这组观察，登录类告警占比只描述收到的五条告警。",
+    "rows": [
+      {
+        "stage": "连接工单",
+        "roleLabel": "网络技术支持专员",
+        "tone": "roleA",
+        "verifiedFacts": "网络班先登记甲台两条离线的时段、状态记录来源和总条数，写明没有其他点位记录。两条离线读数无法给出总中断时长。",
+        "openGaps": "缺甲台业务复验结果，也不清楚是否扩展到其他点位。对应安全台的异常可附作待核背景，先保留关系未定。",
+        "actionAndApproval": "网络负责人认领工单跟进和审批，获授权的值班员留存复验记录。涉及安全侧判断时，按内部权限交摘要和缺项。"
+      },
+      {
+        "stage": "安全研判",
+        "roleLabel": "信息安全分析师",
+        "tone": "roleB",
+        "verifiedFacts": "登录类告警有三条，分母为安全台收到的五条告警，无法由此计算登录失败比例。重合时段的身份记录有缺项。",
+        "openGaps": "需要由有权限的身份系统记录负责人核对缺窗并回传允许共享的摘要。登录是否异常、有没有产生安全事件，以及与掉线的关系都待核。",
+        "actionAndApproval": "将告警分类、缺窗和影响未知项交安全事件负责人。由其按预案决定内部升级与通知对象，必要的对外报告按组织的授权和适用规则办理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "两边分别达到什么才算完",
+    "recoveryAcceptanceCriteria": "网络工单看甲台业务复验回执、复验时间和确认人，其他点位另行核实。安全研判要有缺窗核对、负责人的分级结论及通知记录，待核的关系保留在案。",
+    "defenseLayerNote": "网络恢复后仍可保留安全事项。后续证据若厘清两类记录的关系，再分别更新。网络运营者如触发法定报告要求，另按适用规则和授权流程办理。"
+  },
+  "payAndCerts": {
+    "title": "同城比较工资，证书看用途",
+    "summary": "两岗既可能在同一家信息技术企业，也可能分别属于不同门类。实际 Offer 的差额要同时考虑基础薪酬、值守范围、项目阶段和可得到的培训。",
+    "salaryHeading": "只用同一行业岗位大组作参照",
+    "salaryBody": "2025年中国大陆规上信息传输、软件和信息技术服务业专业技术人员税前年均275,504元。该行业同一岗位大组只有一格代理数，不能相减。实际分类看单位和职责。\n\n网络岗可有固定月薪、值班和驻场津贴，安全岗可有固定月薪、轮值津贴或项目奖金。一个夜间窗口按何种方式计给、固定和浮动比例，均以书面 Offer 为准。\n\n把同城同级报价换成税前年收入。先列保证薪月数、试用期和常规津贴，再注明加班、调休、补助和绩效的给付条件，把一次性奖金单列。",
+    "certs": [
+      {
+        "name": "软考 · 中级网络工程师",
+        "officialScope": "属于计算机技术与软件专业技术资格的中级项目。取得资格可供单位按需要聘任相应专业技术职务，岗位录用依用人条件。",
+        "workplaceBoundary": "能否进入机房、接特定工单或签网络恢复记录，要核团队分工与审批权。面试时把备考内容和实务交接作品放在一起说明。",
+        "verificationTips": "报考查当期考区公告，入职核单位是否使用该资格聘任。",
+        "officialLinks": [
+          {
+            "label": "工信部软考暂行规定",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html"
+          },
+          {
+            "label": "上海市2026年下半年软考通知",
+            "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html"
+          }
+        ]
+      },
+      {
+        "name": "软考 · 中级信息安全工程师",
+        "officialScope": "这是软考水平评价项目之一。考试科目和考期回当期公告，取得相应资格与用人单位聘任承担具体工作是两件事。",
+        "workplaceBoundary": "安全岗位可将证书作为专业基础参考。日志读取、事件升级、证据分发和对外通知，都由单位权限与实际预案决定。",
+        "verificationTips": "查岗位需要的方向，并核该考区本年度安排及单位聘任文件。",
+        "officialLinks": [
+          {
+            "label": "上海市2026年下半年软考通知",
+            "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html"
+          }
+        ]
+      },
+      {
+        "name": "等保测评 · 单位与项目边界",
+        "officialScope": "等保是网络安全制度。等保基本要求和测评要求有对应的推荐性国家标准，网络运营者按适用要求履行保护义务。",
+        "workplaceBoundary": "岗位可以整理测评资料或跟整改，是否参与签审要核组织分工。项目用标准评估系统时，个人持有软考证书不会直接取得测评签审权限。",
+        "verificationTips": "核项目适用标准、测评要求及单位和个人各自的授权。",
+        "officialLinks": [
+          {
+            "label": "等保基本要求",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BAFB47E8874764186BDB7865E8344DAF"
+          },
+          {
+            "label": "等保测评要求",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7E736CDF4502B6FF1258DD250AA3EC8C"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer 前先对齐工作和计给",
+    "interviewChecklistQuestions": [
+      {
+        "label": "轮值",
+        "question": "待命、工单处理和现场支援分别怎么计，夜间交班结束点是谁定的？"
+      },
+      {
+        "label": "责任",
+        "question": "安全运营指标按处理量、研判质量还是整改验收考核？风险判断由谁审核？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30天桌面作品",
+    "title": "四周练两种证据交接",
+    "summary": "两轨都使用合成记录。网络轨参照工单时间线，安全轨参照告警字段说明和公开报告框架。每周产物由旁人按来源和责任逐条复核。",
+    "tracks": [
+      {
+        "id": "ops",
+        "title": "网络技术支持作品集",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "画一个合成办公区服务矩阵。给两项业务、三组座位分别标用户可见状态和观察来源，请同学指出哪个影响范围目前还没有证据。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "整理并行值班时间线。用两份日期和时钟写法不同的合成记录，写出先后顺序与无法对齐的项。每次判断都能指回原字段。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "交一份现场反馈回执。给三种已填好的纸面反馈，分别写可确认、需补充、需要移交的范围。让复核人按其中一项找到依据。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "做跨班交接卡。把恢复已核、待核和跨团队事项分给模拟角色，注明更新时间及接受条件。换一位同学试着接手并反馈缺项。"
+          }
+        ]
+      },
+      {
+        "id": "defense",
+        "title": "信息安全分析作品集",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做告警字段字典。用自拟的两类告警摘要，标来源、事件时间、记录出现时间以及缺项。让同学指出哪些记录不能凭字段名合并。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "写一份风险研判记录。以三条合成线索为输入，列当前判断和支持依据，保留一项未定因果。复核人应能找出你为何暂缓定性。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "写内部通知卡。用公共报告框架练习写已知范围、未知项、负责部门和下一次更新时间。纸面流转，每项信息均能对应来源。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "做复盘责任图。模拟两个团队分别移交一份摘要时，标明接收人、复核角色、关闭条件和证据权限，检查有没有无人跟进的事项。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作条件分别记",
+    "summary": "会梳理时间线的人未必愿意夜里待命。喜欢研判告警的人也要考虑受限资料和跨团队复核。先记可展示的技能，再单独记录可以接受的节奏。",
+    "skillsHeading": "手里能拿出的证据",
+    "skillsOptions": [
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "写得明白的网络工单",
+        "summary": "能从用户反馈拆出业务影响、点位、时间和待核范围，标清是用户说的还是记录显示的。写完让接手人用同一份表找到观察依据。",
+        "interviewQuestions": [
+          "有同一时段多处报障时，怎样登记已核和未知范围？"
+        ]
+      },
+      {
+        "id": "restoration",
+        "track": "roleA",
+        "label": "留下可复核的恢复结论",
+        "summary": "能写清何时、在哪个范围、由谁确认服务恢复。在只有设备状态的情况下，能另外标业务复验缺口并找到适合的移交对象。",
+        "interviewQuestions": [
+          "工单恢复后，谁确认用户业务已经可以使用？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "区分告警与证据",
+        "summary": "能把告警来源、缺项、影响和升级建议写成不同栏。看到两个现象同时发生时，能说明还缺哪份授权记录，并标明归因仍待查。",
+        "interviewQuestions": [
+          "新人能看哪些获授权记录，谁负责复核告警研判？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "response",
+        "track": "roleA",
+        "label": "报障打断计划",
+        "summary": "考虑日常任务被突发报障切走时，能否适应后续补记。若需要值守或跨站点支援，先确认谁排班、谁在无法按时恢复时接单。",
+        "interviewQuestions": [
+          "过去一次未在班内恢复的工单，交给了哪个角色？"
+        ]
+      },
+      {
+        "id": "limited",
+        "track": "roleB",
+        "label": "在证据缺失时做判断",
+        "summary": "想想是否能接受明知线索值得看却拿不到对应记录，需要等待责任团队并限定结论强度。担心长期拿不到反馈，就核复核节奏。",
+        "interviewQuestions": [
+          "身份日志缺一段时，谁受理补证申请并反馈？"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleB",
+        "label": "按范围交流材料",
+        "summary": "做安全研判时要接受不同群体看到不同粒度的信息。同事催问时仍需按授权给摘要，同时给真正需要接手的角色留可回查证据。",
+        "interviewQuestions": [
+          "哪类内容只能给安全负责人，谁确认通知可发给业务？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请展示一份可公开说明的交接结构，并说出首月由谁审核我的交付。",
+      "如果网络和安全班对同一事件有不同判断，分别由哪些人决定状态？"
+    ],
+    "crossTrackNote": "两个方向都想试时，从两种输出各选一份练习。看你更愿意追点位复验，还是愿意耐心追身份日志与告警的证据关系。",
+    "offlinePrintHint": "打印或复制时把技能凭据和条件底线分别写，给待核项留一行。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：两次离线，三个登录告警",
+    "summary": "任选一轨，用同一张合成记录写纸面交接。算各自的比例和重合时段，再写自己负责的证据及谁能确认下一步。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Atlassian 事件时间线",
+        "href": "https://support.atlassian.com/jira-service-management-cloud/docs/what-is-the-incident-timeline/",
+        "note": "只读事件历史与记录用途。"
+      },
+      {
+        "label": "Microsoft 告警字段说明",
+        "href": "https://learn.microsoft.com/zh-cn/azure/sentinel/security-alert-schema",
+        "note": "只读来源与字段可能缺失的说明。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummary": "同日合成记录。甲台 09:00–09:20 有 12 条状态记录，两条离线，其他点位无资料，业务恢复未验。安全台 09:10–09:30 收到 5 条告警，三条为登录类，09:15–09:20 身份日志缺失。\n\n本题角色为网络负责人、授权值班员、身份记录负责人和安全事件负责人。网络负责人审批结单，值班员登记。身份记录负责人负责回查，安全事件负责人决定内部升级及通知。",
+    "taskA": {
+      "title": "A轨 · 交接恢复工单",
+      "instruction": "写两组记录各自的比例、窗口及重合时段，标身份日志缺窗，说明能否认定关联或入侵。再写甲台恢复须查什么，谁审批结单、谁登记。"
+    },
+    "taskB": {
+      "title": "B轨 · 写告警研判卡",
+      "instruction": "写两组记录各自的比例、窗口及重合时段，标身份日志缺窗，说明能否认定关联或入侵。再写请谁补证、谁决定是否内部升级和通知。"
+    },
+    "rubricTitle": "核对这张纸面交接",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，同时完成全部共用和本轨评分。每轨四项。",
+    "rubricItems": [
+      "共用：写两组时间窗、重叠时段和比例。离线以状态记录为分母，登录类以收到的告警为分母。",
+      "共用：标出身份日志缺窗，保留两类现象的关系待核，告警不证明入侵。",
+      "A轨：甲台恢复未验，其他点位未知，复验需留下甲台业务结果、时间和确认人。",
+      "A轨：网络负责人审批结单，授权值班员登记。",
+      "B轨：由身份记录负责人核对缺窗，写明需要身份日志可共享的核对摘要。",
+      "B轨：安全事件负责人决定是否内部升级以及通知对象。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "甲台 09:00–09:20 12 条状态记录中 2 条离线，占 2/12。安全台 09:10–09:30 收到的 5 条告警中 3 条为登录类，占 3/5。两窗重合 09:10–09:20，身份日志缺 09:15–09:20。关系待核，告警无法证明入侵。其他点位未知，甲台恢复未验。需甲台业务复验结果、时间和确认人，网络负责人审批结单，授权值班员登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "甲台 09:00–09:20 12 条状态记录中 2 条离线，占 2/12。安全台 09:10–09:30 收到的 5 条告警中 3 条为登录类，占 3/5。两窗重合 09:10–09:20，身份日志缺 09:15–09:20。关系待核，告警无法证明入侵。请身份记录负责人核缺窗并给可共享摘要，由安全事件负责人决定是否内部升级、通知谁。"
+  },
+  "tools": {
+    "title": "按手里的问题选工具",
+    "summary": "还在探索岗位时，可先梳理活动偏好。手上有明确职位时，优先把值班、可看资料和决定权限落到具体条件，或换相邻岗位继续对比。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣方向",
+        "meta": "60题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "如果还分不清自己更喜欢现场查证、看日志还是协调团队，可以用兴趣偏好选一项最想先试的工作。",
+        "purposeHint": "挑起步任务",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "工作条件",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "已经有目标岗位时，可核自己对工作方式和条件的偏好，例如临时响应、长时间专注或跨团队交接。",
+        "purposeHint": "核工作方式",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换一组",
+        "meta": "职业工具",
+        "tone": "roleA",
+        "title": "对照其他两岗",
+        "description": "还在看系统运维、内控或其他方向时，可换两份职业对照，看它们分别承担怎样的任务和工作条件。",
+        "purposeHint": "比较其他方向",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "行动记录",
+        "meta": "职业工具",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "把希望核实的待命频次、日志授权或接单范围写进去。面试后按证据更新决定，留一条可执行行动。",
+        "purposeHint": "整理面试问题",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续查看完整职业档案",
+    "profileLinks": [
+      {
+        "label": "网络技术支持专员",
+        "href": "/zh/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "信息安全分析师",
+        "href": "/zh/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "switch",
+      "question": "做过网络运维，转安全运营先练什么？",
+      "answer": "先补证据强度和授权边界。工单经验能帮助你对齐时间和影响范围，入门练习则要说明告警支持哪些判断、缺哪份证据、由谁决定升级。"
+    },
+    {
+      "id": "compensation",
+      "question": "哪边工资更高？两份 Offer 要怎么核？",
+      "answer": "先对齐地点与职级。网络侧可估固定月薪、待命或驻场津贴，安全侧可核轮值和项目奖金。如何计入固定或浮动，以书面 Offer 的条件为准。\n\n核定级和调薪口径，网络侧看独立负责的服务和复验范围，安全侧看研判深度、复核和整改跟踪是否计入。若工作只转派、抄报表或催反馈，要问能否接到真正的证据与结论。\n\n同城同级并排写首年保底、绩效达标总额、经常性津贴和额外待命成本。另列试用期差额、跨年绩效发放和一次性补助，别把报销写成固定收入。"
+    },
+    {
+      "id": "tools",
+      "question": "2026年，工单平台和 AI 能帮到什么程度？",
+      "answer": "Jira Service Management 可以在事件时间线保留活动记录，支持人员仍要核点位、复验内容和确认人，工单关闭要回到班组的真实凭据。\n\n在支持该功能且已授权的 Defender 环境里，Security Copilot 可整理事件摘要。分析师仍要回看原始记录范围、身份日志缺口和判断依据，由权限责任人决定升级或通知。"
+    },
+    {
+      "id": "law",
+      "question": "《网络安全法》要求留日志，安全分析师就能看全部吗？",
+      "answer": "先看组织授权。网络运营者按法定要求留存相关网络日志；工业和信息化领域的数据处理者另按适用办法落实权限管理。岗位内部可访问什么，由职责和授权范围决定。"
+    },
+    {
+      "id": "close",
+      "question": "网络恢复后，登录告警能一起关闭吗？",
+      "answer": "可以先结连接侧已核事项。安全侧要看身份记录、影响研判和负责人的决定。若补证仍在等反馈，告警状态继续标待核，并写清谁负责接手。"
+    },
+    {
+      "id": "soc",
+      "question": "同一个部门写 NOC 和 SOC，应聘时先看什么？",
+      "answer": "先看本职交付和当班权限。要接网络恢复工单，就核服务范围和用户复验；要接安全运营，就核告警证据和升级。两种任务由同一个人做时也应分别留结论。"
+    },
+    {
+      "id": "cert",
+      "question": "中级信息安全工程师证书能替代等保项目授权吗？",
+      "answer": "中级信息安全工程师用于专业技术资格水平评价。等保项目适用的要求、资料访问和测评签审权限要根据项目另核，单位如何定岗或聘任也由其实际用人制度决定。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "law",
+      "title": "法律、报告与等级保护",
+      "links": [
+        {
+          "label": "国家网信办公布现行《网络安全法》",
+          "href": "https://www.cac.gov.cn/2025-12/29/c_1768735112911946.htm",
+          "note": "核现行第23条等级保护、日志留痕和第27条应急责任，义务主体为网络运营者。"
+        },
+        {
+          "label": "全国人大常委会关于修改《网络安全法》的决定",
+          "href": "https://www.cac.gov.cn/2025-10/29/c_1763461514768457.htm",
+          "note": "2025-10-28通过，2026-01-01施行；条文顺序重新调整。"
+        },
+        {
+          "label": "国家保密局发布现行《网络安全法》",
+          "href": "https://www.gjbmj.gov.cn/n1/2026/0421/c409088-40705863.html",
+          "note": "回读第23、27条，核日志留存及组织应急预案。"
+        },
+        {
+          "label": "工信部工业和信息化领域数据安全管理办法（试行）",
+          "href": "https://www.miit.gov.cn/gyhxxhb/jgsj/wlaqglj/sjaq/art/2022/art_8aefad495b3940f8a3236eef1d83096c.html",
+          "note": "第13、23、25条，区分适用数据处理者、重要或核心数据处理者的关键岗位及日志责任。"
+        },
+        {
+          "label": "国家网络安全事件报告管理办法",
+          "href": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+          "note": "2025-11-01施行，核第2、4、7条的主体、分级和报告内容。内部通知与法定报告分开。"
+        },
+        {
+          "label": "GB/T 22239-2019 等级保护基本要求",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BAFB47E8874764186BDB7865E8344DAF",
+          "note": "国家标准平台核现行状态及范围。"
+        },
+        {
+          "label": "GB/T 28448-2019 等级保护测评要求",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7E736CDF4502B6FF1258DD250AA3EC8C",
+          "note": "国家标准平台核现行状态及测评标准名称。"
+        }
+      ]
+    },
+    {
+      "id": "roles",
+      "title": "两岗任务与在地招聘语境",
+      "links": [
+        {
+          "label": "O*NET 网络技术支持职业任务",
+          "href": "https://www.onetonline.org/link/summary/15-1231.00",
+          "note": "Tasks 与 Interests，技术支持、网络记录与 CIR 简码。美国职业参考。"
+        },
+        {
+          "label": "O*NET 信息安全分析师职业任务",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00",
+          "note": "Tasks 与 Interests，安全记录和 CI 简码。美国职业参考。"
+        },
+        {
+          "label": "AWS 网络运营中心说明",
+          "href": "https://aws.amazon.com/cn/what-is/network-operations-center/",
+          "note": "核 NOC 与 SOC 分工、内部与外包方式、上报和工单沟通。"
+        },
+        {
+          "label": "绩溪县企业招聘信息",
+          "href": "https://www.cnjx.gov.cn/OpennessContent/show/3827904.html",
+          "note": "2026年9月，本地 IT 支持、网络连接和终端职责的样本。"
+        },
+        {
+          "label": "清华大学面向2026年度应届毕业生招聘",
+          "href": "https://www.tsinghua.edu.cn/rsc/info/1044/1983.htm",
+          "note": "网络信息安全风险评估专员岗，核学历、等保整改和风险评估要求。"
+        },
+        {
+          "label": "深圳河套学院网络安全运维工程师招聘",
+          "href": "https://www.slai.edu.cn/zh-hans/recruitment/688",
+          "note": "2026-11-13，安全日志监控、告警研判和等保职责并列的样本。"
+        }
+      ]
+    },
+    {
+      "id": "tools-and-pay",
+      "title": "软件能力、工资及软考原件",
+      "links": [
+        {
+          "label": "Jira Service Management 事件时间线",
+          "href": "https://support.atlassian.com/jira-service-management-cloud/docs/what-is-the-incident-timeline/",
+          "note": "核活动与历史时间线用途。"
+        },
+        {
+          "label": "Microsoft Sentinel 告警字段说明",
+          "href": "https://learn.microsoft.com/zh-cn/azure/sentinel/security-alert-schema",
+          "note": "核告警来源、时间和字段不一定齐全的约束。"
+        },
+        {
+          "label": "Microsoft Defender XDR 身份页",
+          "href": "https://learn.microsoft.com/zh-cn/defender-xdr/investigate-users",
+          "note": "核 Sentinel 连接和身份日志来源对时间线可见内容的影响。"
+        },
+        {
+          "label": "Microsoft Security Copilot 事件摘要说明",
+          "href": "https://learn.microsoft.com/zh-cn/defender-xdr/security-copilot-m365d-incident-summary",
+          "note": "核支持场景下生成摘要的能力与授权条件。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7信息传输、软件和信息技术服务业专业技术人员格为275,504元，附注核税前和范围。"
+        },
+        {
+          "label": "工信部软考暂行规定与实施办法",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+          "note": "第9–11条核资格与单位聘任边界。"
+        },
+        {
+          "label": "上海2026年下半年软考通知",
+          "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html",
+          "note": "考试设置附件核网络工程师、信息安全工程师的中级级别。"
+        }
+      ]
+    }
+  ]
+}

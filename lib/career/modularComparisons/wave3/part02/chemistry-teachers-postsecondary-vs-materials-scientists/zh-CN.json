@@ -1,0 +1,643 @@
+{
+  "pairId": "chemistry-teachers-postsecondary-vs-materials-scientists",
+  "locale": "zh",
+  "title": "高校化学教师 vs 材料科学研究人员：性能曲线缺一段，先改课还是补测？",
+  "description": "一张塑料拉伸曲线缺少老化后的对照。化学教师用它教学生判断证据，材料研究人员用它决定下一轮表征和验证。看课程与研发交付、准入、薪酬和五分钟试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "杯盖晒过一阵就容易折断。两批材料的曲线里，只有一批留下老化后记录。高校化学教师用缺线练学生的证据推理，材料研究人员核试样履历，决定下一轮验证要补什么。",
+    "roleA": {
+      "badgeTitle": "高校化学教师",
+      "riasecLabel": "霍兰德 ISR",
+      "aliases": "实验教学、化学方向",
+      "keywords": "实验教学大纲、课程评价、学生报告、学科研究"
+    },
+    "roleB": {
+      "badgeTitle": "材料科学研究人员",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "材料表征、失效分析、选材方向",
+      "keywords": "试样、批次、应力应变、结构表征"
+    },
+    "interviewBoundaryTitle": "面试先问谁接收成果",
+    "interviewBoundaryQuestions": [
+      "我会先承担实验课还是课题？谁确认实验课的学习目标与评分，有哪些工作纳入首期聘用考核？",
+      "现在缺的哪种材料数据会影响下一轮研发？我能定试验方案、提交分析意见，还是还要承担选型评审？"
+    ],
+    "riasecBoundaryNote": "霍兰德三个字母来自兴趣向量，用来看活动吸引力。兴趣不等于胜任力。教师资格、实验安全准入、材料表征技能和岗位授权要分别核对。"
+  },
+  "topology": {
+    "title": "同一张性能图，验收两种结果",
+    "summary": "高校教师把材料数据组织成学得会、能评分的课。研发人员把曲线连回试样代号、制备过程和服役要求，提出还缺哪一组证据。课程与研发可共用材料，验收角色分开。",
+    "ariaLabel": "从材料性能图走向教学反馈和研发验证的两条职责路径",
+    "leftZoneTitle": "从案例到学生推理",
+    "leftSteps": [
+      {
+        "title": "定一个能考的目标",
+        "detail": "让学生在性能图上区分观察与推断，并留下可复查的引用。目标是会解释不同数据条件。"
+      },
+      {
+        "title": "设计反例和量规",
+        "detail": "给一张少老化对照的图，分别评图例识别、证据比对和结论限制。允许提出合理假设，要求标记哪个事实尚待检验。"
+      },
+      {
+        "title": "用试教反馈改资源",
+        "detail": "汇总学生是把曲线高低当成性能全部，还是漏看试样批次，下一轮可改变问题顺序、图例或讲解时间。"
+      }
+    ],
+    "centerZoneTitle": "有条件的材料证据",
+    "upperBridge": {
+      "title": "材料图可做课例",
+      "line1": "保留横纵坐标、两批标识和条件差异，去除不公开内容。",
+      "line2": "让学生先说能看出什么。"
+    },
+    "lowerBridge": {
+      "title": "课堂误读回到图表说明",
+      "line1": "若教学发现读者漏看批次，标注需更显眼。",
+      "line2": "研发补证仍用自己的项目要求。"
+    },
+    "rightZoneTitle": "从使用条件到验证材料",
+    "rightSteps": [
+      {
+        "title": "先对照样品履历",
+        "detail": "用批次编号把试样调节、老化条件和测试记录连起来。曲线形状相似时，也要先核它们是否来自可对读的试样和条件。"
+      },
+      {
+        "title": "选择能回答问题的手段",
+        "detail": "塑料场景可核拉伸测试适用范围。金属或陶瓷项目可用 X 射线衍射或扫描电子显微镜获得不同证据，具体看假设和样品。"
+      },
+      {
+        "title": "交数据和下一步",
+        "detail": "写清现有数据能支持什么、还缺哪组对照。项目负责人决定是否追加验证，指定获授权人员执行。选型另走项目评审。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "选岗前对照工作内容",
+    "summary": "从共同的读图技能出发，比较岗位各自承担什么结果、谁使用结果，以及可能拖住你一个下午的工作。",
+    "roleAColumn": "高校化学教师",
+    "roleBColumn": "材料科学研究人员",
+    "expandButtonLabel": "展开工作环境、审核和入行作品",
+    "collapseButtonLabel": "收起工作环境、审核和入行作品",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "交付物",
+        "roleA": "教案里应有实验目标、材料阅读题和评分理由，学生回看反馈能知道哪一步推断应修订。",
+        "roleB": "表征或测试报告应能把材料、批次和方法追到同一证据链，读者能判断可以推进验证还是先要补数据。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "工作去向",
+        "roleA": "基础化学与专业课、实验教学、课程建设和学生课题可在不同院系职位组合。入职前看实际排课和科研职责。",
+        "roleB": "材料组可能做高分子、金属、陶瓷或涂层。吉林大学材料构效研究岗位说明列合成、表征和多尺度模拟。面试先核这份职位交结构解释、失效分析还是选材建议。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tooling",
+        "dimension": "一线工具与材料",
+        "roleA": "实验教学大纲、评分量规、标好坐标与条件的应力应变图、学生匿名稿，用来对照解释与课程目标。",
+        "roleB": "拉伸数据和试样履历、X 射线衍射谱、扫描电镜图或失效记录按任务选用。不同设备的输出支持的判断各有范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "results",
+        "dimension": "结果出错怎么追",
+        "roleA": "检查学生是否先读图标、单位和批次，再读数并推断。按错误来源反馈，分别改实验记录、坐标解释或比较条件。",
+        "roleB": "对试样、过程、测试和记录逐项排查。曲线差异可提出新假设，还须能解释批次、条件和对应样品，才能用于后续判断。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cycle",
+        "dimension": "周期与协作",
+        "roleA": "跟着课表、实验室可借时段和学生交件推课。课题学生与本科实验教学可能占不同资源，要问各自如何安排。",
+        "roleB": "要协调样件制备、仪器时段、老化等待和项目里程碑。有前序条件漏记时，报告可能停在补样或重复核对。",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "工作环境",
+        "roleA": "一堂课要同时观察多组学生，晚些时候还要逐份判断读图和推理。重复解释同一概念也需要耐心。",
+        "roleB": "有看屏幕整理图谱的工作，也有等样件、反复核对制备与测试进度的工作。是否进中试线、是否倒班，要看岗位约定。",
+        "defaultVisible": false
+      },
+      {
+        "id": "review",
+        "dimension": "审核",
+        "roleA": "教师按课程负责范围给学生反馈，课程方案、实验准入和课题管理另受学校制度约束。",
+        "roleB": "研究岗位可形成性能解释和试验建议。更换材料、生产使用或产品放行须到组织指定责任岗位，过一张图不够。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行作品",
+        "roleA": "优先带有题目、量规、两种学生解答处理办法的一页讲稿，另列科研方向和对学生的指导经历。",
+        "roleB": "带一份把材料、编号、条件、曲线和暂不支持的结论排在同一页的作品，能说清选择表征手段的原因。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "老化数据缺档，意见能交到哪一步",
+    "summary": "模拟两批杯盖材料初测。第一批保留老化前后图，第二批只有初始数据。教师与研究人员分别使用数据，教学例题只保留可公开信息。",
+    "triggerLabel": "待补的对照：",
+    "triggerBody": "现有材料同页出现两条初始曲线和一条老化后曲线。标识能关联各批样品，第二批老化后记录缺失。项目团队希望知道两批在老化后是否仍可比较。",
+    "triggerCaveat": "图、角色授权和约定都是编辑模拟。真实项目按适用方法、试验资源及审批流程确认。",
+    "rows": [
+      {
+        "stage": "标出可读组合",
+        "roleLabel": "实验课教师",
+        "tone": "roleA",
+        "verifiedFacts": "两批都有初始曲线，仅第一批显示前后。",
+        "openGaps": "学生是否能区分两批初始对照和同批时间对照？",
+        "actionAndApproval": "形成读图题和评分点，交课程负责人审课例。"
+      },
+      {
+        "stage": "审核课堂反馈",
+        "roleLabel": "课程负责人",
+        "tone": "roleA",
+        "verifiedFacts": "读图题能练习观察、比较和解释证据限制。",
+        "openGaps": "题意是否让学生误以为第二批无老化变化？",
+        "actionAndApproval": "确认只按现有记录评分。授课教师标记限制并保留学生修订意见。"
+      },
+      {
+        "stage": "提出研发补证",
+        "roleLabel": "材料研究人员",
+        "tone": "roleB",
+        "verifiedFacts": "有样品标识和第一批前后数据。",
+        "openGaps": "第二批的数据确实未测，还是在别处？现有条件可比吗？",
+        "actionAndApproval": "提交缺项、拟补材料及条件核对单，保留现有样品与记录。"
+      },
+      {
+        "stage": "审批追加验证",
+        "roleLabel": "模拟研发负责人",
+        "tone": "roleB",
+        "verifiedFacts": "能看到证据缺口和拟补记录。",
+        "openGaps": "第二批是否能找到同条件的已存数据？需要补测时是否具备样品与合规资源？",
+        "actionAndApproval": "确认采用归档数据或追加验证，交获授权人员执行。证据具备后再决定选型。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可以恢复哪类比较",
+    "recoveryAcceptanceCriteria": "课堂可用条件是标签、缺项和量规清楚。研发判断须等第二批数据可追溯且与第一批老化条件可比，才能把两批放到同一老化问题下对读。若获取不到，写清仍可讨论的比较。",
+    "defenseLayerNote": "图例再清楚，曲线再多，也要看每条线对应哪一批、哪种条件。面试时分别确认谁解释图表，谁承担选材评审。"
+  },
+  "payAndCerts": {
+    "title": "读懂高校与材料研发的报价",
+    "summary": "院系评价课堂、学生与科研任务，材料团队可把样件、测试和项目验证写进考核。先看聘任和项目的差别，再看账面数字与更换材料的权限。",
+    "salaryHeading": "公报能比什么",
+    "salaryBody": "国统表7用人民币列2025年全国规模以上企业税前年均工资。表中是行业与大岗位组数据，不能直接给公办院系报价。若同查一个门类及大组，只得到同一均值。缺同城同级独立观测，不能相减。\n\n高校岗位可分合同基本薪酬、岗位绩效和另行说明的教学或科研奖励，明确聘期内要交哪些成果。材料研发报价可分固定工资和项目绩效，再分别确认试制、转产、项目验收、驻场或班次条件写进哪一项。\n\n同城同级先比一年保障性税前现金，再分别列奖金归属、试用期变化、跨地补贴和工时。大学岗列备课、评阅和行政任务，材料岗列项目换线、等待样件和现场支持，把收入和投入的时间放在一起看。",
+    "certs": [
+      {
+        "name": "高等学校教师资格",
+        "officialScope": "任教资格的认定与教师职称评价分开。",
+        "workplaceBoundary": "具体岗位聘用、独立开课和实验室准入仍各自核查。",
+        "verificationTips": "看主管部门认定时点和校方招聘、实验室安全文件。",
+        "officialLinks": [
+          {
+            "label": "教育部教师资格条例",
+            "href": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyxzfg/202204/t20220422_620496.html",
+            "note": "高等学校教师资格及认定。"
+          },
+          {
+            "label": "教育部教师资格条例实施办法",
+            "href": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585106.html",
+            "note": "实施与认定主体。"
+          },
+          {
+            "label": "教育部高等学校实验室安全规范",
+            "href": "https://www.moe.gov.cn/srcsite/A16/moe_784/202302/W020230220303827581190.pdf",
+            "note": "2023年，总则的教学与科研范围及人员准入。"
+          }
+        ]
+      },
+      {
+        "name": "高校教师职称与工程技术职称",
+        "officialScope": "政策分别规定高校教师系列和工程技术人才系列，后者覆盖材料等规定技术类别。",
+        "workplaceBoundary": "职称证据可用于单位聘任和考核，材料项目签审仍看角色授权。",
+        "verificationTips": "查单位职称系列、岗位聘期和业绩材料，再到主管部门核文件。",
+        "officialLinks": [
+          {
+            "label": "人社部与教育部高校教师职称指导意见",
+            "href": "https://www.mohrss.gov.cn/wap/zc/zcwj/202101/t20210127_408522.html",
+            "note": "2020年，教学为主型、教学科研型及聘期分类。"
+          },
+          {
+            "label": "人社部与工信部工程技术职称指导意见",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/wjfb/art/2020/art_09bb59c2df974722a8ee3441976f37d2.html",
+            "note": "2019年，工程系列适用领域与职称评价。"
+          }
+        ]
+      },
+      {
+        "name": "校内实验室准入与单位材料评审",
+        "officialScope": "教育部实验室安全规范适用于高校教学与科研实验室。国家标准公开信息可核塑料拉伸标准的现行版本。",
+        "workplaceBoundary": "进实验室、操作项目或签选材结论分别查单位安排。",
+        "verificationTips": "问谁确认准入、哪些试样按该标准验收、谁评审性能结论。",
+        "officialLinks": [
+          {
+            "label": "教育部高等学校实验室安全规范",
+            "href": "https://www.moe.gov.cn/srcsite/A16/moe_784/202302/W020230220303827581190.pdf",
+            "note": "2023年，总则的教学与科研范围及人员准入。"
+          },
+          {
+            "label": "塑料拉伸性能标准官方信息",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F035B5DFFA578AF1B78EC4BFB37A85E1",
+            "note": "核查现行版本与公开范围，题面不引用未公开的试验参数。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把考核条件写进报价",
+    "interviewChecklistQuestions": [
+      {
+        "label": "高校岗位",
+        "question": "第一学年课时、课程评阅和科研成果按什么记录，绩效何时兑现？"
+      },
+      {
+        "label": "材料团队",
+        "question": "材料验证、客户批准和量产问题是否由同一岗位负责，哪个可计入职级评定？"
+      },
+      {
+        "label": "同城报价",
+        "question": "固定项、目标绩效、出差住宿和发生在周末的支持班次，分别写进哪一条？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周作品",
+    "title": "四周练习从图走向两种作品",
+    "summary": "自行挑一条轨道，用公开实验教学大纲或国标元数据做纸面作品。示例曲线自行绘制并标明为编辑示例。",
+    "tracks": [
+      {
+        "title": "把曲线教给第一次见它的人",
+        "badge": "课程线",
+        "id": "roleA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "用公开课程大纲提取两条可观察目标，配一张读图学习单。读者能指出样品、坐标与数据条件。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "设计量规和两种反例解答。让同伴独自评分并核两种误读能否给不同反馈。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一段离线试讲稿，专门讲比较需要同条件。给试讲者一张课堂提问卡和课后检测题。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "收一轮同伴反馈做版本记录。调整一项图表提示和一项评分说明，交当前稿与两条修改依据。"
+          }
+        ]
+      },
+      {
+        "title": "从样品履历重建验证证据",
+        "badge": "研发线",
+        "id": "roleB",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "从现行国标的官方信息建立适用范围核对卡，写明版本以及当前没有公开的细节。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "编写两批示例样品和一张制备履历。生成样品标识与图号对照，交另一人检查重复、缺项及跨批串号。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "画化学组成、微观结构和力学响应的三栏假设表。分别写能补哪项证据、测试由谁批准以及用什么核对结果。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "做一页项目评审简报，区分可比较条件、待确认事实和暂不能批准的决定。让同伴从每个结论回查试样和条件。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "找一个愿意长期承担的交付",
+    "summary": "兴趣、能拿出的作品和可接受的工作条件分开记录。把课堂互动和研发等待各写成一个可核查的问题。",
+    "skillsHeading": "可展示的技能",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "把读图变成学习目标",
+        "summary": "将一个数据缺项拆成观察和论证问题。",
+        "id": "1",
+        "interviewQuestions": [
+          "能否看一份匿名评分量规？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "解释学生的两种误读",
+        "summary": "同一个错结论可能来自忽略坐标或忽略批次。",
+        "id": "2",
+        "interviewQuestions": [
+          "团队怎样用课堂错误改下一次课？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "追踪曲线和试样",
+        "summary": "用样品号检索批次、制备和测试条件。",
+        "id": "3",
+        "interviewQuestions": [
+          "新人能拿到哪些前序记录？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "为材料选择补证",
+        "summary": "分别写结构与性能假设及各自接受条件。",
+        "id": "4",
+        "interviewQuestions": [
+          "哪些结果需要联合评审？"
+        ]
+      }
+    ],
+    "conditionsHeading": "愿意承担的节奏",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "教学现场和课后评阅",
+        "summary": "上课与备课并行，还需跟进学生进度。",
+        "id": "1",
+        "interviewQuestions": [
+          "一门实验课的班次和课后评阅怎样安排？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "研发等待和中试支持",
+        "summary": "样品调节和设备排期可能打断同一周的交付。",
+        "id": "2",
+        "interviewQuestions": [
+          "需要去中试线或替项目加班时怎么排？"
+        ]
+      },
+      {
+        "label": "交出可以被改的材料",
+        "summary": "教师要修订课，研究人员要修正假设。",
+        "id": "3",
+        "interviewQuestions": [
+          "一次意见返工时，谁做最后的取舍？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新人的第一份交付有没有脱敏样例？",
+      "哪些结果由我出具，哪些需要批准？"
+    ],
+    "crossTrackNote": "想同时带学生做材料项目，就把课内和项目研究的作品分开，用各自的评价标准回看。",
+    "offlinePrintHint": "打印后在每项旁写能展示的材料名和一条要问的工作条件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟读懂少一条线的图",
+    "summary": "任选一轨做五分钟。读两批模拟材料的纸面记录，写出一项可做的比较和一项需要补的证据，全程只读。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面图卡：",
+    "factSummarySegments": [
+      {
+        "text": "甲批样片图卡有初始与老化后两条曲线，乙批只有初始曲线。两个初始图卡同有明确的横纵轴和试样代号。甲批老化后曲线标明仍是甲批。乙批老化后曲线未提供，初始对读前还要核对测试条件。\n\n模拟约定：授课教师可拟题与反馈，课程负责人审题。材料研究人员可写补证建议，项目负责人决定是否调档或追加验证，再指定授权人员执行。乙批老化后记录当前缺失，不能据此判断乙批符合规格或老化后性能不变。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "重庆大学实验教学大纲",
+        "href": "https://chemlab.cqu.edu.cn/__local/D/E0/02/99AB5FEC60B1132C50DD191EF99_299A74E5_3AFA9.pdf",
+        "note": "查看数据记录、计算与讨论在大纲中的位置，题面无需打开附件即可完成。"
+      },
+      {
+        "label": "塑料拉伸性能标准官方信息",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F035B5DFFA578AF1B78EC4BFB37A85E1",
+        "note": "核查现行版本与公开范围，题面不引用未公开的试验参数。"
+      }
+    ],
+    "taskA": {
+      "title": "写一条读图题",
+      "instruction": "用两句给学生写题及评分。先让学生讲有哪些记录，再区分观察和推断，写清课程由谁确认使用。"
+    },
+    "taskB": {
+      "title": "写一条补证建议",
+      "instruction": "列出目前能看和不能确认的比较，写先核哪个条件、缺什么记录、由谁决定追加。无需提出实验参数。"
+    },
+    "rubricTitle": "看你的交件能否被接手",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，共用两项加本轨两项，全部符合即完成。",
+    "rubricItems": [
+      "共用：写出甲批有前后数据，乙批只有初始。",
+      "共用：指出当前不能比较两批老化差异。",
+      "A轨：给一个能区分观察和推断的题目，并写评分所依据的记录。",
+      "A轨：将使用决定交给课程负责人。",
+      "B轨：写出要补的乙批老化数据和需要核的可比条件。",
+      "B轨：将追加决定交项目负责人，执行交指定授权人员。"
+    ],
+    "sampleAnswerALabel": "课堂样答：",
+    "sampleAnswerA": "先让学生圈出图上确实存在的三条曲线，说明甲批有前后数据而乙批只有初始值。再问能否根据现有材料比较两批老化变化。判断学生有无指出乙批缺老化后记录，能否把已观察的曲线与乙批性能是否变化分开。题目由课程负责人确认后使用。",
+    "sampleAnswerBLabel": "研发样答：",
+    "sampleAnswerB": "现有甲批可作本批前后读图，乙批只有初始值，现有材料无法比较两批老化差异。先调乙批老化后的记录，并比对两批试样履历、老化及测试条件和图例。找不到时，提交项目负责人决定追加验证，由指定授权人员执行。补证之前保留比较限制。"
+  },
+  "tools": {
+    "title": "选个动作接着查",
+    "summary": "已有偏好可先看档案，工作方式还有疑问就用一个对应入口继续查证。",
+    "profileLinksLabel": "查看两份单岗档案",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "方向未定",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用兴趣活动分辨你更喜欢把复杂曲线讲给人听，还是追溯实验条件。",
+        "purposeHint": "想先比较两种活动带来的兴趣差异。",
+        "ctaLabel": "测试职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "条件待核",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "核对授课互动、持续评阅、专注读图和阶段交付等工作条件。",
+        "purposeHint": "两种工作都想做，需要比较工作节奏。",
+        "ctaLabel": "测试工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "还有第三岗",
+        "meta": "对比职业",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "挑化学家或其他目标，看看课堂实施和工业验证之外，有没有更想尝试的交付。",
+        "purposeHint": "已有另一个具体方向。",
+        "ctaLabel": "换一对岗比较",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "行动记录",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "记一条要问的实验室安排和一份可展示的工作材料。",
+        "purposeHint": "想把模拟读图带进下一次面试。",
+        "ctaLabel": "记录核查动作",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "高校化学教师",
+        "href": "/zh/career/jobs/chemistry-teachers-postsecondary"
+      },
+      {
+        "label": "材料科学研究人员",
+        "href": "/zh/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "curve-skill",
+      "question": "看得懂应力应变曲线，两岗都适合吗？",
+      "answer": "这项技能两边都用得上，但使用目的会改变一天的工作。教师需要让第一次看到图的人指出证据，并能给不同错误反馈。材料团队需要知道曲线从哪种试样和条件来，哪项差异值得重复验证或补证。"
+    },
+    {
+      "id": "project-to-class",
+      "question": "材料项目能直接拿来给本科生上课吗？",
+      "answer": "做成课例需要核授权范围，并设定明确的学习目标。先看图表、样品来源与条件哪些能公开，再决定学生要做观察、比较还是论证。难度过高可改用明确标注的示意数据，专门练读图方法。"
+    },
+    {
+      "id": "transfer-to-materials",
+      "question": "学化学能转向陶瓷或金属材料研发吗？",
+      "answer": "看项目更需要配方、表征还是结构与性能判断。可用化学专业的条件控制和分析记录做起点，另带一份能把材料制备、表征与使用要求匹配的作品。岗位是否要求特定学位，以招聘材料为准。"
+    },
+    {
+      "id": "pay-comparison",
+      "question": "高校任教和材料研发谈薪该看什么？",
+      "answer": "高校报价看基础薪酬、教学绩效与聘期任务。材料研发看固定项、项目奖与驻场补贴。查独立开课、验证方案或评审成果是否计入定级，固浮比以书面报价为准。\n\n警惕入职后长期只负责排课登记或搬运仪器数据。同城同级比较时，分别列试用期保底、发薪月数、项目奖兑现节点、加班和必须自付的驻场费用。"
+    },
+    {
+      "id": "ai-and-automation",
+      "question": "2026年课件和试验软件能承担哪些环节？",
+      "answer": "教学评分工具能按既定量规整理得分，教师要核推理过程和不同读图错误。试验设备软件可输出曲线，人工要核标记和条件、判断哪些记录可比。能否用作设计或材料批准依据还要走项目评审，原记录应能回查。"
+    },
+    {
+      "id": "test-condition",
+      "question": "为何知道国家标准号，还要问试样和材料状态？",
+      "answer": "GB/T 1040.1-2025 的公开信息可核塑料拉伸总则的现行版本。两张图能否比较，还要查批次编号、试样调节和测试条件。具体试验参数须回完整标准。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "education",
+      "title": "高校课程及准入",
+      "links": [
+        {
+          "label": "重庆大学实验教学大纲",
+          "href": "https://chemlab.cqu.edu.cn/__local/D/E0/02/99AB5FEC60B1132C50DD191EF99_299A74E5_3AFA9.pdf",
+          "note": "查看数据记录、计算与讨论在大纲中的位置，题面无需打开附件即可完成。"
+        },
+        {
+          "label": "陕西师范大学化学化工学院2026年招聘",
+          "href": "https://chem.snnu.edu.cn/info/1022/26376.htm",
+          "note": "2026年招聘示例，分列教学科研与教学为主岗位，不外推全国学历要求。"
+        },
+        {
+          "label": "南京大学化学实验教学大纲",
+          "href": "https://chemlabs.nju.edu.cn/syjx/sykc/dxhxsy/jxdg/index.html",
+          "note": "无机、定性、定量实验与安全教育。"
+        },
+        {
+          "label": "教育部高等学校实验室安全规范",
+          "href": "https://www.moe.gov.cn/srcsite/A16/moe_784/202302/W020230220303827581190.pdf",
+          "note": "2023年，总则的教学与科研范围及人员准入。"
+        },
+        {
+          "label": "教育部教师资格条例",
+          "href": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyxzfg/202204/t20220422_620496.html",
+          "note": "高等学校教师资格及认定。"
+        },
+        {
+          "label": "教育部教师资格条例实施办法",
+          "href": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585106.html",
+          "note": "实施与认定主体。"
+        }
+      ]
+    },
+    {
+      "id": "evaluation",
+      "title": "聘任、职称与薪酬代理",
+      "links": [
+        {
+          "label": "人社部与教育部高校教师职称指导意见",
+          "href": "https://www.mohrss.gov.cn/wap/zc/zcwj/202101/t20210127_408522.html",
+          "note": "2020年，教学为主型、教学科研型及聘期分类。"
+        },
+        {
+          "label": "人社部与工信部工程技术职称指导意见",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/wjfb/art/2020/art_09bb59c2df974722a8ee3441976f37d2.html",
+          "note": "2019年，工程系列适用领域与职称评价。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7为规模以上企业按行业及大岗位分组的税前年均工资，无法精确到两岗。"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "塑料拉伸、物相与失效",
+      "links": [
+        {
+          "label": "塑料拉伸性能标准官方信息",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F035B5DFFA578AF1B78EC4BFB37A85E1",
+          "note": "核查现行版本与公开范围，题面不引用未公开的试验参数。"
+        },
+        {
+          "label": "中国科学院金属研究所结构分析组",
+          "href": "https://imr.cas.cn/yjtd/fxcszx/jsfx_fxcs/jgfx_fxcs/jgfxjj_fxcs/",
+          "note": "仪器与物相、微区结构或形貌的工作实例。"
+        },
+        {
+          "label": "中国科学院金属研究所材料疲劳与断裂研究部",
+          "href": "https://imr.cas.cn/jgsz/synl/202604/t20260410_8183668.html",
+          "note": "材料力学性能和工程构件失效的公开任务。"
+        },
+        {
+          "label": "吉林大学化学学院公开招聘实例",
+          "href": "https://chem.jlu.edu.cn/info/1008/18407.htm",
+          "note": "2026年材料构效与制备交叉研究岗位，公开样本，不推断全国频率。"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "评分量规工具",
+      "links": [
+        {
+          "label": "Moodle 5.0 量规模块",
+          "href": "https://github.com/moodle/moodle/blob/MOODLE_500_STABLE/grade/grading/form/rubric/lib.php",
+          "note": "按预设等级与条目分数计算成绩的开源实现。"
+        }
+      ]
+    }
+  ]
+}

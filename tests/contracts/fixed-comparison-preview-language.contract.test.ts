@@ -2,7 +2,9 @@ import { execFileSync } from "node:child_process";
 import { NextRequest } from "next/server";
 import { proxy } from "@/proxy";
 import { generateMetadata } from "@/app/(localized)/[locale]/career-compare/[pair]/page";
-import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { getModularComparisonSpec, listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
+import manifest from "@/content/career-comparisons/manifest.json";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { resolveLocaleSwitchHref, resolveTraditionalSwitchHref } from "@/components/i18n/useLocaleSwitchHref";
 
@@ -52,6 +54,26 @@ describe("Incomplete exercise display", () => {
 });
 
 describe("Released fixed comparison boundary", () => {
+  const locales = ["zh", "en", "zh-TW"] as const;
+  const wave3Pairs = new Set(wave3ComparisonSpecs.map(({ pairId }) => pairId));
+
+  it("preserves 252 trilingual readers and opens only the 251 Wave 3 Simplified readers", () => {
+    const specs = listModularComparisonSpecs();
+    expect(wave3ComparisonSpecs).toHaveLength(251);
+    expect(wave3Pairs.size).toBe(251);
+    expect(wave3ComparisonSpecs.every(({ tools }) =>
+      tools.cards.length === 4 && tools.cards.every(({ meta }) => meta.trim())
+    )).toBe(true);
+    expect(wave3ComparisonSpecs.every(({ locale, desktopExercise }) =>
+      locale === "zh" && desktopExercise.collapseAnswersInitially === true
+    )).toBe(true);
+    const existing = specs.filter(({ pairId }) => !wave3Pairs.has(pairId));
+    expect(existing).toHaveLength(252);
+    expect(new Set(existing.map(({ pairId }) => pairId)).size).toBe(84);
+    expect(existing.every(({ pairId }) =>
+      locales.every(locale => getModularComparisonSpec(locale, pairId))
+    )).toBe(true);
+  });
   it("binds every three-language draft and context to the approved manifest", () => {
     expect(execFileSync(process.execPath, ["scripts/career/check-comparison-assets.mjs"], { encoding: "utf8" })).toContain("734 pairs, 2202 source/context bindings");
   });
@@ -60,7 +82,13 @@ describe("Released fixed comparison boundary", () => {
     const path = `/${locale}/career-compare/${pairId}`;
     const metadata = await generateMetadata({ params: Promise.resolve({ locale, pair: pairId }) });
     expect(metadata.robots).toEqual({ index: true, follow: true });
-    expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
+    const url = (language: typeof locales[number]) => `https://fermatmind.com/${language}/career-compare/${pairId}`;
+    expect(metadata.alternates).toEqual({
+      canonical: url(locale),
+      ...(wave3Pairs.has(pairId) ? {} : {
+        languages: { "zh-CN": url("zh"), en: url("en"), "zh-TW": url("zh-TW"), "x-default": url("en") },
+      }),
+    });
 
     const response = await proxy(new NextRequest(`https://fermatmind.com${path}`));
     expect(response.status).toBe(200);
@@ -80,8 +108,34 @@ describe("Released fixed comparison boundary", () => {
     expect(disabled.status).toBe(404);
   });
 
+  it("keeps every Wave 3 translation and all 400 unreleased manifest pairs on the noindex reader", async () => {
+    vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", "1");
+    let unreleasedPairs = 0;
+    let translations = 0;
+    for (const { id: pair } of manifest) {
+      const missing = locales.filter(locale => !getModularComparisonSpec(locale, pair));
+      if (missing.length === 3) unreleasedPairs++;
+      else if (wave3Pairs.has(pair)) translations += missing.length;
+      else expect(missing).toEqual([]);
+      for (const locale of missing) {
+        const canonical = `https://fermatmind.com/${locale}/career-compare/${pair}`;
+        const metadata = await generateMetadata({ params: Promise.resolve({ locale, pair }) });
+        expect(metadata).toMatchObject({
+          title: "Markdown title",
+          robots: { index: false, follow: true },
+        });
+        expect(metadata.alternates).toEqual({ canonical });
+        const response = await proxy(new NextRequest(canonical));
+        expect(response.status).toBe(200);
+        expect(response.headers.get("x-robots-tag")).toBe("noindex, follow");
+      }
+    }
+    expect(unreleasedPairs).toBe(400);
+    expect(translations).toBe(502);
+  });
+
   it.each(["zh", "en", "zh-TW"])("serves %s with noindex and preserves canonical reverse redirects", async locale => {
-    const id = "computer-systems-analysts-vs-database-architects";
+    const { id, slugs } = manifest.find(({ id }) => locales.every(locale => !getModularComparisonSpec(locale, id)))!;
     vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", undefined);
     const metadata = await generateMetadata({ params: Promise.resolve({ locale, pair: id }) });
     expect(metadata.robots).toEqual({ index: false, follow: true });
@@ -90,7 +144,7 @@ describe("Released fixed comparison boundary", () => {
     const response = await proxy(new NextRequest(`https://fermatmind.com/${locale}/career-compare/${id}`));
     expect(response.status).toBe(200);
     expect(response.headers.get("x-robots-tag")).toBe("noindex, follow");
-    const reverse = await proxy(new NextRequest(`https://fermatmind.com/${locale}/career-compare/database-architects-vs-computer-systems-analysts`));
+    const reverse = await proxy(new NextRequest(`https://fermatmind.com/${locale}/career-compare/${[...slugs].reverse().join("-vs-")}`));
     expect(reverse.status).toBe(301);
     expect(reverse.headers.get("x-robots-tag")).toBe("noindex, follow");
     expect(new URL(reverse.headers.get("location")!).pathname).toBe(`/${locale}/career-compare/${id}`);

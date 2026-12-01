@@ -1,0 +1,533 @@
+{
+  "pairId": "petroleum-engineers-vs-wellhead-pumpers",
+  "locale": "zh-CN",
+  "title": "石油工程师 vs 采油工与井口巡检工：日报有变化，是井况变了还是班次记录缺段",
+  "shortTitle": "石油工程师 vs 采油工与井口巡检工",
+  "description": "石油工程师核井史、分组和对照口径，采油工与井口巡检工把状态、班次和异常回执交给现场。比较岗位、薪酬与静态试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "日报显示某口井的趋势跟上周不一样，翻开值班簿却发现有一段没人签。石油工程师先判断前后数据是否可比，采油工与井口巡检工先把缺失记录归到正确班次。前者提交能被工程审查的解释，后者提交能给下一班接手的现场证据。一次日报变化不能自动定成设备或产能变化。",
+    "roleA": {
+      "badgeTitle": "石油工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "石油工程技术、油藏开发、生产技术支持",
+      "keywords": "井史、对照基线、趋势、工程审查、资料覆盖"
+    },
+    "roleB": {
+      "badgeTitle": "采油工与井口巡检工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "采油工、授权井口巡检和生产记录方向",
+      "keywords": "生产日报、巡检、班次、异常回执、作业许可"
+    },
+    "interviewBoundaryTitle": "面试时，把权限问具体",
+    "interviewBoundaryQuestions": [
+      "我要做井史和开发分析、生产技术支持还是偏现场项目？谁审阅我的基线、缺时段和趋势说明？",
+      "这份值守的班次与巡检范围怎样排，谁对接异常回执，什么事项必须转调度、维护或有权负责人？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字码可帮助辨认工作兴趣，岗位胜任和授权还要看证据、经验与单位分工。"
+  },
+  "topology": {
+    "title": "日报从班组来到工程部门，先把三个时间对齐",
+    "summary": "记录覆盖、报表形成时点和工程比较窗可能不同。两个岗位的合作价值是把“不知道这段发生了什么”和“这个差异可以解释”分开。",
+    "ariaLabel": "石油工程师和采油工与井口巡检工两条工作链",
+    "leftZoneTitle": "石油工程师",
+    "leftSteps": [
+      {
+        "title": "先说明比较单位",
+        "detail": "井史不同日期、生产日报、缺段和已告知调整事项并列。观察与基线的定义一致才可用来算趋势。"
+      },
+      {
+        "title": "查比较范围",
+        "detail": "核哪些材料可以直接回到原班次，哪些只反映粗略汇总。出现错版保留上次材料和本次修订理由。"
+      },
+      {
+        "title": "交工程审查",
+        "detail": "列表示现象、数据缺口和能支持的最小结论。是否采取后续措施另交授权部门，根据实际流程办理。"
+      }
+    ],
+    "centerZoneTitle": "共同对象：井史与当班记录索引",
+    "upperBridge": {
+      "title": "现场交接时段及记录",
+      "line1": "列覆盖范围、班次编号、异常和接手人",
+      "line2": "可追溯日志优于只有一句“异常”"
+    },
+    "lowerBridge": {
+      "title": "工程反馈查证清单",
+      "line1": "给要补哪个基线、时段或版本",
+      "line2": "需要实际现场工作时交授责角色"
+    },
+    "rightZoneTitle": "采油工与井口巡检工",
+    "rightSteps": [
+      {
+        "title": "写清这一班见到了什么",
+        "detail": "按岗位允许的巡检与记录安排，在台账保留时点和状态。已登记也可能缺上级回执。"
+      },
+      {
+        "title": "区分异常和缺记录",
+        "detail": "真实观察与来源缺失各用不同状态，给下一班留联系人与时间，避免“没有记录”被抄成“没有异常”。"
+      },
+      {
+        "title": "按组织链交接",
+        "detail": "向值班负责人或调度提交需要查证的材料。谁能执行设备或现场任务依项目和责任分工，不由记录岗自行决定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "井史分析和井口巡检的八项职责对照",
+    "summary": "默认可看交付物、工具、权限、环境和班次，再查单位、能力进路及转向。应聘时要问日常哪个票据能拿到整个流程。",
+    "roleAColumn": "石油工程师",
+    "roleBColumn": "采油工与井口巡检工",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起延伸对照",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "defaultVisible": true,
+        "dimension": "核心交付",
+        "roleA": "整理井史、同时间窗日报与相同基线的统计记录，给项目负责人一份带限制的工程解释。观察范围或记录方式变动时，先说明哪部分可比、哪些需要补证，再讨论差异能证实什么。",
+        "roleB": "按班次做获准的井口运行观察，在巡检册记时点和已观察状态。异常按组织分工上报调度或维护，留下实际接收回执，让接班人能看出哪条尚待处理。"
+      },
+      {
+        "id": "comparison-2",
+        "defaultVisible": true,
+        "dimension": "一线工具与材料",
+        "roleA": "看井史索引、按班次拆开的生产日报和数据字典。时窗、基线和统计字段都对得上时，才把相应记录纳入工程对照。",
+        "roleB": "巡检记录、现场台账、异常移交单和调度或维护的接收回执分别留档。胜利油田公开资料可证手写现场台账与巡检记录的使用场景。"
+      },
+      {
+        "id": "comparison-3",
+        "defaultVisible": true,
+        "dimension": "批准与执行",
+        "roleA": "工程岗交分析或建议，项目有权负责人核技术材料。报告作者身份本身不授予现场批准权，批准与执行另按组织授权。",
+        "roleB": "现场岗位可按授权记录、上报和移交。计划处置、进入设备区域或特别操作以作业许可、培训、资质及调度安排为准。"
+      },
+      {
+        "id": "comparison-4",
+        "defaultVisible": true,
+        "dimension": "真实环境和劝退代价",
+        "roleA": "长期查资料、筛除不可比较区间和写报告的成本容易低估。协作团队可能要求对有限证据反复解释，还要核岗位的现场往返。",
+        "roleB": "井场范围、室外环境、路程与轮班会直接影响体力和作息。别忽略一班最后还要补录、移交和等接手人的时间。"
+      },
+      {
+        "id": "comparison-5",
+        "defaultVisible": true,
+        "dimension": "节奏与不确定性",
+        "roleA": "按工程项目节点、阶段审查和常设生产支持推进。数据冻结更改时可能要补对照和重复复核。",
+        "roleB": "班次、排班和异常事项交错。核突然召回、跨井场支援和临时加班，不能只看名义交班时段。"
+      },
+      {
+        "id": "comparison-6",
+        "defaultVisible": false,
+        "dimension": "机构与方向",
+        "roleA": "油田开发、油藏研究、工程服务、生产技术团队可能各有分析和项目接口。看招聘具体负责油藏、钻采还是生产工程。",
+        "roleB": "油田现场班组和承包维护团队可能分设巡检、调度与维修接收。胜利油田的记录样本与油气开采教学标准只能各证真实载体和培养面向；招聘时问接收、巡检及值守实际怎么分。"
+      },
+      {
+        "id": "comparison-7",
+        "defaultVisible": false,
+        "dimension": "入行和作品",
+        "roleA": "高校石油工程专业可读油藏、钻井和采油等方向。求职作品用静态给定的汇总练比较口径和工程备注。",
+        "roleB": "从职业教育和单位受监督带教了解现场记录与安全。只用合成日志解释异常留证，实际作业资格仍按任务和雇主监督。"
+      },
+      {
+        "id": "comparison-8",
+        "defaultVisible": false,
+        "dimension": "转岗怎么补",
+        "roleA": "现场经验能指出哪些日报容易丢段。准备转工程时另补工程分析、课程能力和审查文书。",
+        "roleB": "案头报告经历不能替代巡检带教。往生产支持走，先从交接单、记录来源确认与安全授权环节理解岗位。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "本周趋势变了，但其中一个班次未闭合",
+    "summary": "模拟开发资料评审。一份井史摘要和一张班组巡检归档里各有已确认、补登和缺状态。会议让两岗独立签清能使用的范围。",
+    "triggerLabel": "情境起点：",
+    "triggerBody": "计划两期比较用同一字段，最新汇总有一段日期或来源缺失。现场发过异常报告但回执还没归档。",
+    "triggerCaveat": "无实际设备、作业条件、运行指令或个体现场记录。读者只核现成纸面目录的时点与权限。",
+    "rows": [
+      {
+        "roleLabel": "石油工程师",
+        "tone": "roleA",
+        "stage": "找同口径证据",
+        "verifiedFacts": "工程文件有日期与井史摘要，需要对齐本轮指定的比较范围。",
+        "openGaps": "部分记录不在当前时段，未核现场是否也有未报告变化。",
+        "actionAndApproval": "工程师列暂不比较项并交工程负责人，由授权资料员更新。"
+      },
+      {
+        "roleLabel": "采油工与井口巡检工",
+        "tone": "roleB",
+        "stage": "确认当班事实",
+        "verifiedFacts": "值班簿有可定位日期和班次，某项只留报出，没有收件回执。",
+        "openGaps": "接手者及处理结果缺记录，不能自行补为闭合。",
+        "actionAndApproval": "值班人员提交差异给班组负责人，获授权巡检人员登记并转接。"
+      },
+      {
+        "roleLabel": "石油工程师",
+        "tone": "roleA",
+        "stage": "写不确定的趋势",
+        "verifiedFacts": "经审核可在已比时段描述报表差异。",
+        "openGaps": "缺比较部分仍不能回填成正常，缺段可改变判断。",
+        "actionAndApproval": "工程人员留需补材料和限度，不在纸面决定生产运行。"
+      },
+      {
+        "roleLabel": "采油工与井口巡检工",
+        "tone": "roleB",
+        "stage": "记录何时补证",
+        "verifiedFacts": "不同负责人可确定技术材料及班组记录的可用状态。",
+        "openGaps": "必要的现场或其他专业复核由相应授权人安排。",
+        "actionAndApproval": "班组负责人交受控任务，记录岗保留未闭合和下一接手角色。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "给“可以比较”与“交接已闭合”分别留一份依据",
+    "recoveryAcceptanceCriteria": "工程线要能证实基线、字段、日期和覆盖一致，并说明待核影响。现场线要保留当班时点、异常编号和正式回执。记录复核后才更新结论，生产作业决定另有权责。",
+    "defenseLayerNote": "“图有变化”说明报告内容变了。要把它写成井况判断，需要资料范围和工程复核；要把它写成已处置，需要现场授权及相应回执。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与岗位准入",
+    "summary": "现场不同合同及排班会改变固定与浮动，技术岗位的出差和项目节奏也要算进比较。",
+    "salaryHeading": "先核行业代理，再换算可保证的待遇",
+    "salaryBody": "国家统计局 2025 年城镇单位年平均工资按全国、行业门类、单位类型和人民币年均汇总。采矿业等指标是行业代理，两个岗位并不各有一条。若同属一个门类同单位类，同期同市场同单位只有一套数，无法相减成岗位差或零差；不同外包雇主的代理也不能代替个人收入。\n\n开发或工程岗可拆固定薪、驻点补偿、阶段绩效、项目或特殊时段奖金。采油和巡检可拆岗位或班次底薪、夜班和值守补偿、现场津贴、班组绩效。固定、浮动及扣发条件以书面 Offer 为准，考察实际班表、劳动合同主体和续约。\n\n同城同级折税前年保证、试用与保证月数，再把轮班、路途、应急召回和其他出勤加到时间栏。项目结束、驻点撤回或生产调度不属于已承诺年奖，分开记录。差旅报销对比支出，不当岗位报酬。",
+    "certs": [
+      {
+        "name": "特种作业证与工作授权",
+        "officialScope": "应急管理部第 19 号令及 2026 年目录适用具体特种作业，须按规则培训、考核并持相应操作证。",
+        "workplaceBoundary": "不由“井口”“石油工程师”等名称自动取得。现场岗位授权和特种作业证都要按任务与当地适用规范核对。",
+        "verificationTips": "问明用人单位将哪项任务归目录、谁签发现场许可，查当期证照和培训。",
+        "officialLinks": [
+          {
+            "label": "应急管理部特种作业培训考核管理规定",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202512/t20251219_589179.shtml",
+            "note": "第19号令，2026-06-01 起。"
+          },
+          {
+            "label": "应急管理部等部门特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "只核工种和适用层级。"
+          }
+        ]
+      },
+      {
+        "name": "现行陆上开采安全规程",
+        "officialScope": "GB 42294—2022 为现行强制性国家标准，2024 年 1 月实施。只核陆上石油天然气开采安全范围。",
+        "workplaceBoundary": "规程是适用环境的安全要求，技术意见或巡检记录均不能当作充分作业资格。",
+        "verificationTips": "对照雇主位置和岗位分工，与海上、其他环节或外委维修分别核规则。",
+        "officialLinks": [
+          {
+            "label": "陆上石油天然气开采安全规程 GB 42294—2022",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=76B98D6A798DD3E25695252971162AE6",
+            "note": "现行标准的行业与实施时间。"
+          }
+        ]
+      },
+      {
+        "name": "石油开采职业技能与教育",
+        "officialScope": "人社部发布的标准目录包括石油开采工（试行）。教育部油气开采教学标准列采油工等技术要求与培养路线。",
+        "workplaceBoundary": "技能评价、岗位聘用和具体作业许可分别核，教育部标准本身不赋予现场施作权。",
+        "verificationTips": "以正式职责、培训和上岗授权为准，再核岗位的专业与工作经历。",
+        "officialLinks": [
+          {
+            "label": "教育部油气开采专业教学标准",
+            "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/zyjyzyjxbz_zz/zz_zyhjyaqdl/zyhjyaqdl_syytrql/202502/P020250207410706278668.pdf#page=1",
+            "note": "采油等教学方向。"
+          },
+          {
+            "label": "人社部发布国家职业技能标准目录",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202208/W020220805349190578672.pdf#page=2",
+            "note": "石油开采工（试行）目录。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用书面条件核对这份岗位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "排班如何落到合同",
+        "question": "跨井场、轮休和应急替班怎样定，路途和准备时间是否另算？"
+      },
+      {
+        "label": "等级看什么",
+        "question": "独立分析、异常交接、报告审核和班组责任怎么进入绩效与晋级？"
+      },
+      {
+        "label": "驻点变化",
+        "question": "改站场、转到办公室或者项目结束，津贴、基础及试用期哪些会变？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想练的技能，与你能接受的工作条件",
+    "summary": "能发现什么问题和能接受什么工作条件要分别判断。比较证据完整度、轮班与现场责任。",
+    "skillsHeading": "核对能否做出交付",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "读出基线差异",
+        "summary": "能看明白相同字样来自不同期，找到版本和实际覆盖。",
+        "interviewQuestions": [
+          "这个团队用谁冻结数据？",
+          "变更由谁确认？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "label": "写好当班交接",
+        "summary": "交件能定位班次、异常状态和缺回执。",
+        "interviewQuestions": [
+          "是否需要书面带教？",
+          "新人做到哪一级？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "label": "说明不可判断",
+        "summary": "知道天报变动不能直接说明设备或井况，用纸面留待核。",
+        "interviewQuestions": [
+          "怎么复核缺段？",
+          "对外材料谁批？"
+        ]
+      }
+    ],
+    "conditionsHeading": "核对工作方式与代价",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "长期值班",
+        "summary": "提前了解夜班、轮换及替班，实际劳动强度另核。",
+        "interviewQuestions": [
+          "班次如何转？",
+          "出现缺人谁补位？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "label": "工作地点",
+        "summary": "关注一班走几个场地，交通和恶劣天气如何安排。",
+        "interviewQuestions": [
+          "车辆调度归谁？",
+          "临时转点多久通知？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "label": "审查与背责",
+        "summary": "工程意见和现场任务都有记录及签审，可能牵涉多个团队。",
+        "interviewQuestions": [
+          "阻止误报谁做决定？",
+          "能否接触完整回执？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请分别举日报缺段与异常回执缺失时怎么接件。",
+      "这里的首季岗位考核看工作量、现场出勤、工程结论还是记录质量？"
+    ],
+    "crossTrackNote": "擅长工程计算未必喜欢交班，接受值守也不等于愿承担数据审查。选一项真实情境把决定写下来。",
+    "offlinePrintHint": "把已有作品与待核的工作条件分别记下，便于看下一份岗位时对照。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟核趋势摘要和异常回执",
+    "summary": "任选一轨。只看合成的文书数量，不包含生产运行量、设备读数或操作。原件仅供权限业务识别。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "模拟 9 月 19 日北京时间 07:00–09:00。工程对照附件 14 项，有 8 项在当前时间窗且基线一致，4 项为上期范围，2 项缺基线。只有 8 项可写本轮描述；不能推出井况真假，其他班次无数据。"
+      },
+      {
+        "text": "模拟巡检台账同窗15项，9项有异常确认和调度接收回执、4项仅上报、2项状态缺失。只计两种凭据都在的9项；调度接收不能证明已完成处置。"
+      },
+      {
+        "text": "批准角色为项目工程负责人及班组负责人。分别由授权资料员与授权巡检记录岗登记。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "陆上石油天然气开采安全规程 GB 42294—2022",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=76B98D6A798DD3E25695252971162AE6",
+        "note": "只核陆上油气适用范围。"
+      },
+      {
+        "label": "中国石化胜利油田公开工作材料",
+        "href": "https://slof.sinopec.com/slof/news/zxyw/2026/7/I1527681877610070017.shtml",
+        "note": "核油气作业手写台账和巡检记录的使用语境，报道时识别功能仍在测试。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨：写工程证据说明",
+      "instruction": "列时点、分母、可比较率和两类欠项。其他班次怎样处理？谁确认谁登记？"
+    },
+    "taskB": {
+      "title": "B轨：写巡检交班说明",
+      "instruction": "写完整率、另外两类和时点分母，区分交接和实际处置；注明角色。"
+    },
+    "rubricTitle": "做完后检查每轨四项",
+    "rubricPassRule": "任选一轨，通过两项共用检查及所选轨两项。",
+    "rubricItems": [
+      "共用：写日期、北京时间窗口、分母及计数对象。",
+      "共用：留待核项并明示审批、授权执行。",
+      "A轨：8/14约57.1%，4 上期、2 缺基线。",
+      "A轨：不推真实井况，其他班次未覆盖，工程负责人确认、授权资料员登记。",
+      "B轨：9/15=60%，4 只报出、2 缺状态。",
+      "B轨：无实际处置结论，班组负责人确认、授权巡检记录岗登记。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "9 月 19 日北京时间七到九点，14 项工程附件有 8 项本期且基线一致，可比较率约 57.1%；4 项上期、2 项缺基线，不纳入。其他班次无数据，不能判断实际井况是否变化。项目工程负责人确认可用范围，授权资料员登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "9 月 19 日北京时间七到九点，北京时间七到九点的巡检交接15项中9项同时有异常确认和调度接收回执，完整率60%；另4项只报出、2项状态缺失，都保留原记录。这里只核本轮纸面资料是否闭合，不能当实际处置，也不代表其他班次的情况。班组负责人核定交接状态，授权巡检记录岗登记并列待补回执。"
+  },
+  "tools": {
+    "title": "按眼下卡住的问题继续",
+    "summary": "工作比较看你喜欢井史分析、现场记录还是团队协调，再决定要核对哪份应聘条件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "看看自己想做什么",
+        "ctaLabel": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "description": "探索更偏基线分析、日常作业记录还是协调。",
+        "purposeHint": "仍在选方向时用。"
+      },
+      {
+        "id": "career94",
+        "badge": "已挑出方向",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "对照工作方式和条件",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "description": "了解轮班、外场和案头审阅的工作条件。",
+        "purposeHint": "已有候选岗位时使用。"
+      },
+      {
+        "id": "c1",
+        "badge": "名单还有第三岗",
+        "meta": "职业对比",
+        "tone": "roleA",
+        "title": "换一对职业继续看",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare",
+        "description": "换一个生产、设备或工程支持岗位继续看。",
+        "purposeHint": "求职列表尚广时用。"
+      },
+      {
+        "id": "c2",
+        "badge": "准备聊具体岗位",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "留下可用的面试记录",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "description": "记下班次、井史资料、异常与作业许可责任人。",
+        "purposeHint": "面试前用。"
+      }
+    ],
+    "profileLinksLabel": "回看这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "石油工程师",
+        "href": "/zh/career/jobs/petroleum-engineers"
+      },
+      {
+        "label": "采油工与井口巡检工",
+        "href": "/zh/career/jobs/wellhead-pumpers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision-1",
+      "question": "日报变化能证明井况变了吗？",
+      "answer": "只能说明报表出现变化。查可比字段、基线、统计时点和记录覆盖后，才由工程团队复核技术解释。报告缺段时不把缺失作为零或正常。"
+    },
+    {
+      "id": "decision-2",
+      "question": "工程师与采油巡检怎样谈收入和职级？",
+      "answer": "工程核底薪、项目绩效和驻点，采油巡检核底薪、轮班、现场及班组绩效，固浮结构以书面 Offer 为准。问是否认可独立分析或异常交接署责，警惕只填表又无法参与复查的岗。同城同级折保证年额、夜班、交通、试用、轮休与奖金实际兑现。"
+    },
+    {
+      "id": "decision-3",
+      "question": "采油工能和异常回执一起决定后续工单吗？",
+      "answer": "可按岗位权限提交和登记。核定状态和决定现场工作要找有权角色，保留指定接手人和真实回执；资料岗位不能因持有编号就自获批准权限。"
+    },
+    {
+      "id": "decision-4",
+      "question": "2026 年工具或 AI 能把纸面日报变成生产意见吗？",
+      "answer": "Excel COUNTIF 能按已给状态计数，文书平台可提醒重复与缺字段，批准的文本工具可整理公开材料。井史覆盖、实际异常和能否采取措施需查原凭据，由有权人员复核。"
+    },
+    {
+      "id": "decision-5",
+      "question": "专科油气开采方向是进入所有井场的统一条件吗？",
+      "answer": "教学标准说明可对哪些岗位培养。实际进入场地、受聘与承担特殊作业要看单位、培训、任务和当期证件。对照真正要做什么，不只核专业名。"
+    },
+    {
+      "id": "decision-6",
+      "question": "想从井口巡检转到工程，怎样把经历讲清？",
+      "answer": "从一份合成的值班缺段和资料对照开始，写为什么不能合并、什么能交工程组。进技术岗还要补工程判断和专业训练，让别人能复查你的论证。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "china-mainland",
+      "title": "中国大陆原始资料与适用范围",
+      "links": [
+        {
+          "label": "陆上石油天然气开采安全规程 GB 42294—2022",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=76B98D6A798DD3E25695252971162AE6",
+          "note": "现行标准的行业与实施时间。"
+        },
+        {
+          "label": "应急管理部特种作业培训考核管理规定",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202512/t20251219_589179.shtml",
+          "note": "第19号令，2026-06-01 起。"
+        },
+        {
+          "label": "应急管理部等部门特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "只核工种和适用层级。"
+        },
+        {
+          "label": "中国石油大学（北京）石油工程专业介绍",
+          "href": "https://career.cup.edu.cn/faculty/view/id/101001",
+          "note": "专业培养方向。"
+        },
+        {
+          "label": "教育部油气开采专业教学标准",
+          "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/zyjyzyjxbz_zz/zz_zyhjyaqdl/zyhjyaqdl_syytrql/202502/P020250207410706278668.pdf#page=1",
+          "note": "采油等教学方向。"
+        },
+        {
+          "label": "人社部发布国家职业技能标准目录",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202208/W020220805349190578672.pdf#page=2",
+          "note": "石油开采工（试行）目录。"
+        },
+        {
+          "label": "国家统计局2025年年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "城镇单位行业代理。"
+        },
+        {
+          "label": "Microsoft Excel COUNTIF 官方帮助",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/use-the-countif-function-in-microsoft-excel",
+          "note": "基于条件计数。"
+        },
+        {
+          "label": "中国石化胜利油田公开工作材料",
+          "href": "https://slof.sinopec.com/slof/news/zxyw/2026/7/I1527681877610070017.shtml",
+          "note": "核油气作业手写台账和巡检记录的使用语境，报道时识别功能仍在测试。"
+        }
+      ]
+    }
+  ]
+}

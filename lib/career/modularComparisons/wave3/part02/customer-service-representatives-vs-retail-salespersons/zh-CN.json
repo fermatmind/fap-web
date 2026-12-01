@@ -1,0 +1,672 @@
+{
+  "pairId": "customer-service-representatives-vs-retail-salespersons",
+  "locale": "zh",
+  "title": "客户服务代表 vs 零售销售员：追退换还是帮顾客选对？",
+  "shortTitle": "客服与零售导购",
+  "description": "现场价签和实物规格对不上，客服跟原订单与退换，零售导购核商品、库存与报价。比较两岗的排班、计薪、权限，并用五分钟试做交接。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "顾客买回的台灯放不进隔板，门店现在的价签又标着窄款。客户服务代表核原订单和退换依据，零售销售员核实物、价签与库存，把合适选项讲清。",
+    "roleA": {
+      "badgeTitle": "客户服务代表",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "语音客服代表、多媒体客服代表",
+      "keywords": "客户工单、退换、投诉跟进"
+    },
+    "roleB": {
+      "badgeTitle": "零售销售员",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "家电导购、门店导购",
+      "keywords": "商品规格、报价、门店成交"
+    },
+    "interviewBoundaryTitle": "用两件店里真的会遇到的事问分工",
+    "interviewBoundaryQuestions": [
+      "原订单退货已受理，门店的规格回执还没回来。谁追证据、谁批方案、谁通知顾客？",
+      "价签和包装上的型号不一致、库存又对不上。导购能先做什么，谁核准更新后恢复报价？"
+    ],
+    "riasecBoundaryNote": "按费马兴趣向量排序，客服前三是常规型、企业型、社会型，档案简码 CES；零售前三是企业型、常规型、现实型，档案简码 EC。兴趣用于选任务试做，录用与胜任看证据。"
+  },
+  "topology": {
+    "title": "一边跟完原单，一边把下一单选对",
+    "summary": "分开记录原单退换、价签复核和新选购。门店回传规格与实物证据，客服接着负责原工单。",
+    "ariaLabel": "客服与零售销售按原订单编号交接规格争议",
+    "leftZoneTitle": "客服的售后链",
+    "leftSteps": [
+      {
+        "title": "找到原订单",
+        "detail": "用收据或订单记录核渠道、成交型号和支付情况，记顾客要求及可核事实。"
+      },
+      {
+        "title": "查退换依据",
+        "detail": "判断是规格争议、质量问题还是无理由退货，回对应规定或购买时承诺。需要审批的交指定责任人。"
+      },
+      {
+        "title": "保留进度与执行回执",
+        "detail": "有接收人、下一更新时间、处理决定和执行凭据，换班时就能接着追。"
+      }
+    ],
+    "centerZoneTitle": "同一原单编号，两边各留回执",
+    "upperBridge": {
+      "title": "客服交门店：核实物与货位",
+      "line1": "原单编号、成交款和规格疑点。",
+      "line2": "加上选购所需尺寸，省去顾客个人信息。"
+    },
+    "lowerBridge": {
+      "title": "门店回客服：核到了什么",
+      "line1": "回传卡、货、收据对应结果和核查时间。",
+      "line2": "规格符合且无可售实物时记待补货。"
+    },
+    "rightZoneTitle": "零售导购的选购链",
+    "rightSteps": [
+      {
+        "title": "听用途与限制",
+        "detail": "先问空间上限、使用场景和预算，再逐项比较尺寸、附件或适用条件。"
+      },
+      {
+        "title": "核商品、价签和库存",
+        "detail": "查包装及商品编码、适用价格和本店可售库存；账实差异交负责人复核。"
+      },
+      {
+        "title": "按权限报价或成交",
+        "detail": "对得上规格、交易条件和库存才确认可售。成交后留收据；异常先等核准。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "客服与门店导购的八项工作对照",
+    "summary": "先比日常交付、工作去向、工具、决定权和代价。展开后看入行、忙时与考核。招聘样本只说明相关岗位和计薪方式存在。",
+    "roleAColumn": "客户服务代表",
+    "roleBColumn": "零售销售员",
+    "expandButtonLabel": "展开其余三项对照",
+    "collapseButtonLabel": "收起入行、忙时与考核",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "每天交付",
+        "defaultVisible": true,
+        "roleA": "交一条可复核的客户工单，写清原订单、顾客诉求、已查证据和待办。等门店或仓库回传后更新，获得批准并核到执行回执后闭环。",
+        "roleB": "交能解释的商品比较、正确价签、经核可售库存及成交收据。遇到型号差异则记录受影响货位、价签版本和现场实物，交主管处置。"
+      },
+      {
+        "id": "worksites",
+        "dimension": "雇主与工作去向",
+        "defaultVisible": true,
+        "roleA": "可看品牌售后、平台商家客服和呼叫中心。品牌售后会接处理记录与安装维修回执，平台侧还要看服务渠道和授权组。先辨认谁签合同、为谁服务。",
+        "roleB": "可看家电专卖店、百货专柜、商超和品牌门店。家电侧重规格与送装条件，商超或杂货店可兼顾补货、陈列和收银。先看用工方与实际驻店。"
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "defaultVisible": true,
+        "roleA": "查客服工单、知识库、原订单和支付或物流记录。用 Zendesk 的字段与服务时限读法练队列跟进，把等待顾客与等待业务组分别记清。",
+        "roleB": "用商品编码、价签、包装标识、收据、盘点表和门店收银系统 POS。以 Shopify POS 为工具例，区分单店库存与订单或退换操作权限。"
+      },
+      {
+        "id": "authority",
+        "dimension": "责任、签审与授权",
+        "defaultVisible": true,
+        "roleA": "客服能解释记录和受理规则、向专岗升级。当规格争议或赔付超授权，交售后审批人核依据；客服跟执行回执，并给顾客可确认的结论。",
+        "roleB": "导购按获准口径说明商品、现行价格和库存。临时折扣、修订价签或退换按岗位授权处理，知道一款价格也要核是否适用这件货和此次交易。"
+      },
+      {
+        "id": "costs",
+        "dimension": "真实工作环境与劝退代价",
+        "defaultVisible": true,
+        "roleA": "语音客服边听边录，一班可能遇到连续催办；在线客服要在工单和对话间切换。公开热线岗位有周末节日轮值，上岗前查并发和替班。",
+        "roleB": "门店现场要站着接待、找货、整理货架，部分岗位还要理货或收银。试想连续演示后再去盘点，问清站立时长、搬运和关店交班。"
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "defaultVisible": false,
+        "roleA": "公开语音热线招聘样本从中专起，多媒体岗从大专起。零售转客服可保留产品理解，再练按渠道核单和用证据写出工单处理路径。",
+        "roleB": "公开家电导购样本要求高中及以上，也有品牌储备管理岗要求本科。客服转门店时，把实物比较、在售条件与现场交付练成作品。"
+      },
+      {
+        "id": "peaks",
+        "dimension": "忙时和交班",
+        "defaultVisible": false,
+        "roleA": "促销结束后若退货积压，要核谁看服务时限、谁催仓库、售后名单如何交班。面试可让对方示范一件跨周末仍待验收的货怎么跟。",
+        "roleB": "活动开场、晚班或周末同时有讲解、排队、补货需求时，问谁替岗，以及促销到期时谁复核货架、价签和系统价格是否同步。"
+      },
+      {
+        "id": "quality",
+        "dimension": "考核与职业积累",
+        "defaultVisible": false,
+        "roleA": "客服可核响应、质检和结案的统计口径，尤其是跨部门待处理的单是否另记。想做售后专岗，先看是否能接触商品核验与已执行的结果。",
+        "roleB": "门店可核个人销售、团队目标和提成口径，另看是否能参与陈列、盘点与活动复核。若只负责招呼顾客，要弄清能否学到选型和成交。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "一盏灯的原单争议与下一次选购",
+    "summary": "合成案例。客服和门店用原单 R28 对齐退换、价签与新款需求。导购查卖的是什么，售后主管决定怎样处置原单。",
+    "triggerLabel": "现场触发：",
+    "triggerBody": "十五点二十，顾客持实体店收据来问退灯，收据为 D18，实物底座十八厘米，货位价签却写 D12、十二厘米。顾客还想看底座不超十三厘米的新款，客服约定十五点四十更新。",
+    "triggerCaveat": "例中售后主管核证据和适用退换条件，若批准退款由获授权收银员执行。门店主管核实错配并批准，获授权陈列员修正并复核价签。实际单位查自己的授权和流程。",
+    "rows": [
+      {
+        "stage": "客服把规格疑点交门店",
+        "roleLabel": "客户服务代表",
+        "tone": "roleA",
+        "verifiedFacts": "R28 是实体店成交，收据为 D18。客服记下十八厘米、货位价签差异和顾客的退换诉求。",
+        "openGaps": "成交时的展示版本和承诺、退换依据、实际可售替代款。",
+        "actionAndApproval": "用 R28、成交款、价签疑点及新款尺寸上限请门店核实。客服保留原单责任，等回执后按适用规则送售后主管。"
+      },
+      {
+        "stage": "导购盘点并回传证据",
+        "roleLabel": "零售销售员",
+        "tone": "roleB",
+        "verifiedFacts": "D12 账面一件，实点为零；D14 有一件，底座十四厘米。旧款为 D18，现场价签对应 D12。",
+        "openGaps": "成交当时的价签版本仍待核，D12 的可售时间待查。",
+        "actionAndApproval": "导购按 R28 回传卡、货、收据对应结果和实点，暂无满足尺寸的可售款。暂停按错配价签报价；门店主管核准后由陈列员修正。"
+      },
+      {
+        "stage": "客服给出可核进度",
+        "roleLabel": "客户服务代表",
+        "tone": "roleA",
+        "verifiedFacts": "门店回执证明当前陈列与库存状况，原单退换仍由售后跟进。",
+        "openGaps": "售后主管的决定及退款执行凭据，后续进货时间。",
+        "actionAndApproval": "十五点四十分别反馈原单待核与新款暂无合适现货。若售后主管批准退款，由获授权收银员执行，客服核回执后再反馈。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "退换、价签与新选购各看自己的凭据",
+    "recoveryAcceptanceCriteria": "价签恢复前，按商品编码核对实物规格、POS 对应交易条件、批准内容和换签后的现场状态，导购再给准确报价。要确认可售，还须看到对应 SKU 的可售实物或有依据的可交付安排。\n\n原单按 R28 留收据证据、门店核查回执、售后决定和执行结果。获准退款还要见到账务或 POS 执行凭据。新款补货时间未知时，客服可以反馈目前待查及下次更新点。",
+    "defenseLayerNote": "两岗按合法依据与授权处理信息。门店回查只需原单编号、规格疑点、库存和回执。"
+  },
+  "payAndCerts": {
+    "title": "薪资怎么拆，导购和客服要考证吗",
+    "summary": "同一家零售企业也可以分别按服务或销售核绩效。先比现金和计薪规则，再看证书用途。",
+    "salaryHeading": "2025 年批零业数据是同行业参照",
+    "salaryBody": "国家统计局2025年表7，批发和零售业全国规上企业全体人员税前年均112,030元。同市场同期的同门类参照只有一格，没有两套岗位数可相减或排高低。\n\n客服可拆月薪、服务绩效和约定班次补贴；导购可拆底薪、个人或团队提成、活动奖金。样本分别可见绩效联动或底薪加提成，门槛、固浮比与退货扣回规则以书面录用条件为准。\n\n同城同级先比保证的税前年现金，再按低、达标两种情形算浮动。列试用期、发薪月数、销售归属、退货冲回和预计工时；加班报酬、社保福利另记，再折成同工时金额。",
+    "certs": [
+      {
+        "name": "呼叫中心服务员职业技能等级",
+        "officialScope": "人社部、工信部颁布的技能标准给出初级工至高级工三档，并列各档申报条件。初级申报条件包括符合规定的从业年限或学徒期满等路径。",
+        "workplaceBoundary": "话务受理、投诉记录及回访可纳入技能评价；用人单位是否据此定级须另核。退款系统、赔付额度和对外确认依岗位授权。",
+        "verificationTips": "从技能标准核申报条件，查本地评价机构备案范围，再用人社技能证书查询入口核证。",
+        "officialLinks": [
+          {
+            "label": "呼叫中心服务员国家职业技能标准",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626977022565.pdf#page=4"
+          },
+          {
+            "label": "人社部证书类型和查验说明",
+            "href": "https://chinajob.mohrss.gov.cn/h5/c/2023-08-22/384702.shtml"
+          }
+        ]
+      },
+      {
+        "name": "百货商场商品陈列专项职业能力",
+        "officialScope": "四川省人社厅收录的引进省外考核规范面向营业员相关技能，列出陈列形式、操作及考核项目。当地的开考与申报安排需看现行通知。",
+        "workplaceBoundary": "评价可以证明一项具体陈列技能。普通导购的录用仍按企业要求，改价、核库存和处理退换分别按门店制度授权。",
+        "verificationTips": "核本地是否开设对应能力项目、评价机构和报考条件，再请招聘方说明是否采纳。",
+        "officialLinks": [
+          {
+            "label": "四川省人社厅专项职业能力考核规范",
+            "href": "https://rst.sc.gov.cn/rst/zxzynlkhgfcx/2024/1/10/0e5bcff9f4ff4a24962e2be89ce22c23/files/%E5%9B%9B%E5%B7%9D%E7%9C%81%E5%BC%95%E8%BF%9B%E7%9C%81%E5%A4%96%E5%BC%80%E5%8F%91%E7%9A%84%E9%83%A8%E5%88%86%E4%B8%93%E9%A1%B9%E8%81%8C%E4%B8%9A%E8%83%BD%E5%8A%9B%E8%80%83%E6%A0%B8%E8%A7%84%E8%8C%83%E7%9B%AE%E5%BD%95.pdf#page=151"
+          }
+        ]
+      },
+      {
+        "name": "普通门店导购的入职与上岗授权",
+        "officialScope": "一般商品导购与售后客服的通用职责，在国家职业资格目录没有对应列名的准入资格。涉及受监管商品或额外职责，另按实际业务核对。",
+        "workplaceBoundary": "产品培训、收银权限、折扣审批和退换操作各有范围。招聘写的培训合格或内部上岗证，应看它具体对应哪类操作。",
+        "verificationTips": "要求说明证书名称、适用任务和引用规定；单位内部授权再回书面岗位职责。",
+        "officialLinks": [
+          {
+            "label": "国家职业资格目录（2021 年版）",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试请对方演示一条完整记录",
+    "interviewChecklistQuestions": [
+      {
+        "label": "客服质检",
+        "question": "待门店回执期间，谁接超时提醒？超时会如何影响计分？"
+      },
+      {
+        "label": "导购提成",
+        "question": "两人接待一单、几天后又退货时，如何记销售与提成？"
+      },
+      {
+        "label": "作业范围",
+        "question": "新人能独立做哪一类改签、查价或退款？谁能批准例外？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周双轨作品",
+    "title": "用四周做一套售后或门店作品",
+    "summary": "用公开规则和合成商品做小型作品，周周有可核成果。用纸面或离线表格模拟，所有订单和货品均为模拟。",
+    "tracks": [
+      {
+        "id": "support",
+        "title": "客户服务轨",
+        "badge": "退换与质检",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "按公开退货规则做一页分流图，编六条合成订单，覆盖网购无理由、实体店承诺与质量争议。每条记录购买渠道和判断依据。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "为六笔合成订单做证据索引，检查编号、支付记录、商品和售后凭据。故意缺两项，让复查人能指出缺什么及由谁补。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "写三则合成回复，分别对应待核、批准待执行和已执行。用一张质检表核三则是否写对承诺范围、下一步和更新时间。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做一份跨班交接包，输入三笔模拟未结单。复查人能从每条记录找到处理人、已查证据、等待对象和关闭条件。"
+          }
+        ]
+      },
+      {
+        "id": "retail",
+        "title": "零售销售轨",
+        "badge": "规格、价签与盘点",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "为四款模拟商品做选购对照卡。输入三个不同预算和尺寸的需求，每个推荐都写出符合的条件，以及一款为什么落选。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "按公开规定做三张合成价签，分别展示单件价和一种附条件优惠。复查每张的品名、单位和价格，检查促销条件能否一眼找到。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做两地库存盘点表，用八条模拟记录标出处于预留或实际可售的商品。找出两条账实冲突，并记录复核前能说明的范围。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做一次模拟换签审核包，输入三条价签与实物或收据不一致的记录。复查人能指出停用范围、审批凭据及导购恢复报价的条件。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作代价分开选",
+    "summary": "一栏选能演示的技能，一栏勾能接受的现场或坐席条件。会给客户讲尺寸，也未必想承担门店关店和长期站立；选出要带进面试的问题。",
+    "skillsHeading": "能展示的技能",
+    "skillsOptions": [
+      {
+        "id": "order",
+        "track": "roleA",
+        "label": "从原单核对事实",
+        "summary": "会查渠道、成交款、诉求与可查凭据，并把各项写进工单。",
+        "interviewQuestions": [
+          "能否用一笔合成单看核单需要哪些系统？"
+        ]
+      },
+      {
+        "id": "follow",
+        "track": "roleA",
+        "label": "写能交班的退换进度",
+        "summary": "把待核条件、负责专岗、审批和执行状态分别记录。",
+        "interviewQuestions": [
+          "新人是否能看到门店回执和完整结案记录？"
+        ]
+      },
+      {
+        "id": "fit",
+        "track": "roleB",
+        "label": "按用途比较商品",
+        "summary": "把顾客的尺寸、预算和使用条件对照包装与商品资料。",
+        "interviewQuestions": [
+          "产品培训是否有实体演示或规格核对？"
+        ]
+      },
+      {
+        "id": "stock",
+        "track": "roleB",
+        "label": "核价签与可售库存",
+        "summary": "能识别货位错配，有依据地标注价签版本和账实差异。",
+        "interviewQuestions": [
+          "价签、POS 和库存对不上时，怎么留记录？"
+        ]
+      }
+    ],
+    "conditionsHeading": "愿意接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "complaint",
+        "track": "roleA",
+        "label": "连续接投诉并写清记录",
+        "summary": "愿意在屏幕或电话前持续服务，遇上升投诉还有精力留齐证据。",
+        "interviewQuestions": [
+          "投诉集中时谁接升级，临时离席谁替班？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "值班与跨部门待办",
+        "summary": "核轮值和响应目标，判断能否接受等物流或门店后再续办。",
+        "interviewQuestions": [
+          "晚班发现库存争议，次日谁负责追结果？"
+        ]
+      },
+      {
+        "id": "standing",
+        "track": "roleB",
+        "label": "站立、演示和找货",
+        "summary": "愿意重复做商品讲解、走动找货、整理货架，有疑问先问岗位体力要求。",
+        "interviewQuestions": [
+          "一天分多少时段站柜？货品搬运谁做？"
+        ]
+      },
+      {
+        "id": "sales",
+        "track": "roleB",
+        "label": "接受客流与经营目标波动",
+        "summary": "能接受促销或周末排班，以及门店按实际成交核销售表现。",
+        "interviewQuestions": [
+          "高峰班和晚班各多久？退货如何记到个人目标？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "谁签收你的待办？",
+      "新人可以交付到哪一步？"
+    ],
+    "crossTrackNote": "客服转导购补实物比较与门店库存；导购转客服补渠道核单、关单与超权限升级。",
+    "offlinePrintHint": "把班表和操作权限问题抄下来，面试时核对。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：一笔退货，两种交付",
+    "summary": "任选一轨，用纸写一条能交班的记录。题面给出完整的合成凭据和权限，离线作答即可。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "市场监管总局明码标价规定",
+        "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2023/art_72865dc294a14432aff931038b02c210.html",
+        "note": "看商品与价格、计价单位及条件如何对应。"
+      },
+      {
+        "label": "Shopify POS 库存说明",
+        "href": "https://help.shopify.com/zh-CN/manual/sell-in-person/shopify-pos/inventory-management/track-and-adjust-inventory",
+        "note": "看地点库存与实物盘点的区别。"
+      }
+    ],
+    "factSummaryHeading": "合成题面：",
+    "factSummary": "十五点二十，R28 实体店收据为 D18，实付一百二十九元。实物底座十八厘米，当前货位价签是 D12、十二厘米、一百二十九元每件。成交时价签和购买承诺未知，顾客要求退货，客服约定十五点四十更新。\n\n顾客想选底座不超过十三厘米的新款。D12 账面一件、实点为零；D14 实点一件、底座十四厘米。门店主管核准后由陈列员纠正价签。售后主管核规则与证据，若批准退款由获授权收银员执行。两边按 R28 传必要字段。",
+    "taskA": {
+      "title": "A轨 · 跟原单退换",
+      "instruction": "写已核事实、待补证据、交门店的字段和反馈时间。说明需要谁批准，取得什么执行回执才能更新退款状态。"
+    },
+    "taskB": {
+      "title": "B轨 · 核现场商品",
+      "instruction": "核旧款价签对应、两款库存和尺寸。写给客服的回执，以及错配怎样纠正、什么条件满足才可恢复准确报价。"
+    },
+    "rubricTitle": "交班前核对",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，核对共用两项和本轨两项。四项全部具备即可交班。",
+    "rubricItems": [
+      "共用：用 R28 串联两边记录，仅交必要字段。",
+      "共用：分开已核事实、未知项与尚未执行的决定。",
+      "A轨：确认实体店收据，交门店价签疑点，保留反馈时间。",
+      "A轨：写销售时证据待补、售后审批、收银执行及回执。",
+      "B轨：回传两款的核查结果，指出暂无满足条件的可售款。",
+      "B轨：识别价签与实物冲突，写核准、纠正及复核条件。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "R28 实体店收据为 D18，实付一百二十九元。十八厘米实物与现价签不符，请门店按编号核卡货，附十三厘米上限。成交时价签与承诺待查，十五点四十更新。退换由售后主管核证批准；获授权收银员执行并留回执后，客服才能更新退款结果。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "R28，D18 实物十八厘米，当前价签对应十二厘米的 D12，成交时价签待核。回客服：D12 账面一件、实点为零，D14 有一件但十四厘米，暂无可售合适款。先暂停错配货位报价，经门店主管核准，由陈列员更正，复核实物编码、规格、价格和条件再报价。"
+  },
+  "tools": {
+    "title": "按当前决定选一个工具",
+    "summary": "还没定方向先探索兴趣；已有岗位就查工作方式，或为下一次比较、面试做准备。",
+    "cards": [
+      {
+        "id": "holland60",
+        "badge": "探索兴趣",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用六类工作兴趣梳理喜欢的活动。",
+        "purposeHint": "方向还没定时用。",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "对照工作活动、工作方式与条件。",
+        "purposeHint": "有了岗位方向，想核工作条件时用。",
+        "ctaLabel": "查看职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "继续比较",
+        "meta": "两个岗位",
+        "tone": "roleA",
+        "title": "职业对比工具",
+        "description": "换两个岗位，把交付和工作条件并排。",
+        "purposeHint": "想继续比较售后、导购或其他岗位时用。",
+        "ctaLabel": "换一对职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面试准备",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "记录要核的班表、任务与面试行动。",
+        "purposeHint": "已经有岗位描述，准备面试时用。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "回到两份职业档案",
+    "profileLinks": [
+      {
+        "label": "客户服务代表",
+        "href": "/zh/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "零售销售员",
+        "href": "/zh/career/jobs/retail-salespersons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "投客服还是门店导购，先看哪条职责？",
+      "answer": "先看交班交什么。客服交工单、待办和执行回执，导购交商品比较、报价和成交记录。混合岗要核两类任务同时过来时谁接班、谁有权批例外。"
+    },
+    {
+      "id": "returns",
+      "question": "网购和线下购买，都有七天无理由退货吗？",
+      "answer": "看原成交渠道和退货原因。网络、电视、电话、邮购商品依法适用七日无理由规则，受法定例外以及商品完好等条件约束。普通实体店购物的无理由退货，要查购时承诺及当地适用规则。\n\n质量不符合要求时，按适用规定或约定处理退换修。只是顾客觉得放不下，和展示规格可能不符，是两类不同证据；客服先记清原单和商品，再核适用依据。"
+    },
+    {
+      "id": "label",
+      "question": "货架价签和收银记录不同，导购能当场给例外折扣吗？",
+      "answer": "先核价签对应的商品、交易条件与实际结算记录。错配及时报给有权更正的人，保留价签版本、实物标识和收据。折扣与争议处理要查审批权限，价格规则和消费者依法享有的权利同时适用。"
+    },
+    {
+      "id": "switch",
+      "question": "从门店销售转售后，懂商品之外还需要什么？",
+      "answer": "先补按渠道核单和追执行回执的能力。能说明商品差异后，还要把顾客要求、退换依据、待补证据和下一反馈时间写齐。用一张合成单让别人接着处理。"
+    },
+    {
+      "id": "pay",
+      "question": "客服绩效和导购提成，怎样判断哪份录用条件更值？",
+      "answer": "先看收入波动来自哪里。客服把固定月薪、班次补贴及质检奖金分开；导购把底薪、个人或团队提成、冲回和活动奖金分开。按书面固浮比核有没有保底。\n\n查定级会不会认复杂投诉结案、独立管理货区或带班。只开单转出或只在货架前迎客的岗位，先问能否看结案回执、练选型或核完整成交。\n\n两份同城同级条件先折成税前年现金，再比退一笔对提成的影响、同工时金额和培训期收入。另列加班结算与福利，避免把高峰月一次性奖励当固定项。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年，客服或导购有哪些步骤可以交给工具？",
+      "answer": "已启用相关功能时，Zendesk 智能分类可预测工单主题，符合方案和附加功能条件时可按触发器分派。客服仍需核渠道、证据和适用规则，按授权确定处理。\n\nShopify POS 可显示所选地点库存；实物放错货位或账实不符，由门店复核。折扣和退换另由配置的权限控制。报价前再查可售实物与规格。"
+    },
+    {
+      "id": "stock",
+      "question": "系统显示有货，为什么导购还要查实物？",
+      "answer": "账面记录和当下可交付实物可能不同。核当前门店、商品编码及预留情况；找不到实物时先按待核处理。给顾客的选项要同时满足尺寸、价格条件和可售库存。"
+    },
+    {
+      "id": "licence",
+      "question": "刚想入行，到底该不该先考证？",
+      "answer": "先看目标岗位要展示的话务或商品技能。普通岗位可先交合成工单或商品比较；明确按技能等级招录再核申报。若涉及受监管商品或其他职责，先核对应资质。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "职业任务、门店招聘与技能评价",
+      "links": [
+        {
+          "label": "O*NET 客户服务代表任务",
+          "href": "https://www.onetonline.org/link/summary/43-4051.00#Tasks",
+          "note": "任务段核咨询、投诉记录与升级；美国职业参考，不用于大陆薪酬或准入。"
+        },
+        {
+          "label": "O*NET 零售销售员任务",
+          "href": "https://www.onetonline.org/link/summary/41-2031.00#Tasks",
+          "note": "任务段核需求识别、商品推荐、价格、支付和门店交易；美国职业参考。"
+        },
+        {
+          "label": "上海 12345 呼叫中心招聘样本",
+          "href": "https://www.shanghai.gov.cn/nw17239/20250206/a07f46aa591249cfaa72850fd3cbbb0f.html",
+          "note": "2025-02-06，语音与多媒体岗的工作内容、任职要求、绩效及轮值。"
+        },
+        {
+          "label": "云南弥勒家电门店导购招聘",
+          "href": "https://www.hhml.gov.cn/info/35871/771992.htm",
+          "note": "2025 年第五期，红河康德商贸导购样本，核门店用工、学历、底薪、提成和奖金。"
+        },
+        {
+          "label": "无印良品春季店铺储备干部招聘原件",
+          "href": "https://jyw.qhu.edu.cn/docs/2026-05/97e4449cb52c4ecd9082732b82c8e1d4.pdf",
+          "note": "青海大学就业网公开的 2026 春季品牌招聘材料；仅用于区分储备岗与导购。"
+        },
+        {
+          "label": "呼叫中心服务员国家职业技能标准",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626977022565.pdf#page=4",
+          "note": "2021 年版，第 4 页职业定义、等级和初级申报条件。"
+        },
+        {
+          "label": "国家职业资格目录（2021 年版）",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf#page=13",
+          "note": "技能人员职业资格表，保安员为准入类。"
+        },
+        {
+          "label": "人社部证书类型和查验说明",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2023-08-22/384702.shtml",
+          "note": "2023-08-22，区分职业资格与职业技能等级证书及各自查询路径。"
+        },
+        {
+          "label": "四川省人社厅专项职业能力考核规范",
+          "href": "https://rst.sc.gov.cn/rst/zxzynlkhgfcx/2024/1/10/0e5bcff9f4ff4a24962e2be89ce22c23/files/%E5%9B%9B%E5%B7%9D%E7%9C%81%E5%BC%95%E8%BF%9B%E7%9C%81%E5%A4%96%E5%BC%80%E5%8F%91%E7%9A%84%E9%83%A8%E5%88%86%E4%B8%93%E9%A1%B9%E8%81%8C%E4%B8%9A%E8%83%BD%E5%8A%9B%E8%80%83%E6%A0%B8%E8%A7%84%E8%8C%83%E7%9B%AE%E5%BD%95.pdf#page=151",
+          "note": "PDF 第 151 页，百货商场商品陈列专项考核；当期报考另核。"
+        }
+      ]
+    },
+    {
+      "id": "cn-law-pay",
+      "title": "价格、退换与薪酬原件",
+      "links": [
+        {
+          "label": "市场监管总局明码标价和禁止价格欺诈规定",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2023/art_72865dc294a14432aff931038b02c210.html",
+          "note": "总局令第 56 号，2022-07-01 施行。第 6 至 8 条核标价、对应商品、交易条件、单位与价外收费。"
+        },
+        {
+          "label": "中华人民共和国消费者权益保护法",
+          "href": "https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html",
+          "note": "第 20、24、25 条，商品信息、质量退换修及远程销售无理由退货条件。"
+        },
+        {
+          "label": "网络购买商品七日无理由退货暂行办法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_26ca8fe29e184edd899fa0a7a060d935.html",
+          "note": "第 3 章，网络购物退货的通知、签收起算及凭证。"
+        },
+        {
+          "label": "中华人民共和国消费者权益保护法实施条例",
+          "href": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+          "note": "国务院令第 778 号，2024-07-01 施行。第 18、19、23 条，退货款项、适用边界及信息收集。"
+        },
+        {
+          "label": "北京市线下无理由退货承诺指引（试行）",
+          "href": "https://scjgj.beijing.gov.cn/zwxx/2024zcwj/202510/t20251010_4219821.html",
+          "note": "2025-07-10，北京线下实体店自愿承诺、公示及按购时承诺履行的地方样本。"
+        },
+        {
+          "label": "国家统计局 2025 年城镇单位工资公报",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15 发布，表 7 批发和零售业行、规上企业就业人员全体列，2025 年全国税前年均 112,030 元。"
+        },
+        {
+          "label": "中华人民共和国劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "2012 年修正文本，第 8、17 条，招聘告知、劳动合同报酬与工作时间。"
+        },
+        {
+          "label": "中华人民共和国个人信息保护法",
+          "href": "https://www.miit.gov.cn/jgsj/zfs/fl/art/2022/art_515a4b20c12f430eab54bb4f56d89f56.html",
+          "note": "2021 年公布，第 5 至 7、13、17、19 和 51 条；处理依据、最小范围、告知、保存与访问控制。"
+        }
+      ]
+    },
+    {
+      "id": "tool-docs",
+      "title": "客服与门店软件官方说明",
+      "links": [
+        {
+          "label": "Zendesk 工单生命周期",
+          "href": "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
+          "note": "状态表及等待他人处理的可选内部状态。"
+        },
+        {
+          "label": "Zendesk 服务时限政策",
+          "href": "https://support.zendesk.com/hc/en-us/articles/5600997516058-About-SLA-policies-and-how-they-work",
+          "note": "优先级、触发器与 SLA 如何作用于工单。"
+        },
+        {
+          "label": "Zendesk 智能分类",
+          "href": "https://support.zendesk.com/hc/en-us/articles/4964463770650-About-intelligent-triage",
+          "note": "2026-07-07编辑版，分类、默认方案范围与工作流附加功能。"
+        },
+        {
+          "label": "Zendesk 分类触发器",
+          "href": "https://support.zendesk.com/hc/en-us/articles/8903424797722-Setting-up-intelligent-triage-intents",
+          "note": "2026-06-10编辑版，主题字段触发分派的配置范例。"
+        },
+        {
+          "label": "Shopify POS 地点库存与实物盘点",
+          "href": "https://help.shopify.com/zh-CN/manual/sell-in-person/shopify-pos/inventory-management/track-and-adjust-inventory",
+          "note": "按地点显示库存，管理多个地点和实物盘点段落。"
+        },
+        {
+          "label": "Shopify POS 权限",
+          "href": "https://help.shopify.com/zh-CN/manual/your-account/users/roles/permissions/pos-permissions",
+          "note": "分别核折扣、订单与退货等员工权限，软件权限须结合单位审批。"
+        }
+      ]
+    }
+  ]
+}

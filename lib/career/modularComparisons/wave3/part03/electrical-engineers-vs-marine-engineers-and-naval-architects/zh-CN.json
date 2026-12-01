@@ -1,0 +1,648 @@
+{
+  "pairId": "electrical-engineers-vs-marine-engineers-and-naval-architects",
+  "locale": "zh",
+  "title": "电气工程师 vs 船舶工程师与船舶总体设计师：船上设备要改位，谁核配电，谁整合送审图册？",
+  "shortTitle": "电气工程师 vs 船舶工程师与船舶总体设计师",
+  "description": "用民船设备改位对照电气工程师和船舶工程师与船舶总体设计师，比较选型、总布置、检验及转行条件。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "船上一个设备要换舱，电气工程师得问供电和电缆路径有什么变化，船舶总体设计师得查新位置会牵动哪些专业图。电气工程师交可核的供配电条件，船舶工程师与船舶总体设计师交全船布置、接口与一套送审材料。对电源与保护感兴趣，可以从电气设计找；想同时协调船体、机舱与设备空间，可以看民船总体或专业设计。",
+    "roleA": {
+      "badgeTitle": "电气工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "可查供配电设计、设备电气、工业电气工程岗位",
+      "keywords": "负荷计算、选型、供配电"
+    },
+    "roleB": {
+      "badgeTitle": "船舶工程师与船舶总体设计师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "造船企业招聘可见船舶总体、轮机和船舶生产或详细设计",
+      "keywords": "总布置、船体轮机接口、审图"
+    },
+    "interviewBoundaryTitle": "面试时核对交付物",
+    "interviewBoundaryQuestions": [
+      "工程师本岗会从负荷表追到选型、现场验证和变更评审吗？",
+      "船舶设计本岗归总体、轮机、电气哪一专业，船东、内审与审图机构如何交接？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三来自费马职业兴趣的六维向量排序，用于描述活动偏好。胜任力、任职资格与实际录用另行核对。"
+  },
+  "topology": {
+    "title": "先验证专业接口，再形成可送审版本",
+    "summary": "陆上供配电、船用配电和船舶总体都需要设计输入。即使同一个舱内设备，电气设计负责供电和接入条件，船舶总体须对设备布置、可达性及涉及的其他专业图做整合。",
+    "ariaLabel": "电气工程师与船舶工程师与船舶总体设计师工作流",
+    "leftZoneTitle": "电气工程师",
+    "leftSteps": [
+      {
+        "title": "收条件",
+        "detail": "确认负荷、工作方式和设备要求"
+      },
+      {
+        "title": "写校核",
+        "detail": "更新供配电接口和受影响元件"
+      },
+      {
+        "title": "交审",
+        "detail": "注明资料、未核项和复核人员"
+      }
+    ],
+    "centerZoneTitle": "民船设备改位",
+    "upperBridge": {
+      "title": "电气给系统影响",
+      "line1": "交单线图、负荷及接口",
+      "line2": "标未确认的数据与审查点"
+    },
+    "lowerBridge": {
+      "title": "船舶给关联图册",
+      "line1": "纳入设备位置、舱室和图册",
+      "line2": "登记送审与复查记录"
+    },
+    "rightZoneTitle": "船舶工程师与船舶总体设计师",
+    "rightSteps": [
+      {
+        "title": "查全船",
+        "detail": "查总布置和舱室接口"
+      },
+      {
+        "title": "核专业关系",
+        "detail": "核轮机、结构、电缆交界"
+      },
+      {
+        "title": "整合版本",
+        "detail": "形成送审包与意见清单"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看从电气系统做到整船接口",
+    "summary": "比较时要分陆上设施、船用电气和总体轮机三个窗口。改一张电气图的工作，和负责整套民船设计文件的工作，可以在同一单位由不同专业组承担。",
+    "roleAColumn": "电气工程师",
+    "roleBColumn": "船舶工程师与船舶总体设计师",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "核心交付物",
+        "roleA": "电气单线图、负荷表、设备说明、电缆路径与配电选型复核。申请变更时说明哪些工况和接口受到影响，供设计审查或现场核对。",
+        "roleB": "总布置图、船体和轮机接口、跨专业协调清单及审图回复。造船岗位还有生产设计、详细设计和改装等分支，按具体岗位查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "计算书、设备数据手册、CAD、供配电分析软件。船用电气工作需同时看船舶适用规范及电气负载与舱室接口；陆上设备按设施场景看规范。",
+        "roleB": "使用总布置图、三维建模或船舶专业设计软件，并核电缆敷设、舾装和轮机的关联图。送审使用适用的法规及船级社规则，并登记反馈。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "屏幕分析和现场工程沟通可能交替。出差、工厂或船厂的工作窗口视项目而定。外部设备资料晚到时，电气工程师需要解释设计能推进到哪一步。",
+        "roleB": "船舶生产和详细设计有不同的屏幕和船厂工作。场景可含现场配合、船东意见和退审修改，布置一改会占其他专业排期，要核岗是否需要现场。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "审签与对外审批",
+        "roleA": "工程师在授权内设计或形成审查意见。适用建筑工程规定时，相应注册负责人依法签章；民船专业送审遵循另一个组织和规则。",
+        "roleB": "设计院或船厂编制并对内部图稿负责，送审由适当单位办理，法定检验和入级检验各按适用范围由相应机构承担。设计职称不赋予验船签证权。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转行分水岭",
+        "roleA": "公开装备企业的电气工程师样本列电气、电子或自动化等相关本科及以上，并看产品选型、功能匹配能力。进入船用系统再补适用规范和船型接口。",
+        "roleB": "民用船舶详细设计及生产设计校招样本要求本科及以上。面试要确认总体、船体、轮机或电气岗位方向，学过其中一科并不意味着能统筹全部。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主和项目周期",
+        "roleA": "建筑设计、工业装备制造、电力配套和船用电气工程均可有相关岗位。方案、施工出图、装配验证和维护改造的节奏各异。",
+        "roleB": "船舶设计公司、船厂详细或生产设计、修造改装项目都有相应工作。典型节点有船东意见、图审、施工反馈和交付复核，周期依船型和任务。",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "作品可怎样转行",
+        "roleA": "能把一个回路或设备的设计依据讲清，就可用同一方法追异常输入。补船用规则、布置和船东要求后，候选岗位可从船舶电气方向起步。",
+        "roleB": "会整合同一艘船的变更，可以迁移接口和版本管理。转陆上电气则还要积累供配电校核、行业规范及场景相关签审知识。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "设备从一间舱移到另一间舱",
+    "summary": "一艘模拟民用海船要改辅助设备位置。船东改位意见已经收到。团队要弄清什么能录入变更单，什么仍要核证据。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "旧电气图的负荷记录还有效，新选址会影响路径。拟修改图没有收到轮机专业的空间配合意见，拟变更内审也尚未完成。",
+    "triggerCaveat": "演练由公司设计负责人批准技术版，配置人员发放；若项目属于需外部审查事项，由被授权的项目方办理。验船或船级结论由相应机构出具。",
+    "rows": [
+      {
+        "stage": "拆配电改动",
+        "roleLabel": "电气工程师",
+        "tone": "roleA",
+        "verifiedFacts": "设备移位未必改变容量，但路径和接口需要重核。",
+        "openGaps": "缺设备现场条件和所需复核证据。",
+        "actionAndApproval": "提交受影响单线图及负荷表事项，交设计负责人。"
+      },
+      {
+        "stage": "查舱室接口",
+        "roleLabel": "船舶工程师与总体设计师",
+        "tone": "roleB",
+        "verifiedFacts": "总布置与其他专业图同受改位影响。",
+        "openGaps": "新位置是否影响轮机、电缆走向和通行条件。",
+        "actionAndApproval": "列关联图册和待办，按授权形成变更送审意见。"
+      },
+      {
+        "stage": "交回生产",
+        "roleLabel": "船舶工程师与总体设计师",
+        "tone": "roleB",
+        "verifiedFacts": "已批准版本与适用审查结论能互查。",
+        "openGaps": "要确认哪个批次与施工受众适用。",
+        "actionAndApproval": "配置授权人员在有权负责人同意后发放，保留受审版本和时间。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接完成的验收条件",
+    "recoveryAcceptanceCriteria": "新设备位置一致地反映在总布置、电气和相关专业图，路径与轮机接口证据齐备，按适用规则取得所需审查并记录最终版，才可交制造环节。",
+    "defenseLayerNote": "如果船东再次改位置，保留前一轮意见及审查约束。不能把已确认的电气选型理解为整船变更已经通过。"
+  },
+  "payAndCerts": {
+    "title": "设计岗的收入与证照边界",
+    "summary": "电气工程既可在建筑和公用设施，也可在船舶制造；船舶设计有制造企业内部岗，也有设计研发和工程服务单位。",
+    "salaryHeading": "同在船舶制造，统计表只有行业代理",
+    "salaryBody": "国家统计局2025年全国城镇单位分行业年平均工资，制造业非私营单位113,594元、私营单位76,055元，科学研究和技术服务业分别182,064元与83,560元。均为同期全国人民币元每年，单位人群不同。两岗在同一制造门类没有两套岗位数，无法相减得工资差。设计院实际行业需按单位核。\n\n电气工程可拆固定工资、项目绩效与现场津贴。船舶设计可列基本工资、按项目阶段约定的奖金与外派，具体固浮比和兑现条件以书面 Offer 为准。设计完成、外部审核意见返回、现场结束是不同事件，奖金若依节点应说清。\n\n同城同级的报价先用年固定现金对齐保底薪数及试用期，把船厂或工地访问、食宿差旅、年度绩效和需自负的交通成本分别列。科研项目或安家类一次性支持另列，问清计薪与社保、公积金的标准和兑现月份。",
+    "certs": [
+      {
+        "name": "注册电气工程师",
+        "officialScope": "住建通知适用工程设计资质标准规定的有关中型及以上工程建设项目，专业负责人按要求签字和盖章。",
+        "workplaceBoundary": "船舶设计角色及船检审批不自动套用建筑工程签章。",
+        "verificationTips": "查适用项目类型、注册状态和附件签章目录。",
+        "officialLinks": [
+          {
+            "label": "住房城乡建设部注册公用设备、电气工程师执业通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/art/2026/art_2063777831.html",
+            "note": "2026年6月施行，明确适用项目与签字盖章"
+          },
+          {
+            "label": "住建部勘察设计注册工程师管理规定",
+            "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763864.html",
+            "note": "注册制度和相应执业权责"
+          }
+        ]
+      },
+      {
+        "name": "工程技术人才职称",
+        "officialScope": "工程系列评价能力与业绩，并作为单位聘用考虑。",
+        "workplaceBoundary": "职称与有权代表单位出具报告、依法签章或出船检证书分开。",
+        "verificationTips": "查单位的电气、船舶专业方向和评聘体系。",
+        "officialLinks": [
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+            "note": "人社部发〔2019〕16号，青岛人社转载，职称分级及聘用"
+          }
+        ]
+      },
+      {
+        "name": "注册验船师资格",
+        "officialScope": "注册验船师是国家注册类职业资格，2026年由交通运输部、人力资源和社会保障部组织资格考试。",
+        "workplaceBoundary": "船厂设计、注册验船师和船检机构的业务范围是不同事项。",
+        "verificationTips": "查海事局资格通知和船检机构业务范围，核是否属于所求岗位。",
+        "officialLinks": [
+          {
+            "label": "交通运输部船舶检验管理规定",
+            "href": "https://xxgk.mot.gov.cn/2020/jigou/fgs/202006/t20200623_3307736.html",
+            "note": "法定检验、入级检验和机构职责"
+          },
+          {
+            "label": "江苏海事局2026年注册验船师资格考试",
+            "href": "https://www.js.msa.gov.cn/art/2026/11/9/art_49_1619919.html",
+            "note": "当年国家注册类职业资格考试和实施的官方证据"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿书面条款对照",
+    "interviewChecklistQuestions": [
+      {
+        "label": "里程碑",
+        "question": "设计交付、船级社反馈与现场完工分别如何结算？"
+      },
+      {
+        "label": "职级",
+        "question": "独立完成专业计算、协调整船图册或承担现场支持怎样定级？"
+      },
+      {
+        "label": "出差",
+        "question": "驻船厂、现场协调与试验配合的时长如何记录？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周作品，从专业计算和图册配置两边试做",
+    "summary": "只用公开制度和自拟民船材料。作品包含模拟负荷和空间，不试图出真实船图，不接入、进入或者测试设备。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电气工程师",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从建筑电气规范公告辨出固定设施需求与边界，给自拟场景做一页负荷来源和状态表，列三项待核输入。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "依据电气图样公开标准做两张模拟单线图与一页设备表，交版本和修订记录，第三人从设备号能追到两份对应材料。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "参考专业软件说明制作输入复核与报告目录，选两组模拟条件对比预期差异，让同伴指出一处不成立的假设。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "根据住建签章通知和船舶专业送审入口，画出两种不同的签审链。给出一个建筑案例和一个民船案例，各写谁形成意见与谁批准。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "船舶工程师与船舶总体设计师",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "打开中国船级社公开审图说明，为某自编新造民船做项目类型、图册版次和负责人索引。给三个文件各设一项关联资料。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "查海事局检验规定，做一页法定检验和入级检验适用性问题清单。依据船型与航区写出必须进一步求证的机构及版本。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "借钢质海船入级规范的专业划分，为模拟设备舱画一页总布置草图。列电气和轮机接口的责任与尺寸输入，选两处空白交给评阅人追问。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "从公开三维审图试点与船舶招聘工作说明写模拟意见台账。分别做船东、设计组和审图三类意见，两次变更可追到对应图和关闭状态。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用招聘描述核对岗位",
+    "summary": "喜欢解决设备电气问题和喜欢统筹一艘船可同时成立。看你能拿出哪类设计证据，愿意接受什么场域与协调成本。",
+    "skillsHeading": "看你能交什么",
+    "skillsOptions": [
+      {
+        "id": "inputs",
+        "track": "roleA",
+        "label": "把负荷和版本接起来",
+        "summary": "用模拟台账解释条件变化怎样牵动电气图。",
+        "interviewQuestions": [
+          "谁核现场数据及配电输入？"
+        ]
+      },
+      {
+        "id": "selection",
+        "track": "roleA",
+        "label": "给工程结论留复核位置",
+        "summary": "能从文件引用追到设备页及校核条件。",
+        "interviewQuestions": [
+          "新人是否可以给校核结论或仅重录资料？"
+        ]
+      },
+      {
+        "id": "arrangements",
+        "track": "roleB",
+        "label": "画出舱室的专业交界",
+        "summary": "把总布置和专业图分层标出谁负责。",
+        "interviewQuestions": [
+          "总体组怎样收专业图变更？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "把审图意见对应到证据",
+        "summary": "记录修改状态、负责方与复核条件。",
+        "interviewQuestions": [
+          "客户和审图意见是否用统一台账？"
+        ]
+      }
+    ],
+    "conditionsHeading": "看你愿意接受什么",
+    "conditionsOptions": [
+      {
+        "id": "sites",
+        "track": "roleA",
+        "label": "接受从办公室到现场",
+        "summary": "对照设施实查及设备调试的需求。",
+        "interviewQuestions": [
+          "驻点与长期出差由哪类员工承担？"
+        ]
+      },
+      {
+        "id": "uncertainty",
+        "track": "roleA",
+        "label": "接受等待工程数据",
+        "summary": "愿意把没有信息的部分标成待审。",
+        "interviewQuestions": [
+          "如何避免交付前才补设备数据？"
+        ]
+      },
+      {
+        "id": "shipyard",
+        "track": "roleB",
+        "label": "接受船厂配合作业",
+        "summary": "核是否到船厂与生产组核对图纸。",
+        "interviewQuestions": [
+          "参与现场支持的频率线索如何核？"
+        ]
+      },
+      {
+        "id": "iterations",
+        "track": "roleB",
+        "label": "接受多轮送审与回复",
+        "summary": "比较新造、修理和改造的变更速度。",
+        "interviewQuestions": [
+          "每轮意见谁需要书面确认？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "工程师本岗会从负荷表追到选型、现场验证和变更评审吗？",
+      "船舶设计本岗归总体、轮机、电气哪一专业，船东、内审与审图机构如何交接？"
+    ],
+    "crossTrackNote": "分别记录能做的任务与能接受的条件。把一条技能证据和一条未确认条件带到下一次面试。",
+    "offlinePrintHint": "可打印清单，在每项旁边记下证据、联系人与确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟核民船的设备改位单",
+    "summary": "任选一轨。海事规章是识别法定检验与入级范围的背景，以下船、版本、时限和授权都是模拟，只用纸面给当前设计状态，不接真实设备。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "交通运输部船舶检验管理规定",
+        "href": "https://xxgk.mot.gov.cn/2020/jigou/fgs/202006/t20200623_3307736.html",
+        "note": "法定检验、入级检验和机构职责"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "模拟海船海二的总布置和单线图批准版均为乙版。周二九点船东发丙版改位草图，将辅助设备从舱一移到舱二。题设中设备负荷六单位，旧合计十八单位已包含该设备，拟改位本身没有给出新增设备证据。丙稿缺新电缆路径及轮机专业的空间确认。\n\n周二十六点前回设计组。题设指定设计负责人批准内部变更。授权配置人员仅在路径、轮机、关联图和规定审查记录齐备后发新版。项目方负责对外送审。检验或审查结论由相应机构按范围给出。未完成前继续保留乙版。",
+    "taskA": {
+      "title": "电气轨 · 写负荷与接口判断",
+      "instruction": "给出账面总量是否增加和原因，写经过哪些确认才能发放。用版本、时点和明确的职责让团队能复查。"
+    },
+    "taskB": {
+      "title": "船舶轨 · 写总体变更回执",
+      "instruction": "列移动位置及关联图，指出缺项、外部审查与发放边界。写明回报截止、批准版及草图来件。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周二十六点截止、两张乙版当前有效、船东九点送丙草稿。",
+      "共用：补路径、轮机及关联图，项目方送审、相应机构出审查结果，内部负责人批准并由获授权配置发放。",
+      "A轨：十八已含六，未有增载输入，账面仍十八。",
+      "A轨：写清实际配电不能据账面变化批准，须补电气路径证据。",
+      "B轨：舱一移舱二，明确总布置和单线图联动。",
+      "B轨：目前不能把丙草图当施工指令。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周二十六点前回。九点船东丙稿，单线图和总布置乙版有效。原账面负荷十八演练单位已含该设备的六单位。未见增载证据，账面仍为十八演练单位，无法据此批准实际配电。补电缆路径、轮机空间与关联图。项目方送所需外审，相应机构出结论，设计负责人批准后由授权配置发新版。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周二十六点前回。船东九点丙稿拟舱一移舱二，总布置与单线图乙版有效，两图联动，丙稿不能用于施工。电缆路径及轮机空间未确认。项目方送所需外审，相应机构给结论。证据与关联图齐、设计负责人批准内部变更后，由授权配置发新版。"
+  },
+  "tools": {
+    "title": "选一个下一步工具",
+    "summary": "先确定想守住电气系统还是想整合船舶接口，再选当前所需的一个工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣六维",
+        "meta": "方向未定",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "先梳理你愿意反复做的活动，用兴趣代码缩小职业探索范围。",
+        "purposeHint": "想先弄清自己偏好什么活动",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "职业测试",
+        "meta": "工作偏好",
+        "tone": "roleB",
+        "title": "职业测试 94",
+        "description": "已有目标岗位时，看看其中的工作方式和条件与你的偏好是否相符。",
+        "purposeHint": "想核对工作活动、工作方式与条件",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "更换候选",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "有第三个候选职业时，挑两岗并排查看任务和条件。",
+        "purposeHint": "已有另一个要比较的职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记下可验证的证据、还缺的材料和下一场面试要问的问题。",
+        "purposeHint": "已经有岗位信息，需要记录行动",
+        "ctaLabel": "填写探索记录",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "电气工程师",
+        "href": "/zh/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "船舶工程师与船舶总体设计师",
+        "href": "/zh/career/jobs/marine-engineers-and-naval-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "船舶设计和电气工程哪个工资高？",
+      "answer": "先看同城同级的聘用方式。把电气固定薪、设计或现场绩效与驻场补贴，船舶固定薪、阶段奖金与船厂差旅分别列，固浮比以书面 Offer 为准。核是否把独立计算、整船接口协调及送审成果用于定级，避开只改图号或催回复的职位。再折算试用期、保证月数、现场时间、奖金触发和实得补贴。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年三维审图与 AI 能代替设计或验船吗？",
+      "answer": "三维模型与图纸工具可辅助跨专业核对，部分船舶项目已有试点。文本工具可在批准范围内整理已知意见。设计者须复核真实舱室、设备、版本和规则，法定检验与入级的结论仍依相应机构和授权人员。"
+    },
+    {
+      "id": "scope",
+      "question": "会做工厂配电就能转民船总体吗？",
+      "answer": "可以迁移系统分析，先补船型、航区、舱室、结构和轮机接口。船舶电气可作更直接的相邻方向，面试前看岗位是否明确招电气或总体。"
+    },
+    {
+      "id": "licence",
+      "question": "船舶设计师必须考注册验船师吗？",
+      "answer": "先看岗位是设计还是船舶检验。船厂和设计院按招聘和项目配备，负责船检的有专门机构与资格边界。证书是否必要应核岗位公告及实际法定检验职责。"
+    },
+    {
+      "id": "approval",
+      "question": "船东邮件批准就可以开工吗？",
+      "answer": "船东意见是设计输入之一。应确认各专业图、内审与适用外部审批都达到发布条件后再按授权交现场。先把邮件、图号和后续动作放入同一版本记录。"
+    },
+    {
+      "id": "jobs",
+      "question": "做船舶设计是否必须随船长期出海？",
+      "answer": "看受雇岗位和项目角色。设计岗可涉及船厂现场、沟通和试验配合，跟船航行及轮机值班属于具体安排和其他适任要求。以实际工作地点与行程确认。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "electrical",
+      "title": "国内电气工程、职业评价及软件",
+      "links": [
+        {
+          "label": "国家标准信息 GB/T 4728.1—2018",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AFB34DDA789F637546166983140B34C5",
+          "note": "电气简图图形符号第一部分，目录页，不提供正文"
+        },
+        {
+          "label": "国家标准信息 GB/T 6988.1—2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FE198A10F973D18CF8CA9893E1E7C9E",
+          "note": "电气技术用文件编制规则，目录页"
+        },
+        {
+          "label": "住房城乡建设部注册公用设备、电气工程师执业通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/art/2026/art_2063777831.html",
+          "note": "2026年6月施行，明确适用项目与签字盖章"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转载，职称分级及聘用"
+        },
+        {
+          "label": "住建部勘察设计注册工程师管理规定",
+          "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763864.html",
+          "note": "注册制度和相应执业权责"
+        },
+        {
+          "label": "住建部建筑电气与智能化通用规范公告",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_765632.html",
+          "note": "GB 55024—2022 标准编号及实施边界"
+        },
+        {
+          "label": "安康人社公开用人岗位表",
+          "href": "https://rsj.ankang.gov.cn/Content-2899295.html",
+          "note": "2026年自动化设计工程师及电子工程样本"
+        },
+        {
+          "label": "蚌埠禹会区用人岗位公开信息",
+          "href": "https://www.yuhui.gov.cn/zfxxgk/public/29601/53287816.html",
+          "note": "2026年电气及板卡相关岗位，学历限定是样本"
+        },
+        {
+          "label": "注册电气工程师执业资格制度暂行规定",
+          "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+          "note": "国家制度原文，北京人社转载"
+        },
+        {
+          "label": "ETAP 短路分析工具说明",
+          "href": "https://etap.com/product/short-circuit-software",
+          "note": "专业软件入口，输入和判断由工程人员复核"
+        }
+      ]
+    },
+    {
+      "id": "ships",
+      "title": "民船设计、送审及检验原件",
+      "links": [
+        {
+          "label": "交通运输部船舶检验管理规定",
+          "href": "https://xxgk.mot.gov.cn/2020/jigou/fgs/202006/t20200623_3307736.html",
+          "note": "法定检验、入级检验和机构职责"
+        },
+        {
+          "label": "中国船级社审图申请公开说明",
+          "href": "https://www.ccs.org.cn/ccswz/applicationAgreement?columnid=201900002000000050",
+          "note": "电子审图入口和依法按业务确定提交方法"
+        },
+        {
+          "label": "中国船级社钢质海船入级规范及变更入口",
+          "href": "https://www.ccs.org.cn/ccswz/articleList?columnid=201900002000000398",
+          "note": "2026综合文本及适用规则入口"
+        },
+        {
+          "label": "中国船级社钢质海船入级规范2026修改通报",
+          "href": "https://www.ccs.org.cn/ccswz/specialDetail?id=202604200430075776",
+          "note": "见电气装置、船舶建造及特定船型分篇变化"
+        },
+        {
+          "label": "青岛北海造船校招原文",
+          "href": "https://pjcareer.dlut.edu.cn/info/1051/47852.htm",
+          "note": "民船生产及详细设计，本科及以上和接口、送退审职责样本"
+        },
+        {
+          "label": "江苏海事局2026年注册验船师资格考试",
+          "href": "https://www.js.msa.gov.cn/art/2026/11/9/art_49_1619919.html",
+          "note": "当年国家注册类职业资格考试和实施的官方证据"
+        },
+        {
+          "label": "江苏海事局国内航行小型海船技术规则解读",
+          "href": "https://www.js.msa.gov.cn/art/2024/5/10/art_64_1498276.html",
+          "note": "特定船型范围，区分法定技术与入级检验"
+        },
+        {
+          "label": "海事局国内航行海船法定检验技术规则2026修改通报",
+          "href": "https://jtyst.fujian.gov.cn/fjgh/ghzxxxgk/ghzxcbjy/202608/t20260804_7195902.html",
+          "note": "2026-09-01施行，福建港航转载官方公告及附件"
+        },
+        {
+          "label": "中国船级社民船三维审图实船试点",
+          "href": "https://www.ccs.org.cn/ccswz/articleDetail?id=202406180877732480",
+          "note": "特定设计送审技术试点，适用性依项目"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "行业工资统计",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2及表5，全国行业门类代理，单位人民币元每年"
+        },
+        {
+          "label": "国家统计局2025年工资发布解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "行业与单位统计口径，支持工资比较阅读"
+        }
+      ]
+    }
+  ]
+}

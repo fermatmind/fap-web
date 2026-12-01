@@ -1,0 +1,655 @@
+{
+  "pairId": "electrical-engineers-vs-microsystems-engineers",
+  "locale": "zh",
+  "title": "电气工程师 vs 微系统工程师：换加速度计，谁核整机谁核封装",
+  "shortTitle": "电气工程师 vs 微系统工程师",
+  "description": "从设备供电、MEMS 封装、试制和纸面选型看两岗交付、岗位条件和薪酬。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "两颗振动传感器都能测到同一个范围，新件却比旧件高一点，设备的壳子可能盖不上。电气工程师要对整机供电、读数和可安装性交付，微系统工程师要交 MEMS 器件结构、封装版次以及相应测试。选岗时把能接进系统与能把小器件做得可重复分开判断。",
+    "roleA": {
+      "badgeTitle": "电气工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "设备电气研发、控制系统集成。岗位实际交付看系统和接口。",
+      "keywords": "峰值电流、接口预算、整机验证、接口图"
+    },
+    "roleB": {
+      "badgeTitle": "微系统工程师",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "微系统、MEMS 器件、微纳工艺和封装的工作可以分设。",
+      "keywords": "加速度计、工艺窗口、流片、封装尺寸、样件追溯"
+    },
+    "interviewBoundaryTitle": "面试先核两件事",
+    "interviewBoundaryQuestions": [
+      "替换一颗传感器时，我负责给出整机接口限制，还是只按既定接口画线？",
+      "微器件岗首个项目能看流片、封装与试验的原始记录吗？最早能负责哪一项？"
+    ],
+    "riasecBoundaryNote": "RIC 与 IRC 来自费马兴趣向量的前三维排序，可提示实作和研究偏好；能力、资格与授权仍需实际验证。"
+  },
+  "topology": {
+    "title": "同一颗加速度计，整机和器件交哪份表",
+    "summary": "器件数据手册写的是器件条件，整机图纸写的是系统边界。用同一料号和样件版本对照两份文件，再决定需要补哪些证据。",
+    "ariaLabel": "同一颗加速度计，整机和器件交哪份表",
+    "leftZoneTitle": "系统侧看供电和接口",
+    "rightZoneTitle": "微系统侧看器件与封装",
+    "centerZoneTitle": "监测组件的候选加速度计",
+    "upperBridge": {
+      "title": "工程侧交",
+      "line1": "允许电流及安装边界",
+      "line2": "接口及整机验收依据"
+    },
+    "lowerBridge": {
+      "title": "器件侧交",
+      "line1": "量程、封装图及试样",
+      "line2": "哪些工况仍未覆盖"
+    },
+    "leftSteps": [
+      {
+        "title": "列约束",
+        "detail": "把电源预算和读出接口写在一起。"
+      },
+      {
+        "title": "复核装配",
+        "detail": "对照壳体、板和器件方向。"
+      },
+      {
+        "title": "提换用核验",
+        "detail": "列送审条件和整机验证。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "认样件",
+        "detail": "按料号、流片和封装版次锁定证据。"
+      },
+      {
+        "title": "核参数",
+        "detail": "区分量程、封装、静态和峰值负载。"
+      },
+      {
+        "title": "提器件边界",
+        "detail": "注明哪些测试可支撑哪版样件。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "电气集成和微系统设计怎样分工",
+    "summary": "工业设备监测、加速度计产品和公共微纳平台可以从同一参数接手。两岗岗位名称都可能带研发，版本和交付更能区分。",
+    "roleAColumn": "电气工程师",
+    "roleBColumn": "微系统工程师",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "面对的工作对象",
+        "roleA": "先看设备端连接、电源和控制需求。使用传感器时发现接线空间不足要同时核机箱、板上位置和其他负载。设备集成与硬件研发也可能是不同职位。",
+        "roleB": "先看微结构、设计假设、材料与工艺限制。做微型传感器会跟量程、结构、批次和封装；平台岗可侧重设备和加工支持，未必自己决定器件设计。",
+        "defaultVisible": true
+      },
+      {
+        "id": "delivery",
+        "dimension": "什么结果能交付",
+        "roleA": "交整机接口规格、负载预算、装配差异及验证用例。器件宣称的条件要能回到整机是否可装、读得对、安全约束是否可验证。",
+        "roleB": "交微器件结构、工艺窗口说明、流片或封装版次和相应的测量。遇封装改变，说明原始数据来自哪一版、哪些参数需另测。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具与材料",
+        "roleA": "用原理图和接口图核连接，EDA 可协助审查工程文件。板级和整机验证按项目看合成输入、日志和实验记录。图纸检查和物料符合只是部分证据。",
+        "roleB": "用数据手册、微结构版图、封装图、加工和测试记录追样件。仿真能先筛候选结构，评审还要检查边界条件和样件批次，确认结果是模型还是实测。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁核对和批准",
+        "roleA": "电气工程人员可提交兼容性、峰值电流及接口风险，设计负责人核验证计划，变更经理按具体产品流程批准替换。工程执业资格只在相应工程范围生效。",
+        "roleB": "器件设计组与工艺或封装负责人分别核资料。工程师可提交模型或测试差异，流片和发布按试制组织授权。通过某份器件试验不直接放行整机。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "环境和劝退代价",
+        "roleA": "设备联调和试生产可能压到交付期。供应商换型或现场间歇性故障会打断设计。面试问调设备和处理返工分别在哪些时段，派驻是否属于常态岗位条件。",
+        "roleB": "小批件要等流片、封装和测试排期；回单缺关键工况时可能再等一个窗口。部分平台岗位要做仪器管理、洁净环境培训和对内服务，核实际操作和写设计的时间。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "单位与项目去向",
+        "roleA": "工业自动化、设备制造和监测设备供应商可以有电气集成。初期做输入和预算，量产中更关心替代物料、装配干涉和供应问题。",
+        "roleB": "器件厂、MEMS 研发团队与公共微纳平台使用类似技术材料。产品工程要对器件一致性与交付，研究平台可能先对加工支持、设备可用或项目样件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转行分水岭",
+        "roleA": "上海新时达面向 2027 届的机械臂电气样本要求硕士及以上、电气或自动化等相关专业，工作涉及控制柜与联调。广州智光储能系统研发电气方向另列本科及以上，转行时按岗位交付物核。",
+        "roleB": "中科院上海微系统所 2026 年工艺整合工程师样本要求硕士研究生学历学位和一至三年微纳加工设备操作经历，微电子、光电子、固电子、材料或机械等优先。器件设计岗位另核，准备器件或封装作品。",
+        "defaultVisible": false
+      },
+      {
+        "id": "lane",
+        "dimension": "容易混淆的邻近岗位",
+        "roleA": "做接口定义的设备电气、写嵌入式算法与负责机械装配各有交付。混合岗核谁维护读出与安装限制，哪项由别组验证。",
+        "roleB": "微器件设计、封装工程和公共平台工艺可能在一个项目协作。用交付物分辨是负责结构版图、实现工艺流程、验收样件，还是运行设备。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟替换：量程相同，封装和瞬时供电不能一起放行",
+    "summary": "监测组件拟换加速度计。同样的量程并不说明所有条件相同，某个候选器件标出外形较大，所提供的表格也缺峰值电流。",
+    "triggerLabel": "接口表有两个未闭合状态：",
+    "triggerBody": "设计组已经找到安装空间，器件方提交范围与封装。峰值电流一栏为空，整机的接口许可还没有发出。",
+    "triggerCaveat": "本模拟由整机评审人复核接口，器件负责人复核样件资料，项目变更负责人批准替换。后续工作交获授权人员。",
+    "rows": [
+      {
+        "stage": "列整机约束",
+        "roleLabel": "电气工程师",
+        "tone": "roleA",
+        "verifiedFacts": "量程可用作筛选，封装应核公差和安装预留，峰值负载仍须有资料。",
+        "openGaps": "装配干涉的解决方案、可比峰值工况和候选料最新版本。",
+        "actionAndApproval": "形成待办清单，交整机评审人，不提出通过。"
+      },
+      {
+        "stage": "列器件证据",
+        "roleLabel": "微系统工程师",
+        "tone": "roleB",
+        "verifiedFacts": "给出封装图号、样件版次及手册覆盖的量程条件。",
+        "openGaps": "确认实供批次能对应图号，测量模式与供电条件是否一致。",
+        "actionAndApproval": "器件负责人复核哪些结果可沿用，提交新旧差异。"
+      },
+      {
+        "stage": "整机交接",
+        "roleLabel": "项目变更负责人",
+        "tone": "roleA",
+        "verifiedFacts": "安装与供电均有可回查证据，确认谁能执行验证及何时记录结果。",
+        "openGaps": "若仍有尺寸超限或峰值未知，保持待证，给采购明确状态。",
+        "actionAndApproval": "通过对应验证和审批后方可放行，系统和器件两版同时归档。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何时重新接受候选件",
+    "recoveryAcceptanceCriteria": "同一物料与封装版对应的安装限制和峰值证据均已核，整机可按批准方案验证，变更批准和交接信息可追查。证据缺失不得把同量程记成等价料。",
+    "defenseLayerNote": "示例不包含任何器件调换、试制参数或真实场地操作。"
+  },
+  "payAndCerts": {
+    "title": "薪酬和证照怎么核",
+    "summary": "整机项目、器件试制和研究平台用人有不同计酬依据，先核时间和职级。",
+    "salaryHeading": "统计口径、计薪和书面 Offer",
+    "salaryBody": "国家统计局 2025 年中国大陆城镇单位年度人民币工资按行业与登记类型统计，规上也只给专业技术人员等宽组，是行业或宽专业岗位代理。表二和表五的制造业分别为 113,594 元与 76,055 元，科学研究和技术服务业分别为 182,064 元与 83,560 元，均按非私营、私营的顺序列示。制造与科研服务可做同年同单位背景对照。同一行业或岗位宽组里没有两套精确数，不能相减为电气与微系统的职名收入差。\n\n整机企业可用固定月薪加项目交付奖、现场补偿。微系统企业可用底薪、流片或产品节点奖金，平台岗位可能按聘期与技术服务考核。具体固浮比以书面 Offer 为准，试制材料与平台预算不当作个人报酬。\n\n同城同级把发薪月数与固定税前年收入统一；另列节点奖金、到场或出差津贴、夜间试制与候证时间；记录候选没有达标时奖金是否支付、可否转项目以及个人培训成本。合同期期满与绩效发生期间分别对齐。",
+    "certs": [
+      {
+        "name": "工程系列职称",
+        "officialScope": "国家工程技术人才意见规定能力和业绩评价框架。",
+        "workplaceBoundary": "厂内可用职称评聘并授权，不直接授予采购和流片批准。",
+        "verificationTips": "按属地及单位职称评审通知核申报和聘用。",
+        "officialLinks": [
+          {
+            "label": "广东人社转载工程职称国家意见",
+            "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+            "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+          }
+        ]
+      },
+      {
+        "name": "注册电气工程师与适用工程",
+        "officialScope": "有关中型及以上工程建设项目中依法由对应注册专业负责人承担相应签章，适用范围以住建部通知及目录为准。",
+        "workplaceBoundary": "器件或整机部门内部审批各按组织规则，不能借工程执业资格推封装或设备许可。",
+        "verificationTips": "先核是建设工程设计还是产品研发，再核实际角色和文件。",
+        "officialLinks": [
+          {
+            "label": "住建部注册公用设备、电气工程师执业通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+            "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+          },
+          {
+            "label": "注册电气工程师执业资格制度及考试办法",
+            "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+            "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+          }
+        ]
+      },
+      {
+        "name": "MEMS 推荐性国标及平台授权",
+        "officialScope": "公开标准按压力传感器、压电薄膜和界面测量等对象分别规定。",
+        "workplaceBoundary": "标准是技术依据，不是给个人授权的执业证，也不能从一项试验外推所有 MEMS。",
+        "verificationTips": "核标准对象、版本并查机构设备培训和岗位授权。",
+        "officialLinks": [
+          {
+            "label": "国家标准 2024 年第 22 号公告",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/nd?no=2241",
+            "note": "序号 388–390、405–406，压力件、压电薄膜、界面试验的对象不同。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试前把这些条件列清",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作内容",
+        "question": "上一款产品新人交接口还是封装差异？能否看到脱敏材料？"
+      },
+      {
+        "label": "排期",
+        "question": "问题出在样机或批件时，分别等谁提供原始数据，谁负责返工？"
+      },
+      {
+        "label": "薪酬",
+        "question": "哪些项目奖按量产算，哪些按阶段算，试制失败时是否仍有保障？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把界面设计兴趣和试制条件分栏",
+    "summary": "先选你愿复核的证据，再选能接受哪种工作节奏。两个方向都可以练版本记录，但输入不同。",
+    "skillsHeading": "我愿意练习的工作技能",
+    "skillsOptions": [
+      {
+        "id": "wiring",
+        "track": "roleA",
+        "label": "写清整机的接口预算",
+        "summary": "列供电、读出与安装的边界。",
+        "interviewQuestions": [
+          "新人能否看到跨模块约束的原始来源？"
+        ]
+      },
+      {
+        "id": "validation",
+        "track": "roleA",
+        "label": "做一张换用验收清单",
+        "summary": "将每个阻断指向一种证据。",
+        "interviewQuestions": [
+          "谁确认设计条件，谁最后批准？"
+        ]
+      },
+      {
+        "id": "package",
+        "track": "roleB",
+        "label": "核封装与样件版本",
+        "summary": "对应结构、样品代号、封装图和测试。",
+        "interviewQuestions": [
+          "新件换版时试验用哪个号追踪？"
+        ]
+      },
+      {
+        "id": "design",
+        "track": "roleB",
+        "label": "写出工艺和设计取舍",
+        "summary": "列两种候选结构的限制与证据。",
+        "interviewQuestions": [
+          "首阶段参与设计评审还是平台支持？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的实际工作条件",
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "track": "roleA",
+        "label": "接受现场与办公室切换",
+        "summary": "分开核联调时间、出差和临时请求。",
+        "interviewQuestions": [
+          "近一次换型用了多少驻场天？"
+        ]
+      },
+      {
+        "id": "date",
+        "track": "roleA",
+        "label": "接受量产节点返工",
+        "summary": "到料、装配和验证有可能卡在不同部门。",
+        "interviewQuestions": [
+          "试制延误时谁重排？"
+        ]
+      },
+      {
+        "id": "queue",
+        "track": "roleB",
+        "label": "接受试制队列与等待周期",
+        "summary": "等样件时仍要管理版次和输入。",
+        "interviewQuestions": [
+          "首轮封装排期不合时用哪种问题交接？"
+        ]
+      },
+      {
+        "id": "lab",
+        "track": "roleB",
+        "label": "接受实验室或平台规则",
+        "summary": "进入设施前先核培训和授权，不用头衔推权限。",
+        "interviewQuestions": [
+          "设备维护和器件设计任务如何分配？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可看一份候选器件从接过手册到发放的记录分工吗？"
+    ],
+    "crossTrackNote": "若喜欢微器件也偏爱经常看到整机反馈，先做一个兼容性档案，再核目标岗位能接触到产品的哪一层。",
+    "offlinePrintHint": "打印时可以分别记录技能意愿、工作条件和招聘方答复。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "三十天交付接口或器件作品",
+    "summary": "参考公开加速度计手册和标准题录。仅用模拟数据和图样。每周另存一份可单独复核的交付。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电气工程师",
+        "badge": "整机与替换证据",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "画一页模拟信号链与供电分界，逐项标输入、输出和验收端。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "做两种候选部件的接口预算，加入一项缺失数据，标哪部分仍不能确认。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "为设备建立换料评审便笺，列装配、读出与功耗三项证据及批准人。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "给下一位工程人员交两版变更包，能判断已证实、须补证和不可转用的内容。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "微系统工程师",
+        "badge": "MEMS 与封装证据",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "把公开器件手册的量程、封装、供电状态抄成事实卡，另一人能回原页校核。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "设两份模拟封装图，做版本差异和相邻结构列表，避免把实测搬给另一版。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一张流片、封装和测量之间的身份映射，用三条候选证据找出不适用记录。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一份器件建议书，为尺寸、公差、来源和需补的峰值条件逐项分配证据。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：同量程的新件可以替吗",
+    "summary": "选一轨作纸面结论。不换传感器，不接电，不需知道制造参数。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "ADI ADXL354／ADXL355 数据手册",
+        "href": "https://www.analog.com/media/en/technical-documentation/data-sheets/adxl354_adxl355.pdf",
+        "note": "Rev.D，第 1 页的模拟／数字输出和量程；算例为模拟器件。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "官方加速度计数据手册将量程、供电和封装分别列出，模拟与数字输出也按型号区分。本练习数字来自编辑模拟，不是厂商规格。"
+      },
+      {
+        "text": "\n\n虚拟监测设备 A3 的器件最大高度二点二毫米，旧件二毫米，新候选 B7 封装图 S2 标二点五毫米。两件量程均为正负四个重力加速度。整机接口允许器件峰值电流十五毫安，B7 只提供稳定时的八毫安，峰值未填。高度和峰值均需通过，方可申请替换。"
+      },
+      {
+        "text": "\n\n整机评审人核验证计划，器件负责人复核封装资料，变更负责人批替，后续执行只由获授权人员处理。"
+      }
+    ],
+    "taskA": {
+      "title": "工程轨 · 替换待核单",
+      "instruction": "写高度差、量程和峰值状态，列整机评审需补的材料、谁批准以及先保持什么状态。"
+    },
+    "taskB": {
+      "title": "微系统轨 · 器件差异摘要",
+      "instruction": "用 S2 区分器件尺寸、量程和电流条件，说明哪项已阻断、哪项仍未知，并交指定人。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：A3 上 B7 的 S2 高二点五毫米，超过二点二毫米上限零点三毫米，同量程正负四。",
+      "共用：八毫安是稳定值，峰值是否满足十五毫安上限未知。尺寸已阻断，维持原方案，暂不申请替换。",
+      "A轨：把安装差异和峰值证据提交整机评审人。",
+      "A轨：补齐资料且高度和峰值均通过后，才向变更负责人提报批准，由获授权人员执行。",
+      "B轨：明确 S2 证明封装尺寸，不能继承旧件数据作为当前器件峰值。",
+      "B轨：器件负责人复核资料；补齐资料且高度和峰值均通过后，才向变更负责人提报批准。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "A3 的 B7 封装图 S2 标高二点五毫米，超过二点二毫米上限零点三毫米，量程同为正负四个重力加速度。八毫安为稳定值，是否满足十五毫安峰值上限未知。尺寸已阻断，维持原方案，暂不申请。将两项差异交整机评审人。补齐资料且高度和峰值均通过后，才向变更负责人提报批准，获授权人员执行。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "A3 的 B7 封装图 S2 高二点五毫米，超过二点二毫米上限零点三毫米，量程同为正负四个重力加速度。八毫安为稳定值，十五毫安的峰值上限是否满足仍未知，不沿用旧件数据。尺寸已阻断，维持原方案，暂不申请。器件负责人复核封装资料。补齐资料且高度和峰值均通过后，才向变更负责人提报批准。"
+  },
+  "tools": {
+    "title": "按当前决定选下一步",
+    "summary": "已经锁定两个岗位时可以继续比较，也可以先核自己的兴趣和工作条件。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "梳理对机械微结构、器件试制和系统集成的兴趣。",
+        "purposeHint": "先辨认吸引你的职业活动。",
+        "ctaLabel": "梳理职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "比较现场联调、排实验、重复验证与跨团队沟通。",
+        "purposeHint": "适合已有方向、想核工作条件的人。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "换一对岗",
+        "meta": "两岗并排",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "按目标岗位手选档案，也可换成嵌入式或封装相邻岗位。",
+        "purposeHint": "适合还想对照另一份职业档案的人。",
+        "ctaLabel": "手动选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "行动记录",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "整理接口预算、试制排期与权限问题，留给面试核对。",
+        "purposeHint": "把试做感受变成面试问题。",
+        "ctaLabel": "记录下一步",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "电气工程师",
+        "href": "/zh/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "微系统工程师",
+        "href": "/zh/career/jobs/microsystems-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "first",
+      "question": "同量程能说明 MEMS 加速度计可直接替换吗？",
+      "answer": "先核封装、供电和读出是否在整机边界内。量程只说明一个维度。手册里的典型、稳定态或特定模式读数不能代替另一种工作条件的保证值。"
+    },
+    {
+      "id": "role",
+      "question": "微系统工程师会做控制柜和设备联调吗？",
+      "answer": "候选岗位偏产品集成时有可能承担部分任务。器件研发首要交付仍可聚焦微结构、夹具条件、批次和封装，如果岗位主要收的是整机图和运行例外，先按电气集成职责看。"
+    },
+    {
+      "id": "switch",
+      "question": "电气转 MEMS 首先补什么？",
+      "answer": "先补对工艺约束和封装数据的解读。做一张微器件到整机的约束表，给结构仿真及真实样件保留不同证据。岗位明确要硕士或平台操作经历时先对公告。"
+    },
+    {
+      "id": "pay",
+      "question": "两岗薪酬如何比较？",
+      "answer": "固定薪、项目奖、现场补偿与器件节点奖分栏，具体固浮比以书面 Offer 为准。核独立整机验收和器件版次、工艺问题关闭是否进入职级或调薪。留意只接线不参与接口、只预约不碰试制证据的岗位。用同城同级年度表列发薪月数、节点兑现、现场和试制时间及自付费用。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年芯片设计工具和自动检查能验证整机吗？",
+      "answer": "公开 EDA 的电气规则检查可标出设定规则下的问题，团队仍需判断微结构、封装与设备接口能否一起成立。模型生成或仿真结果须回验输入条件、实到的型号及样件范围。"
+    },
+    {
+      "id": "shift",
+      "question": "怎样辨别平台岗与产品器件岗？",
+      "answer": "看谁接你的交付。平台可能接仪器运行和加工规范，产品组接器件批次、参数边界和放行证据。面试让对方用一个新样品或一次返工说明。"
+    },
+    {
+      "id": "standard",
+      "question": "拿到某项 MEMS 国标试验报告就可以量产吗？",
+      "answer": "先对型号、工况及适用标准。车规压力传感器与薄膜测量的对象不同，某项能力不能代替完整的样件、整机与授权验收。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "hiring",
+      "title": "设备集成与微纳加工岗位样本",
+      "links": [
+        {
+          "label": "上海新时达电气招聘",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/117194.html",
+          "note": "南开大学就业网，2026 年 8 月，2027 届机械臂控制柜，基础要求 1–2 为硕士及以上和电气、自动化等方向。"
+        },
+        {
+          "label": "科学院上海微系统所所级中心招聘",
+          "href": "https://sim.cas.cn/rczpw/rczp2017/shzp2017/202604/t20260401_8179990.html",
+          "note": "2026 年公告第一项工艺整合工程师，岗位条件 2–3 为硕士研究生及一至三年设备实践，相关专业优先。"
+        },
+        {
+          "label": "O*NET 电气工程师任务",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "美国职业任务旁证，不用于大陆准入和工资。"
+        },
+        {
+          "label": "O*NET 微系统工程师任务",
+          "href": "https://www.onetonline.org/link/summary/17-2199.06#Tasks",
+          "note": "美国职业任务旁证。"
+        },
+        {
+          "label": "华中科技大学公开储能企业校招",
+          "href": "https://job.hust.edu.cn/zpinfo1/2413795.htm",
+          "note": "华中科技大学就业网，广州智光电气，储能系统研发电气方向本科及以上，电力电子研发另列研究生。"
+        },
+        {
+          "label": "教育部 2026 年普通高校本科专业目录",
+          "href": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s3882/202604/W020260427440749576927.pdf#page=17",
+          "note": "教高函〔2026〕2号附件，电子页 17（印刷页 16），工学 0806 电气类、0807 电子信息类。专业分类限培养口径。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "薪资、工程和微系统标准",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026 年发布，表 2、5、7，行业及宽岗位组年平均工资。"
+        },
+        {
+          "label": "广东人社转载工程职称国家意见",
+          "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+          "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+        },
+        {
+          "label": "住建部注册公用设备、电气工程师执业通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+          "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+        },
+        {
+          "label": "注册电气工程师执业资格制度及考试办法",
+          "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+          "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+        },
+        {
+          "label": "国家标准 2024 年第 22 号公告",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/nd?no=2241",
+          "note": "序号 388–390、405–406，压力件、压电薄膜、界面试验的对象不同。"
+        },
+        {
+          "label": "职业技术职称评审管理暂行规定",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105496584650740.pdf",
+          "note": "人社部令第 40 号，评审范围与专业技术评价。"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "器件和设计工具",
+      "links": [
+        {
+          "label": "ADI ADXL355 产品页",
+          "href": "https://www.analog.com/en/products/ADXL355.html",
+          "note": "数字输出 MEMS 三轴加速度计与 Rev.D 手册。"
+        },
+        {
+          "label": "ADI ADXL354／ADXL355 数据手册",
+          "href": "https://www.analog.com/media/en/technical-documentation/data-sheets/adxl354_adxl355.pdf",
+          "note": "Rev.D，第 1 页的模拟／数字输出和量程；算例为模拟器件。"
+        },
+        {
+          "label": "ADI MEMS 加速度计选型说明",
+          "href": "https://www.analog.com/en/resources/analog-dialogue/articles/choosing-the-most-suitable-mems-accelerometer-for-your-application-part-1.html",
+          "note": "厂商工程指南，输出、量程和封装等选型维度。"
+        },
+        {
+          "label": "KiCad 电气规则检查文档",
+          "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+          "note": "KiCad 9.0 电气规则检查范围，以设定规则为准。"
+        },
+        {
+          "label": "COMSOL MEMS 模块",
+          "href": "https://www.comsol.com/mems-module",
+          "note": "厂商软件模块用途，微器件建模和仿真假设。"
+        },
+        {
+          "label": "CNAS 实验室认可申请指引",
+          "href": "https://www.cnas.org.cn/zxfwpt/zxbl/sysxgjg/art/2024/art_487dd0f0af764f3dac589d673e451de4.html",
+          "note": "认可条件六、七，授权签字人和量值溯源。限申请认可的组织与活动。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "限制数值、范围与允许状态。"
+        }
+      ]
+    }
+  ]
+}

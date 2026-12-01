@@ -1,0 +1,572 @@
+{
+  "pairId": "database-administrators-vs-information-security-engineers",
+  "locale": "zh",
+  "title": "数据库管理员 vs 信息安全工程师：报表该给谁看，谁能验出授权过宽？",
+  "description": "用报表权限复核比较数据库管理员与信息安全工程师的交付、授权、工资与转行准备。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "新报表刚上线，财务能查到经营汇总，外包人员也能看到同一份结果。业务只批准外包查看自己的进度，还需要解决整个团队使用的其他报表会不会一起受影响。\n\n数据库管理员追查有效权限，交出调整前后对照、回归和回退记录。信息安全工程师把“哪个身份能看哪种数据”变成可验证的访问控制，交允许与拒绝用例、例外条件和复核计划。报表数据所有者批准业务范围，生产实施审批走各自团队流程。",
+    "roleA": {
+      "badgeTitle": "数据库管理员",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "英文缩写 DBA；中国职业分类可参照数据库运行管理员，职责按招聘原文核对。",
+      "keywords": "数据库角色、访问验证、回退"
+    },
+    "roleB": {
+      "badgeTitle": "信息安全工程师",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "先分清职位头衔、信息安全工程方向和软考同名资格。",
+      "keywords": "最小权限、访问控制、例外审查"
+    },
+    "interviewBoundaryTitle": "用两个交付物核对岗位说明",
+    "interviewBoundaryQuestions": [
+      "权限交付由谁验证角色继承和现有报表是否继续正常工作？",
+      "这岗是接单配置，还是要设计允许与拒绝用例并复核临时例外？"
+    ],
+    "riasecBoundaryNote": "霍兰德徽章按费马发布的六维职业兴趣向量取前三，帮助你比较喜欢的活动。兴趣结果无法判断是否胜任，也不能预测是否录用。"
+  },
+  "topology": {
+    "title": "访问规则从业务要求落到验收",
+    "summary": "数据库管理员要能证明角色和对象当前如何关联，并守住依赖原权限的正常业务。信息安全工程师要从数据用途和身份范围出发，确定控制放在哪里、怎么证明失败也会被看见。",
+    "ariaLabel": "访问规则从业务要求落到验收的双岗流程",
+    "leftZoneTitle": "数据库管理员",
+    "leftSteps": [
+      {
+        "title": "核现状和依赖",
+        "detail": "画出直接授权、角色继承和应用连接，区分人为登录与服务身份。"
+      },
+      {
+        "title": "按单模拟调整",
+        "detail": "将当前与目标配置对照，附业务基线及回归验证条件。"
+      },
+      {
+        "title": "交运行与回退记录",
+        "detail": "提出变更窗口，并留移交给应用方和获授权变更者的证据。"
+      }
+    ],
+    "centerZoneTitle": "同一套报表访问规则",
+    "upperBridge": {
+      "title": "要求可以落地",
+      "line1": "给角色、对象与用途",
+      "line2": "注明批准状态与期限"
+    },
+    "lowerBridge": {
+      "title": "验证结果能对账",
+      "line1": "区分配置和有效权限",
+      "line2": "汇报回归与剩余例外"
+    },
+    "rightZoneTitle": "信息安全工程师",
+    "rightSteps": [
+      {
+        "title": "确定规则对象",
+        "detail": "和数据所有者写清业务用途、访问人员、访问层级和生效期限。"
+      },
+      {
+        "title": "设计反例",
+        "detail": "为应允许、应拒绝和临时例外写预期结果及审批依据。"
+      },
+      {
+        "title": "交控制验收",
+        "detail": "把控制负责人、证据保存方式、例外到期检查写进同一张规则表。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "两岗碰到同一张权限单时怎么分工",
+    "summary": "平台安全设计、数据库运维、报表业务验收是三条工作线。相邻岗位可以共用一次变更，却分别对规则、执行与业务结果留下签审记录。",
+    "roleAColumn": "数据库管理员",
+    "roleBColumn": "信息安全工程师",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心成果",
+        "roleA": "交数据库权限和依赖对照、变更记录与回归情况；文档应说明调整失败时怎样判断业务恢复。",
+        "roleB": "交最小权限设计、允许／拒绝矩阵、例外登记及安全验收结果；须能解释是否跨系统一致。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具与材料",
+        "roleA": "PostgreSQL 的 GRANT、角色成员关系和对象权限可用于解释授权结果。审查看可达权限，而不只看工单明面的一条记录。",
+        "roleB": "访问控制设计矩阵、身份目录、测试证据和风险台账。用假设身份核结果，不从岗位称呼直接推断真实权限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "必须照顾报表性能和多个接入方；周末或低峰变更若属于岗位职责，反复回归和待命会占私人时间。",
+        "roleB": "规则讨论需与产品、业务和运维逐轮对齐；例外多时还要跟回收。若希望只写方案，核岗时要看落地与整改责任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "典型雇主与工作周期",
+        "roleA": "企业交易平台、云数据库平台和技术服务团队；扩容、迁移、数据库升级都可能引出授权或依赖审查。",
+        "roleB": "平台安全、数据安全实施或行业信息化项目；新系统上线、访问治理和例外复查是不同接单节奏。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "职责与审批",
+        "roleA": "数据库管理员核范围并按批准执行；影响多应用时，应用负责人应提供验收条件，变更负责人批准生产安排。",
+        "roleB": "工程师写规则并完成验证建议；用户和用途由数据所有者确认，超出规则的例外审批交安全负责人按流程审批。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行的分水岭",
+        "roleA": "能追角色继承、识别服务账户依赖、复核读写回归。一则金融科技数据库运维招聘要求相关专业本科及以上，这一条件适用于该招聘。",
+        "roleB": "能把业务用途写成允许和拒绝用例。数据安全工程技术人员职业标准将普通受教育程度列为大学专科毕业，能力要求涵盖访问控制设计。具体安全工程岗位的学历要求仍看招聘。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "临时权限的遗留",
+        "roleA": "把定时任务、看板和其他库使用者作为独立依赖检查。每个依赖需要可回归版本与联系人。",
+        "roleB": "例外要有持有人、对象、时限和回收证据；长期未复核的资产交接需要日后维护人。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "后续成长方向",
+        "roleA": "从单库支持向高可用、复杂迁移或数据库平台改进走，关键是能处理运行、权限和故障半径的权衡。",
+        "roleB": "从审查访问规则走向数据安全工程或平台安全，可用跨系统控制设计和持续复核来展示成长。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "外包报表权限怎样缩到获批范围",
+    "summary": "这里用一个纸面报表上线案例。一个旧的只读角色支撑财务汇总和外包进度报表，交接单却只写了一个人可以访问。",
+    "triggerLabel": "模拟工单：",
+    "triggerBody": "业务确认供应商仅需要进度，财务仍须读取汇总。权限图发现外包角色经成员关系继承旧只读角色，其他看板的依赖还未核清。",
+    "triggerCaveat": "纸面核对不会连接任何真实系统。生产变更、临时例外和业务验收须由相关组织明确授权。",
+    "rows": [
+      {
+        "stage": "把范围写成规则",
+        "roleLabel": "信息安全工程师",
+        "tone": "roleB",
+        "verifiedFacts": "确认财务读汇总、供应商读进度是两项不同用途。",
+        "openGaps": "是否还有需要短期共享结果的项目和已获批人员。",
+        "actionAndApproval": "交访问矩阵和例外期限，先由数据所有者核业务边界，再按安全流程确认控制方案。"
+      },
+      {
+        "stage": "交有效权限证据",
+        "roleLabel": "数据库管理员",
+        "tone": "roleA",
+        "verifiedFacts": "区分对象直授和角色继承，确认需要保留的正常服务依赖。",
+        "openGaps": "是否有异步报表或偏远分支在旧授权下运行。",
+        "actionAndApproval": "给变更负责人现状、预期和回退验收，批准后由有权限的人执行。"
+      },
+      {
+        "stage": "验预期拒绝",
+        "roleLabel": "信息安全工程师",
+        "tone": "roleB",
+        "verifiedFacts": "记录外包的汇总请求应被拒绝，授权的进度查询仍应通过。",
+        "openGaps": "若某项有业务例外，核到期和审批依据。",
+        "actionAndApproval": "交允许和拒绝双向证据，待负责人逐项清除缺验收项。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "恢复前怎样验收",
+    "recoveryAcceptanceCriteria": "业务确认汇总和进度各自的读者；技术验收同时看有效权限、合法报表回归与回退条件。若正常业务失败，留日志样本和前后状态，由变更负责人按工单决定恢复，再交安全方更新例外记录。",
+    "defenseLayerNote": "有效权限可能来自角色继承和直接授权等多个路径，去掉一条显眼授权并不能单独证明访问已收窄。两岗共验的是业务仍能查该查的内容，以及越界访问在这一控制层被拒绝。"
+  },
+  "payAndCerts": {
+    "title": "数据库变更与控制工程如何计薪",
+    "summary": "同一家单位可能把数据库管理员纳入运行平台序列，把安全工程师纳入安全或交付序列。区分内部平台职责、产品研发和驻场方案实施，对比较工资更有帮助。",
+    "salaryHeading": "数据口径、计薪和同城折算",
+    "salaryBody": "2025 年全国城镇单位信息传输、软件和信息技术服务业年平均工资，非私营单位为 248,752 元，私营单位为 128,166 元。这是国家统计局行业代理，时期同为 2025 年、单位同为元每年；覆盖人群不同。标题对应两岗在同门类没有两套数，找不到两个精确职类的全国同口径均值，不可相减为岗位差额。\n\n数据库岗可由固定月薪配运行考核、变更窗口补贴或技术支持绩效。安全工程岗按合同可有固定项、驻场补贴或项目验收奖金，产品团队也可按职级和绩效计。设计控制、验证及回退的责任能否进入级别或奖金，须查目标单位，固浮比以书面 Offer 为准。\n\n把同城同级比较统一为税前一年。先算固定发放，另列保证与未保证的奖金；把驻场、通勤、夜间审批待命和实际出勤单列成时间和补贴。若跨单位比较，应看劳动关系、服务期限、调薪周期与项目终止的去向。",
+    "certs": [
+      {
+        "name": "软考数据库系统工程师 · 水平评价",
+        "officialScope": "计算机专业技术资格水平考试的相应科目。合格是水平信号，用人单位可依工作需要择优聘任。",
+        "workplaceBoundary": "能帮助呈现数据库方向的技术基础，数据库生产权限依另外的组织授权。",
+        "verificationTips": "查本地本次考务是否安排该科目，及单位聘用条款。",
+        "officialLinks": [
+          {
+            "label": "计算机技术与软件专业技术资格考试规定",
+            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/200310/t20031018_780173.html",
+            "note": "报考、能力评价与单位择优聘任。"
+          }
+        ]
+      },
+      {
+        "name": "软考信息安全工程师 · 水平评价",
+        "officialScope": "软考设信息安全工程师中级资格；同名招聘头衔由雇主按工作定义。",
+        "workplaceBoundary": "可评估专业技术水平；设计、实施和批准例外要按组织负责人授权。",
+        "verificationTips": "区分考试资格、聘任和项目合同要求，报名前查本地目录和考试安排。",
+        "officialLinks": [
+          {
+            "label": "计算机技术与软件专业技术资格考试规定",
+            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/200310/t20031018_780173.html",
+            "note": "报考、能力评价与单位择优聘任。"
+          },
+          {
+            "label": "工信部关于软考增加信息安全工程师科目的通知",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_3e4b908ac3424f518e923ed268124004.html",
+            "note": "明确新增信息安全工程师中级资格。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "薪资核对时带上两笔账",
+    "interviewChecklistQuestions": [
+      {
+        "label": "变更和出勤",
+        "question": "审批等待、跨团队测试、低峰值守分别如何记录，并有哪类报酬或补休？"
+      },
+      {
+        "label": "设计和验收",
+        "question": "职位晋升时，对若干控制的持续维护、设计交付和项目验收怎样分别记录？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周桌面作品",
+    "title": "四周把访问前后状态画出来",
+    "summary": "选一条岗位轨道，以纸面模拟报表完成四件不同作品。写清每件用到的数据和完成标准，示例只放自编身份和对象。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "数据库管理员",
+        "badge": "甲轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "画三层角色关系图。用自编员工、服务账户和角色组，圈出两条继承路径和一个直接授权。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做服务依赖表。三个模拟报表分别登记账号、依赖对象及基准结果。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做变更前后清单。注明至少一条授权保持、一条缩小，给每条附纸面验收。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "写回退单。列一项触发条件、一份恢复后证据和一个得到批准的流程。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "信息安全工程师",
+        "badge": "乙轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "写业务访问矩阵。为四类合成身份逐项标许可用途和资料范围。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做例外台账。给两个自编例外写所有人、到期、批准和复核，验证一条已过期。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "写负向验收。两种不应通过的场景各配预期结果、执行角色和证据位置。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "做治理移交卡。交负责人、周期、版本和一项控制失效时的升级联系人。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "会改权限，还要能证明工作是哪一类",
+    "summary": "用一个做过的访问需求说明自己负责的权限事实或控制设计。接着核对你能不能接受支持升级窗口、跨部门跟进和持久例外处理。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "解释有效权限",
+        "summary": "能把直接授权和成员关系画在一张纸，并解释同一角色覆盖哪个对象。",
+        "interviewQuestions": [
+          "面试会给多层角色关系，还是单项操作题？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "恢复方案可复核",
+        "summary": "提供可重复的业务用例和撤回判据，避免变更结果只由自己看过。",
+        "interviewQuestions": [
+          "谁有权确认回退已把业务接回？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "写出控制对照",
+        "summary": "能把对象、身份、用途和时限转成允许、拒绝、例外三类可验收项。",
+        "interviewQuestions": [
+          "安全设计能追踪到正式验收吗？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "维护例外责任",
+        "summary": "写出例外到期和复核证据，并说明长时授权由谁确认继续。",
+        "interviewQuestions": [
+          "团队把例外和整改交给哪个岗位收尾？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可以接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "低峰操作",
+        "summary": "了解多少项目要占用夜间窗口，班后是否有专人接听和可用的替补。",
+        "interviewQuestions": [
+          "前一个季度有怎样的待命和切回值守？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleB",
+        "label": "多部门评审",
+        "summary": "安全设计需要接受产品体验、业务准入和合规规则的多轮检查。",
+        "interviewQuestions": [
+          "谁负责最终批准准入范围和风险例外？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "项目驻场",
+        "summary": "验收跨业务线时可能要按客户现场时段工作。",
+        "interviewQuestions": [
+          "项目交付后继续维护控制，还是转入下个现场？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "权限交付由谁验证角色继承和现有报表是否继续正常工作？",
+      "这岗是接单配置，还是要设计允许与拒绝用例并复核临时例外？"
+    ],
+    "crossTrackNote": "把“能否审明权限”和“愿不愿成为夜间及例外责任人”放两栏。同一个可信作品可以帮忙申请平台运维或安全设计，面试时要把自己的实际职责说清。",
+    "offlinePrintHint": "打印或复制清单时，给每项写上已做过的交付、还缺的证据和一个准备核实的岗位条件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟做一张权限验收卡",
+    "summary": "任选一轨，纸上完成。用公开文档确认角色成员关系和对象权限的含义，题面已提供完整的离线设定，答完才展开样答。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "题面：",
+    "factSummary": "模拟报表 R-17 有“汇总”和“进度”两个对象。财务角色可读汇总；外包角色可直接读进度，还通过继承旧只读角色读到汇总。数据所有者的已批准范围是财务读汇总、外包只读进度，没有临时例外。报表管理员仅有核对权限。批准生产变更由变更负责人签审；核业务范围与例外应交数据所有者。",
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 18 权限",
+        "href": "https://www.postgresql.org/docs/18/ddl-priv.html",
+        "note": "对象权限与角色授权。"
+      },
+      {
+        "label": "PostgreSQL 18 角色成员关系",
+        "href": "https://www.postgresql.org/docs/18/role-membership.html",
+        "note": "角色成员关系、继承和有效权限。"
+      }
+    ],
+    "taskA": {
+      "title": "给变更负责人一份影响记录",
+      "instruction": "把直接与继承的权限分别写出；指出哪条有效权限越界。记录保留财务汇总和外包进度的回归要求，再标注回退判断的签审人。"
+    },
+    "taskB": {
+      "title": "给数据所有者一张控制验收卡",
+      "instruction": "为外包和财务各写应允许的读结果，再为外包补一项应拒绝的结果。写明没有例外时如何交出验收结论和疑问。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和本轨两项检查。逐条对照证据再展开答案。",
+    "rubricItems": [
+      "共用：标报表 R-17、外包有越界汇总权，学员仅可核对。",
+      "共用：保留财务汇总和外包读取进度这两条合法用例。",
+      "A轨：指出外包读进度是直授、读汇总来自旧角色继承。",
+      "A轨：将回归与回退判断提交给变更负责人。",
+      "B轨：写明外包读汇总应拒绝，且没有已批准例外。",
+      "B轨：交数据所有者确认业务与例外边界。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "R-17 外包可直接读进度，继承旧只读角色又可读到汇总，后者超范围。核对财务仍能读汇总、外包仍能读进度，我只做核对。把现状、最小变更范围和双向回归结果的要求交变更负责人，明确合法读失败时由其决定是否回退。 实施前我的记录只作审查依据。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "R-17 外包当前能读汇总，已超数据所有者批准的用途。验收预期财务读汇总和外包读进度均通过，外包读汇总拒绝。题面无已批准例外，我只做核对，把允许、拒绝和潜在例外记录交数据所有者确认，不提交真实变更。 确认后，把三种验收预期附到工单。"
+  },
+  "tools": {
+    "title": "按眼下的决定选一个入口",
+    "summary": "刚从开发、系统运维或控制审阅往这两个方向转，可以选一个入口辨认工作方式。若已有岗位说明，直接拿清单记录生产控制、验收和待命范围。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "霍兰德 60",
+        "meta": "方向未定",
+        "tone": "accent",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用对工作活动的兴趣缩小探索范围。",
+        "purposeHint": "适合还没确定要优先看技术、运营还是服务方向。",
+        "ctaLabel": "探索活动偏好",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "职业测试 94",
+        "meta": "已缩小方向",
+        "tone": "neutral",
+        "title": "职业测试",
+        "description": "核对日常活动、工作方式和工作条件。",
+        "purposeHint": "适合已经理解职责差异，想挑出自己的工作条件底线。",
+        "ctaLabel": "核对工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "想换选项",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "更换一个岗位，继续对照两岗的工作特点。",
+        "purposeHint": "适合本页其中一岗明显不合适、手上还有另一个候选时。",
+        "ctaLabel": "比较另一组岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索工作表",
+        "meta": "准备投递",
+        "tone": "neutral",
+        "title": "职业兴趣工作表",
+        "description": "把实际面试问题、答复和下一步集中记录。",
+        "purposeHint": "适合已有真实岗位说明，想留下一次可以复盘的行动。",
+        "ctaLabel": "记录核对结果",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看具体岗位",
+    "profileLinks": [
+      {
+        "label": "数据库管理员",
+        "href": "/zh/career/jobs/database-administrators"
+      },
+      {
+        "label": "信息安全工程师",
+        "href": "/zh/career/jobs/information-security-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "报表权限做得越多，薪酬就越高吗？",
+      "answer": "把数量和责任拆开比较。数据库报酬可含固定薪资、实际出勤和维护奖，安全工程可含固定薪资、项目与驻场款，固浮比按书面 Offer。拿变更回归与控制有效性两类成果追问定级，不把只接授权单或只改模板的流水量当升等证据。再用同城同级保证年薪、奖金结算、驻场净支出与倒休比较。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年权限审查哪些环节可自动处理？",
+      "answer": "数据库系统会按对象权限和角色成员关系判断有效权限，静态资料可用规则化表格自动标差异。AI 可辅助起草对照，但业务用途、例外正当性、实际回归和最终审批要由有责任的人核对，尤其要补上图表没有覆盖的应用侧访问。"
+    },
+    {
+      "id": "role",
+      "question": "安全工程师会直接操作数据库权限吗？",
+      "answer": "有些团队将安全策略与执行安排在同一岗位。独立分工时，安全工程师提出控制和验收，数据库管理员按批准实施；业务所有者确定数据该给谁用。岗位是否跨两边，需从变更记录和审批路径看。"
+    },
+    {
+      "id": "reject",
+      "question": "只证明外包读不到汇总，验收够吗？",
+      "answer": "还要证明合法业务照常读取。访问控制改动同时触及安全边界和业务可用性，验证时按财务汇总、外包进度和外包越界三个分开留结果。后面如有临时历史兼容需求，再核谁批准、何时回收。"
+    },
+    {
+      "id": "transition",
+      "question": "只有开发经验，先选哪条路线？",
+      "answer": "偏数据运行且做过事务与监测的，可以先交能说清权限变化和业务依赖的数据库作品。做过权限组件、身份流程或审计的，可以先从安全控制设计和验证入手。两个方向都要会写可以由别人重放的验收。"
+    },
+    {
+      "id": "exception",
+      "question": "临时权限到期后谁负责回收？",
+      "answer": "先看例外台账的授权身份、持有人和到期条件。安全工程师可定义复核方法并记录验收，技术管理员依批准执行；业务所有者确认是否仍需访问。实际职责应进入正式交接，不能只留到期日期。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "practice",
+      "title": "岗位现场与原件",
+      "links": [
+        {
+          "label": "PostgreSQL 18 权限",
+          "href": "https://www.postgresql.org/docs/18/ddl-priv.html",
+          "note": "对象权限与角色授权。"
+        },
+        {
+          "label": "PostgreSQL 18 角色成员关系",
+          "href": "https://www.postgresql.org/docs/18/role-membership.html",
+          "note": "角色成员关系、继承和有效权限。"
+        },
+        {
+          "label": "PostgreSQL 18 监测数据库活动",
+          "href": "https://www.postgresql.org/docs/18/monitoring-stats.html",
+          "note": "区分当前活动、累计统计与其他来源。"
+        },
+        {
+          "label": "职业分类大典数字职业清单",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2022-10-28/363399.shtml",
+          "note": "数据库运行管理员等职业名称。"
+        },
+        {
+          "label": "网络数据安全管理条例",
+          "href": "https://www.cac.gov.cn/2024-09/30/c_1729384452307680.htm",
+          "note": "网络数据处理者的安全保护责任、技术措施与事件预案。"
+        },
+        {
+          "label": "数据安全工程技术人员国家职业标准（2023 年版）",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/qt/gztz/202303/P020230327570509396537.pdf#page=5",
+          "note": "职业定义、普通受教育程度与工作要求中的访问控制解决方案；招聘条件看具体岗位。"
+        },
+        {
+          "label": "广期科技 2026 年秋季招聘启事",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/118970.html",
+          "note": "金融科技雇主发布的数据库运维及安全岗位样本，仅说明这类分工存在。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-qualification",
+      "title": "中国大陆工资口径与资格",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表二、表五是同年分单位类型的行业均值，单位为元。"
+        },
+        {
+          "label": "计算机技术与软件专业技术资格考试规定",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/200310/t20031018_780173.html",
+          "note": "报考、能力评价与单位择优聘任。"
+        },
+        {
+          "label": "2026 年北京软考上半年考务文件",
+          "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/zcwj/2026zc/202603/P020260313494078895513.pdf",
+          "note": "地区考务示例；实际报名看当次本地计划。"
+        },
+        {
+          "label": "工信部关于软考增加信息安全工程师科目的通知",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_3e4b908ac3424f518e923ed268124004.html",
+          "note": "明确新增信息安全工程师中级资格。"
+        }
+      ]
+    }
+  ]
+}

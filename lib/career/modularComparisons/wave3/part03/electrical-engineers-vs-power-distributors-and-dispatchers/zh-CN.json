@@ -1,0 +1,670 @@
+{
+  "pairId": "electrical-engineers-vs-power-distributors-and-dispatchers",
+  "locale": "zh",
+  "title": "电气工程师 vs 电力调度员：一条告警，谁核设计谁接当班",
+  "shortTitle": "电气工程师 vs 电力调度员",
+  "description": "比较中国大陆电气工程师与电力调度员的设计、授权、交班时间线与收入，附安全纸面试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "屏幕九点零一弹出一条告警，交班表却写成九点零五。这个差异可能只是把收到通知的时间写成了事件时间，也可能掩盖现场还没确认的状态。电气工程师交设备设计、验证与字段解释，电力调度员交可追查的运行状态、时间线及交班记录，并在批准的调度管辖范围内履职。要选方向，先想你更愿意做设计证据，还是值班中持续接手和核状态。",
+    "roleA": {
+      "badgeTitle": "电气工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "电气设计、输配电设备研发、新机型技术支持。具体职责看项目。",
+      "keywords": "一次系统图、现场验证、字段字典、工程变更"
+    },
+    "roleB": {
+      "badgeTitle": "电力调度员",
+      "riasecLabel": "霍兰德 RCE",
+      "aliases": "电网调控运行、电力系统调度。并网主体的运行值班要核具体管辖。",
+      "keywords": "SCADA、遥信、告警时间戳、交接班、并网调度协议"
+    },
+    "interviewBoundaryTitle": "面试先核两件事",
+    "interviewBoundaryQuestions": [
+      "设备版本与监控字段对不上时，我提交图纸、验证报告还是直接接运行协调？谁签结论？",
+      "这份调度岗的培训、考核、独立值班和授权各由谁确认？能否说明一条未核告警怎样交下班？"
+    ],
+    "riasecBoundaryNote": "电气的 RIC 和调度的 RCE 来自费马兴趣向量排序。兴趣可辅助判断活动偏好，岗位资格、实际能力和调度授权另核。"
+  },
+  "topology": {
+    "title": "一条告警分发生、接收和核实",
+    "summary": "把看到的信息按对象、来源、时间类型和已确认状态分开。工程追字段口径，调度追回执及交班，单次显示不能代替现场状态。",
+    "ariaLabel": "一条告警分发生、接收和核实",
+    "leftZoneTitle": "工程侧核字段与设计",
+    "rightZoneTitle": "调度侧核状态与交班",
+    "centerZoneTitle": "同一次监控告警",
+    "upperBridge": {
+      "title": "工程交",
+      "line1": "字段口径、设备版本、限制",
+      "line2": "说明哪个时间词可接受"
+    },
+    "lowerBridge": {
+      "title": "调度交",
+      "line1": "日志、回执和未决状态",
+      "line2": "给下班找证据"
+    },
+    "leftSteps": [
+      {
+        "title": "定位对象",
+        "detail": "核有效一次系统图或设备资料。"
+      },
+      {
+        "title": "区分时间",
+        "detail": "写生成时点与记录时点含义。"
+      },
+      {
+        "title": "提出澄清",
+        "detail": "交技术审核，结果再回写资料。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "登记来源",
+        "detail": "区分平台记录和运行回执。"
+      },
+      {
+        "title": "确认状态",
+        "detail": "记录已核和待核，保留责任人。"
+      },
+      {
+        "title": "交下一班",
+        "detail": "让接班人能续查同一条事件。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "电气工程和电力调度的八项区别",
+    "summary": "以设备制造与技术支持、电网运行和电厂并网接口为例。岗位有重叠资料时分清设计验收、岗位授权和当班责任。",
+    "roleAColumn": "电气工程师",
+    "roleBColumn": "电力调度员",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "每天面对什么",
+        "roleA": "设计院、设备厂或工程团队围绕设备与系统条件，核一次系统图、控制等工程文件和运行反馈。新设备讲选型与验证，运行复盘要说明设计输入和当前状态能否对应。",
+        "roleB": "调度中心处理在批准范围内的运行信息、值班协调计划及异常。电厂运行团队可按协议与调度协作，但岗位身份与实际调度权限不能互相推定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "delivery",
+        "dimension": "交付和验收",
+        "roleA": "交设计输入、图纸、技术复核意见、整改或测试证据。遇告警记录冲突，注明字段含义、图版、已核事实和需向运行侧确认的细节。",
+        "roleB": "交可追查的状态、时间线、交接班记录及仍需处理的事项。若只有收到通知的回执，写收到时点和确认缺口，后续值班才能继续核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具和材料",
+        "roleA": "用一次系统图、版本清单、测试记录与监控字段说明理解从设备到显示的信息。工程可查测点含义或设计假设，不能把设计图当实时运行状态。",
+        "roleB": "读取 SCADA 显示和遥信，配合值班日志、交接或回执识别信息。平台可呈现告警；是否代表现场确认及责任归口，还需按有效流程核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "谁核对和批准",
+        "roleA": "电气工程师形成设计、验证和差异意见，按工程类型由专业负责人或单位安排复核或签章。技术意见能支持决策，不能代替实际当班授权。",
+        "roleB": "值班调度人员按批准的调度管辖范围履职。机构培训考核、实际当班和指令权限是不同层次，接手日志不会自动获得对相关对象的权限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "工程可在办公室、设备厂和现场切换。验收窗口、现场问题和改图会冲撞日程。问上季度出差、夜间支持及时间补偿，分开看设计和运行支持。",
+        "roleB": "需要交接及持续跟进运行状态，岗位可能安排轮值。压力来自信息不齐时仍须把事实交接清楚。问实际班表、夜班恢复安排、谁能替班以及培训期能否独立操作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主与工作去向",
+        "roleA": "设备商、工程设计和企业技术服务都可用电气能力。新设计可推进方案，存量设备可走故障分析、技术改造和交付验收。",
+        "roleB": "电网调控运行可处于不同级别和管辖范围，电厂有并网协作和运行岗位。想走运行分析或计划协调，先明确是否含正式调度值班。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转行分水岭",
+        "roleA": "上海新时达 2027 届机械臂与控制柜电气岗样本要求硕士及以上、相关专业，并有选型、设计与联调交付。其他行业工程技术岗依自己的公告。",
+        "roleB": "国网山西省电力 2026 届首批电工类样本包含调控运行及其他岗位，列本科及以上、电力系统或电气相关专业。入职后值班培训与上岗授权另核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "转行可带什么",
+        "roleA": "工程转运行可带一次图纸阅读和事件复盘经验，补调度日志、管辖与值班培训。作品可选公开或合成过程资料。",
+        "roleB": "调度转设备工程可带状态记录和工况理解，补方案选择、电路计算或验证设计。事故报告流程也不替代正式设计资格。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟记录差异：接收时间误写成告警时间",
+    "summary": "某团队准备复盘，平台记录的乙站告警和交班摘要的乙站时间不同。另有甲站回复本地状态未变，乙站只有收件回执。需要避免把两个站点的证据串到一起。",
+    "triggerLabel": "交班时间词与来源对不上：",
+    "triggerBody": "平台生成、乙站接到通知和乙站现场核实会有不同记录。九点零五的回执只支持收到，乙站状态仍未确认。",
+    "triggerCaveat": "题设由值班负责人批准交班更正，获授权记录人按已核证据更新；工程负责人核字段说明。示例只做纸面记录，未设置调度指令或实际操作。",
+    "rows": [
+      {
+        "stage": "提字段差异",
+        "roleLabel": "电气工程师",
+        "tone": "roleA",
+        "verifiedFacts": "从平台配置说明区分生成时间、记录时间和收到时点。",
+        "openGaps": "需核摘要引用的版本和字段命名。",
+        "actionAndApproval": "向工程负责人提交差异说明，再交值班负责人参考。"
+      },
+      {
+        "stage": "列回执与待核",
+        "roleLabel": "电力调度员",
+        "tone": "roleB",
+        "verifiedFacts": "分开甲站已确认和乙站已接收。留乙站实际状态未知及负责跟进人。",
+        "openGaps": "乙站缺单独的现场确认记录，不能直接写为稳定或失电。",
+        "actionAndApproval": "请值班负责人审批交班更正，授权记录人更新。"
+      },
+      {
+        "stage": "确认新交接记录",
+        "roleLabel": "值班负责人",
+        "tone": "roleA",
+        "verifiedFacts": "检查每条信息可以指回来源、时点、对象和状态类型。",
+        "openGaps": "若现场状态仍无合格证据，应继续明确待核责任。",
+        "actionAndApproval": "批准记录更正，获授权人员更新，下一班按规定接力。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样恢复可靠的时间线",
+    "recoveryAcceptanceCriteria": "生成、接收、确认分别填字段，记录保存旧版来源与改动依据。同一条告警与站点状态对应不明时，应显式保留未确认，不能用补记时间填空。",
+    "defenseLayerNote": "演示只处理记录。实际电网事件性质、处置与事故报告按适用法规、预案和授权办理。"
+  },
+  "payAndCerts": {
+    "title": "薪酬和证照怎么核",
+    "summary": "比较设备项目、内部工程支持和调度值守时，把定级及轮班分别写入合同核查。",
+    "salaryHeading": "统计口径、计薪和书面 Offer",
+    "salaryBody": "国家统计局 2025 年公告按行业、登记类型发布中国大陆城镇单位人民币年均工资，规上另有专业技术等宽岗位类别。表二和表五的制造业分别为 113,594 元与 76,055 元，电力、热力、燃气及水生产和供应业分别为 160,897 元与 66,451 元，均按非私营、私营的顺序列示。表中制造业和电力热力燃气及水生产供应业是同年同单位行业代理。两岗若在同一电力企业门类，表里没有两套精确职名数，行业差也不能算成职名差额。\n\n电气工程可按固定薪、项目交付与现场补贴约定。调度可按岗位工资及单位制度支付轮班、值班或绩效，具体固浮比以书面 Offer 为准。把实际值班、待命、培训和补休分开问，避免把每个月可能出现的补偿当固定。\n\n同城同级，先对照年固定收入与发薪月数，再列倒班补偿、出差、加班、奖金触发条件和兑现日期。累计真实工作时间，比较年工时与夜班后的恢复安排。岗位未给保证的时间或款项单列。",
+    "certs": [
+      {
+        "name": "调度系统值班人员培训考核",
+        "officialScope": "电网调度管理条例要求调度系统值班人员经培训、考核并取得合格证书后上岗。值班调度人员按批准的管辖范围行使调度权。",
+        "workplaceBoundary": "学校专业、招聘录用、培训考核和独立当班授权各有条件。调度、并网厂站协作和普通工程复核按岗位管辖辨认。",
+        "verificationTips": "问单位培训与考核项目、适用值别、批准管辖及实际授权。",
+        "officialLinks": [
+          {
+            "label": "国家行政法规库电网调度管理条例",
+            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=378&Query=",
+            "note": "2011 年修订版，第十一条值班须培训考核取合格证。"
+          },
+          {
+            "label": "电网调度管理条例实施办法",
+            "href": "https://zfxxgk.ndrc.gov.cn/upload/images/202111/202111171811286.pdf#page=4",
+            "note": "第七条，值班调度员按批准的调度管辖范围行使调度权。"
+          }
+        ]
+      },
+      {
+        "name": "注册电气工程师与工程签章",
+        "officialScope": "适用的有关中型及以上工程建设设计，由相应注册专业负责人按规定签章。",
+        "workplaceBoundary": "注册电气工程师在相应范围承担工程设计角色，不能代替调度岗位培训或批准的当班权限。",
+        "verificationTips": "核工程类别、注册专业与文件责任栏。",
+        "officialLinks": [
+          {
+            "label": "住建部注册公用设备、电气工程师执业通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+            "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+          },
+          {
+            "label": "注册电气工程师执业资格制度及考试办法",
+            "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+            "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+          }
+        ]
+      },
+      {
+        "name": "工程系列职称与单位评聘",
+        "officialScope": "工程技术人才职称用于能力与业绩评价。",
+        "workplaceBoundary": "设计、运行技术或工程支持岗位可看职称评聘，实际独立值班仍按调度规定。",
+        "verificationTips": "看目标单位 Job Offer 以何种职称、作品和经历定级。",
+        "officialLinks": [
+          {
+            "label": "广东人社转载工程职称国家意见",
+            "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+            "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试前把这些条件列清",
+    "interviewChecklistQuestions": [
+      {
+        "label": "值别与独立值班",
+        "question": "实际排班、培训验收及独立值班授权怎样确认？"
+      },
+      {
+        "label": "工程与运行谁交付",
+        "question": "同一次复盘谁交技术解释，谁发布值班更新？哪些任务需要签字？"
+      },
+      {
+        "label": "补偿时间",
+        "question": "轮班、待命、外勤和夜间项目各怎样记时并兑现？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分开比较要练的工作和愿意承担的班表",
+    "summary": "将技术审查、持续交接和实际睡眠安排分别评估。用具体岗位资料核两个方向。",
+    "skillsHeading": "我愿意练习的工作技能",
+    "skillsOptions": [
+      {
+        "id": "schema",
+        "track": "roleA",
+        "label": "追一项设备显示字段",
+        "summary": "把告警的设备、记录时点和设计约束写到同一索引。",
+        "interviewQuestions": [
+          "谁维护字段和现行图？"
+        ]
+      },
+      {
+        "id": "audit",
+        "track": "roleA",
+        "label": "写工程复核意见",
+        "summary": "按不同来源记录证据及边界。",
+        "interviewQuestions": [
+          "哪类问题最终需要工程负责人签？"
+        ]
+      },
+      {
+        "id": "timing",
+        "track": "roleB",
+        "label": "把事件时间和回执分开",
+        "summary": "按来源、站点、字段类型写交班。",
+        "interviewQuestions": [
+          "两条冲突记录怎样交接待核？"
+        ]
+      },
+      {
+        "id": "handover",
+        "track": "roleB",
+        "label": "交未决状态及确认人",
+        "summary": "明确谁可补证和谁接下班。",
+        "interviewQuestions": [
+          "什么事项需值班负责人先批准？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的实际工作条件",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "接受可能外勤和设计修改",
+        "summary": "对照现场、设计和验收时段。",
+        "interviewQuestions": [
+          "上次验收出差多久？"
+        ]
+      },
+      {
+        "id": "released",
+        "track": "roleA",
+        "label": "接受版本批准等待",
+        "summary": "条件不齐可给出暂缓结论，调试不自动收尾。",
+        "interviewQuestions": [
+          "谁有权确认改图？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "接受实际轮班与交班",
+        "summary": "分开见习、独立值班和替班支持。",
+        "interviewQuestions": [
+          "实际月度班表怎样安排？"
+        ]
+      },
+      {
+        "id": "pressure",
+        "track": "roleB",
+        "label": "接受信息不全的时点",
+        "summary": "先区分事实、未知和责任人，再决定怎么交接。",
+        "interviewQuestions": [
+          "导师怎样审核首份交班？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能用一条脱敏告警复盘解释两岗各交什么？"
+    ],
+    "crossTrackNote": "两岗都关注系统安全，可用同一条纸面事件分别写字段说明和交班摘要，再核你喜欢追哪个物件、能接受哪种排班。",
+    "offlinePrintHint": "打印时可以分别记录技能意愿、工作条件和招聘方答复。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "三十天写出工程复盘或值班交接作品",
+    "summary": "用公开示范文本和合成资料。只写培训式纸面记录，不接真实系统、站点或数据。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电气工程师",
+        "badge": "设计证据与验证",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "画一份虚拟设备的图纸版次索引和功能关系，注明每张纸可证明什么。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "造两版监控字段说明，分别给时间、状态和来源定义，标一处会被误用的字段。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "写一份技术复盘，分已确认、证据缺口与申请复核，由同行查是否清晰。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一套归档文档，声明改动、依据和技术/运行角色，旁人能回找全部用词来源。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "电力调度员",
+        "badge": "时间线与交班",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读并网调度协议使用说明，画纸面角色图，区别机构、厂站值班与工程审查。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "用六条虚拟记录组时间线，列事件生成、接收、确认和缺失凭据。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一份交班摘要，给两条未结问题预设补证人和截止状态。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "在已定义的虚拟职责下做更正备忘和复核回执。验收看接手人能否重建先后及未知状态。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：哪条时间能写进交班",
+    "summary": "任选一轨在纸上整理模拟记录，禁止连接实际系统，也不模拟调度指令。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "并网调度协议示范文本",
+        "href": "https://htsfwb.samr.gov.cn/View?id=eb197824-bb5b-4518-851e-c2efed2a1372",
+        "note": "GF-2021-0512，使用说明和调度管辖角色。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "公开并网调度协议示范文本说明常规电厂并网时双方需要约定调度及运行行为。本练习只借用角色与记录关系，站点、时刻为合成数据。"
+      },
+      {
+        "text": "\n\n记录 R3：九点零一平台生成乙站告警；九点零三甲站确认本地供电未变；九点零五乙站只确认收到告警；九点零六摘要把九点零五写成乙站告警时间。所有时点来自同一天的同一题设时钟。乙站无现场状态确认。"
+      },
+      {
+        "text": "\n\n工程负责人审核字段说明，值班负责人批准交班摘要更正，获授权记录人更新。已有资料不改变真实电力运行。"
+      }
+    ],
+    "taskA": {
+      "title": "工程轨 · 时间字段校对",
+      "instruction": "算生成到收到的分钟差，把生成、收到和摘要时间区分，注明两站状态。写清复核和后续更新责任。"
+    },
+    "taskB": {
+      "title": "调度轨 · 纸面交班更正",
+      "instruction": "按时间排四条记录，分别列两站的已知与未知，算生成到回执的时间差，交指定角色批准。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：R3 乙站九点零一生成，九点零五收件，相差四分钟。",
+      "共用：甲站九点零三确认状态未变，乙站实际供电未知。",
+      "A轨：九点零六为摘要登记，说明九点零五不能作生成时间，交工程负责人核字段。",
+      "A轨：交班更正由值班负责人批准，获授权记录人更新。",
+      "B轨：按四个时点逐项写状态与摘要错位，给乙站保留待确认。",
+      "B轨：值班负责人批准后，由获授权记录人更正。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "R3 九点零一生成乙站告警，九点零五只确认收件，差四分钟。甲站九点零三确认未变，乙站实际供电未知。九点零六才登记摘要，把收件误写成生成。工程负责人核字段，值班负责人批准交班更正，获授权记录人更新。保留原条供下班校对。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "R3 九点零一乙站告警生成，九点零三甲站确认本地供电未变，九点零五乙站收件，距生成四分钟。九点零六摘要错写收件为告警。乙站实际供电未知，标待确认。经值班负责人批准后由获授权记录人把更正写入交班。九点零五的回执只证明收件。"
+  },
+  "tools": {
+    "title": "按当前决定选下一步",
+    "summary": "了解自己想负责的任务之后再定下一步。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "梳理对系统设计、记录排查、当班沟通的兴趣。",
+        "purposeHint": "先辨认吸引你的职业活动。",
+        "ctaLabel": "梳理职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "对照现场、轮班、持续交接和设计评审的条件。",
+        "purposeHint": "适合已有方向、想核工作条件的人。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "换一对岗",
+        "meta": "两岗并排",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "手选电气工程、调度，或换成运行技术与设备维修等相邻方向。",
+        "purposeHint": "适合还想对照另一份职业档案的人。",
+        "ctaLabel": "手动选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "行动记录",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记下心中的值班、技术报告和权限问题，供面试逐一核实。",
+        "purposeHint": "把试做感受变成面试问题。",
+        "ctaLabel": "记录下一步",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "电气工程师",
+        "href": "/zh/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "电力调度员",
+        "href": "/zh/career/jobs/power-distributors-and-dispatchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "设计工程师和电力调度员能互相代班吗？",
+      "answer": "岗位职责与批准的值班安排需单独核。工程师可解释设计和读数，值班调度人员在管辖内协调运行，有相应明确上岗条件，单靠工程背景不能推导权限。"
+    },
+    {
+      "id": "training",
+      "question": "读电气专业就能当值班调度员吗？",
+      "answer": "学历专业符合目标招聘只是入口。调度系统值班需要培训、考核合格后上岗，实际值班及管理范围看单位与调度机构安排。"
+    },
+    {
+      "id": "clock",
+      "question": "两份告警时间不同，哪个写进交班？",
+      "answer": "分别保留生成、接收与实际核实及其来源。每个时间有自己的含义，摘要只应引用能追查的原记录，还要保留当前未知。"
+    },
+    {
+      "id": "pay",
+      "question": "轮班补偿能让调度 Offer 更高吗？",
+      "answer": "先拆固定薪、项目或运行绩效、夜班与待命补偿，具体固浮比以书面 Offer 为准。核排班资格、独立值班责任或设备验收经历是否进入定级。避开只填日志或只改图、得不到复核反馈的岗位。按同城同级统一发薪月数、实际轮班、补休、出差及奖金兑现。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年自动告警或 AI 摘要能代替交班吗？",
+      "answer": "平台可生成告警、时间戳并帮助汇总，回执与真实状态需由值班人员分开核。生成摘要还须核站点、原始时点和未知字段，授权与实际运行判断仍归指定角色。"
+    },
+    {
+      "id": "rule",
+      "question": "2026 年公布的新电力事故条例已经生效了吗？",
+      "answer": "截至 2026 年 12 月 1 日，适用第 599 号令公布的版本。第 845 号令公布的修订条例从 2027 年 1 月 1 日施行。另看用人单位的值班职责和适用项目的设计签审制度。"
+    },
+    {
+      "id": "switch",
+      "question": "从调度转设备工程先带哪种经验？",
+      "answer": "先用一份许可的脱敏材料或合成案例展示运行工况和事件分析，再补选型、方案验证或设计规范。准备材料时删去不可公开的运行和单位信息。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "employment",
+      "title": "岗位工作与招聘条件",
+      "links": [
+        {
+          "label": "上海新时达电气招聘",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/117194.html",
+          "note": "南开大学就业网，2026 年 8 月，2027 届机械臂控制柜，基础要求 1–2 为硕士及以上和电气、自动化等方向。"
+        },
+        {
+          "label": "国网山西省电力招聘公告",
+          "href": "https://www.lise.edu.cn/sites/html/zsjyc/2025_11/18_14/content-40113.html",
+          "note": "学校就业网转载公司 2026 年首批公告，电工类本科及以上岗位池含电网调控运行。"
+        },
+        {
+          "label": "O*NET 电气工程师任务",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "美国职业任务旁证，不用于大陆准入和工资。"
+        },
+        {
+          "label": "O*NET 电力调度员任务",
+          "href": "https://www.onetonline.org/link/summary/51-8012.00#Tasks",
+          "note": "美国职业工作对象旁证。"
+        },
+        {
+          "label": "华中科技大学公开储能企业校招",
+          "href": "https://job.hust.edu.cn/zpinfo1/2413795.htm",
+          "note": "华中科技大学就业网，广州智光电气，储能系统研发电气方向本科及以上，电力电子研发另列研究生。"
+        },
+        {
+          "label": "教育部 2026 年普通高校本科专业目录",
+          "href": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s3882/202604/W020260427440749576927.pdf#page=17",
+          "note": "教高函〔2026〕2号附件，电子页 17（印刷页 16），工学 0806 电气类、0807 电子信息类。专业分类限培养口径。"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "调度管辖、值班与事故条例",
+      "links": [
+        {
+          "label": "并网调度协议示范文本",
+          "href": "https://htsfwb.samr.gov.cn/View?id=eb197824-bb5b-4518-851e-c2efed2a1372",
+          "note": "GF-2021-0512，使用说明和调度管辖角色。"
+        },
+        {
+          "label": "国务院第 845 号令 2026 修订稿",
+          "href": "https://www.mee.gov.cn/zcwj/gwywj/202609/t20260907_1165234.shtml",
+          "note": "2026 年公布，2027 年 1 月 1 日起施行。"
+        },
+        {
+          "label": "电网调度管理条例实施办法",
+          "href": "https://zfxxgk.ndrc.gov.cn/upload/images/202111/202111171811286.pdf#page=4",
+          "note": "第七条，值班调度员按批准的调度管辖范围行使调度权。"
+        },
+        {
+          "label": "国家能源局《电网调度管理条例》",
+          "href": "https://www.nea.gov.cn/2011-08/19/c_131060575.htm",
+          "note": "国务院第 115 号令发布文本。第二、四、十一条，调度定义、分级与值班人员培训考核。"
+        },
+        {
+          "label": "国家能源局旧版电力安全事故条例",
+          "href": "https://hbj.nea.gov.cn/file_upload/20171011/35951507690315515_772d8a6d-28b8-47fb-b1ba-9dc66e944fc3.pdf",
+          "note": "国务院第 599 号令，2011 年公布；作 2026 年 12 月制度时间对照。"
+        },
+        {
+          "label": "发展改革委电力安全生产监督管理办法",
+          "href": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=18494",
+          "note": "第三章，电力调度机构与电力企业的职责框架。"
+        },
+        {
+          "label": "国家行政法规库电网调度管理条例",
+          "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=378&Query=",
+          "note": "2011 年修订版，第十一条值班须培训考核取合格证。"
+        },
+        {
+          "label": "国家发展改革委电力监控系统安全防护规定",
+          "href": "https://zfxxgk.nea.gov.cn/2024-11/25/c_1310787545.htm",
+          "note": "第 27 号令，2025 年 1 月起施行，仅用于监控场景与授权边界。"
+        },
+        {
+          "label": "国家发展改革委电力可靠性管理办法",
+          "href": "https://hbj.nea.gov.cn/xxgk/zcfg/202402/t20240208_240006.html",
+          "note": "第 50 号令《电力可靠性管理办法（暂行）》第八章第四十五至四十七条，信息分级、报送及校核。"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "title": "工程职称、执业与薪资",
+      "links": [
+        {
+          "label": "广东人社转载工程职称国家意见",
+          "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+          "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+        },
+        {
+          "label": "住建部注册公用设备、电气工程师执业通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+          "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+        },
+        {
+          "label": "注册电气工程师执业资格制度及考试办法",
+          "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+          "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+        },
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026 年发布，表 2、5、7，行业及宽岗位组年平均工资。"
+        },
+        {
+          "label": "职业技术职称评审管理暂行规定",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105496584650740.pdf",
+          "note": "人社部令第 40 号，评审范围与专业技术评价。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "限制数值、范围与允许状态。"
+        }
+      ]
+    }
+  ]
+}

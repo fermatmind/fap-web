@@ -1,0 +1,586 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-materials-scientists",
+  "locale": "zh",
+  "title": "电子工程师 vs 材料科学研究人员：一块板的接点阻值升高，谁能解释原因？",
+  "description": "用接点阻值异常比较电子工程师的板级验证、材料科学研究人员的样品表征、薪酬与培养方向。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "环境试验后，有两块板的接点阻值偏高。车间说物料批次刚换过，测试记录却显示两块板也换了测量夹具。\n\n电子工程师交板卡、测点和同条件复测证据，先看异常是否跟着电路或测试设置走。材料科学研究人员交样品链和表征报告，明确观察是否来自相同批次、位置与条件。把两份结论拼起来，才知道能否归因，下一轮应该补什么证据。",
+    "roleA": {
+      "badgeTitle": "电子工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "本页比较电子器件、电路和电子系统设计，涵盖板级硬件及信号链任务。",
+      "keywords": "板卡、测量基线与电气复测"
+    },
+    "roleB": {
+      "badgeTitle": "材料科学研究人员",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "材料研发、分析测试和失效分析分别按实际项目与样品分工核对。",
+      "keywords": "样品身份、显微结构和失效证据"
+    },
+    "interviewBoundaryTitle": "用两份交付物核对职位",
+    "interviewBoundaryQuestions": [
+      "新板失效时硬件岗要交复测方案与放行记录，还是只负责画板卡？",
+      "材料岗主要做样品制备、按规程测量，还是要承担失效假设、证据与研究报告？"
+    ],
+    "riasecBoundaryNote": "霍兰德徽章按费马发布的六维职业兴趣向量取前三，描述喜欢的工作活动。兴趣结果无法判断是否胜任，也不能预测是否录用。"
+  },
+  "topology": {
+    "title": "从电测现象走到证据充分的解释",
+    "summary": "电子与材料两边同时重视可复测。电子设计、材料平台和失效分析分别对电气表现、材料证据和跨批次原因负责，交接时一定要能回查到同一件样品。",
+    "ariaLabel": "从电测现象走到证据充分的解释的两岗流程",
+    "leftZoneTitle": "电子工程师",
+    "leftSteps": [
+      {
+        "title": "锁板卡基线",
+        "detail": "对照原理图及物料清单，把样机、接点和批次号压到一行。"
+      },
+      {
+        "title": "核电测条件",
+        "detail": "记录接触电阻、单位、环境和夹具状态，标出重测及对照计划。"
+      },
+      {
+        "title": "交板端结果",
+        "detail": "用等条件电测对照给出复现边界、异常样品和阶段建议。"
+      }
+    ],
+    "centerZoneTitle": "同一接点和环境试验记录",
+    "upperBridge": {
+      "title": "电测定位给材料",
+      "line1": "板号、接点和批次",
+      "line2": "给出可疑工况"
+    },
+    "lowerBridge": {
+      "title": "材料回写可信范围",
+      "line1": "样品、方法和观测",
+      "line2": "结论标适用范围"
+    },
+    "rightZoneTitle": "材料科学研究人员",
+    "rightSteps": [
+      {
+        "title": "锁样品来源",
+        "detail": "建立批次、样品位置、接点和处理记录之间的对应。"
+      },
+      {
+        "title": "核表征适用",
+        "detail": "按项目查显微与能谱方法，比较采样范围、环境和对照。"
+      },
+      {
+        "title": "交材料结论",
+        "detail": "区分观察、可能机制、待验证假设和报告审查。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "受同一个异常影响，两岗交给别人什么",
+    "summary": "从硬件研发到实验室和产业失效分析，角色可能有交叉。拿报告或设计变更实例核岗位重心，尤其留意结案需要谁验证和批准。",
+    "roleAColumn": "电子工程师",
+    "roleBColumn": "材料科学研究人员",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心成果",
+        "roleA": "板卡原理图、物料清单和电气验证报告，异常有基线、复现条件和变更后回归。",
+        "roleB": "材料样品链、表征结果、对照分析或失效研究报告，异常有依据、局限和下一实验。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具和材料",
+        "roleA": "原理图工具、相关测试仪表记录、夹具和样品序列号；低阻读数用毫欧等明确单位，留量程与工况。",
+        "roleB": "扫描电镜及能谱、样品制备记录、显微位置和对照样。高分辨图也要能追溯样品编号。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "环境与劝退代价",
+        "roleA": "试制节点可能需要多次进实验室或跟供应商沟通；夹具或板版次一变就得检验。不能接受反复手工排故时要核岗位实际比重。",
+        "roleB": "有大量制样、仪器排期和记录复核。等待样品和重复验证会拉长研究周期，进平台岗还要核面向外部送检的交付压力。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "雇主与周期",
+        "roleA": "工业电子、仪器、整机设备和研发代工，按样机、设计冻结、制造回归和客诉节点工作。",
+        "roleB": "研究所、企业材料研发与公共分析平台。新材料研究可按批交，产品失效分析还要跟紧线上问题。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "责任与签审",
+        "roleA": "对板级设计和测量证据负责；是否放行板卡依项目批准。发现疑材料故障时要保全样品，避免改变原观测。",
+        "roleB": "报告需按单位规则审查，实验结论的可信范围与产品签字分开。向外出报告的主体与权限看机构和业务范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "学历与转岗",
+        "roleA": "电子研发研究工程师样本列相关专业硕士及以上或同等实际经验，另核岗位是否要求板级及采集交付。",
+        "roleB": "显微结构表征样本列相关博士，电子装备公司的失效分析样本列硕士及以上。都是实际分工的岗位条件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "典型交叉",
+        "roleA": "硬件可靠性可读显微结论，但要分清材料证据能说明什么，再结合实测验证板级影响。",
+        "roleB": "材料组可以提出接点机制和改进假设；电子团队再用可复测的电气指标核功能表现。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "后续成长",
+        "roleA": "可向硬件设计、产品验证和可靠性走，带上能让团队复现排故的版本和条件记录。",
+        "roleB": "可向材料研发、表征平台或可靠性组走，带上能证明观察及界限的样品链和分析。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "接点电阻变高的两条证据线",
+    "summary": "模拟电子控制模块做环境试验。两块样机来自不同部件批，测试夹具也曾更换。岗位要找出尚不能归因的位置。",
+    "triggerLabel": "模拟工单：",
+    "triggerBody": "同一批板卡的电测表看起来都正常，换批后出现两条高读数，但部分原件记录用了旧夹具。实验室另拿到一张无编号的显微图。",
+    "triggerCaveat": "这是事后读数审查，练习不接触实际设备或样品。原件的测试方法只支撑说明控制变量，不作本题阈值依据。",
+    "rows": [
+      {
+        "stage": "核异常和夹具来源",
+        "roleLabel": "电子工程师",
+        "tone": "roleA",
+        "verifiedFacts": "将读数、板号、夹具与批次排到一起，定位水平方向的缺口。",
+        "openGaps": "需要同夹具、同条件复测；电测结果不宜直接推成材料有问题。",
+        "actionAndApproval": "留样与异常记录，交项目负责人和材料实验室确认。"
+      },
+      {
+        "stage": "让样品和图像对上",
+        "roleLabel": "材料科学研究人员",
+        "tone": "roleB",
+        "verifiedFacts": "标出已能确定的批次与接点位置。",
+        "openGaps": "无编号图片不能归属；材料差异可能来自样品位置、制备或其他变量。",
+        "actionAndApproval": "交待检查相同位置对照和记录完整性，实验负责人复核报告。"
+      },
+      {
+        "stage": "给项目汇报结论级别",
+        "roleLabel": "电子工程师",
+        "tone": "roleA",
+        "verifiedFacts": "已知异常所在、检查完的条件及责任人。",
+        "openGaps": "任何待核状态和失效原因不确定单列。",
+        "actionAndApproval": "产品放行或设计变更由指定项目负责人批准并授权实施。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交付前的验收",
+    "recoveryAcceptanceCriteria": "重新按板号、接点、批次与测量条件对齐，留下复测表和经审查的样品表征记录。证据解释相符且项目负责人批准后实施已审的更改。",
+    "defenseLayerNote": "一张更清楚的电镜图也不能弥补样品身份丢失；一个更精确的电阻值也不能弥补夹具改变。只有同条件对照与可追溯样品能缩小原因范围。"
+  },
+  "payAndCerts": {
+    "title": "从样机交付和实验报告拆薪酬",
+    "summary": "企业硬件按项目、产品及制造责任考核；材料研发或表征岗位还要问科研成果、测试服务与岗位等级怎样进入定级。",
+    "salaryHeading": "统计口径、薪酬构成与年化比较",
+    "salaryBody": "国家统计局 2025 年城镇单位数据中，制造业非私营和私营单位行业年平均工资为 113,594 元和 76,055 元；科学研究和技术服务业为 182,064 元和 83,560 元。两表同为全国同期、人民币元每年，按行业与用工单位属性统计，是行业代理。两岗同门类没有两套岗数，不能把数字相减当岗位差。\n\n硬件岗位可拆固定薪酬、样机或试产绩效、客户现场支持补贴。材料方向可拆固定或岗位工资、项目、测试服务与科研考核。查量产验证、失效闭环和独立表征报告是否进入岗位等级或绩效。具体固浮比以书面 Offer 为准。\n\n同城同级先核固定保证年发放，再另外估项目奖金与发放条件。硬件看加班、跨厂和售后成本；材料看仪器排期、夜间测试、合同类型和项目到期。有合同聘用、派遣和单位岗位时，分别核劳动关系、持续年限与保险。",
+    "certs": [
+      {
+        "name": "工程技术职称 · 能力评价与聘用",
+        "officialScope": "工程技术人才可按实际工程能力、成果及相应评价规则申报。",
+        "workplaceBoundary": "企业是否采用工程职称、纳入定级和聘用，由单位及属地政策决定；职称不开放实验室或项目签发权限。",
+        "verificationTips": "确认电子岗位有无职称聘任要求，或更看板卡、验证与交付作品。",
+        "officialLinks": [
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://rsjwhjxjy.weihai.cn/uploads/113/file/public/202307/20230727154330_sqkiwml2l4.pdf",
+            "note": "工程技术职称分层、按实际工程成果评价及聘用。"
+          }
+        ]
+      },
+      {
+        "name": "材料平台招聘 · 学历与实验室授权",
+        "officialScope": "研究机构的公开表征样本列相关博士及显微技术经验优先；企业失效岗位的学历按独立招聘。",
+        "workplaceBoundary": "学历和科研经验是具体用人条件。仪器开放、样品安全和报告复核责任仍由实验室指派。",
+        "verificationTips": "读岗位职责和任职要求，确认是分析研究、设备方法开发还是测试服务。",
+        "officialLinks": [
+          {
+            "label": "中科院上海硅酸盐所电子显微结构表征招聘",
+            "href": "https://www.sic.cas.cn/glbm/rlzyc/kygl/202607/t20260707_8242738.html",
+            "note": "显微表征团队公开招聘，岗位条件按原公告。"
+          },
+          {
+            "label": "北方华创公开招聘失效分析岗",
+            "href": "https://jobcareer.sdu.edu.cn/eweb/jygl/index.so?id=GSZ6x72UXiTe7QECsKfGLU&modcode=jygl_zpxxck&subsyscode=zpfw&type=ssoViewZpxx",
+            "note": "电子装备企业的测试路径、显微表征与学历要求样本。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "带两项具体问题去核报价",
+    "interviewChecklistQuestions": [
+      {
+        "label": "测试成本怎样算",
+        "question": "等待仪器、夜间值守和跨厂复测分别算工作时间还是项目工时？"
+      },
+      {
+        "label": "成果怎样记",
+        "question": "设计回归、测试报告、失效改进和论文发表分别进入哪种考核？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周桌面作品",
+    "title": "四周做出一份复测包或样品链",
+    "summary": "使用公开测量与岗位原件选择信息字段，输入为自编电子板卡和样品记录。作品每周给出经第三方核对的输出。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "电子工程师",
+        "badge": "甲轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做板卡基线表。给三张模拟板标物料清单、接点、批号和文件版本，核一个错误映射。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "写测试记录规范。用两份合成读数分别填毫欧、夹具、环境和测点，指出哪一组不能比较。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做异常复测方案。用四行纸面样本列明一次固定条件的对照以及允许保留的未知。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交硬件问题单。按现象、证据、待核、批准人归档，另一人可指出为何暂缓放行。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "材料科学研究人员",
+        "badge": "乙轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做样品身份表。六个自编样品各有包装、批次和取样位置，圈出缺编号的图。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做表征证据清单。按形貌、元素信号和对应位置给三条模拟证据分别注明范围。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做对照方案。列两类样件和一例反事实，交样品处理差别及会影响结论的条件。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "写材料报告摘要。分事实和假设，列出两条不能归因的范围，请同学对照样品表。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把实验能力和实验室条件分开看",
+    "summary": "面试时拿自己的测试报告、样品链或设计图，核职位到底要独立发现问题、按任务测试，还是负责测后解释。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "核测点、夹具与单位",
+        "summary": "从板号到测试设置，每个字段能解释长什么样。",
+        "interviewQuestions": [
+          "新人要设计测试条件还是只执行写好的计划？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "写可复测异常单",
+        "summary": "一项问题有版次、工况、预期、实测和待核项。",
+        "interviewQuestions": [
+          "谁复核器件变更导致的板级影响？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "建样品证据链",
+        "summary": "把显微图像和元素信号分开，能回查哪一块样。",
+        "interviewQuestions": [
+          "前处理和样品身份由谁复核？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "比较有控制的证据",
+        "summary": "会把批次、取样位置、工况与结果放到同一张对照表。",
+        "interviewQuestions": [
+          "团队怎样处理只能提示相关性的结果？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "试制节奏",
+        "summary": "试产前重复修订是否需要跨厂或夜间跟线，应先核实际分工。",
+        "interviewQuestions": [
+          "最近一个产品的回归怎么排？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "工作台时间",
+        "summary": "核图、评审与实际测试各占哪一段。",
+        "interviewQuestions": [
+          "岗位会只画板还是兼验证？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "仪器排期",
+        "summary": "高价设备分时共享，确认场地、预约和等待时长。",
+        "interviewQuestions": [
+          "临时测试可由谁协调？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "研究或测试服务",
+        "summary": "比较研究项目能追根因的时间与加急报告压力。",
+        "interviewQuestions": [
+          "按项目、样品通量还是研究成果考核？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新板失效时硬件岗要交复测方案与放行记录，还是只负责画板卡？",
+      "材料岗主要做样品制备、按规程测量，还是要承担失效假设、证据与研究报告？"
+    ],
+    "crossTrackNote": "喜欢板级工作但不愿常驻生产现场，可以核偏研发；喜欢表征但不想只排队上机，可以找交付包含方法开发和解释的团队。",
+    "offlinePrintHint": "打印或复制时，每项写上已有证据、待核工作条件及一个准备追问的问题。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟复查两组接点读数",
+    "summary": "任选一轨。题面数据为合成，原件只供理解测量与表征，读者不做制样、不操作仪器。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "纸面题面：",
+    "factSummary": "模拟板卡 A1 使用材料批甲、夹具 X，接触电阻十二毫欧；B1 使用材料批乙、夹具 Y，读数二十毫欧。纸面筛查线十五毫欧。材料报告夹有一张 SEM 图，未写样品号、批次和接点位置。今晚十七点交记录。电子负责人复核电测，实验负责人复核样品与报告，项目设计负责人批准变更，授权配置者登记。学员只记录。",
+    "publicLinks": [
+      {
+        "label": "Keithley 低水平测量手册",
+        "href": "https://download.tek.com/document/LowLevelHandbook_7Ed.pdf",
+        "note": "第七版；四线法和低电阻测量是方法背景；读者只复核记录。"
+      },
+      {
+        "label": "中科院上海硅酸盐所电子显微结构表征招聘",
+        "href": "https://www.sic.cas.cn/glbm/rlzyc/kygl/202607/t20260707_8242738.html",
+        "note": "显微表征团队公开招聘，岗位条件按原公告。"
+      }
+    ],
+    "taskA": {
+      "title": "交板卡复测便签",
+      "instruction": "写两个读数、单位、筛查差和夹具混杂。列同条件复查以及样图状态，再写四个责任角色。"
+    },
+    "taskB": {
+      "title": "交材料证据便签",
+      "instruction": "写两批与夹具各如何对应、读数和筛查状态。说明为什么不能归因、样图补哪三项，并写审批链。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和本轨两项检查，再逐项对照。",
+    "rubricItems": [
+      "共用：A1 十二毫欧、B1 二十毫欧，B1 比十五毫欧筛查线高五毫欧；十七点交。",
+      "共用：电子与实验分别复核，项目设计负责人批准、配置者获授权登记，学员只记录。",
+      "A轨：X 与 Y 混杂，先统一夹具和条件复测，不能据此归因材料。",
+      "A轨：无编号显微图暂留待证。",
+      "B轨：A1 批甲配 X、B1 批乙配 Y，证据不足以归因。",
+      "B轨：显微图必须追样品号、批次及接点位置。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "十七点交。A1 十二毫欧，B1 二十毫欧，B1 高于十五毫欧筛查线五毫欧。夹具 X、Y 不同，先统一夹具并按同条件复测，不能归因材料，无编号显微图待证。我只记录，电子负责人核电测、实验负责人核样图，项目设计负责人批准后由授权配置者登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "十七点交。A1 批甲配 X，十二毫欧；B1 批乙配 Y，二十毫欧，高于十五毫欧筛查线五毫欧。夹具和批次同变，不能定根因。补显微图样品号、批次、接点位置。我只记录，电子负责人核电测，实验负责人核材料报告，项目设计负责人批准变更，由授权配置者登记。"
+  },
+  "tools": {
+    "title": "按进度选一个入口",
+    "summary": "从硬件和材料交叉进入时，先比较要交设计复测还是样品与研究报告；准备面试可把仪器权限、班次和签发责任写出。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "霍兰德 60",
+        "meta": "还在找方向",
+        "tone": "accent",
+        "title": "霍兰德职业兴趣测试",
+        "description": "按喜欢的工作活动缩小探索范围。",
+        "purposeHint": "用于判断先看设计、研究还是现场服务。",
+        "ctaLabel": "探索活动兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "职业测试 94",
+        "meta": "核工作方式",
+        "tone": "neutral",
+        "title": "职业测试",
+        "description": "核对活动、工作方式和工作条件。",
+        "purposeHint": "适合已经看过岗位任务，想确定工作条件优先级。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "换组选项",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "挑另外两个岗位继续对照。",
+        "purposeHint": "适合已经排除当前一岗，手上有其他方向时。",
+        "ctaLabel": "换一对来比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索工作表",
+        "meta": "准备行动",
+        "tone": "neutral",
+        "title": "职业兴趣工作表",
+        "description": "集中记录待核行业、岗位和面试答复。",
+        "purposeHint": "适合已有一份职位说明，想记下可复查的下一步。",
+        "ctaLabel": "记录投递核对",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看单岗档案",
+    "profileLinks": [
+      {
+        "label": "电子工程师",
+        "href": "/zh/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "材料科学研究人员",
+        "href": "/zh/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "研发和失效分析的工资怎么比才公平？",
+      "answer": "先分固定、项目与试验或现场补助，固浮比看书面 Offer。用独立板级回归、验证结果或材料分析能力追问定级；也要分辨只跑既定流程和可参与设计对照的岗位。最后按同城同级的保证年收入、奖金触发、外出成本、设备排期和用工类型折算。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年的工具能判断材料失效原因吗？",
+      "answer": "工具可比较基线、做显微图分类或整理材料记录，原理图工具也能发现部分规则问题。AI 摘要只是一条线索。工程和实验负责人须核样品来源、工况与方法，夹具不同和身份不全时要继续待核。"
+    },
+    {
+      "id": "nondisrupt",
+      "question": "为什么看到电镜异常还要回查板端？",
+      "answer": "显微结构是局部观察，板级异常取决于整个信号路径。先问图属于哪块板的哪个接点、制备有没有改变样品，再看是否对应重复测到的电气现象。"
+    },
+    {
+      "id": "switch",
+      "question": "做硬件能转材料方向吗？",
+      "answer": "可以带着定位异常、批次和测试条件的经验切入产品可靠性。若申请材料研发或正式表征平台，还要补材料结构、样品制备、仪器与分析方法，并核所在单位的学位门槛。"
+    },
+    {
+      "id": "quarter",
+      "question": "做新材料和做故障分析每天差在哪？",
+      "answer": "新材料研究要设计组成或结构变化的对照、解释性能；故障分析从已发生的非预期结果反向核样品和工况。面试时让团队给各举一个上季度成果，才能确认岗位是否混合。"
+    },
+    {
+      "id": "report",
+      "question": "材料报告能直接签发替代方案吗？",
+      "answer": "有足够证据时报告可支持设计选择，是否改变供方、物料或试验验收由项目按流程决定。需要公开报告的实验室要另核责任签发；报告复核人和产品批准人可能不在同一团队。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "practice",
+      "title": "工作现场与资料原件",
+      "links": [
+        {
+          "label": "Keithley 低水平测量手册",
+          "href": "https://download.tek.com/document/LowLevelHandbook_7Ed.pdf",
+          "note": "第七版；四线法和低电阻测量是方法背景；读者只复核记录。"
+        },
+        {
+          "label": "KiCad 9 官方电气规则检查说明",
+          "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+          "note": "原理图规则与网表接口可核，电气规则通过不代表样机性能。"
+        },
+        {
+          "label": "国家自然科学基金委材料科学一处",
+          "href": "https://www.nsfc.gov.cn/p1/2855/3128/3134/clkxyc.html",
+          "note": "金属材料界面、微观结构、性能变化与失效的研究领域，不作招聘规范。"
+        },
+        {
+          "label": "中科院上海硅酸盐所电子显微结构表征招聘",
+          "href": "https://www.sic.cas.cn/glbm/rlzyc/kygl/202607/t20260707_8242738.html",
+          "note": "显微表征团队公开招聘，岗位条件按原公告。"
+        },
+        {
+          "label": "北方华创公开招聘失效分析岗",
+          "href": "https://jobcareer.sdu.edu.cn/eweb/jygl/index.so?id=GSZ6x72UXiTe7QECsKfGLU&modcode=jygl_zpxxck&subsyscode=zpfw&type=ssoViewZpxx",
+          "note": "电子装备企业的测试路径、显微表征与学历要求样本。"
+        },
+        {
+          "label": "中科院高能所电子学研发研究工程师招聘",
+          "href": "https://ihep.cas.cn/zszp/zpxx/fzbzp/202611/t20261110_8307551.html",
+          "note": "定制数据采集板卡及测试，列硕士及以上或同等水平经验的样本。"
+        },
+        {
+          "label": "人社部、工信部集成电路等职业技术技能标准公告",
+          "href": "https://zsgx.mohrss.gov.cn/zsgx/htmlDocument/2021-09-29/detail_50271.html",
+          "note": "集成电路相关技能路径与岗位名称范围，区别于通用电子执业许可。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-qualifications",
+      "title": "中国大陆工资、资格和招聘样本",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表二非私营、表五私营，2025 年列，单位为人民币元每年。"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://rsjwhjxjy.weihai.cn/uploads/113/file/public/202307/20230727154330_sqkiwml2l4.pdf",
+          "note": "工程技术职称分层、按实际工程成果评价及聘用。"
+        },
+        {
+          "label": "中科院上海硅酸盐所电子显微结构表征招聘",
+          "href": "https://www.sic.cas.cn/glbm/rlzyc/kygl/202607/t20260707_8242738.html",
+          "note": "显微表征团队公开招聘，岗位条件按原公告。"
+        },
+        {
+          "label": "北方华创公开招聘失效分析岗",
+          "href": "https://jobcareer.sdu.edu.cn/eweb/jygl/index.so?id=GSZ6x72UXiTe7QECsKfGLU&modcode=jygl_zpxxck&subsyscode=zpfw&type=ssoViewZpxx",
+          "note": "电子装备企业的测试路径、显微表征与学历要求样本。"
+        },
+        {
+          "label": "中科院高能所电子学研发研究工程师招聘",
+          "href": "https://ihep.cas.cn/zszp/zpxx/fzbzp/202611/t20261110_8307551.html",
+          "note": "定制数据采集板卡及测试，列硕士及以上或同等水平经验的样本。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+  "pairId": "computer-systems-analysts-vs-information-security-analysts",
+  "locale": "zh",
+  "title": "计算机系统分析师 vs 信息安全分析师：流程退回碰上访问告警，两岗怎样分头核证？",
+  "description": "同一份申报日报既有业务退回也有访问告警。比较系统分析师的流程和验收交付，与信息安全分析师的证据、分级和升级交付。了解两岗的工作条件、证书和入行作品，再用纸面工单试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "申报被退回，值班日报也跳出访问告警。计算机系统分析师交退回规则和业务验收用例，信息安全分析师交告警时间线、已证事实和升级建议。",
+    "roleA": {
+      "badgeTitle": "计算机系统分析师",
+      "riasecLabel": "霍兰德 ICR",
+      "aliases": "招聘可搜系统分析师",
+      "keywords": "流程状态、角色矩阵、非功能需求、验收用例"
+    },
+    "roleB": {
+      "badgeTitle": "信息安全分析师",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "招聘可看安全运营、含日志监控和告警研判的信息安全工程岗位",
+      "keywords": "告警分级、事件时间线、审计记录、升级"
+    },
+    "interviewBoundaryTitle": "面试先问交件和负责范围",
+    "interviewBoundaryQuestions": [
+      "申报状态或权限改版时，新人从哪一步开始独立写规格，业务验收由谁确认？",
+      "收到一条待核告警后，新人交什么证据给谁？此岗是否负责后续跟进与跨班交接？"
+    ],
+    "riasecBoundaryNote": "徽章按费马职业档案的六维兴趣向量取前三，原兴趣短码分别为 IC、CI。兴趣可以帮助选试做方向，不能判断职业胜任力、任职资格或录用结果。"
+  },
+  "topology": {
+    "title": "业务规则和安全疑点各自怎么查",
+    "summary": "上线前，两岗用同一张角色矩阵校对用户操作和访问范围。上线后，业务退回要核流程证据，访问告警要核安全记录。交接时把两边已经证实的情况放进同一份摘要。",
+    "ariaLabel": "左侧为业务流程、规则和验收，右侧为安全告警、证据与升级，中间交换角色、范围和已证事实。",
+    "leftZoneTitle": "系统分析",
+    "leftSteps": [
+      {
+        "title": "走查申报路径",
+        "detail": "分清经办、主管和审批人有什么目标，以及申报在哪一步退回。"
+      },
+      {
+        "title": "写下规则版本",
+        "detail": "记录退回原因、可补交材料、查询范围与导出权限是否已批准。"
+      },
+      {
+        "title": "组织业务验收",
+        "detail": "按角色写纸面用例，核查询范围、审批结果及允许补交的条件。"
+      }
+    ],
+    "centerZoneTitle": "同一场景交换事实",
+    "upperBridge": {
+      "title": "业务交给安全",
+      "line1": "提供确认过的角色矩阵、生效时间及对应流程状态。",
+      "line2": "标出哪些访问是业务所需，哪些权限仍在评审。"
+    },
+    "lowerBridge": {
+      "title": "安全交给业务",
+      "line1": "提供按权限可共享的告警时点、已证范围和待核项目。",
+      "line2": "说明需要哪类关联证据才能解释业务影响。"
+    },
+    "rightZoneTitle": "信息安全分析",
+    "rightSteps": [
+      {
+        "title": "核告警对象",
+        "detail": "标出信号来源、记录时间、涉及资产与资产责任人。"
+      },
+      {
+        "title": "核证据与分级",
+        "detail": "区分已知、推测和未知，用组织准则填写当前研判。"
+      },
+      {
+        "title": "提交升级建议",
+        "detail": "说明影响证据和下一次复核条件，交给有权限的责任人。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用八项真实交付对照招聘岗位",
+    "summary": "先看系统实施、企业安全运营和合规交付分别要什么材料。职责有交叉时，问清哪边负责持续出结果、实际是谁审批，以及新人能否见到完整交接。",
+    "roleAColumn": "计算机系统分析师",
+    "roleBColumn": "信息安全分析师",
+    "expandButtonLabel": "展开 3 行对照",
+    "collapseButtonLabel": "收起 3 行对照",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "核心交件",
+        "roleA": "交需求规格、状态表、接口约定和验收用例。申报退回时，让经办知道缺什么、怎样补交和预期到什么状态，让测试有明确的判定依据。",
+        "roleB": "交告警研判、事件时间线、证据范围与升级建议。发现访问告警时，交代已知对象、实际影响能否确认，以及下一班还要补哪份记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与项目周期",
+        "roleA": "可看软件项目供应商和单位内部应用团队。前期做业务调研与规格，实施阶段接测试和验收，上线后的规则调整还要保持旧用例可追溯。",
+        "roleB": "可看企业安全运营团队、信息化部门和托管安全服务商。部署阶段要对齐业务与资产负责人，持续运营阶段要核告警、访问和交接记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "用 Visio 的 UML 活动图表示泳道和状态分支，再用角色权限表和验收用例说明页面显示、退回提示和未批准访问的预期结果。",
+        "roleB": "采用 Microsoft Sentinel 的团队可在事件记录中回看告警、时间线及处置记录。岗位也要会读访问审计和资产清单，标明归属和权限范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "实施和试运行可能要求驻场，多个部门也会对字段、权限和期限不断提出意见。面试时核对驻点、反复评审的时间成本和争议拍板人。",
+        "roleB": "带安全运营覆盖的岗位要核值班、重大活动保障和跨班交接。连续盯告警与处理未结事项消耗注意力，重点问替班、升级和收尾责任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "确认、放行与处置",
+        "roleA": "把业务访问需求和异常流程写成可查条目，由项目指定负责人确认。验收说明谁已签收、什么仍待回归，用以支持后续放行决定。",
+        "roleB": "提出风险和处置建议，按组织预案交给指定安全责任人。具体处置需要符合批准范围和操作授权，事件结论与对外报告依适用流程办理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行准备和学历",
+        "roleA": "做过应用实施、测试或运营支持，可以整理一份从规则冲突到验收的案例。准备投递前查学历、行业与项目年限，作品注意解释失败分支。",
+        "roleB": "公开岗位样本对学历和专业有具体要求。准备安全运营方向时，可先用合成材料写清告警、证据缺口、升级理由和跨班待办，便于复查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "failure",
+        "dimension": "故障判断先看何处",
+        "roleA": "用户说被退回时，先核表单状态、业务原因码和角色预期。能解释用户下一步要做什么，以及哪些状态需要在页面和接口上同步验收。",
+        "roleB": "看到同一时段触发告警时，先核来源和实际覆盖范围。对照组织分级规则，把时间重合、同主体与证据已关联分别写清，留出待证项。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "发展与转岗成本",
+        "roleA": "从一项功能做到跨部门流程改造时，要积累规则版本、依赖和验收结果。想转安全分析，还要补证据来源、影响判断与组织升级要求。",
+        "roleB": "从单条告警做到跨团队风险跟踪时，要积累审计证据、复核和交接。想转系统分析，可用风险沟通作基础，再补用户路径、接口和验收设计。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟交接：日报里两条记录能连起来吗？",
+    "summary": "业务日报同时出现一次材料退回和一条访问告警。项目需要决定能否继续处理申报，也要判断安全记录够不够升级。先分别列已知、缺证和各自的下一步。",
+    "triggerLabel": "看到的情况：",
+    "triggerBody": "经办人看到补材料提示，值班人员另看到访问告警。摘要未给两条记录间可核的对应关系，也未显示访问是否成功。先保留现有权限和两类记录。",
+    "triggerCaveat": "本例用合成日报。业务负责人确认状态与访问规则，安全值班负责人决定升级和经批准的响应，获授权人员实施变更。实际情况按组织预案和职责处理。",
+    "rows": [
+      {
+        "stage": "复核业务路径",
+        "roleLabel": "计算机系统分析师",
+        "tone": "roleA",
+        "verifiedFacts": "退回记录给出了补材料的业务理由。规则规定员工查看本人状态、主管查看部门汇总，并需对任何新增访问明确适用人群和范围。",
+        "openGaps": "材料补齐后是否转回待审、历史申报是否适用同一规则，要和业务方核对。访问告警可能涉及不同主体，保留疑问待证据确认。",
+        "actionAndApproval": "分析师写业务状态和权限用例，交业务负责人确认。已有授权保持原样，变更经审批后由获授权人员执行，再复核角色可见和补交路径。"
+      },
+      {
+        "stage": "整理安全证据",
+        "roleLabel": "信息安全分析师",
+        "tone": "roleB",
+        "verifiedFacts": "告警记录说明监测规则产生了信号，现有摘要支持登记时点、对象范围与来源。影响与是否属于网络安全事件仍需按组织分级规则核证。",
+        "openGaps": "待核访问结果、对应的审计记录及其与申报流程的关联证据。材料同步给指定接收人，只传复核所需信息，避免扩大无关人员的知悉范围。",
+        "actionAndApproval": "安全分析师将证据和缺口交安全值班负责人研判是否升级。经批准的处置由获授权人员执行，随后记录审批范围、实施状态和复核结果。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "恢复或放行按两套证据核验",
+    "recoveryAcceptanceCriteria": "业务方复核退回、补交与角色可见，确认旧用例仍通过。安全方记录告警研判、审计证据和已批准处置的复核结果。有关键缺口时，保留待核状态及接手人。",
+    "defenseLayerNote": "现行网络安全法对网络运营者规定监测记录和应急预案义务。等保基本要求是推荐性国家标准，实施要看系统适用范围，处置与报告仍按组织和法规要求办理。"
+  },
+  "payAndCerts": {
+    "title": "看薪资构成，再看证书效力",
+    "summary": "项目实施和持续安全运营的报酬结构可能不同。比较岗位时，把级别、独立负责范围及驻场或轮值列出来，再看证书究竟用于筛选、聘任还是项目条件。",
+    "salaryHeading": "一套行业代理，不能算出两岗差额",
+    "salaryBody": "2025年全国规模以上信息传输、软件和信息技术服务业专业技术人员税前年均工资为275,504元。同年同市场同单位只有这一套行业岗位大组代理，不能用来相减或判断两职高低。\n\n分析岗可按合同分固定月薪、项目验收奖金和驻场补贴。安全岗位可分固定月薪、运营绩效和书面约定的轮值补偿。实际固浮比例和兑现方式以录用文件为准。\n\n同城同级先将税前月薪按保证发薪月数折成年额，单列试用期折扣与保底款。再对照奖金条件、驻场天数、值班和补休，从而区分能确定的收入和额外时间负担。",
+    "certs": [
+      {
+        "name": "软考高级系统分析师",
+        "officialScope": "计算机技术与软件专业技术资格的高级设置包括系统分析师。该类资格属于水平评价，用人单位按规定及工作需要办理相应聘任。",
+        "workplaceBoundary": "目标岗位如果看软考，可用于满足选聘材料，另用需求和验收作品证明工作能力。业务签收和上线审批仍按项目责任配置。",
+        "verificationTips": "在官方考试渠道查科目名称与当年考期，在报考地查报名规则。再核招聘单位是否用对应证书做筛选、定聘或安排项目成员。",
+        "officialLinks": [
+          {
+            "label": "北京市人社局软考实务问答",
+            "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html"
+          }
+        ]
+      },
+      {
+        "name": "软考中级信息安全工程师",
+        "officialScope": "工信部公开的新增专业通知将信息安全工程师列入信息系统专业类别的中级资格，适用计算机技术与软件专业技术资格水平评价体系。",
+        "workplaceBoundary": "证书可供招聘和对应聘任条件核对。工作中访问审计记录、执行处置或进行对外报告，需要分别核实单位职责和实际授权。",
+        "verificationTips": "核当期开考科目和属地报名。招聘如果列专业证书优先，请单位指出是否作为筛选、晋升条件还是项目投标条件。",
+        "officialLinks": [
+          {
+            "label": "工信部关于软考新增专业的通知",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_3e4b908ac3424f518e923ed268124004.html"
+          }
+        ]
+      },
+      {
+        "name": "机构责任、人员准入与响应授权",
+        "officialScope": "两项软考属于水平评价。组织依法承担哪些安全责任，查法规和适用场景。特定项目列注册、准入或专业人员条件时，查实际依据。",
+        "workplaceBoundary": "单位安全负责人、业务验收人和操作人员可各自承担不同事项。证书、系统账号权限与紧急处置的授权范围分别核对。",
+        "verificationTips": "用国家职业资格目录核考试类别，用组织预案及岗位说明核处置权限。遇到对外报告，核具体应适用的报告程序和负责主体。",
+        "officialLinks": [
+          {
+            "label": "国家职业资格目录",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "三项录用核对",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定级",
+        "question": "独立需求验收、告警分级或跨部门事件交接，哪些算职级和调薪证据？"
+      },
+      {
+        "label": "兑现",
+        "question": "项目奖金和运营绩效什么时候结算？试用、延期或轮值有哪些写明的条件？"
+      },
+      {
+        "label": "时间",
+        "question": "试运行驻场和夜间值班如何分配，补偿或补休怎么记，谁负责接下一班？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "可复核作品",
+    "title": "四周交出一套验收或研判材料",
+    "summary": "任选一轨，用自编流程、角色表和纸面记录。每周把输入、结论和验收依据留在同一份作品里，让同伴只凭材料就能判断哪一步完成、哪一步待核。",
+    "tracks": [
+      {
+        "id": "systems",
+        "title": "系统分析轨：内部报修与审批",
+        "badge": "角色、状态与验收",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "交报修泳道图。按 Visio 活动图指南模拟申请人、接单人和主管，画出签收、退回与重提。让同伴读图指出不同状态下下一步找谁。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "交角色与字段表。写三个角色各能查看或提交什么，并把状态和时间的含义放进数据字典。用合成输入核两条允许和两条拒绝预期。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "交变更说明。写业务范围、新旧角色行为及一项关于审计记录的非功能需求。由同伴扮演业务负责人选择例外范围，形成带版本的记录。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交纸面用户验收。覆盖重提交、主管汇总和缺材料三个场景，记录同伴给出的实际结果。要求每条用例能找到规则、输入和签收条件。"
+          }
+        ]
+      },
+      {
+        "id": "security-analysis",
+        "title": "安全分析轨：培训平台的合成告警单",
+        "badge": "证据和事件交接",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "交合成事件时间线。借鉴 Sentinel 的事件记录结构，把五条纸面消息按来源和时点整理，明确其中两条仍缺关联证据，请同伴逐条复核。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "交权限证据清单。参照最小权限原理，写明三个模拟角色的任务和范围，核一项权限偏宽情形，并把依据和待确认责任人写进清单。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "交升级便签。参照 NIST 事件响应文档组织责任和证据，把一条合成告警的已知、未知、交接人、复核时点分开。请同伴判断能否接班。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交桌面复盘。用合成工单模拟影响证据更明朗后如何修订状态，记录最早与最新结论的理由。让同伴指出哪条证据变化以及由谁批准。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作条件各核一次",
+    "summary": "用作品判断能否做好关键任务，用最近一次项目或轮值判断能否接受节奏。沟通能力、审计取证兴趣和夜间响应意愿分别记录，方便事后比较。",
+    "skillsHeading": "可以拿给面试官的证据",
+    "skillsOptions": [
+      {
+        "id": "a-acceptance",
+        "track": "roleA",
+        "label": "把状态和权限写成验收",
+        "summary": "给同一个申报设计正常、退回和补交三个路径，写清角色与预期。让同伴按表指出哪些显示变化是正确的，以及哪里必须继续询问业务。",
+        "interviewQuestions": [
+          "新人可负责哪份规格和验收用例？权限条件由谁确认及复查？"
+        ]
+      },
+      {
+        "id": "b-chronology",
+        "track": "roleB",
+        "label": "能区分时点与关联证据",
+        "summary": "给几条合成记录写发生时刻、来源和已证对象。分别列两个尚待验证的关联，告诉下一位接手人哪些材料必须先拿到才可以改判断。",
+        "interviewQuestions": [
+          "团队怎样记录一条告警的已知和未明？谁负责补取并核对证据？"
+        ]
+      },
+      {
+        "id": "b-handoff",
+        "track": "roleB",
+        "label": "把升级建议写到可接手",
+        "summary": "给一张模拟待核工单写影响、建议分级、接收人和继续追踪条件。让同伴在不看原讨论的情况下指出当前证据以及需要谁确认。",
+        "interviewQuestions": [
+          "告警移交时要交哪些记录？什么时候由资深同事或值班负责人接手？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可以接受的日常条件",
+    "conditionsOptions": [
+      {
+        "id": "a-site",
+        "track": "roleA",
+        "label": "可承担实施期协调或驻场",
+        "summary": "用一个项目的试运行日程核需求访谈、驻场和上线支持，估算连续会议与来回确认的负担。问清跨团队意见长期不一致时谁收口。",
+        "interviewQuestions": [
+          "项目试运行在哪办公，哪些需求评审能异步完成，跨部门争议谁拍板？"
+        ]
+      },
+      {
+        "id": "b-shifts",
+        "track": "roleB",
+        "label": "能接受轮值及跨班交接",
+        "summary": "明确是否轮班、告警多久要接、上一班没结束时怎样确认接手。考察夜间休息和注意力负担时，把例外响应与排班制度分别记录。",
+        "interviewQuestions": [
+          "最近一轮值班怎样安排？严重事项升级和临时替补由谁负责？"
+        ]
+      },
+      {
+        "id": "b-review",
+        "track": "roleB",
+        "label": "有时间核证据并复盘",
+        "summary": "如果一线岗位既统计告警又写交接，问是否有同事复核和持续改进时间。确认新人能接触事件分级的依据，并知道信息可共享给谁。",
+        "interviewQuestions": [
+          "新人要独立判断到哪一步？交班前什么结论需要复核后才能发送？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请用一份实际交件说明本岗的输入、输出、签收人和新人开始独立承担的环节。"
+    ],
+    "crossTrackNote": "都愿意试时，先想自己愿意长期跟进哪个判断。系统分析看用户规则能否准确验收，安全分析看未明告警能否形成可复查的证据和交接记录。",
+    "offlinePrintHint": "把两栏最想查的项目带去面试。记录招聘方给出的案例、责任人和实际时段，再把已经取得的证据与下轮要核的问题分别写下。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：同一分钟的两条日报记录",
+    "summary": "任选一轨写一张纸面便签。下面是合成日报与角色规则。读者仅用题面核事实和权限，公开原件用于对照事件记录的组成。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Microsoft Sentinel 事件记录指南",
+        "href": "https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation",
+        "note": "对照时间线、告警证据和备注。"
+      },
+      {
+        "label": "NIST 事件响应建议",
+        "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "note": "对照事件处理职责和沟通，题面给出模拟授权。"
+      }
+    ],
+    "factSummaryHeading": "离线日报：",
+    "factSummarySegments": [
+      {
+        "text": "北京时间九点零八分，申报一栏记因缺材料退回，另栏同一分钟记访问告警。告警未给访问结果，也未给两条记录的关联标识。员工只看本人状态，主管只看部门汇总。\n\n"
+      },
+      {
+        "text": "导出未获批准，维持关闭。业务负责人确认验收，安全值班负责人决定升级或响应，获授权人员执行任何获批的变更。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨写业务验收便签",
+      "instruction": "列两条记录的已知与关联缺口，注明导出状态。写退回补材料及员工、主管查询的预期，并标出业务确认人与获授权执行人。"
+    },
+    "taskB": {
+      "title": "B轨写安全交接便签",
+      "instruction": "记两条记录的已知与关联缺口，注明导出状态。列待补的访问证据和最小共享范围，写升级决策人及获授权执行人。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，共用两项与本轨两项都满足才通过。",
+    "rubricItems": [
+      "共用：登记同一分钟的业务退回与访问告警，缺关联标识，暂不归因。",
+      "共用：导出未获批准，维持关闭，变更由获授权人员执行。",
+      "A轨：写退回提示缺材料、员工查看本人、主管查看部门汇总的预期。",
+      "A轨：由业务负责人确认系统验收。",
+      "B轨：待补访问结果和关联证据，按必要范围向指定人员共享。",
+      "B轨：安全值班负责人决定升级或响应。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "九点零八分有缺材料退回和访问告警两条记录，缺关联标识，先不归因。验收预期为退回提示补材料，员工只查本人状态，主管只查部门汇总。导出未批保持关闭。业务负责人确认验收，之后若有经批准的变更，再由获授权人员执行。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "同一分钟记缺材料退回和访问告警，缺关联标识，先不归因。请补访问结果及关联证据，只把时点、已知范围和待核项交指定接收人。导出未批保持关闭。由安全值班负责人决定升级或响应，获授权人员按批准范围实施变更。"
+  },
+  "tools": {
+    "title": "按目前的求职问题选一步",
+    "summary": "没确定方向先整理兴趣，两个方向都愿意试时再核工作条件。手上已经有岗位描述，可以直接比较招聘交件，或记录已问到的证据。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "找兴趣",
+        "meta": "霍兰德 60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "先挑出愿意反复练习的活动，再到职业档案看这些活动如何对应工作任务和交件。",
+        "purposeHint": "用于梳理兴趣六维与三字代码。",
+        "ctaLabel": "了解职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核工作方式",
+        "meta": "职业测试 94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "如果岗位内容都感兴趣，用题目盘点你的活动、协作方式和环境偏好，再选一项问面试官。",
+        "purposeHint": "用于盘点工作方式与工作条件。",
+        "ctaLabel": "梳理工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换两岗",
+        "meta": "职业对比",
+        "tone": "roleB",
+        "title": "自选两岗对比",
+        "description": "还在比较软件实施或其他信息技术岗位时，选两个放在一起，直接核对岗位交件和条件。",
+        "purposeHint": "用于比较另两项职业选择。",
+        "ctaLabel": "选择两个岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "写下行动",
+        "meta": "职业探索工作表",
+        "tone": "roleA",
+        "title": "职业探索工作表",
+        "description": "把企业说明的交件、驻场或轮值，以及还想核对的事项记下来，可复制、导出或打印。",
+        "purposeHint": "用于保存自己的面试记录与行动安排。",
+        "ctaLabel": "填写工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗的完整职业档案",
+    "profileLinks": [
+      {
+        "label": "计算机系统分析师职业档案",
+        "href": "/zh/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "信息安全分析师职业档案",
+        "href": "/zh/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "同城怎么比待遇，哪些经历能用来谈定级？",
+      "answer": "比底薪、项目或运营奖与补贴，固浮看书面。核独立验收或事件交接能否支持定级调薪。避开只写纪要或转告警，问能否独立交件。同城同级折算税前年额、试用折扣、奖金及额外工时。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年，安全平台和 AI 能替人给告警定性吗？",
+      "answer": "Microsoft Sentinel 可按配置辅助初筛。符合开通条件时，Security Copilot 可汇总告警资料。分析人员仍须核原证和影响，升级或处置由职责授权内的人员决定。"
+    },
+    {
+      "id": "coincidence",
+      "question": "业务退回和告警刚好同时发生，能说有安全问题吗？",
+      "answer": "同时发生可以作为待核线索。先确认两条记录的时间口径与来源，再找能关联同一业务对象的审计证据。暂缺访问结果或对应记录时，分别保留两条结论。"
+    },
+    {
+      "id": "gate",
+      "question": "功能验收通过就能上线吗？",
+      "answer": "还要按项目条件查权限和安全风险处置的证据。系统分析师交用户用例，安全分析师交风险状态和剩余缺口。项目指定负责人据各项验收及授权决定是否放行。"
+    },
+    {
+      "id": "regulation",
+      "question": "等保基本要求和单位的事件报告义务是一回事吗？",
+      "answer": "前者是推荐性国家标准，按适用等级和范围采用。事件报告责任应回到现行法律和报告办法，核网络运营者身份、事件分级与适用程序，由单位依规定办理。"
+    },
+    {
+      "id": "transition",
+      "question": "从系统分析转信息安全分析，第一件作品做什么？",
+      "answer": "先拿一张合成告警做证据交接。保留你擅长的业务影响说明，再加时间线、原始来源、未明事项、升级理由和接手人。让同伴仅凭记录就能复核判断。"
+    },
+    {
+      "id": "access",
+      "question": "访问矩阵该由谁写，权限由谁开？",
+      "answer": "系统分析师把业务需求写成角色和预期，安全分析师核范围、审计和风险。业务负责人或指定审批人按职责确认后，由获授权人员在批准范围内执行。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "职业任务与中国大陆岗位样本",
+      "links": [
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "15-1211.00 Tasks，系统分析、测试和故障支持的美国任务参考。"
+        },
+        {
+          "label": "O*NET Information Security Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00#Tasks",
+          "note": "15-1212.00 Tasks，数据访问、监测及沟通相关任务，限美国职业参考。"
+        },
+        {
+          "label": "上海政府采购网软件项目招标文件",
+          "href": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/f074bfba-b0a9-496f-b944-2c6c25d77bcb.pdf#page=46",
+          "note": "PDF 第 46 页岗位职责表，系统分析师项包含需求规格与试运行驻场安排，限单项目样本。"
+        },
+        {
+          "label": "深圳河套学院网络安全运维工程师招聘",
+          "href": "https://www.slai.edu.cn/zh-hans/recruitment/688",
+          "note": "2026-11-13 发布，岗位职责及技能中的安全日志、告警研判和审计工作。"
+        },
+        {
+          "label": "海目星信息安全工程师流程 IT 与质量岗位",
+          "href": "https://career.wyu.edu.cn/detail/job?career_id=646552&id=2707650",
+          "note": "五邑大学就业网公布的企业样本，2026-09-11，信息安全运营、应急支持及任职条件。"
+        }
+      ]
+    },
+    {
+      "id": "original-controls",
+      "title": "组织责任、适用标准和报告程序",
+      "links": [
+        {
+          "label": "中华人民共和国网络安全法现行正文",
+          "href": "https://www.gjbmj.gov.cn/n1/2026/0421/c409088-40705863.html",
+          "note": "按 2025 年修正，现文第 23 条监测与记录、第 27 条应急预案及报告。义务主体为网络运营者。"
+        },
+        {
+          "label": "全国人大常委会关于修改网络安全法的决定",
+          "href": "https://www.cac.gov.cn/2025-10/29/c_1763461514768457.htm",
+          "note": "修正决定自 2026-01-01 施行，并调整现行条文顺序。"
+        },
+        {
+          "label": "GB/T 22239-2019 网络安全等级保护基本要求",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BAFB47E8874764186BDB7865E8344DAF",
+          "note": "全国标准信息公共服务平台元信息，现行推荐性国家标准，2019-12-01 实施。"
+        },
+        {
+          "label": "国家网络安全事件报告管理办法",
+          "href": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+          "note": "2025-11-01 施行。第 2、4 条及附件支持核网络运营者、事件分级和程序。"
+        },
+        {
+          "label": "工业和信息化领域数据安全管理办法（试行）",
+          "href": "https://www.miit.gov.cn/gyhxxhb/jgsj/wlaqglj/sjaq/art/2022/art_8aefad495b3940f8a3236eef1d83096c.html",
+          "note": "按第 2、3 条核行业与主体，第 13 条含权限管理和应急措施。"
+        }
+      ]
+    },
+    {
+      "id": "workflow-tools",
+      "title": "建模、事件记录及权限控制工具",
+      "links": [
+        {
+          "label": "GB/T 45803-2025 统一架构建模语言",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=71384EFE6C3998903A1455692F3754FC",
+          "note": "现行标准元信息，2025-12-01 实施，支持建模语言背景。"
+        },
+        {
+          "label": "微软 Visio 创建 UML 活动图",
+          "href": "https://support.microsoft.com/zh-cn/visio/create-a-uml-activity-diagram",
+          "note": "流程、泳道和判定能力，用于系统分析作品。"
+        },
+        {
+          "label": "Microsoft Sentinel 事件记录指南",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation",
+          "note": "Azure 门户的事件记录、证据、时间线及备注。"
+        },
+        {
+          "label": "Microsoft Sentinel 事件初筛指南",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/incident-navigate-triage",
+          "note": "基础事件任务及按配置进行初步分派与分类的功能。"
+        },
+        {
+          "label": "Microsoft Sentinel 与 Security Copilot 告警汇总",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-security-copilot-incident-summary",
+          "note": "文档标注适用版本及开通条件，并说明预览功能，支持摘要能力的边界。"
+        },
+        {
+          "label": "微软 Entra 角色最佳实践",
+          "href": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices",
+          "note": "最小权限段落的权限、范围、时间原则。作品为合成例。"
+        },
+        {
+          "label": "NIST SP 800-61 Rev. 3 事件响应建议",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+          "note": "2025 年 4 月版，适用于培训作品的证据、角色及沟通设计。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-quals",
+      "title": "中国大陆薪资与资格",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资情况",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15 发布，表 7 信息传输、软件和信息技术服务业的专业技术人员列，单位元。"
+        },
+        {
+          "label": "国家统计局 2025 年工资数据口径解读",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963706.html",
+          "note": "核直接劳动报酬、奖金津贴和个人代扣代缴项目。"
+        },
+        {
+          "label": "国家职业资格目录 2021 年版",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf",
+          "note": "专业技术人员职业资格第 36 项，计算机技术与软件专业技术资格是水平评价类。"
+        },
+        {
+          "label": "软考暂行规定、实施办法及资格设置表",
+          "href": "https://jyzx.yunfu.gov.cn/api/stamperAddress/uploadedFiles/2025/08/04/ddff453070e244d991024b4415098c13.pdf#page=86",
+          "note": "国人部发〔2003〕39号，资格设置及用人单位聘任规则。"
+        },
+        {
+          "label": "工信部软考新增专业通知",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_3e4b908ac3424f518e923ed268124004.html",
+          "note": "通知第一项列信息安全工程师为中级资格。"
+        },
+        {
+          "label": "北京市人社局 2026 年软考问答",
+          "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/fwzn/cjwt/zyzgks/202603/t20260319_4561593.html",
+          "note": "当年考试科目、报名属地与官方核验渠道。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "pairId": "customer-service-representatives-vs-receptionists-and-information-clerks",
+  "locale": "zh",
+  "title": "客户服务代表 vs 前台接待与信息文员：追工单还是管到访？",
+  "shortTitle": "客服与前台接待",
+  "description": "同样接电话和回答问题，客服要核清诉求、跟完工单，前台要核预约、找到接收人并引导。用五分钟模拟交接，再比较薪资、排班和客服转行政的准备。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "安装迟迟没排上，客户提前到了服务中心，约见的人也没应答。客户服务代表追安装工单和反馈时点，前台接待与信息文员核预约、接收人和等候安排。",
+    "roleA": {
+      "badgeTitle": "客户服务代表",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "语音客服代表、多媒体客服代表",
+      "keywords": "客户咨询、投诉受理、工单跟进"
+    },
+    "roleB": {
+      "badgeTitle": "前台接待与信息文员",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "写字楼前台、前台会服",
+      "keywords": "行政接待、预约核对、信息转介"
+    },
+    "interviewBoundaryTitle": "面试时请对方讲一次未办完的事",
+    "interviewBoundaryQuestions": [
+      "客服岗可以问，一张需要安装团队回复、已经到了反馈时间的工单由谁继续追？我能向客户确认到哪一步？",
+      "前台岗可以问，访客提前到了，预约有记录却找不到接收人。我能安排在哪等，由谁批准改约或进入办公区？"
+    ],
+    "riasecBoundaryNote": "两岗的费马兴趣向量前三依次是常规型、企业型、社会型，档案简码也都为 CES。兴趣排序可帮助选择想试的任务；能力、准入和录用须另核。"
+  },
+  "topology": {
+    "title": "来电都会接，交班时各交什么",
+    "summary": "客户服务从受理、核证走到反馈，行政接待从查公开信息、核预约走到确认接收。两岗共用柜台时，也可用两份记录分别交班。",
+    "ariaLabel": "客服工单与前台接待的双向交接",
+    "leftZoneTitle": "客户服务的工单链",
+    "leftSteps": [
+      {
+        "title": "受理并分类",
+        "detail": "区分客户诉求和可核事实。已有工单，先查重复与归属。"
+      },
+      {
+        "title": "核规则与服务时限",
+        "detail": "对照订单或服务记录、知识库和权限表。处理超出坐席授权时，向具体专岗升级，注明谁接、卡在哪、何时回看。"
+      },
+      {
+        "title": "反馈可确认的结果",
+        "detail": "留下已经反馈的事实。跨班等答复时，交原证和更新节点。"
+      }
+    ],
+    "centerZoneTitle": "用同一工单编号对齐两张记录",
+    "upperBridge": {
+      "title": "客服交给前台的接待请求",
+      "line1": "只带工单编号、到访时间和接待需求。",
+      "line2": "前台核预约与接收人，按实际应答登记。"
+    },
+    "lowerBridge": {
+      "title": "前台回给客服的到访状态",
+      "line1": "回传等候或已接收、时间及负责角色。",
+      "line2": "客服更新服务记录，按业务审批继续跟进。"
+    },
+    "rightZoneTitle": "前台接待的信息链",
+    "rightSteps": [
+      {
+        "title": "问清目的和去处",
+        "detail": "区分公开问询、已有预约和临时来访，按隐私通知采必要字段。"
+      },
+      {
+        "title": "查预约与接收人",
+        "detail": "核时间、地点和接收人应答。遇见同名、提前到访或临时换人时，查可用的核验字段，必要时交值班主管。"
+      },
+      {
+        "title": "引导、回传并交班",
+        "detail": "按确认的去处引导，登记接收回执；未接收的交接班人。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "客服与行政前台的八项工作对照",
+    "summary": "先看交付、雇主、工具、决定权和工作条件。展开后可继续看学历与转岗、忙时和考核。招聘与采购样本用于说明任务组合。",
+    "roleAColumn": "客户服务代表",
+    "roleBColumn": "前台接待与信息文员",
+    "expandButtonLabel": "展开其余三项对照",
+    "collapseButtonLabel": "收起学历与转岗、忙时、考核",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "每天交付",
+        "roleA": "交可继续办理的客服工单。投诉单写明客户诉求、已查证据、责任组和回看节点。处理结束后留结果，收到重复来电时便于续读。",
+        "roleB": "交来访登记、预约或变更记录及接收回执。对电话转接、会务或快递，写清谁领收、何时接走，例行问路可按现场公开指引答复。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与服务去向",
+        "roleA": "可看政务热线、品牌售后、平台服务和外包呼叫中心。热线接咨询与转办，品牌售后还要读订单、服务规则和安装维修进度。先辨认由谁雇用、为谁服务。",
+        "roleB": "可看企业行政、写字楼物业、企业服务中心和公共场馆总服务台。企业前台可兼会议室与邮件收发，场馆服务台更多围绕开放信息、引导和现场秩序。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "话务座席或在线队列、客服工单系统、知识库和服务时限（SLA）记录。Zendesk 可作练习参考，先读懂分派、等待和解决三种含义，再看目标公司的状态表。",
+        "roleB": "企业总机、部门目录、预约日历、来访登记和会议室台账。可用 Excel 做合成记录、验证允许的状态值。真实岗位还要学现场的访客系统和通行流程。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "决定权与升级",
+        "roleA": "按产品规则和授权范围解释可核事实、发起处理。例外退款、赔付或改服务日期，交对应权限人核证；座席留好回执，向客户更新可确认部分。",
+        "roleB": "按公开口径答询，并核接收人能否接待。无人确认或请求进入受限区域时交有权人员决定；内部资料、员工行程或联系方式按披露规则办理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "costs",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "语音线要边听边记，遇到连续投诉仍要稳定表达；在线线要切换工单与对话窗口。公开热线样本含周末和节假日轮值，需当面核休息时有人接班。",
+        "roleB": "柜台需要现场覆盖。样本有起身迎接、现场引路和会务准备；来访、总机和快递会打断台账。问一班站多久、离席谁替岗。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "公开热线语音岗样本要求中专起，多媒体岗样本要求大专起，也分别有打字要求。销售或前台转来，可用一张合成工单展示归纳、查规则和续办。",
+        "roleB": "前台会服样本可要求大专，写字楼前台样本也有仅写熟悉办公软件的。客服转行政时补预约冲突、接收回执和会议室安排，用实际作品展示。",
+        "defaultVisible": false
+      },
+      {
+        "id": "peaks",
+        "dimension": "忙时与跨班接续",
+        "roleA": "把大促售后或服务故障当成排班情景，问谁接投诉升级、谁出统一答复、有没有后备坐席。项目换线时核培训安排。",
+        "roleB": "企业集中开会、活动开场或展馆开门时，可以同时收到多路问询。核预约谁调度、柜台谁顶班、没到约定时间的访客在哪里等。",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "考核与能积累的工作",
+        "roleA": "上海热线样本有绩效联动。把首响、质检、重复来电及结案口径拆开看，问等待其他部门是否影响个人考核，以及能否参加复杂工单复盘。",
+        "roleB": "可核去向准确、预约冲突、收发签收和换班抽查。想转行政，问能否独立维护预约台账或组织会务交接。",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "一个岗位也能同时做接待和行政支持。",
+      "linkLabel": "前台会服样本",
+      "href": "https://rcjy.ccxq.gov.cn/content/jobs/show/13663.html",
+      "suffix": "先核柜台替岗安排，再确认会务要跟到哪一步。"
+    }
+  },
+  "incident": {
+    "title": "同一张安装工单怎样跨柜台交接",
+    "summary": "合成案例：安装进度和预约共用 K17。客服追服务证据，前台查到访条件，服务主管和接待主管各自审批。",
+    "triggerLabel": "现场触发：",
+    "triggerBody": "工单 K17 的安装日期待排期专员核实，客服约定十点零五更新。九点四十，客户提前到了大厅，接收人没应答。客户希望立即进办公区，并得到当天安装的答复。",
+    "triggerCaveat": "题设由接收人明确应答，接待主管批时段和区域。当天安装由服务主管审批，排期专员更新排程。实际单位按各自流程办理。",
+    "rows": [
+      {
+        "stage": "客服发出接待请求",
+        "roleLabel": "客户服务代表",
+        "tone": "roleA",
+        "verifiedFacts": "K17 的十点预约在单上，安装进度待核。客服只交前台编号、预约时间和核接收人的请求。",
+        "openGaps": "接收人是否在场、客户能否提前进入、安装是否有空档。",
+        "actionAndApproval": "客服保留跟进责任，向排期专员升级，等待前台到访回执。"
+      },
+      {
+        "stage": "前台回传等候状态",
+        "roleLabel": "前台接待与信息文员",
+        "tone": "roleB",
+        "verifiedFacts": "K17 预约十点，九点四十到达，接收人未应答。前台回传编号、时间和公开等候状态。",
+        "openGaps": "尚无接收人回执，接待主管尚未确认允许入场。",
+        "actionAndApproval": "前台引导至大厅公开区。接收人应答并获主管批准后，按准许的时段和区域引导，回传实际接收时间。"
+      },
+      {
+        "stage": "客服按两条凭据续办",
+        "roleLabel": "客户服务代表",
+        "tone": "roleA",
+        "verifiedFacts": "前台回执确认到访状态。工单仍待排期核实。",
+        "openGaps": "排期专员的可执行时段、服务主管的批准、更新后的排程。",
+        "actionAndApproval": "客服十点零五更新待核事项。排期专员提供时段，服务主管批准后由专员更新排程；客服核排程后只确认安装时段，实际安装另看执行凭据。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "接待已接收与排期已更新分别验收",
+    "recoveryAcceptanceCriteria": "按 K17 核预约、到达、接收应答、批准时段和区域，再查前台引导后的实际接收回执。到点无人接，前台记录等候或主管改约，回传接手人。\n\n安装时段确认须有可执行时段、主管批准与更新后的排程。客服登记反馈时间，实际安装完成另等执行凭据。到场、已通知和已办结分别记。",
+    "defenseLayerNote": "按单位确认的处理依据与隐私通知使用信息。到访流转只带最少必要字段，工单详情由获准人员在相应系统查阅。"
+  },
+  "payAndCerts": {
+    "title": "薪资怎么拆，客服和前台要考证吗",
+    "summary": "先把综合薪资拆成现金和班表，再核证书在哪类岗位有用。",
+    "salaryHeading": "按同城、同级和同工时对齐",
+    "salaryBody": "国家统计局2025年表7，全国规上企业租赁和商务服务业全体人员税前年均92,849元。仅给这一类用人单位作同期参照，同门类没有两套岗位收入可以相减。\n\n客服的固定工资、绩效和倒班补贴分开记，前台另核驻点津贴和会务延时结算。两岗的固浮比例以书面录用条件为准，上海有热线样本明确给出绩效联动。\n\n同城同级先算全年保证现金，再估绩效达标情景。分开列试用期、发薪月数和加班补偿，用各自实际工时算小时金额。核清合同与缴费主体，福利补贴另列。",
+    "certs": [
+      {
+        "name": "呼叫中心服务员职业技能等级",
+        "officialScope": "人社部、工信部颁布的技能标准给出初级工至高级工三档，并列各档申报条件。初级申报条件包括符合规定的从业年限或学徒期满等路径。",
+        "workplaceBoundary": "适合补充话务受理、投诉处理和回访的技能证明。录用和定级看目标单位如何使用，赔付、数据查看和排程仍按岗位授权审批。",
+        "verificationTips": "从技能标准核申报条件，查本地评价机构备案范围，再用人社技能证书查询入口核证。",
+        "officialLinks": [
+          {
+            "label": "呼叫中心服务员国家职业技能标准",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626977022565.pdf#page=4"
+          },
+          {
+            "label": "人社部证书类型和查验说明",
+            "href": "https://chinajob.mohrss.gov.cn/h5/c/2023-08-22/384702.shtml"
+          }
+        ]
+      },
+      {
+        "name": "前台接待、会务与办公能力",
+        "officialScope": "按大陆国家职业资格目录所列项目核对，普通企业前台、行政接待的通用任务没有对应列名的国家准入资格。招聘可以按任务设办公技能和学历要求。",
+        "workplaceBoundary": "会议排程、访客登记与收发由单位分派职责和授权。办公软件培训可作学习凭据，岗位价值看实操。",
+        "verificationTips": "核证书全称、发证方和招聘用途，问清用于筛选、定级还是内部培训。",
+        "officialLinks": [
+          {
+            "label": "国家职业资格目录（2021 年版）",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf#page=13"
+          }
+        ]
+      },
+      {
+        "name": "前台兼保安职责时的准入",
+        "officialScope": "国家职业资格目录将保安员列为准入类，由公安部门及相关机构实施。前台做预约问询和引导的任务属于本页比较范围。",
+        "workplaceBoundary": "遇到前台兼岗，若实际承担保安服务，按具体岗位行为核适用规定。保安员资格、现场放行授权和公开咨询分工要逐项确认。",
+        "verificationTips": "要求书面列明兼岗保安职责和所需资格，再从主管部门核准入。",
+        "officialLinks": [
+          {
+            "label": "国家职业资格目录（2021 年版）",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf#page=13"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到录用条件前对齐三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "绩效怎么算",
+        "question": "等业务组回执的时间和客户再来电，分别记到哪项考核？"
+      },
+      {
+        "label": "谁管排班",
+        "question": "会议延时或下班未交接时，谁安排替岗和记录工时？"
+      },
+      {
+        "label": "上岗谁授权",
+        "question": "谁签收新人系统权限，哪些权限要单独申请？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周双轨作品",
+    "title": "用四周做出客服或行政接待作品",
+    "summary": "话务标准与公开接待样本可用于四周双轨作品。只用合成材料或公开规则摘要，请复查人只凭记录重走一次。",
+    "tracks": [
+      {
+        "id": "support",
+        "title": "客户服务轨",
+        "badge": "工单与质检",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "用公开话务任务说明做一页知识卡。编六条咨询、投诉和服务进度情境，每条标可核来源、建议分类和该交给谁；抽两条做反例。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "为八条合成诉求做工单台账，预置交班截点和反馈约定。逐条写负责人和回看时点，两个重复诉求可追溯至原记录。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做一份质检对照表，输入三段自写回复。分别标出有凭据的进度、越权承诺和漏报节点；改写后逐项对照检查。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做一次跨班纸面复盘，把三张未结工单交给复查人。复查人只凭记录就能指出当前卡点、下一步和必须等待的批准。"
+          }
+        ]
+      },
+      {
+        "id": "reception",
+        "title": "前台接待轨",
+        "badge": "来访与会务",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从公开接待岗位任务做一页楼层目录与转接卡。给六条模拟问询指定公开区域、查询入口或接收角色，并注明何时交主管。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "做一张合成会议资源表，给两间房排六个预约。标出两处时间冲突和一处场地需求不符，保留原计划与调整理由。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "设计访客索引和一段隐私通知。用代号分别模拟正常、提前和接收人缺席；核对字段各自用途、允许编辑的角色和到期清理条件。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "复测一份不含个人信息的接待交班包。用五条代号记录模拟转接、会务改期与收发，把无接收回执的条目全部单列待接。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把技能和能接受的排班分开勾",
+    "summary": "分开勾能展示的技能和能接受的工作条件。会写投诉工单，也可以同时要求稳定的下班时间；两条都可以用来筛岗位。",
+    "skillsHeading": "能展示的技能",
+    "skillsOptions": [
+      {
+        "id": "ticket",
+        "track": "roleA",
+        "label": "把诉求变成可续办的工单",
+        "summary": "用一屏写清事实、待补证据、接收组和更新时间。",
+        "interviewQuestions": [
+          "新人从哪类工单开始？有没有看得到结案原因的去标识化训练样本？"
+        ]
+      },
+      {
+        "id": "service",
+        "track": "roleA",
+        "label": "在权限内解释处理进度",
+        "summary": "区分客户希望的结果、已确认状态与可承诺的下一步。",
+        "interviewQuestions": [
+          "质检怎样区分错误承诺和按时反馈待核？能否看培训用的评分说明？"
+        ]
+      },
+      {
+        "id": "visitor",
+        "track": "roleB",
+        "label": "核预约并把来访交给接收人",
+        "summary": "查到预约后，分别登记等候、应答和实际接收。",
+        "interviewQuestions": [
+          "同名预约或无人应答时，可以查看哪些核验字段？谁有权改约？"
+        ]
+      },
+      {
+        "id": "admin",
+        "track": "roleB",
+        "label": "维护会议室和收发记录",
+        "summary": "找出两场会议的冲突，按批准变更，并留好收发签收记录。",
+        "interviewQuestions": [
+          "这个岗位能维护会务排程或只做现场准备？有无独立交付的机会？"
+        ]
+      }
+    ],
+    "conditionsHeading": "愿意接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "queue",
+        "track": "roleA",
+        "label": "长时间坐席和连续沟通",
+        "summary": "能在电话或屏幕前处理队列，连续催办时仍能听完、记清。",
+        "interviewQuestions": [
+          "电话与在线对话要同时处理吗？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "轮值和待办接续",
+        "summary": "核实际班表。把能到岗的最早时间、最晚离岗时间写清。",
+        "interviewQuestions": [
+          "双休日轮值如何排？谁续办疑难单？"
+        ]
+      },
+      {
+        "id": "counter",
+        "track": "roleB",
+        "label": "柜台在岗与起身引导",
+        "summary": "能在来访、电话和台账之间切换，接受岗位所需的站立时间。",
+        "interviewQuestions": [
+          "整班坐、站如何分配？柜台有人离开时谁补位？"
+        ]
+      },
+      {
+        "id": "venue",
+        "track": "roleB",
+        "label": "会务和收发随驻点变化",
+        "summary": "能协助会务与收发，并接受录用条件中的驻点和活动时间。",
+        "interviewQuestions": [
+          "月度会务集中在哪些时段？岗位换驻点安排如何提前告知？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "谁接收未完成的任务？",
+      "哪个状态能证明已交接？"
+    ],
+    "crossTrackNote": "客服转行政补预约与接收回执，前台转客服补工单分类和服务规则。",
+    "offlinePrintHint": "抄下两个会改变你决定的条件，面试时逐项核对。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：交班时你想追哪条线",
+    "summary": "只选一轨，用纸写一条可交班的记录。下方是完整的合成题面，可离线完成。时间和权限均为设定，所有动作只写在纸上。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Zendesk 工单状态说明",
+        "href": "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
+        "note": "看等待他人行动与已解决的区别。"
+      },
+      {
+        "label": "Excel 数据验证说明",
+        "href": "https://support.microsoft.com/zh-cn/excel/get-started/apply-data-validation-to-cells",
+        "note": "看如何限制表格状态值，纸上照样能查。"
+      }
+    ],
+    "factSummaryHeading": "合成题面：",
+    "factSummary": "九点四十，安装工单 K17 的客户到了大厅，预约十点。排期专员尚未提供可执行时段，客服约定十点零五更新。预约索引有该编号、时段和接收人角色，尚无接收应答；公开等候区可用。\n\n接收人明确应答、接待主管批准时段和区域后，前台才负责引导。排期专员给出时段，服务主管批准后，由排期专员更新排程。共享记录只用编号、时间、状态与负责角色。",
+    "taskA": {
+      "title": "A轨 · 客服续办",
+      "instruction": "写工单现状、向排期专员升级的内容和下一反馈时间。将最少字段交给前台，并写收到前台回执后怎样区别到访和安装状态。"
+    },
+    "taskB": {
+      "title": "B轨 · 到访核验",
+      "instruction": "写一条来访记录和给客服的状态回执。说明当前等待区、接收人未应答时的去向，以及何时由前台引导，回传实际接收。"
+    },
+    "rubricTitle": "交班前核对",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，核对共用两项和本轨两项。四项全部具备即可交班。",
+    "rubricItems": [
+      "共用：保留编号和当前时间，并区分已确认与待确认。",
+      "共用：共享记录用合成编号、时间、状态和负责角色。",
+      "A轨：点名排期专员，保留下一次反馈时间与最少接待交接字段。",
+      "A轨：前台回执只证到访，安装时段经批准并更新排程后才确认，安装实际完成另核执行凭据。",
+      "B轨：写明预约、公开等候和未应答状态，并回传客服。",
+      "B轨：区分接收应答、主管批准及前台执行后回执。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "K17，9:40已到待接，预约10:00，交编号、时点、状态及负责核接收人的前台经办。前台回执只记到访。安装时段待核，交排期专员，10:05更新。专员报可用时段，经服务主管批准并由专员更新排程，客服才记时段已确认；实际安装另核执行凭据。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "K17，九点四十到，预约十点，接收人未应答，先在大厅公开区等候。前台把编号、时间和待接待状态回给客服，请接收人确认。接收人应答且接待主管批定时段与区域后，前台才引导，并用编号回传实到及接收时间。安装进度留给客服续查。"
+  },
+  "tools": {
+    "title": "按当前决定选一个工具",
+    "summary": "方向未定先找想试的活动；有目标就选工作方式、职业对比或面试准备。",
+    "cards": [
+      {
+        "id": "holland60",
+        "badge": "探索兴趣",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用六类工作兴趣梳理喜欢的活动。",
+        "purposeHint": "还没有目标岗位时用。",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "对照工作活动、工作方式与条件。",
+        "purposeHint": "已有岗位方向，想核哪种工作安排更适合自己时用。",
+        "ctaLabel": "查看职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "继续比较",
+        "meta": "两个岗位",
+        "tone": "roleA",
+        "title": "职业对比工具",
+        "description": "另选两个岗位，把工作交付和条件并排，继续缩小投递范围。",
+        "purposeHint": "纠结客服与门店、前台与行政助理时用。",
+        "ctaLabel": "换一对职业对照",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面试准备",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "记录要核的班表、任务与面试行动。",
+        "purposeHint": "已经有岗位描述，准备面试时用。",
+        "ctaLabel": "记录面试行动",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "回到两份职业档案",
+    "profileLinks": [
+      {
+        "label": "客户服务代表",
+        "href": "/zh/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "前台接待与信息文员",
+        "href": "/zh/career/jobs/receptionists-and-information-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "job-title",
+      "question": "招聘写客服前台，我到底在投客服还是行政接待？",
+      "answer": "看它要交服务工单、预约台账，还是两份都要。遇报修和临时来访同时发生，问谁顶柜台、谁追维修、谁收未结单。"
+    },
+    {
+      "id": "switch",
+      "question": "客服转前台或行政，简历最值得补什么？",
+      "answer": "先补预约变更作品，把原时段、冲突、授权人和变更回执排出来。目标是行政时，再核岗位能否维护会务、收发或行政台账。"
+    },
+    {
+      "id": "introvert",
+      "question": "不喜欢一直说话，选在线客服还是信息文员？",
+      "answer": "更愿意集中写回复，可先看文字客服；喜欢短问短答，可看信息台。两种岗都可能要同时应付多路需求，查实际渠道和替班安排。"
+    },
+    {
+      "id": "pay",
+      "question": "客服与前台的综合工资，哪部分最值得核对？",
+      "answer": "看保证收入和触发条件。客服拆月薪、质量绩效与约定的倒班补贴；前台拆固定报酬、驻点津贴和会务延时结算，比例看书面录用条件。\n\n想判断后续调薪，核实主管是否把疑难单质检、独立排会或带班纳入职级。只有开单后转出或登记后放着的岗位，先确认能否接触结案反馈或会务调整。\n\n用同城同级的两个录用条件列保证税前年额、绩效门槛、排班工时和超时补偿。把福利另列，再用保证现金除以预期工时，看哪项差异值得接受。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年，客服工单和前台登记能自动处理到哪一步？",
+      "answer": "已启用相应功能时，Zendesk 智能分类可以预测工单主题，符合方案及附加功能条件时可结合触发器分派。客服还要复核分类、处理权限及结果，当天安装须等业务凭据。\n\nExcel 数据验证可限制来访状态的填法。遇到同名预约、接收人不回或进入受限区域，前台仍需按规则核验，接收人与主管给出各自的确认。状态值表达记录，批准要有独立凭据。"
+    },
+    {
+      "id": "privacy",
+      "question": "来访登记要留什么，能直接把预约信息转给客户吗？",
+      "answer": "先核处理目的、合法依据和隐私通知，只采实现目的所必需的字段。若地点或公开信息足以引导，就按这一范围作答。员工行程和联系方式须按单位披露规则核验。"
+    },
+    {
+      "id": "timing",
+      "question": "客服过了服务时限，前台可以替他答应今天解决吗？",
+      "answer": "前台可告知接待安排。客服发现超过约定时限，先登记升级、负责人和下次更新时间，按已查到的进度作答。今天能否完成，要等获授权的人按凭据确认。"
+    },
+    {
+      "id": "certificate",
+      "question": "第一次投这两岗，先考证还是先准备作品？",
+      "answer": "普通接待和入门客服可先准备合成作品。话务岗明确用技能等级时核报名条件及认定机构，兼做保安服务时核适用准入。进楼和查看资料的权限另由单位授予。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-evidence",
+      "title": "岗位任务与招聘样本",
+      "links": [
+        {
+          "label": "O*NET 客户服务代表任务",
+          "href": "https://www.onetonline.org/link/summary/43-4051.00#Tasks",
+          "note": "任务段核咨询、投诉记录与升级；美国职业参考，不用于大陆薪酬或准入。"
+        },
+        {
+          "label": "O*NET 前台接待与信息文员任务",
+          "href": "https://www.onetonline.org/link/summary/43-4171.00#Tasks",
+          "note": "任务段核接待、预约和信息转介；适用范围同上。"
+        },
+        {
+          "label": "上海 12345 呼叫中心招聘样本",
+          "href": "https://www.shanghai.gov.cn/nw17239/20250206/a07f46aa591249cfaa72850fd3cbbb0f.html",
+          "note": "2025-02-06，语音与多媒体岗的工作内容、任职要求、绩效及轮值。"
+        },
+        {
+          "label": "北京房山写字楼前台招聘样本",
+          "href": "https://www.bjfsh.gov.cn/ztzx/wqzt/zdlyzfgkzt/qjqd/fshcyjy/rlzyscgqxx/202506/t20250606_40089601.shtml",
+          "note": "2025-06-06，招聘岗位 8 至 9 的登记、引导、收发和办公软件要求。"
+        },
+        {
+          "label": "长春高新人才劳务前台会服样本",
+          "href": "https://rcjy.ccxq.gov.cn/content/jobs/show/13663.html",
+          "note": "2025-04-28，访客登记、大专要求、会议室预订与行政支持。"
+        },
+        {
+          "label": "深圳罗湖企业服务中心后勤采购",
+          "href": "https://www.sz.gov.cn/szzt2010/yhyshj/tzgg/content/post_13039923.html",
+          "note": "2026-10-26，采购需求分列前台迎候和场地预约、安保巡查。"
+        },
+        {
+          "label": "上海青浦区政务服务中心岗位服务标准",
+          "href": "https://www.shqp.gov.cn/service/service/upload/202306/0607_150318_683.pdf#page=3",
+          "note": "第 3 页，总服务台问询、起身接待、引导以及值班转介样本。"
+        },
+        {
+          "label": "上海松江区科技馆物业服务采购",
+          "href": "https://www.songjiang.gov.cn/xwzx/001004/001004002/20260130/cecdd68c-7077-4c9c-8b8b-840481b0bd67.html",
+          "note": "2026-01-30，采购内容中前台接待、访客指引、咨询和秩序支持。"
+        }
+      ]
+    },
+    {
+      "id": "cn-pay-privacy",
+      "title": "大陆统计、个人信息与岗位资格",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资公报",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15发布，表7租赁和商务服务业行全体列92,849元，限全国规上企业税前年均行业背景；附注核分类。"
+        },
+        {
+          "label": "中华人民共和国劳动合同法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+          "note": "2012 年修正文本，第 8、17 条，招聘告知、劳动合同报酬与工作时间。"
+        },
+        {
+          "label": "中华人民共和国个人信息保护法",
+          "href": "https://www.miit.gov.cn/jgsj/zfs/fl/art/2022/art_515a4b20c12f430eab54bb4f56d89f56.html",
+          "note": "2021 年公布，第 5 至 7、13、17、19 和 51 条；处理依据、最小范围、告知、保存与访问控制。"
+        },
+        {
+          "label": "中华人民共和国消费者权益保护法实施条例",
+          "href": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+          "note": "国务院令第 778 号，2024-07-01施行，第 23 条约束经营者提供商品或服务时的过度收集。"
+        },
+        {
+          "label": "呼叫中心服务员国家职业技能标准",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626977022565.pdf#page=4",
+          "note": "2021 年版，第 4 页职业定义、等级和初级申报条件。"
+        },
+        {
+          "label": "国家职业资格目录（2021 年版）",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf#page=13",
+          "note": "技能人员职业资格表，保安员为准入类。"
+        },
+        {
+          "label": "人社部证书类型和查验说明",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2023-08-22/384702.shtml",
+          "note": "2023-08-22，区分职业资格与职业技能等级证书及各自查询路径。"
+        }
+      ]
+    },
+    {
+      "id": "tool-docs",
+      "title": "工单与表格官方说明",
+      "links": [
+        {
+          "label": "Zendesk 工单与属性指标",
+          "href": "https://support.zendesk.com/hc/en-us/articles/4408827693594-Metrics-and-attributes-for-Zendesk-Support",
+          "note": "Support 数据集的创建、状态、分派指标与属性；功能依方案。"
+        },
+        {
+          "label": "Zendesk 工单生命周期",
+          "href": "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
+          "note": "状态表及等待他人处理的可选内部状态。"
+        },
+        {
+          "label": "Zendesk 服务时限政策",
+          "href": "https://support.zendesk.com/hc/en-us/articles/5600997516058-About-SLA-policies-and-how-they-work",
+          "note": "优先级、触发器与 SLA 如何作用于工单。"
+        },
+        {
+          "label": "Zendesk 智能分类",
+          "href": "https://support.zendesk.com/hc/en-us/articles/4964463770650-About-intelligent-triage",
+          "note": "2026-07-07编辑版，分类、默认方案范围与工作流附加功能。"
+        },
+        {
+          "label": "Zendesk 分类触发器",
+          "href": "https://support.zendesk.com/hc/en-us/articles/8903424797722-Setting-up-intelligent-triage-intents",
+          "note": "2026-06-10编辑版，主题字段触发分派的配置范例。"
+        },
+        {
+          "label": "Microsoft Excel 数据验证",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/apply-data-validation-to-cells",
+          "note": "官方步骤中限制输入值并测试有效与无效项目；不用于授权来访。"
+        }
+      ]
+    }
+  ]
+}

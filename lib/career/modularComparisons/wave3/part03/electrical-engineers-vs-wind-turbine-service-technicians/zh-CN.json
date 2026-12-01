@@ -1,0 +1,624 @@
+{
+  "pairId": "electrical-engineers-vs-wind-turbine-service-technicians",
+  "locale": "zh",
+  "title": "电气工程师 vs 风力涡轮机服务技术员：复验通过，为什么还要核配置与回用？",
+  "description": "用风机替件交接比较电气工程师审批前的兼容复核、服务技术员的工单复验与入行条件。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "风场交班时，服务记录写换过部件，复验也通过了。工程组翻开配置表，却只找到旧版本，新零件是否允许长期使用还没签回来。\n\n风力涡轮机服务技术员交某台机组的工单、序列号和复验证据；电气工程师交替件兼容意见、受影响接口和配置变更要求。现场测到的现象、正式准用状态及是否恢复运行，分别要有人负责。",
+    "roleA": {
+      "badgeTitle": "电气工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "选供配电、自动化或电源设备设计时，分别核交付。",
+      "keywords": "替件兼容、配置变更、接口审核"
+    },
+    "roleB": {
+      "badgeTitle": "风力涡轮机服务技术员",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "中国大陆相关职业有风力发电运维值班员；场站自营、整机服务和外包维修的职责不同。",
+      "keywords": "风机服务、复验与可靠性记录"
+    },
+    "interviewBoundaryTitle": "用两份交付物核对职位",
+    "interviewBoundaryQuestions": [
+      "换件记录是否交工程组做接口审查，谁能签配置表？",
+      "这个职位主要在风场交服务工单，还是在设计组看机型、规格和替换条件？"
+    ],
+    "riasecBoundaryNote": "霍兰德徽章按费马发布的六维职业兴趣向量取前三，描述喜欢的工作活动。兴趣结果无法判断是否胜任，也不能预测是否录用。"
+  },
+  "topology": {
+    "title": "维修工单回来了，配置记录还要更新",
+    "summary": "风机运维值班、厂家现场服务、业主技术管理可以各有团队。服务轨把事实写回工单；工程轨以批准配置为基线复核，需变更时明确适用机型和证据。",
+    "ariaLabel": "维修工单回来了，配置记录还要更新的两岗流程",
+    "leftZoneTitle": "电气工程师",
+    "leftSteps": [
+      {
+        "title": "回查配置基线",
+        "detail": "确认已批准的部件号、接口版本与机型，记下引用依据。"
+      },
+      {
+        "title": "列兼容待核",
+        "detail": "区分替换后现场结果和设计许可，给出待核适用范围。"
+      },
+      {
+        "title": "交变更意见",
+        "detail": "拟配置更新及复验标准，报授权审批角色并回给场站。"
+      }
+    ],
+    "centerZoneTitle": "同一机组的替件记录",
+    "upperBridge": {
+      "title": "现场证据回工程",
+      "line1": "工单号、机组、部件号",
+      "line2": "附复验范围"
+    },
+    "lowerBridge": {
+      "title": "工程答复回现场",
+      "line1": "兼容与配置状态",
+      "line2": "审批状态单列"
+    },
+    "rightZoneTitle": "风力涡轮机服务技术员",
+    "rightSteps": [
+      {
+        "title": "对准设备身份",
+        "detail": "把机组、序列号、替件标签与服务工单对应，保护历史故障记录。"
+      },
+      {
+        "title": "记录复验事实",
+        "detail": "记录针对本机组的服务结果、工具记录时间及限制，注明待核设计信息。"
+      },
+      {
+        "title": "交班与升级",
+        "detail": "把未闭环事项交值班及工程，通知谁决定复运、谁记状态。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "需要的是工程复核还是现场服务",
+    "summary": "两岗都可能读同一份故障记录。一个方向重公开可追踪的设计依据，另一个方向重当班能留下准确的查验事实和待接事项。",
+    "roleAColumn": "电气工程师",
+    "roleBColumn": "风力涡轮机服务技术员",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心成果",
+        "roleA": "部件兼容意见、接口影响、配置表变更及工程复核；附件按设备版本留痕。",
+        "roleB": "机组身份、服务工单、换件与复验记录、待处理事项及下一班摘要。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具与材料",
+        "roleA": "单线图、部件配置表、技术规格、设计审核单和设备档案，核接口及准用机型。",
+        "roleB": "风场数据与监控系统 SCADA 记录、机组序列号、备件标签、工单及验收回执。警报时间须核来源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "环境与劝退代价",
+        "roleA": "工程设计中要跟多专业和供货方，改版分批发生。若岗位兼现场支援，要核是否夜间候命、跨场出差或承担应急协调。",
+        "roleB": "偏现场的岗位要适应项目地、天气窗口和进出场安排；可能涉及高处或电气任务。夜班频率、体力要求与岗位分工需要逐一核实。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "雇主与周期",
+        "roleA": "设备制造和电气设计团队、技改与业主工程部，按设计冻结、供货与技改节点核工作。",
+        "roleB": "整机商服务、风场自营和专业第三方。工作可受定检、季节窗口和故障响应影响，按实际值班表核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "责任与权限",
+        "roleA": "查设计适配和变更，提交给授权人。适用注册执业场景按工程和文件范围签审；工单复验与复运另外确认。",
+        "roleB": "按岗位授权做并写服务复验。被授权执行某项任务与批准恢复运行是两件事，后者由相应角色依流程处理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "学历和入行分水岭",
+        "roleA": "一则电力设计单位招聘要求本科及以上，列电气等相关专业。上手要能读图、查设备规格并解释变更边界。",
+        "roleB": "一家风电运维服务商的招聘正文列大专以上，偏好机电、新能源等相关背景。范围限该岗位，培训、现场授权和实际任务涉及的证件还需另核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "判断点",
+        "roleA": "比较批准配置和实际装入配置，遇跨机型、跨版本查供应商说明和工程审查状态。",
+        "roleB": "将当前工况、警报和停机时刻、所换件与工单一一对应，再查实际操作者和复验记录。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "接下来的路",
+        "roleA": "可向电气设计、可靠性和设备工程走，用接口或改造的结案证据证明成长。",
+        "roleB": "可向班组、机型技术支持或服务项目管理走，用可追溯的复验和跨班协作成果证明成长。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一台风机的工单和配置怎样同时留证",
+    "summary": "以下是虚拟机组服务交接。工作票、岗位授权和实际恢复请遵循当事团队制度。",
+    "triggerLabel": "模拟工单：",
+    "triggerBody": "机组更换的一件模块外观一致，型号版本不同。工单注明同机复验完成，工程配置表还只列原版。",
+    "triggerCaveat": "有现场回执仍需核准用范围与合同接口。任何恢复都由题设责任人判断，不给读者现场操作步骤。",
+    "rows": [
+      {
+        "stage": "确认工单所指机组",
+        "roleLabel": "风力涡轮机服务技术员",
+        "tone": "roleB",
+        "verifiedFacts": "序列号、部件标签和复验记录可以对应。",
+        "openGaps": "是否已批准替件，以及是否要补工程确认。",
+        "actionAndApproval": "提交工单、证据和暂缓状态，不根据复验自行签回用。"
+      },
+      {
+        "stage": "将差异交工程批准",
+        "roleLabel": "电气工程师",
+        "tone": "roleA",
+        "verifiedFacts": "批准配置表列旧版，试用记录是新版。",
+        "openGaps": "厂商适配依据、预计使用范围和配置变更审批状态。",
+        "actionAndApproval": "交工程负责人复核，给场站返回可以执行的审批状态和缺证责任人。"
+      },
+      {
+        "stage": "记录末端交班",
+        "roleLabel": "风力涡轮机服务技术员",
+        "tone": "roleB",
+        "verifiedFacts": "把服务复验和工程批准分列，知道谁还未答复。",
+        "openGaps": "待用条件是否同时符合场站安排和调度授权。",
+        "actionAndApproval": "按场站流程由指定角色决定恢复，授权记录员留交班依据。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交付前的验收",
+    "recoveryAcceptanceCriteria": "服务记录含机组、序列号和复验边界；工程回函明确准用范围、审批和版本。若现场复验通过但工程意见待核，两条状态分别上报，不能由记录员合并为已恢复。",
+    "defenseLayerNote": "风机复验回答当前机组做过哪种检查；批准配置回答这一替件能否作为受控方案。留下两套证据，下一班才知道什么时候可以继续。"
+  },
+  "payAndCerts": {
+    "title": "设计、轮班和外勤的计薪方式",
+    "summary": "电气工程和风机服务两个岗位可能在同一整机集团，也可能属于不同用工方。先分行业背景与个人收入，再问值班、项目岗位和签审责任怎样落进合同。",
+    "salaryHeading": "统计口径、薪酬构成与年化比较",
+    "salaryBody": "国家统计局 2025 年全国城镇单位年平均工资，制造业非私营、私营为 113,594 元与 76,055 元，电力、热力、燃气及水生产和供应业为 160,897 元与 66,451 元。两表同期、同为人民币元每年，分单位性质和行业。它们是行业代理，同门类的两岗没有独立两套数，不能相减估岗位差。\n\n电气可拆固定、设计或问题闭环绩效、现场补贴；服务技术可拆固定、排班及夜间出勤、驻场与项目服务绩效。查谁能独立写兼容复核、交设备回验及解决跨班缺口，是否计入职级或调薪。具体固浮比以书面 Offer 为准。\n\n同城同级先对保底年现金和保证月数，再看夜班、候命、现场实际出勤、驻场食宿与高频转场成本。外包用工要核劳动主体、计时和休假规则；合同明确的补贴与取决于派工的补助分别比较。",
+    "certs": [
+      {
+        "name": "注册电气工程师 · 工程注册",
+        "officialScope": "取得资格、办理注册及承担通知所述工程专业责任分别核对。",
+        "workplaceBoundary": "适用工程设计文件的专业签审不能替代实际操作证或场站授权。企业内部配置审核另按流程。",
+        "verificationTips": "核两项资格方向、执业通知与附件目录。",
+        "officialLinks": [
+          {
+            "label": "住房城乡建设部关于注册公用设备、电气工程师执业的通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/art/2026/art_2063777831.html",
+            "note": "2026 年起适用项目的专业负责人与签字盖章文件目录。"
+          },
+          {
+            "label": "深圳市考试院注册电气工程师考试介绍",
+            "href": "https://hrss.sz.gov.cn/szksy/fzlm/ksjs/content/post_12553233.html",
+            "note": "发输变电、供配电方向及报考条件，取得证书与注册执业分开。"
+          }
+        ]
+      },
+      {
+        "name": "特种作业操作证 · 按任务适用",
+        "officialScope": "直接从事目录内特种作业，应先经专门安全技术培训、考核合格并取得相应操作证，方可上岗。符合规定可免训的，仍须考核取证。有效高压电工作业证可覆盖低压电工作业；持有效电工作业证从事本职工作时可不另考高处作业证。",
+        "workplaceBoundary": "岗位名称不能确定证件。机型培训与场站作业授权、审批和复运仍各有规则。",
+        "verificationTips": "请用人方说明实际任务和目录项目，核官方可查的证件、授权与作业范围。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等三部门 2026 年特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/W020260526532904903760.pdf",
+            "note": "应急管理类电工、高处作业目录及相关说明。"
+          },
+          {
+            "label": "应急管理部令第 19 号",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "2026 年 6 月起适用的特种作业培训、考核及持证规定。"
+          }
+        ]
+      },
+      {
+        "name": "风力发电运维值班员 · 职业技能路径",
+        "officialScope": "人社部、国家能源局发布该职业标准；牵头起草单位公开说明技能等级及巡检、故障处理等任务。",
+        "workplaceBoundary": "学习和技能记录帮助证明相关能力；学历要求与有无机型培训看雇主，具体特种作业另按法规。",
+        "verificationTips": "核岗位是否有带教、复验记录和有效凭证。",
+        "officialLinks": [
+          {
+            "label": "龙源电力介绍风力发电运维值班员职业标准",
+            "href": "https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202505/807ffc53d62a4d6ca29ba4aa9a8f4b4d.shtml",
+            "note": "牵头起草单位公开的发布与技能等级说明。"
+          },
+          {
+            "label": "国家职业分类大典风力发电运维值班员条目",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=529",
+            "note": "维护、运行数据与验收任务；不证明凭职业分类即可上岗。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "带两项具体问题去核报价",
+    "interviewChecklistQuestions": [
+      {
+        "label": "值班和驻点",
+        "question": "候命、出勤、交通日和停工天气分别怎样计薪？"
+      },
+      {
+        "label": "成长和定级",
+        "question": "负责技术回验或变更证据会纳入绩效和下一次定级吗？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周桌面作品",
+    "title": "四周做一份服务记录或工程复核包",
+    "summary": "共用同一组自编机组身份和文件目录。练习纸面核查，不接触待检设备、不运行电气系统。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "电气工程师",
+        "badge": "甲轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "写设备配置基线：四个模拟部件分别带版号和机组范围，能定位哪一项没有批准记录。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做供应商澄清表：列型号、范围和接口三项，给缺资料的条目标负责人和日期。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做故障影响图：将两个历史事件按机组和部件映射，圈出只有时间重合的事件。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交配置回函：写批准与执行分工，让同学找出在哪个条件没满足时要继续待核。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "风力涡轮机服务技术员",
+        "badge": "乙轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做设备与工单索引：给三台合成机组编号、序列号、部件号，找出一条串号记录。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做时间对照表：记录四条手写工单、监控与交班时间，标一个来源待核的读数。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做服务证据名录：为两个模拟工单分列复验完成、批准与回用，说明缺项。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "做跨班交接包：交两条未结事项和约定回访时间，接班者能从文件找到记录责任人。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想对图纸负责，还是对整台机组的交班负责",
+    "summary": "先把你知道的机组或电气对象写在清单上，再找真实职位对照一天里的职责、驻场条件和谁会陪练。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "核配置与兼容",
+        "summary": "用一张模拟表区分当前批准和现场安装记录。",
+        "interviewQuestions": [
+          "收到替件差异时，谁能独立做工程核对？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "读电气接口",
+        "summary": "能说明设备变更关联哪张图、哪处接收条件。",
+        "interviewQuestions": [
+          "负责原理设计、图纸复核还是现场支持？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "交可复核工单",
+        "summary": "一个条目有机组、部件号、复验状态和来源。",
+        "interviewQuestions": [
+          "工单由谁审收，曾经如何退回？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "写好交班",
+        "summary": "分开已完成、待批准和未证实告警。",
+        "interviewQuestions": [
+          "跨班未结事项有固定接收人吗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "夜间技术支持",
+        "summary": "了解设备支持是否轮值和是否限特定区域。",
+        "interviewQuestions": [
+          "谁来承担当夜批准？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "供货与现场窗口",
+        "summary": "设计和供货需要并行时，工程岗位可能要临时跟现场。",
+        "interviewQuestions": [
+          "施工窗口前要不要驻点？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "高处及天气",
+        "summary": "先核场站高处任务、海陆区别和天气停工制度。",
+        "interviewQuestions": [
+          "入岗训练和上岗授权由谁提供？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "驻场生活",
+        "summary": "住宿、通勤、常驻或跨场，以及连班休息都要逐项核实。",
+        "interviewQuestions": [
+          "连班后的实际休息能怎样使用？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "换件记录是否交工程组做接口审查，谁能签配置表？",
+      "这个职位主要在风场交服务工单，还是在设计组看机型、规格和替换条件？"
+    ],
+    "crossTrackNote": "技能与工作条件分别核实。拿得出故障记录不代表要接受高处作业；熟悉电气图也要确认是否想跟值班窗口。",
+    "offlinePrintHint": "打印或复制时，每项写上已有证据、待核工作条件及一个准备追问的问题。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟写风机工单交接",
+    "summary": "任选一轨。只核纸面资料，下面有完整设定。原件说明维护与运行记录的行业背景。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "纸面题面：",
+    "factSummary": "模拟机组 W9，序列号 S-12，周五十一点工单标旧件 R1 换为 R2，同机功能复验已通过。批准配置表 C1 只列 R1，厂商 R2 的兼容回函未到。工单本身可记复验，不代表恢复；十五点前交班。现场负责人复核记录，工程负责人批准受控替件，授权配置员登记；当班调度按流程决定恢复。学员只写记录。",
+    "publicLinks": [
+      {
+        "label": "行业标准《风力发电场维护规程》登记与适用范围",
+        "href": "https://hbba.sacinfo.org.cn/stdDetail/da5fd5d4236798f7ff219b3091b2b73daa5457f5185f8c03525903157fee29bb",
+        "note": "范围列机组、集电线路、箱变、升压站等，例题的审批来自题设。"
+      },
+      {
+        "label": "国家职业分类大典 2022 年版相关条目",
+        "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=529",
+        "note": "风力发电运维值班员任务包括维护、运行记录和检修验收。"
+      }
+    ],
+    "taskA": {
+      "title": "交工程兼容便签",
+      "instruction": "写清工单与配置是否一致，指出须补什么、谁批准和谁登记。另写现场复验的范围和恢复条件。"
+    },
+    "taskB": {
+      "title": "交服务回执便签",
+      "instruction": "把复验事实和替件审批状态放在同一张便签。写何时交谁、何时可以更新配置和恢复，不使用实际设备。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和本轨两项检查，再逐项对照。",
+    "rubricItems": [
+      "共用：W9、S-12，十五点前交；复验通过与恢复审批分开。",
+      "共用：现场负责人复核、工程负责人批准、授权配置员登记；当班调度决定恢复，学员只记录。",
+      "A轨：批准配置 C1 仍列 R1，现件 R2，兼容回函未到。",
+      "A轨：暂缓配置更新，待回函经工程批准后登记。",
+      "B轨：周五十一点工单 R1 换 R2，同机功能复验通过。",
+      "B轨：指出 C1 和 R2 不一致，把缺回函事项交工程。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "W9、S-12 十五点前交班。现场复验通过，配置 C1 仍是 R1，实际 R2 未收到兼容回函，暂缓改表。现场负责人复核记录，回函齐后由工程负责人批准，授权配置员登记。当班调度另定恢复，我只写这份核对记录。 工单记录复验通过，恢复状态单列，交给下一班继续核。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "W9、S-12 周五十一点工单由 R1 换 R2，同机功能复验通过，十五点前交班。C1 只列 R1，缺兼容回函，交工程。现场负责人复核，工程负责人批准替件、授权配置员登记，当班调度决定恢复，我只留纸面记录。 把当班功能复验结果和运行恢复状态分别登记，未获批准先保留待核。"
+  },
+  "tools": {
+    "title": "按进度选一个入口",
+    "summary": "如果对发电设备有兴趣但还没决定要不要驻场，先看工作条件；已确定现场服务就拿实际班表、授权和机型要求填写工作表。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "霍兰德 60",
+        "meta": "还在找方向",
+        "tone": "accent",
+        "title": "霍兰德职业兴趣测试",
+        "description": "按喜欢的工作活动缩小探索范围。",
+        "purposeHint": "用于判断先看设计、研究还是现场服务。",
+        "ctaLabel": "探索活动兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "职业测试 94",
+        "meta": "核工作方式",
+        "tone": "neutral",
+        "title": "职业测试",
+        "description": "核对活动、工作方式和工作条件。",
+        "purposeHint": "适合已经看过岗位任务，想确定工作条件优先级。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "换组选项",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "挑另外两个岗位继续对照。",
+        "purposeHint": "适合已经排除当前一岗，手上有其他方向时。",
+        "ctaLabel": "换一对来比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索工作表",
+        "meta": "准备行动",
+        "tone": "neutral",
+        "title": "职业兴趣工作表",
+        "description": "集中记录待核行业、岗位和面试答复。",
+        "purposeHint": "适合已有一份职位说明，想记下可复查的下一步。",
+        "ctaLabel": "记录投递核对",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看单岗档案",
+    "profileLinks": [
+      {
+        "label": "电气工程师",
+        "href": "/zh/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "风力涡轮机服务技术员",
+        "href": "/zh/career/jobs/wind-turbine-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "轮值补贴能让服务岗收入超过工程岗吗？",
+      "answer": "有轮班、应急出勤或驻场补助时先拆出保底、工作日计价和报销，固浮比按书面 Offer。工程核配置复核和责任签审怎样定级；服务核复验、技改闭环或跨班授权怎样计绩效。警惕只接票或只抄型号而接触不到核心交付。最后按同城同级、保证月数、实际夜班、住宿净支出和奖金触发比较。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年系统响告警后还需要人上报吗？",
+      "answer": "监控系统可以集中显示状态和历史读数，规则或 AI 可以帮忙归类记录。人要查机组身份、报告时间以及现场证据是否匹配。将监控显示改成维修结论、批准不在配置表内的替件和确认恢复仍依责任分工。"
+    },
+    {
+      "id": "license",
+      "question": "风场岗位一律要电工证和高处证吗？",
+      "answer": "风场岗位没有按头衔统一要求双证。只做设计或远程数据分析、实际不从事目录内特种作业时，不触发相应持证要求。直接从事目录内特种作业，应先接受专门安全技术培训、通过考核并取得相应操作证方可上岗。持有效高压电工作业证可从事低压电工作业；持有效电工作业证在本职工作范围内可不另考高处作业证，另行承担目录内高处作业则按相关项目核证。机型培训与场站授权仍按实际任务核实。"
+    },
+    {
+      "id": "fault",
+      "question": "复验通过后为什么还可能留两条待办？",
+      "answer": "当已批准配置没有列新件时，工单可写复验过的范围，工程另核适配和审批。调度或场站指定人员按制度决定能否恢复，因此不能把工单复验与设备长期准用合并为已结。"
+    },
+    {
+      "id": "transfer",
+      "question": "风机服务经验可以转电气技改吗？",
+      "answer": "能把机组故障和版本证据带过去。要补从图纸、接口和设备规格提出设计变更，以及把风险和验收写给工程负责人。先找能从服务回执一路看到工程回函的项目。"
+    },
+    {
+      "id": "site",
+      "question": "进场跟技术和在办公室查数据，有何不同？",
+      "answer": "现场要承担到场、机型训练和作业条件影响，远程支持更重事件记录、数据覆盖和跨班响应。岗位说明如果混写，应分别看现场训练、技术判断和调度责任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "practice",
+      "title": "工作现场与资料原件",
+      "links": [
+        {
+          "label": "国家能源局风力发电场维护规程发布公告",
+          "href": "https://www.nea.gov.cn/2022-11/11/c_1310675861.htm",
+          "note": "官方发布目录入口，公告本身不是维护规程技术条文。"
+        },
+        {
+          "label": "电力可靠性管理办法（暂行）",
+          "href": "https://hbj.nea.gov.cn/xxgk/zcfg/202402/t20240208_240006.html",
+          "note": "电力企业可靠性管理、数据和现场设备管理职责。"
+        },
+        {
+          "label": "国家职业分类大典风力发电运维值班员条目",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=529",
+          "note": "维护、运行数据与验收任务；不证明凭职业分类即可上岗。"
+        },
+        {
+          "label": "龙源电力介绍风力发电运维值班员职业标准",
+          "href": "https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202505/807ffc53d62a4d6ca29ba4aa9a8f4b4d.shtml",
+          "note": "牵头起草单位公开的发布与技能等级说明。"
+        },
+        {
+          "label": "湖北景州新能源风场运维人员招聘",
+          "href": "https://job.gzus.edu.cn/detail/jobfair_apply?apply_id=1762131&company_id=632432",
+          "note": "企业招简第二部分风场运维人员，学历原文大专以上，列机组维护、巡检等职责。"
+        },
+        {
+          "label": "清远诚创能源校园招聘公告",
+          "href": "https://career.gdut.edu.cn/campus/view/id/1020464",
+          "note": "所属设计单位设计岗位的学历及相关专业样本。"
+        },
+        {
+          "label": "行业标准《风力发电场维护规程》登记与适用范围",
+          "href": "https://hbba.sacinfo.org.cn/stdDetail/da5fd5d4236798f7ff219b3091b2b73daa5457f5185f8c03525903157fee29bb",
+          "note": "范围列机组、集电线路、箱变、升压站等，例题的审批来自题设。"
+        },
+        {
+          "label": "GB/T 44360-2024 智能风力发电场数据采集技术规范",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FFF3895BEB43B26147E0AFDD48F27E9A",
+          "note": "用于核风电场数据采集的标准范围，不能代替场站授权或复验记录。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-qualifications",
+      "title": "中国大陆工资、资格和招聘样本",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表二非私营、表五私营，2025 年列，单位为人民币元每年。"
+        },
+        {
+          "label": "住房城乡建设部关于注册公用设备、电气工程师执业的通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/art/2026/art_2063777831.html",
+          "note": "2026 年起适用项目的专业负责人与签字盖章文件目录。"
+        },
+        {
+          "label": "深圳市考试院注册电气工程师考试介绍",
+          "href": "https://hrss.sz.gov.cn/szksy/fzlm/ksjs/content/post_12553233.html",
+          "note": "发输变电、供配电方向及报考条件，取得证书与注册执业分开。"
+        },
+        {
+          "label": "应急管理部等三部门 2026 年特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/W020260526532904903760.pdf",
+          "note": "应急管理类电工、高处作业目录及相关说明。"
+        },
+        {
+          "label": "应急管理部令第 19 号",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "2026 年 6 月起适用的特种作业培训、考核及持证规定。"
+        },
+        {
+          "label": "龙源电力介绍风力发电运维值班员职业标准",
+          "href": "https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202505/807ffc53d62a4d6ca29ba4aa9a8f4b4d.shtml",
+          "note": "牵头起草单位公开的发布与技能等级说明。"
+        },
+        {
+          "label": "国家职业分类大典风力发电运维值班员条目",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=529",
+          "note": "维护、运行数据与验收任务；不证明凭职业分类即可上岗。"
+        }
+      ]
+    }
+  ]
+}

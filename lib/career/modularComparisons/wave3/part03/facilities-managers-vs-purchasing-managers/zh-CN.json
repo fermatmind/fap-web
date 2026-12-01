@@ -1,0 +1,652 @@
+{
+  "pairId": "facilities-managers-vs-purchasing-managers",
+  "locale": "zh",
+  "title": "设施经理 vs 采购经理：收到两份维保报价，还缺什么才能定？",
+  "shortTitle": "设施经理 vs 采购经理",
+  "description": "比较设施经理和采购经理如何处理机房例行维护的技术规格、停机窗口、供应商和合同。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "机房例行维护收到两份报价，一家低价但会超出停机窗口，另一家能按时完成却有改期费。设施经理确认设备条件、技术规格和验收方法，采购经理核服务范围、报价和合同风险。喜欢设备和工单、愿意核现场结果，先看设施；喜欢供应商比较和合同取舍，先看采购。技术符合与定标签署需要按组织权限分别处理。",
+    "roleA": {
+      "badgeTitle": "设施经理",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "企业设施经理、楼宇设施运营、设施工程管理",
+      "keywords": "工单、巡检、维保"
+    },
+    "roleB": {
+      "badgeTitle": "采购经理",
+      "riasecLabel": "霍兰德 ECS",
+      "aliases": "采购项目经理、采购主管、品类采购负责人",
+      "keywords": "需求、询价、供应商"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "设施实际负责提交规格、到场核验还是同时管理维修方？排停机窗口和验收权限在哪一级？",
+      "采购岗位负责询价、谈判、合规审核还是有签署授权？技术答疑、合同变更与履约争议分别找谁？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "从维护需求走到可比报价",
+    "summary": "设施交能执行的技术条件和验收标准，采购才有同一依据给供应商判断与审批。",
+    "ariaLabel": "设施经理与采购经理职责流程",
+    "leftZoneTitle": "设施经理",
+    "leftSteps": [
+      {
+        "title": "准确定义",
+        "detail": "列出设备对象及不得影响的业务"
+      },
+      {
+        "title": "核时段",
+        "detail": "算连续窗口与结束时点"
+      },
+      {
+        "title": "交验收",
+        "detail": "提交原始记录及技术边界"
+      }
+    ],
+    "centerZoneTitle": "同一个服务包",
+    "upperBridge": {
+      "title": "设施给规格",
+      "line1": "列设备、窗口、验收",
+      "line2": "保留可用和待证事实"
+    },
+    "lowerBridge": {
+      "title": "采购给条款",
+      "line1": "对齐报价、改期和工期",
+      "line2": "依权限评审并签合同"
+    },
+    "rightZoneTitle": "采购经理",
+    "rightSteps": [
+      {
+        "title": "收报价",
+        "detail": "对照同一版本及服务范围"
+      },
+      {
+        "title": "核供应",
+        "detail": "确认价格口径和合同风险"
+      },
+      {
+        "title": "走授权",
+        "detail": "按审批方案登记、发文和签署"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看设施需求和采购决策",
+    "summary": "同一个维保项目从现场治理到采购发什么文件，两岗的结果可以互相支撑，各自仍需证明不同事实。",
+    "roleAColumn": "设施经理",
+    "roleBColumn": "采购经理",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "核心交付",
+        "roleA": "设备与需求清单、技术规格、服务边界、停机窗口和工单，项目结束给现场验收及可用证据。先说明业务允许停多久、什么功能需保留。",
+        "roleB": "采购需求确认、供应商资格和比较、报价要点、合同与履约记录。交成本口径、条件缺口、推荐理由和需要谁批准。若项目使用总价合同，保留不含项及追加费用；若按次或工时计价，先列能计费的工作及签认时间。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具",
+        "roleA": "利用设备台账、工单系统、资产管理、服务记录与技术合同附件，核停机时段、维修准备、现场资源与证据。例如把现有维护范围、施工方承诺和现行限制各放一栏，这样同一设备在不同机房的报价便能看出是否包含拆装、运料和复验。",
+        "roleB": "用采购平台、询价或招标文件、供应商评估表和合同台账；以统一范围比含税价、改期费、保险与复验等条件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "跨楼宇或非营业时段安排维保，有时要在多单位间等入场和复验。技术判断若缺证，能进场的人和设备必须继续等。",
+        "roleB": "采购面对价格、时间和合规压力。供应商价格低但条件不同，需要追书面答疑，有时因未澄清范围重做报价和审批，付款也可能等交付验收。一个供应商承诺的周期未盖章或未答复，项目统计先按待核，不为赶日期把承诺写成可执行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "审批与签署",
+        "roleA": "设施负责人或指定人员核技术和现场条件，流程可要求会同使用方。技术意见不能代替定标、签署或实际作业人员资格。",
+        "roleB": "采购负责人或委员会按所适用程序评审，合同由有签署权者办理。采购人员核工作包和商业条款，现场安全和工程验收不从价格同意推出。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗",
+        "roleA": "鸿荣源物业工程管培样本列全日制大专及以上及相关专业，后续职位看设备及实际工作经验。作品可展示从台账追到停机、权限与验收。",
+        "roleB": "宁国用工公开的制造企业采购主管样本列专科及以上和采购经验；采购专员校招亦有本科及以上实例。两者属于用人样本，需看团队等级与项目经验。候选人可用同一服务包的规格、报价和签署目录讲清采购责任，而非只交价格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "雇主和工作节奏",
+        "roleA": "企业自持设施、物业外包、园区运营和医院后勤均可出现。计划性维保和设备事件决定工作时间，有些岗位被要求驻场。",
+        "roleB": "制造采购、企业集中采购、工程或服务采购、公共机构等。招标阶段、预算、履约异常和采购周期会改变响应负荷。",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "双向转岗时带什么",
+        "roleA": "从采购转设施可带服务范围、交付追踪及供应商资料，再补设备台账、实际验收和现场协作。",
+        "roleB": "从设施转采购可带维保需求与验收经验，补需求澄清、经费和条款比较、供应商管理、合同流程与权限。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "比价的价格和设施时间要一起看",
+    "summary": "这个模拟项目给同一项服务设了审批版本及可用窗口，先核可否依时履约，再核费用。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "甲价较低但服务结束时刻越过窗口；乙可做完，改期费缺书面明细。",
+    "triggerCaveat": "本例由设施负责人核技术窗口与服务范围，采购负责人核改期费后批比选建议。授权采购经办发布结果，授权签署人另行签约。现场作业须另行获准。",
+    "rows": [
+      {
+        "stage": "核需求",
+        "roleLabel": "设施经理",
+        "tone": "roleA",
+        "verifiedFacts": "连续窗口可算。",
+        "openGaps": "服务准备条件待最终确认。",
+        "actionAndApproval": "说明哪份可列入技术评估。"
+      },
+      {
+        "stage": "做比选",
+        "roleLabel": "采购经理",
+        "tone": "roleB",
+        "verifiedFacts": "两份价格可记。",
+        "openGaps": "乙的改期费无明细。",
+        "actionAndApproval": "给出待澄清问题并交审批。"
+      },
+      {
+        "stage": "交履约",
+        "roleLabel": "采购经理",
+        "tone": "roleB",
+        "verifiedFacts": "现场和合同分别走。",
+        "openGaps": "尚无获批准定标。",
+        "actionAndApproval": "批准后授权经办发结果，授权签署人签约。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "技术要有批准窗口、服务边界及报验内容。商务要等有效价格、改期费和合同流程，两个来源分开留证。",
+    "defenseLayerNote": "若现场条件变动，双方更新同版条件再比，保留原始报价和过期草稿以供复查。"
+  },
+  "payAndCerts": {
+    "title": "从停机窗口和报价里看两类岗位待遇",
+    "summary": "自用设施与采购经理都可能属于制造单位，也可能为第三方办公服务组织。按雇主及合同核口径。",
+    "salaryHeading": "优先比同一个市场的合同条件",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，制造业非私营单位113,594元、私营单位76,055元；租赁和商务服务业为110,162元、68,919元。全国年平均人民币元，表2、表5。同一制造单位同时聘用两岗时，按该单位登记类型参照同一个制造业均值，表里没有两套岗位数。岗位工资差要看同城、同级和同计薪口径的实际报价。\n\n设施岗拆固定、值守、跨场地、夜间维保及项目绩效。采购岗拆底薪、采购计划完成和成本或合同履约奖励，明确是否把底价、预算、总拥有成本及质量各计入。实际固浮比和达标时间看书面 Offer。\n\n同城同级先算试用、保底月数与常年固定，再估加班、节点兑现、差旅与驻点报销。采购绩效核降本来源、合格服务口径及是否需分担质量损失。设施核维保延期、节假日和跨点非工作时段如何计。",
+    "certs": [
+      {
+        "name": "采购需求和单位制度",
+        "officialScope": "政府采购的采购人、采购需求和验收按适用法律及财政文件，企业采购看实际制度。",
+        "workplaceBoundary": "设施提需求与验收，采购组织比选和合同，签署和审批由明确授权者。",
+        "verificationTips": "先识别资金性质及合约制度，再追定标、合同、交付与结算权限。",
+        "officialLinks": [
+          {
+            "label": "财政部办公厅办公物业采购标准",
+            "href": "https://www.mof.gov.cn/jrttts/202406/t20240607_3936777.htm",
+            "note": "财办库〔2024〕113号规范需求文件参考"
+          },
+          {
+            "label": "武汉财政局办公物业采购需求标准全文",
+            "href": "https://czj.wuhan.gov.cn/ZTZL/CZPFZL/202408/t20240821_2444402.html",
+            "note": "同文网页定位履约、设备运行和验收"
+          },
+          {
+            "label": "财政部政府采购需求管理办法全文",
+            "href": "https://fgw.sh.gov.cn/ys-zfcg-1.3.1.1/20240325/64ee177fe6944c2fbaa409c3ec55a78f.html",
+            "note": "上海发改委正式转载，第18、23、24条"
+          }
+        ]
+      },
+      {
+        "name": "作业证与现场许可",
+        "officialScope": "特种作业按现行目录、培训和证件条件。",
+        "workplaceBoundary": "买到服务和具备进场条件是两类状态，操作者另按规程与权限。",
+        "verificationTips": "问是否实际操作、由谁排窗口及查承接方。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发现行特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "2026-06-01施行，目录含电工作业与高处作业"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "培训考核与持证边界"
+          }
+        ]
+      },
+      {
+        "name": "验收与质量联查",
+        "officialScope": "实际合同应规定服务范围和验收材料，采购文件给示例。",
+        "workplaceBoundary": "采购管理跟合同，设施和使用方根据职责提供技术验收证据。",
+        "verificationTips": "看签署、付款及质保各自的审批文件。",
+        "officialLinks": [
+          {
+            "label": "国家税务总局太仓市税务局机关物业采购需求",
+            "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+            "note": "合同服务范围、台账交接与使用方验收实例"
+          },
+          {
+            "label": "南宁税务局办公物业采购项目",
+            "href": "https://guangxi.chinatax.gov.cn/nanning/tzgg/xjtzgg/202601/P020260119623921850387.pdf#page=86",
+            "note": "工程主管与接待人员配备条件，项目实例"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "保障",
+        "question": "夜间维护、超时及现场陪同有多少实际工时？"
+      },
+      {
+        "label": "基础",
+        "question": "采购绩效按年度还是项目计，降本对比口径与补贴分别怎么写？"
+      },
+      {
+        "label": "成长",
+        "question": "独立定技术规格、选供应商、签合同和复核验收如何升级权限？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周交一次维保需求包或一次采购对照包",
+    "summary": "全用假想供应商、设施条目和日期，不接真实设备、不传真报价或合同，不安排进场。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "设施经理",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "用财政部办公物业采购标准的一项场地服务整理需求清单，明确资产号、用途、窗口与不可接受的影响。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "给两个模拟时段计算净可用分钟，写连续与可分段作业区别。为两份草案加版本、负责人和完成证据。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "模拟服务范围有变化，留修改提出、技术复核和使用方同意分别记录，再交新版验收表。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交可追需求、停机窗口、工单和验收条件的包，给同伴一个超窗草案，让其定位冲突和交下一责任人。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "采购经理",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "看采购主管用人和公开招标的职责，做一张虚设询价与统一服务范围的文件。报价加含税、配件及费用。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "把两家方案放一张表，核费用、工期、改期和排除项，先给结论边界和书面澄清问题。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "以招标验收示例列合同生效、实际履约与质量复验证据，写付款依据由谁核及如何识别未获授权草稿。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交报价比较、备选建议和合同审核路线。请同伴检查哪项需要先通过技术与采购审批再对外。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能要能用实物场景证明。条件核停机与应急、供应计划、价格责任及采购周期。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "shutdown",
+        "track": "roleA",
+        "label": "会定义设备服务窗口",
+        "summary": "把必须运行、可维护时间和验收条件写齐。",
+        "interviewQuestions": [
+          "设施是否需要到场确认？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "能交付有效技术规格",
+        "summary": "用资产、服务范围和方法查交付。",
+        "interviewQuestions": [
+          "变更谁批准？"
+        ]
+      },
+      {
+        "id": "compare",
+        "track": "roleB",
+        "label": "能按同一范围比价",
+        "summary": "税费、改期和服务分栏。",
+        "interviewQuestions": [
+          "实际比选由谁定？"
+        ]
+      },
+      {
+        "id": "contract",
+        "track": "roleB",
+        "label": "能追合同与履约",
+        "summary": "知道授权签署、证据和付款关系。",
+        "interviewQuestions": [
+          "采购跟到结算吗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "night",
+        "track": "roleA",
+        "label": "接受现场时间波动",
+        "summary": "核夜间窗口、驻场和加班。",
+        "interviewQuestions": [
+          "有几个场地？"
+        ]
+      },
+      {
+        "id": "operate",
+        "track": "roleA",
+        "label": "接受工程复验的等待",
+        "summary": "报缺证状态而非过早关闭。",
+        "interviewQuestions": [
+          "设备回用是否需要两人确认？"
+        ]
+      },
+      {
+        "id": "price",
+        "track": "roleB",
+        "label": "接受价格和期限目标",
+        "summary": "要处理信息未齐与内部审批。",
+        "interviewQuestions": [
+          "供应商延迟时怎样追？"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleB",
+        "label": "接受文书和周期管理",
+        "summary": "分审价、合同、履约与付款。",
+        "interviewQuestions": [
+          "招标和零采各占多少？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "设施实际负责提交规格、到场核验还是同时管理维修方？排停机窗口和验收权限在哪一级？",
+      "采购岗位负责询价、谈判、合规审核还是有签署授权？技术答疑、合同变更与履约争议分别找谁？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟算一次机房维护窗口",
+    "summary": "任选一轨，只读纸面卡。官方采购需求作合同及验收背景，时段、报价、角色皆虚设，不进机房或发真实订单。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "国家税务总局太仓市税务局机关物业采购需求",
+        "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+        "note": "合同服务范围、台账交接与使用方验收实例"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周三十五点前回。获批技术规格与询价清单为乙版，周五停机窗口十八至二十点，服务须连续九十分钟。甲报价三千元，十九点开工；乙报价三千二百元，十八点半开工，另有改期费但书面明细未到。周三九点丙价单草稿称甲延长到二十一点，未获批准。\n\n设施负责人核停机与服务范围，采购负责人核书面改期费并批比选建议，授权采购经办按批准文件发布结果；正式签约由授权签署人另办。乙可列技术候选，费用缺明细，当前仅报状态。",
+    "taskA": {
+      "title": "设施轨 · 写停机及服务建议",
+      "instruction": "给两家完成时刻、能否入围和当前有效版。交时限、草稿、缺证及各授权。"
+    },
+    "taskB": {
+      "title": "采购轨 · 写报价和窗口对照",
+      "instruction": "列完成时刻、两份报价、差额和缺项，写哪份可列备选与谁批发。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周三十五点、两份乙版、九点丙稿未批，甲二十点半超窗、乙二十点合窗，改期费未明。",
+      "共用：设施核窗口及服务，采购负责人核费用批建议、授权采购发，授权签署人另签。",
+      "A轨：只在十八至二十点窗口内列乙为候选。",
+      "A轨：没有批准不能延长窗口或实际进场。",
+      "B轨：甲三千元、乙三千二百元，相差二百元。",
+      "B轨：改期费待核，目前只有技术候选，尚未定标。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周三十五点前交，规格与询价乙版，周三九点丙价单未批。甲十九点起九十分钟到二十点半，三千元且超窗；乙十八点半至二十点，三千二百元可列候选。缺乙改期费明细。设施核窗口及服务，采购负责人核费用批建议、授权经办发，合同由授权签署人另办。未批不延窗或进场。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周三十五点前。规格询价乙，周三九点丙未批。甲三千元，十九点加九十分钟到二十点半超窗；乙三千二百元，十八点半起九十分钟到二十点合窗，贵二百元、改期费未明。设施核窗口范围，采购负责人核费用批建议、授权经办发，授权签署人另签。乙仅列技术备选，当前未定标。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "用两份职业档案核工作重心，再在探索工作表记一项技术规格、一个商业条款和面试时要核的决定权。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "设施经理",
+        "href": "/zh/career/jobs/facilities-managers"
+      },
+      {
+        "label": "采购经理",
+        "href": "/zh/career/jobs/purchasing-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "设施转采购，会因为拿降本奖多挣吗？",
+      "answer": "按同城同级拆设施固定、值守和维保绩效，采购拆固定、供应履约或降本奖，书面 Offer 查固浮比和触发条件。分别问独立给技术结论和主持询价怎样计入定级，避开只录台账却承担整个降本指标。按试用、保底、实际工时和奖金兑现折一年。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能帮选承包商吗？",
+      "answer": "金蝶EAS的采购比价单可从原询价计划单带入报价，按计量单位换算，分列实际单价与含税单价并记录单据审核状态。先用这些规则对齐可比报价，再由有权人员核供应商适格、改期费和是否选定。"
+    },
+    {
+      "id": "scope",
+      "question": "设施写供应商建议会越过采购吗？",
+      "answer": "设施可交技术符合、时间和验收要求，合格建议由实际单位制度纳入评审。采购的定标合规、合同签署及现场作业还是各自流程。"
+    },
+    {
+      "id": "cost",
+      "question": "报价便宜但窗口不够还能推荐吗？",
+      "answer": "先看批准窗口与能否按要求完整履约。若需新的窗口或范围须让有权人批准、回到同一条件，再做可比报价，不能只按总价。报价包含的运费、返验及改期都可能改变总成本，比较时先明确何时触发、由谁承担，再由有权人批准。"
+    },
+    {
+      "id": "terms",
+      "question": "采购经理可直接签这份维保合同吗？",
+      "answer": "先核单位签署权限、资金类型和合同流程。岗位可能负责询价或谈判，未获签署授权就应交授权人办理。"
+    },
+    {
+      "id": "switch",
+      "question": "设施转采购最值得带哪件作品？",
+      "answer": "带一份模拟的技术要求、验收和供应商问答，解释报价为何有差异、哪些必须对齐。补合同批准与履约跟踪，不带实际报价或他人资料。能写出三个供应商问答及后续验证要求，比只展示一张压价百分比更能说明职责。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "buy",
+      "title": "采购、验收及用人",
+      "links": [
+        {
+          "label": "宁国市2026年第三季度用工岗位表",
+          "href": "https://www.ningguo.gov.cn/Jczwgk/show/3814943.html",
+          "note": "第22项采购主管，专科及以上和采购经验"
+        },
+        {
+          "label": "天津工业大学公开西安图为采购专员招聘",
+          "href": "https://jobs.tiangong.edu.cn/correcruit/content/id/55389.html",
+          "note": "2026年8月12日雇主原帖，2026、2027届本科及以上，收报价、比价、下单和跟进交期"
+        },
+        {
+          "label": "国家税务总局太仓市税务局机关物业采购需求",
+          "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+          "note": "合同服务范围、台账交接与使用方验收实例"
+        },
+        {
+          "label": "财政部办公厅办公物业采购标准",
+          "href": "https://www.mof.gov.cn/jrttts/202406/t20240607_3936777.htm",
+          "note": "财办库〔2024〕113号规范需求文件参考"
+        },
+        {
+          "label": "武汉财政局办公物业采购需求标准全文",
+          "href": "https://czj.wuhan.gov.cn/ZTZL/CZPFZL/202408/t20240821_2444402.html",
+          "note": "同文网页定位履约、设备运行和验收"
+        },
+        {
+          "label": "南开大学公开北方华创采购岗位",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/117093.html",
+          "note": "雇主采购方向、学历与订单交付"
+        },
+        {
+          "label": "财政部政府采购需求管理办法全文",
+          "href": "https://fgw.sh.gov.cn/ys-zfcg-1.3.1.1/20240325/64ee177fe6944c2fbaa409c3ec55a78f.html",
+          "note": "上海发改委正式转载，第18、23、24条"
+        },
+        {
+          "label": "云南大学公开采购岗位就业页",
+          "href": "https://jobs.ynu.edu.cn/detail/job?id=2594624&online_id=3595396",
+          "note": "采购策略、合同谈判工作"
+        },
+        {
+          "label": "南宁税务局办公物业采购项目",
+          "href": "https://guangxi.chinatax.gov.cn/nanning/tzgg/xjtzgg/202601/P020260119623921850387.pdf#page=86",
+          "note": "工程主管与接待人员配备条件，项目实例"
+        },
+        {
+          "label": "北京市政府发布民法典",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202006/t20200602_1913330.html",
+          "note": "物业服务合同第937、942、943条及承揽第770条"
+        },
+        {
+          "label": "金蝶EAS Cloud采购比价单帮助",
+          "href": "https://vip.kingdee.com/eascloud/help/8.6/SCM.web/topics/noname256.html",
+          "note": "原询价单、计量单位换算、实际与含税单价及审核状态"
+        }
+      ]
+    },
+    {
+      "id": "facility",
+      "title": "设施、工程及工资",
+      "links": [
+        {
+          "label": "湖南机电职业技术学院发布鸿荣源物业招聘",
+          "href": "https://www.hnjdzy.edu.cn/zhinengzb/contents/1507/660.html",
+          "note": "工程管培大专及以上及专业要求"
+        },
+        {
+          "label": "江门市公开办公物业采购需求",
+          "href": "https://www.jiangmen.gov.cn/bmpd/jmszwfwsjglj/zwgk/tzgg/content/post_3325277.html",
+          "note": "派驻各主管分工及项目经理用人评价"
+        },
+        {
+          "label": "中海物业设施工程管理招聘",
+          "href": "https://job.haut.edu.cn/module/position_details/id-474423/nid-6014",
+          "note": "河南工业大学雇主样本，本科及以上"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转发"
+        },
+        {
+          "label": "应急管理部高层民用建筑消防安全规定",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202106/t20210621_405573.shtml",
+          "note": "2021年8月施行，限高层民用建筑"
+        },
+        {
+          "label": "应急管理部等印发现行特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026-06-01施行，目录含电工作业与高处作业"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "培训考核与持证边界"
+        },
+        {
+          "label": "中国政府网安全生产法公开正文",
+          "href": "https://www.mem.gov.cn/fw/flfgbz/fg/202107/t20210716_416558.shtml",
+          "note": "单位及人员责任、作业培训"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "pairId": "electrical-and-electronics-installers-and-repairers-transportation-equipment-vs-electricians",
+  "locale": "zh",
+  "title": "运输设备电气电子安装与维修工 vs 电工：车辆段同时报故障，谁接车载屏，谁接固定配电？",
+  "shortTitle": "运输设备电气电子安装与维修工 vs 电工",
+  "description": "把客室信息屏与车辆段固定配电分开，看轨道车辆电气电子维修和电工的任务、培训与准入。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一列车进车辆段说客室屏不亮，维修库同时收到固定配电回路异常。车辆维修人员先从车号与车载系统定位，电工从库内设施编号和回路台账着手。两个工单可以并行，但回车交接和固定设施恢复要分别核记录。想围绕一列车长期追故障，先看车载维修；想做固定安装、配电巡检和检修，先看电工。",
+    "roleA": {
+      "badgeTitle": "运输设备电气电子安装与维修工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "Career Current 称交通设备电气电子装调维修工，城轨招聘可查车辆检修维修工",
+      "keywords": "车载系统、检修工单、交回班组"
+    },
+    "roleB": {
+      "badgeTitle": "电工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "固定配电、机修电工或设备电工，依实际作业核操作证",
+      "keywords": "固定回路、工作票、验收"
+    },
+    "interviewBoundaryTitle": "面试时核对交付物",
+    "interviewBoundaryQuestions": [
+      "本岗负责哪种车辆、哪几类车载系统，交车前由谁复核？",
+      "固定设施涉及哪种电工作业，工作票由谁签发，恢复由谁批准？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三来自费马职业兴趣的六维向量排序，用于描述活动偏好。胜任力、任职资格与实际录用另行核对。"
+  },
+  "topology": {
+    "title": "用两个编号分清设备归属",
+    "summary": "客室信息设备随车走，固定配电回路属于设施。车辆段内两者可能互相衔接，排故时先确认对象、授权和谁负责交回。",
+    "ariaLabel": "运输设备电气电子安装与维修工与电工工作流",
+    "leftZoneTitle": "运输设备电气电子安装与维修工",
+    "leftSteps": [
+      {
+        "title": "识别车辆",
+        "detail": "登记车号及车载附件"
+      },
+      {
+        "title": "比版本",
+        "detail": "找对应车型资料和故障工单"
+      },
+      {
+        "title": "交复核",
+        "detail": "报处理结果及待闭环检查"
+      }
+    ],
+    "centerZoneTitle": "车辆段双工单",
+    "upperBridge": {
+      "title": "车载报修",
+      "line1": "按车号、车厢识别对象",
+      "line2": "记录缺陷及车间复核"
+    },
+    "lowerBridge": {
+      "title": "设施报修",
+      "line1": "按固定设施编号查回路",
+      "line2": "核工作票及设施交接"
+    },
+    "rightZoneTitle": "电工",
+    "rightSteps": [
+      {
+        "title": "识别设施",
+        "detail": "回到配电图和回路标识"
+      },
+      {
+        "title": "核分工",
+        "detail": "按工作票和作业范围派工"
+      },
+      {
+        "title": "交回",
+        "detail": "由有权方核维修与设施恢复条件"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "不同的设备，不同的排班和回用责任",
+    "summary": "城市轨道交通车辆检修同时涉及部件、工单和车的周转。固定设施电工的对象可跨车站、工厂或楼宇。两岗都需对现场资料，但比较的重点是归属和授权。",
+    "roleAColumn": "运输设备电气电子安装与维修工",
+    "roleBColumn": "电工",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付物",
+        "roleA": "车载故障工单、按车号与车厢的检查记录、故障复查及向授权岗位的交回记录。一个屏能亮还需确认检查对象与工单对应。",
+        "roleB": "固定配电回路的安装、巡检或检修记录、异常处置与交接。工作票或操作授权要能回到实际设施、范围、现场责任人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "车辆技术手册、车号台账、客室信息屏故障记录、车辆检修管理台账。能按车型和版本定位同一类问题，才好交接给上一或下一班。",
+        "roleB": "配电单线图、回路标签、工作票、负荷和设备台账。获授权人员在适用规程下使用检查工具与专门仪表，并记录实际检查范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "车辆段可能提供轮班或配合列车进库的岗位。环境和岗位条件包括车厢、车辆库与现场交接，先核夜班和是否要跟紧车辆运行排程。",
+        "roleB": "固定设施可遇停工窗口、厂房或狭小地点巡检，维修与施工的体力要求不同。岗位可能有夜间响应和现场奔走，招聘有时另列高度或环境条件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "签审及回用",
+        "roleA": "按运营单位制度完成指定检查并签记录。交车还要过相应负责人或有权流程，维修班签附件处理结果不代行车调度命令。",
+        "roleB": "按实际工种证书、单位派工与作业授权执行。工作完成后提交检查或验收记录，设施重新投入使用仍按用户方或运营方授权。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "北京轨道运营车辆检修招聘样本要求大专及以上。车辆应用技术高职专科课程样本覆盖车辆电气维护和检修，针对运营方仍需岗位培训。",
+        "roleB": "工厂设备维修电工样本有机电或相关中职及以上并要求电工证。若进入特种作业，按作业类别持相应有效证件，不能用轨道维修经验代替。",
+        "defaultVisible": true
+      },
+      {
+        "id": "workplace",
+        "dimension": "雇主和交付节奏",
+        "roleA": "地铁运营单位、车辆装备制造和维保服务商有对应职责。运营车辆围绕入库和检修排程，装备制造或交付项目另有装调与验收周期。",
+        "roleB": "工业厂房、物业机电团队、工程安装和固定设施维保都可能有电工岗。施工偏新增和竣工，维保偏巡检、计划检修和异常响应。",
+        "defaultVisible": false
+      },
+      {
+        "id": "next",
+        "dimension": "转行看什么经验",
+        "roleA": "能复盘一次按车型、车号、故障和记录接力的经历。转固定工程，要补设施图、回路管理、特种作业范围和现场授权。",
+        "roleB": "读图、记录和故障判断能迁移。转车辆维修还要补车辆检修规程、车型资料、车上设备接口及回车流程。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一仓库两张单怎样分派",
+    "summary": "一家模拟地铁车辆段同时接报车上信息屏故障和墙上的固定配电异常。夜班拿到两个设备编号，先建立边界再核谁接单。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "维修库内，同一个时间有一台列车的客室信息屏报修，和值班人员对固定设施的异常报告。没有确证两者相关。",
+    "triggerCaveat": "在演练里，车辆值班负责人批准车辆工单步骤，设施值班负责人批准固定设施工单步骤。维修人员各负责授权范围内的记录，回用按各自流程。",
+    "rows": [
+      {
+        "stage": "车载排查",
+        "roleLabel": "运输设备维修工",
+        "tone": "roleA",
+        "verifiedFacts": "明确车号及客室编号，当前只有乘客信息设备工单。",
+        "openGaps": "缺有权方确认的功能复查记录。",
+        "actionAndApproval": "向车辆值班负责人报单，按授权拟交接，不扩大到库内设备。"
+      },
+      {
+        "stage": "设施排查",
+        "roleLabel": "电工",
+        "tone": "roleB",
+        "verifiedFacts": "固定回路位置与车载屏的编号不同。",
+        "openGaps": "缺对应的工作票复验或设施恢复记录。",
+        "actionAndApproval": "由设施负责人确认后依规完成交接，工单保留设施编号。"
+      },
+      {
+        "stage": "分开结单",
+        "roleLabel": "运输设备维修工",
+        "tone": "roleA",
+        "verifiedFacts": "两单独立保留记录，并可互相定位。",
+        "openGaps": "待核两种运行状态各由谁更新。",
+        "actionAndApproval": "按各自授权复核、更新，行车组织仍由有权人员负责。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接完成的验收条件",
+    "recoveryAcceptanceCriteria": "两个工单均有设备编号、适用范围、现场检查结果和负责人的验收确认。车载故障单保留车号及处理结果，设施故障单保留固定回路和对应验收，日后能回查两个不同结论。",
+    "defenseLayerNote": "发现其中一张单未验收，仍保留该对象待复核。若后续有迹象相关，新增共同问题单追上游证据。"
+  },
+  "payAndCerts": {
+    "title": "工资、低压操作证和车辆岗位审查",
+    "summary": "先确定雇主所属行业与用工约定。比较车上检修和固定设施时，工资工作量、排班和准入分别核。",
+    "salaryHeading": "两个行业代理不等于两档工资",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资按行业记录。交通运输、仓储和邮政业在非私营单位为133,981元、私营单位为73,133元，制造业对应113,594元、76,055元。同期全国、人民币元每年，均为行业代理，单位人群不同。两岗都在同一运营单位也没有两套岗位数，不能用门类相减求职位差。\n\n车辆检修可把固定工资、轮班或夜班津贴、维保绩效分开。固定设施电工可把岗位工资、项目计量、故障应急和已约定的驻点或夜班补贴分开。具体固浮比、应急值班待遇、调休条件以书面 Offer 为准。\n\n把同城同级的保底现金按一年换算，减试用差异，不保证的绩效另计。用班表核夜班频次和交接时长，再把值守、加班、远端工作地点的交通和食宿单列。外包或派遣合同要核谁发薪、社保和实际派工。",
+    "certs": [
+      {
+        "name": "低压电工作业特种作业操作证",
+        "officialScope": "2026年特种作业目录与第19号令界定作业类型及持证。按实际是否落入目录核。",
+        "workplaceBoundary": "固定设备低压作业与车上电气工作分开识别，只靠岗位名或电压说法无法确认，企业派工还需授权。",
+        "verificationTips": "核岗位清单、证件项目和官方平台查询，确认培训考核的最新口径。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发2026年特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "正文公告含附件，按作业类别核适用"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "特种作业人员培训考核、持证及单位义务"
+          }
+        ]
+      },
+      {
+        "name": "车辆岗位培训和授权",
+        "officialScope": "城轨运营单位负责设备运行标准和维护要求。车辆应用技术培养可覆盖车辆电气检查和检修，专业院校有课程案例。",
+        "workplaceBoundary": "学历、培训、任职与上岗许可分别核。维修负责人和行车调度按职责分工。",
+        "verificationTips": "查招聘、岗位培训与机构授权，结合具体车型和工作对象确认。",
+        "officialLinks": [
+          {
+            "label": "交通运输部城市轨道交通设施设备运行维护办法",
+            "href": "https://xxgk.mot.gov.cn/xzgfxwj/202411/t20241115_4159468.html",
+            "note": "城轨设备运行维护、操作规程、记录、缺陷和复核"
+          },
+          {
+            "label": "北京轨道运营公司公开招聘",
+            "href": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261102_4928634.html",
+            "note": "北京轨道车辆检修维修招聘的岗位及学历样本"
+          },
+          {
+            "label": "安徽交通职业技术学院城市轨道车辆专业",
+            "href": "https://www.acvtc.edu.cn/cxx/info/1201/16241.htm",
+            "note": "专科培养示例，车辆电气维护与检修、车辆记录"
+          }
+        ]
+      },
+      {
+        "name": "电工职业能力与单位定岗",
+        "officialScope": "技能水平或招聘要求可能按工种和等级表述。",
+        "workplaceBoundary": "招聘中“电工证”含义要查清项目；单位定级不代替特种作业持证。",
+        "verificationTips": "请雇主把所需证名、操作项目和岗位级别写清。",
+        "officialLinks": [
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "特种作业人员培训考核、持证及单位义务"
+          },
+          {
+            "label": "顺德就业网设备维修电工招聘",
+            "href": "https://sdjy.shunde.gov.cn/index.php/index/job/detail.html?id=61902",
+            "note": "工厂电工招工样本，中职学历与相应证书"
+          },
+          {
+            "label": "营口市西市区2026网络招聘会",
+            "href": "https://www.ykxs.gov.cn/govxxgk/xsq/2026-10-10/9f9a1df5-2d47-4edc-956e-3bb2f070d215.html",
+            "note": "企业低压电工岗位学历样本，工种与场域限定"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿书面条款对照",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工时",
+        "question": "接报、待命和夜间实际抢修如何分别计工时？"
+      },
+      {
+        "label": "班次",
+        "question": "发固定夜班费、按班次补贴，还是安排调休？"
+      },
+      {
+        "label": "工作量",
+        "question": "车载工单复验或固定设施独立交接算进哪个等级？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周作品，分别复盘车载和固定设施故障",
+    "summary": "全程使用公开规定和自编工单。作品只记录边界、材料和验收条件，不接入列车、不通电，不尝试操作。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "运输设备电气电子安装与维修工",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从城轨设备运维办法和高职公开课程列出一个模拟车辆设备树。选三个车载对象给每个建立唯一编号，和车厢、车型与资料入口对应。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "对照风险排查办法整理三份假设缺陷的登记与升级卡片。逐项确认哪个只是工单、哪个需要按单位规则找有权人再判断。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "参照运维办法的记录要求做一次车辆检修回放。材料包含两班交接、错车号和过期照片，把需要拒收的证据逐条标记。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "对照行车组织办法绘制车辆故障处理及回用的责任图。检修、复核和行车各列角色，不把纸面复验结论当作回车指令。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "电工",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "用特种作业目录给三类假设固定设施作业做分类卡，各写哪些条件使适用性明确或仍待判断。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "从建筑电气标准公告认识规范适用范围，自拟四条固定配电台账并附图号。用别名或重复编号制造一项冲突，给同伴核出实际对象。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "按第19号令证书要求做一页上岗前的记录校对。写证件类别、使用范围和单位授权，第三人能识别证件过期或类别错误两个问题。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "用三张模拟巡检单拟交回设施记录，给不同问题写是否待补和谁验收。只有输入、复验结果、签审和设施编号都能互查才判纸面作品通过。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用招聘描述核对岗位",
+    "summary": "经验有交集，先核目标单位的设备归属和作业条件。技能选项与工作环境各自记录。",
+    "skillsHeading": "看你能交什么",
+    "skillsOptions": [
+      {
+        "id": "vehicle",
+        "track": "roleA",
+        "label": "用车号和车厢定位部件",
+        "summary": "给两台同型号模拟车建不同维修记录。",
+        "interviewQuestions": [
+          "车载维护记录按车、按系统还是都按？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "让下一班查到上次结果",
+        "summary": "分清处理记录、待复验和回用决定。",
+        "interviewQuestions": [
+          "谁接收车辆工单和复查记录？"
+        ]
+      },
+      {
+        "id": "facility",
+        "track": "roleB",
+        "label": "用图和标签定位固定设施",
+        "summary": "从故障描述回到设施编号与图表。",
+        "interviewQuestions": [
+          "回路名称不同时查哪个资料入口？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "能说明工种范围和授权",
+        "summary": "按公开目录辨核是否需要补资料。",
+        "interviewQuestions": [
+          "招聘要求操作证哪一类以及为什么？"
+        ]
+      }
+    ],
+    "conditionsHeading": "看你愿意接受什么",
+    "conditionsOptions": [
+      {
+        "id": "garage",
+        "track": "roleA",
+        "label": "接受车辆库及轮班场景",
+        "summary": "想清楚是否适应车厢、车辆段和进出库高峰。",
+        "interviewQuestions": [
+          "入库后的工单集中在什么时段？"
+        ]
+      },
+      {
+        "id": "sequence",
+        "track": "roleA",
+        "label": "接受结果等交车复验",
+        "summary": "维修班完成工作到车辆能交回有多个节点。",
+        "interviewQuestions": [
+          "复验失败跨班怎样接续？"
+        ]
+      },
+      {
+        "id": "urgent",
+        "track": "roleB",
+        "label": "接受临时抢修与值守",
+        "summary": "比较白班巡检和夜间应急的时间成本。",
+        "interviewQuestions": [
+          "待命时是否允许离场及如何排班？"
+        ]
+      },
+      {
+        "id": "access",
+        "track": "roleB",
+        "label": "接受现场条件差异",
+        "summary": "配电房、楼宇、工厂的行走、搬运和环境要求可不同。",
+        "interviewQuestions": [
+          "岗位有哪些特殊高度或环境要求？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "本岗负责哪种车辆、哪几类车载系统，交车前由谁复核？",
+      "固定设施涉及哪种电工作业，工作票由谁签发，恢复由谁批准？"
+    ],
+    "crossTrackNote": "分别记录能做的任务与能接受的条件。把一条技能证据和一条未确认条件带到下一次面试。",
+    "offlinePrintHint": "可打印清单，在每项旁边记下证据、联系人与确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟做两张车辆段交接单",
+    "summary": "任选一轨，先写再核对。交通运输部原文用于理解设备维护和记录。题中编号、时点和人员授权是模拟。用纸笔排问题，不操作设施、不通电。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "交通运输部城市轨道交通设施设备运行维护办法",
+        "href": "https://xxgk.mot.gov.cn/xzgfxwj/202411/t20241115_4159468.html",
+        "note": "城轨设备运行维护、操作规程、记录、缺陷和复核"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周六十点前要回班组。三零七号列车二车厢的客室信息屏报修，已登记车载工单甲，缺同车同屏的功能复验记录。一个库内固定配电回路七也有告警，已登记设施工单乙，缺该回路的复验记录。两条告警同在昨夜，因果未核。两张单都未批准结案。\n\n题设指定车辆负责人批准甲的结案，设施负责人批准乙的结案，各自授权的记录员只更新自己的工单。结案须本单复验记录与设备编号匹配且获对应负责人批准。车辆上线另走运营程序，固定设施回用走设施授权。",
+    "taskA": {
+      "title": "车辆轨 · 写工单甲交接",
+      "instruction": "列两单状态、车号、车厢、要补的复验、回班时限及负责人，说明如何处理同时告警。"
+    },
+    "taskB": {
+      "title": "电工轨 · 写工单乙交接",
+      "instruction": "列两单状态、回路对象、要补的复验和回班时限，写明对应负责人批准前的状态及授权人能做什么。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周六十点前交，甲乙均未批准，并指出两告警因果未核。",
+      "共用：写对各单设备与缺失复验，两单由对应负责人分别批准。",
+      "A轨：甲补同车同屏的复验，证据匹配后授权记录员仅更新甲。",
+      "A轨：明确车辆上线另走运营程序。",
+      "B轨：补同一固定回路复验，证据匹配后授权记录员只更新乙。",
+      "B轨：固定设施回用另走授权。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周六十点前回。甲是三零七号二车厢屏，乙是固定回路七，两单均未批准，昨夜告警因果未核。甲补同车同屏复验，编号匹配并由车辆负责人批准后，授权记录员只更新甲。乙仍缺该回路复验，须设施负责人另批。上线另走流程。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周六十点前回。乙为固定回路七待复验，甲为三零七号二车厢屏缺同车同屏复验，两单均未批准，告警同夜但因果未核。乙凭匹配该回路的复验记录报设施负责人批准，由授权记录员仅更新乙，设施回用另获授权。甲由车辆负责人另批。"
+  },
+  "tools": {
+    "title": "选一个下一步工具",
+    "summary": "先翻两岗档案看设备对象，再拿一条现场条件或明确的工种范围去目标单位核实。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣六维",
+        "meta": "方向未定",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "先梳理你愿意反复做的活动，用兴趣代码缩小职业探索范围。",
+        "purposeHint": "想先弄清自己偏好什么活动",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "职业测试",
+        "meta": "工作偏好",
+        "tone": "roleB",
+        "title": "职业测试 94",
+        "description": "已有目标岗位时，看看其中的工作方式和条件与你的偏好是否相符。",
+        "purposeHint": "想核对工作活动、工作方式与条件",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "更换候选",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "有第三个候选职业时，挑两岗并排查看任务和条件。",
+        "purposeHint": "已有另一个要比较的职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记下可验证的证据、还缺的材料和下一场面试要问的问题。",
+        "purposeHint": "已经有岗位信息，需要记录行动",
+        "ctaLabel": "填写探索记录",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "运输设备电气电子安装与维修工",
+        "href": "/zh/career/jobs/electrical-and-electronics-installers-and-repairers-transportation-equipment"
+      },
+      {
+        "label": "电工",
+        "href": "/zh/career/jobs/electricians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "城轨检修与固定设施电工的收入怎么比？",
+      "answer": "把同城同级岗位的固定工资、轮班、待命与项目绩效拆开，实际固浮比以书面 Offer 为准。岗位定级核能否独立填写针对部件的复验、回路验收或疑难交接，避开只搬料或做表却接触不到核心工单的工作。将试用期、保底薪数、夜班补贴、通勤和实际额外时间折成年口径。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年智能运维和 AI 能自动关闭故障工单吗？",
+      "answer": "设备监测和表格可辅助提示异常，按编号检索历史工单或整理初稿。人要查报警对应设备、手册、证据及当班授权，符合条件才能复验和签认。智能检查与授权人决定结案是不同环节。"
+    },
+    {
+      "id": "license",
+      "question": "持低压电工证就能做车载维修吗？",
+      "answer": "先核作用对象。低压操作证对应目录作业，车辆岗位还要满足车型培训、班组权限和交接流程。对于具体任务同时查有没有受管制电工作业、应由谁培训或批准。"
+    },
+    {
+      "id": "jobs",
+      "question": "地铁里的电工都在修列车吗？",
+      "answer": "根据岗位分工找设备对象。固定配电、车辆基地设施和车上各系统是不同维护对象，施工验收和车辆交接也走不同流程。问一个实际工单对应设备编号，就能查出主要工作。"
+    },
+    {
+      "id": "switch",
+      "question": "维修电工能转到车辆段吗？",
+      "answer": "可以先核相应技术或检修岗位条件。现场查图、工单及交接经验能带走，还要补车辆应用和车型资料、检修班组流程、车上服务设备及验收证据。"
+    },
+    {
+      "id": "night",
+      "question": "两类岗位都要上夜班吗？",
+      "answer": "选岗位时看设备和时间窗口。车辆维修可受进出库安排影响，固定设施视用户使用和抢修安排而定。具体夜班、外勤和应急值守看当期班表及合同，不从单一招聘样本推行业频率。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "rail",
+      "title": "城轨维护、回用与招聘",
+      "links": [
+        {
+          "label": "交通运输部城市轨道交通设施设备运行维护办法",
+          "href": "https://xxgk.mot.gov.cn/xzgfxwj/202411/t20241115_4159468.html",
+          "note": "城轨设备运行维护、操作规程、记录、缺陷和复核"
+        },
+        {
+          "label": "北京轨道运营公司公开招聘",
+          "href": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261102_4928634.html",
+          "note": "北京轨道车辆检修维修招聘的岗位及学历样本"
+        },
+        {
+          "label": "交通运输部运营期间安全评估规范",
+          "href": "https://xxgk.mot.gov.cn/jigou/ysfws/202310/P020231010373386741552.pdf",
+          "note": "城轨设施设备维护及作业组织的系统级评估"
+        },
+        {
+          "label": "交通运输部运营安全评估管理办法原件",
+          "href": "https://xxgk.mot.gov.cn/2020/xzgfxwj/202308/W020230828335148776514.pdf",
+          "note": "更新关键设施设备后适用性和安全评估"
+        },
+        {
+          "label": "安徽交通职业技术学院城市轨道车辆专业",
+          "href": "https://www.acvtc.edu.cn/cxx/info/1201/16241.htm",
+          "note": "专科培养示例，车辆电气维护与检修、车辆记录"
+        },
+        {
+          "label": "交通运输部城市轨道交通行车组织管理办法",
+          "href": "https://xxgk.mot.gov.cn/xzgfxwj/202504/t20250414_4166929.html",
+          "note": "运营组织与行车调度责任，区分维修与回用"
+        },
+        {
+          "label": "交通运输部城轨运营风险与隐患管理办法",
+          "href": "https://xxgk.mot.gov.cn/xzgfxwj/202411/t20241115_4159469.html",
+          "note": "按设施、维修与行车组织分风险类别"
+        },
+        {
+          "label": "交通运输部城轨运营险性事件报告与分析办法",
+          "href": "https://xxgk.mot.gov.cn/xzgfxwj/202408/t20240807_4149389.html",
+          "note": "适用运营险性事件，非普通维修自动报送规则"
+        },
+        {
+          "label": "2026年修订城市轨道交通运营管理规定",
+          "href": "https://xxgk.mot.gov.cn/jigou/fgs/202611/t20261116_4227791.html",
+          "note": "已公布，2027-03-01才施行，仅用于辨别新旧规则"
+        }
+      ]
+    },
+    {
+      "id": "electric",
+      "title": "电工作业与雇主示例",
+      "links": [
+        {
+          "label": "应急管理部等印发2026年特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "正文公告含附件，按作业类别核适用"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "特种作业人员培训考核、持证及单位义务"
+        },
+        {
+          "label": "顺德就业网设备维修电工招聘",
+          "href": "https://sdjy.shunde.gov.cn/index.php/index/job/detail.html?id=61902",
+          "note": "工厂电工招工样本，中职学历与相应证书"
+        },
+        {
+          "label": "营口市西市区2026网络招聘会",
+          "href": "https://www.ykxs.gov.cn/govxxgk/xsq/2026-10-10/9f9a1df5-2d47-4edc-956e-3bb2f070d215.html",
+          "note": "企业低压电工岗位学历样本，工种与场域限定"
+        },
+        {
+          "label": "应急管理部目录施行说明",
+          "href": "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260526_605077.shtml",
+          "note": "施行日期、上岗操作项目分类"
+        },
+        {
+          "label": "上海长宁区企业维修人员招聘",
+          "href": "https://www.shanghai.gov.cn/nw17239/20260903/6dc34e2436574aae8f1109fd39f36df8.html",
+          "note": "上海长宁招聘样本，技能评价和实际工作条件相区分"
+        },
+        {
+          "label": "住建部建筑电气与智能化通用规范公告",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_765632.html",
+          "note": "GB 55024—2022 标准编号及实施边界"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "行业统计及其解释",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2及表5，全国行业门类代理，单位人民币元每年"
+        },
+        {
+          "label": "国家统计局2025年工资发布解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "行业与单位统计口径，支持工资比较阅读"
+        }
+      ]
+    }
+  ]
+}

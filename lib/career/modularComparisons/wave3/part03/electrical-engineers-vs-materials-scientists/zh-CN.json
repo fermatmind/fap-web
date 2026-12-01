@@ -1,0 +1,660 @@
+{
+  "pairId": "electrical-engineers-vs-materials-scientists",
+  "locale": "zh",
+  "title": "电气工程师 vs 材料科学研究人员：绝缘片换料，谁看整机谁看试样",
+  "shortTitle": "电气工程师 vs 材料科学研究人员",
+  "description": "比较中国大陆电气工程师与材料科学研究人员的图纸、试样、选料责任、学历、计薪及纸面试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "采购要换一片绝缘材料。报告数字够高，但装进设备后片材要被夹住，和报告用的平整试样不是同一种状态。电气工程师交选型、装配约束和设备验证，材料科学研究人员交试样来源、表征结果和性能适用条件。你想长期追设备如何交付，还是材料为什么在某种条件下表现不同？",
+    "roleA": {
+      "badgeTitle": "电气工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "电气研发、设备电气设计，先看机型和技术交付。",
+      "keywords": "BOM、绝缘片、装配图、夹持条件、验证计划"
+    },
+    "roleB": {
+      "badgeTitle": "材料科学研究人员",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "材料研发与材料研究，先看材料对象和研究任务。",
+      "keywords": "材料表征、批次号、扫描电镜、试样、介电强度"
+    },
+    "interviewBoundaryTitle": "面试先核两件事",
+    "interviewBoundaryQuestions": [
+      "第一次换料评审是我界定部件工况，还是只按别人交的图更新物料？",
+      "能否看一份试样如何追到原批次的记录？谁复核异常，是否安排新人设计对照？"
+    ],
+    "riasecBoundaryNote": "RIC 和 IRC 按费马六维向量排序，提示实作、研究与有序活动兴趣，胜任和资格另以实际条件验证。"
+  },
+  "topology": {
+    "title": "先把组件图和试样报告对应起来",
+    "summary": "工程侧给装配工况，材料侧给证据能覆盖什么，两个文档都写清对象和版次，才知道下一步该补材料试样还是部件验证。",
+    "ariaLabel": "先把组件图和试样报告对应起来",
+    "leftZoneTitle": "工程交付",
+    "rightZoneTitle": "材料交付",
+    "centerZoneTitle": "同一候选绝缘片",
+    "upperBridge": {
+      "title": "给材料组",
+      "line1": "装配图号与状态",
+      "line2": "需要验证的使用边界"
+    },
+    "lowerBridge": {
+      "title": "给设计组",
+      "line1": "试样批次、条件、读数",
+      "line2": "还有什么未核"
+    },
+    "leftSteps": [
+      {
+        "title": "确认部件",
+        "detail": "找图号与安装状态。"
+      },
+      {
+        "title": "列组件约束",
+        "detail": "写尺寸与使用环境。"
+      },
+      {
+        "title": "提出复核",
+        "detail": "交设计负责人评审验证。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "确认身份",
+        "detail": "锁批次、厚度与报告。"
+      },
+      {
+        "title": "比较条件",
+        "detail": "把材料表征与性能分开。"
+      },
+      {
+        "title": "划定范围",
+        "detail": "只解释已有证据所覆盖的工况。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "电气工程和材料研究的八项区别",
+    "summary": "以输配电设备制造、工业控制和研究所材料构效为例。企业可能设交叉研发岗，根据首份交付和评审责任拆开看。",
+    "roleAColumn": "电气工程师",
+    "roleBColumn": "材料科学研究人员",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "每天面对的对象",
+        "roleA": "变压器和控制设备岗位要处理部件规范、电气约束、供应商变更与装配记录。零件换了先说它放进哪套设备、哪个应用，再把环境、供电或耐久条件交给协作方。",
+        "roleB": "从批次、制备和候选材料入手，核结构、组成与性能。除了绝缘材料，研究机构还有高性能金属、复合材料或能源材料方向，各方向使用的取样和表征证据不同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "delivery",
+        "dimension": "交付物和验收",
+        "roleA": "交可核的设计图、BOM、部件风险差异和验证报告。下游能从换料记录追到有效图纸和设备条件。实验室片材合格结论只能支持对应材料筛选。",
+        "roleB": "交可追到来源的试样、测试条件、数据和解释。用对照说明结果适用到什么批次及工况；单次显微图看到了结构，也还要结合其他证据说明性能。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具和材料",
+        "roleA": "用原理图、装配图、物料单管理设计与采购差异；工业控制可用设计软件核图与 PLC 项目文件。现场权限、设备试验和签审需要另核。",
+        "roleB": "扫描电镜可观察指定区域结构；试样台账和介电强度报告用于追溯批次和试验方法。显微图、材料强度报告和组件证据分别归档。",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "谁复核和批准",
+        "roleA": "形成部件换用意见、写验证条件，再提交校审。规定范围的建设工程设计，依法需对应注册专业负责人签章，与产品厂内校审各有适用条件。",
+        "roleB": "研究人员提出材料报告和适用边界，报告由授权人员复核；装配件验证和更换由工程项目流程处理。试样身份或状态缺证时先退回补件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作环境及劝退代价",
+        "roleA": "场景可横跨案头设计、设备厂联调和供应商沟通。供方换料可能让原图退回；交付前轮到个人驻场时，连续的现场支持和返工要计在工作条件里。",
+        "roleB": "重复制样、等公共仪器和回头核对试样来源可能占一段周期。基础研究会面对假设无法支持的结果，企业材料研发还可能按产线节奏补证。",
+        "defaultVisible": true
+      },
+      {
+        "id": "lane",
+        "dimension": "单位与项目阶段",
+        "roleA": "变压器制造侧重选型、图纸和设备验证，工业控制看接口、柜体和联调。新产品接需求，既有机型可做不同料号的兼容与失效复盘。",
+        "roleB": "企业材料研发可向批量材料一致性或失效分析发展，研究所可向材料制备、表征和机制辨别发展。看是解释原因还是支持产品验收。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历和转行分水岭",
+        "roleA": "广州智光电气在华中科技大学就业网发布的储能系统研发电气方向样本要求本科及以上，电气工程及其自动化等专业。该企业的电力电子研发另列研究生。准备设计与验证记录，涉规定建设工程再核注册。",
+        "roleB": "中科院福建物构所 2026 年所列特别研究助理和博士后岗位要求博士及化学、材料或物理相关专业。这个门槛对应特种钢和光电能源等研发样本，企业应用和检测招聘另核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "成长与交叉方向",
+        "roleA": "能从部件验证成长到承担系统需求和跨专业评审。想转材料先补试样制备、性能指标与对照实验，学会把设备故障变成可被验证的问题。",
+        "roleB": "能从出图谱发展到设计表征和解释材料变化。有意转电气设计，可带试样与材料证据，补部件尺寸公差、安装和整机验证。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟换料：平整试样合格，夹持组件仍待核",
+    "summary": "供应商提供候选绝缘片的报告，设计有厚度与夹持要求，两份记录目前仅材料名称对上。",
+    "triggerLabel": "拟换用材料证据不覆盖装配状态：",
+    "triggerBody": "平整试样的报告有测试状态及读数，部件图要求评审夹持状态。目前无相应验证记录，采购报价也不能证明批次。",
+    "triggerCaveat": "模拟由材料负责人复核试样、设计负责人复核部件验证计划，项目负责人决定是否换料，获授权人员执行。",
+    "rows": [
+      {
+        "stage": "提交部件差异",
+        "roleLabel": "电气工程师",
+        "tone": "roleA",
+        "verifiedFacts": "将候选料与图纸、实际组件条件对齐，标是否夹持和图纸版次。",
+        "openGaps": "补同一部件状态的验证与装配公差依据。",
+        "actionAndApproval": "设计负责人审验证计划，评审待件期间不发布换料。"
+      },
+      {
+        "stage": "给试样范围",
+        "roleLabel": "材料科学研究人员",
+        "tone": "roleB",
+        "verifiedFacts": "把试样报告的批次、厚度和状态带给设计组。",
+        "openGaps": "查到料批与报告的联系，补夹持工况所需证据。",
+        "actionAndApproval": "材料负责人复核材料报告，研究人员提交限定条件下的结论。"
+      },
+      {
+        "stage": "决定能否继续",
+        "roleLabel": "项目批准人",
+        "tone": "roleA",
+        "verifiedFacts": "要求同批次的材料资料、组件证据和有效图版可以回查。",
+        "openGaps": "缺件或两侧版次不一致时，保留待核及责任人。",
+        "actionAndApproval": "资料通过评审后由项目批准人决定，后续工作按授权执行。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什么时候能回到评审",
+    "recoveryAcceptanceCriteria": "同一候选料的批次能连到受审组件，验证条件与设计要求相符，证据身份、版次和批准人都有记录。缺试验条件时应继续标出尚缺的状态，避免工程端误发已确认。",
+    "defenseLayerNote": "真实实验和制造须遵循单位的批准、质量与安全程序。本例只处理纸面记录。"
+  },
+  "payAndCerts": {
+    "title": "薪酬和证照怎么核",
+    "summary": "两岗薪资先拆用人类型和实际责任，需缴纳的资格成本另从合同核。",
+    "salaryHeading": "统计口径、计薪和书面 Offer",
+    "salaryBody": "国家统计局的 2025 年城镇单位数据是中国大陆分行业、登记类型的人民币年均工资，规上再分专业技术等宽组，属于行业与宽岗位参照。表二和表五的制造业分别为 113,594 元与 76,055 元，科学研究和技术服务业分别为 182,064 元与 83,560 元，均按非私营、私营的顺序列示。同年度和名义单位一致可对照这些汇总项。两岗同在制造业或同一研发门类时没有两套精确数，跨行业比较也不能相减成岗位差。\n\n设备公司的电气岗可按固定薪、项目奖金和现场补贴计薪。材料企业可含研发绩效和成果交付奖，研究所博士后样本另有岗位工资、绩效和课题津贴。具体固浮比以书面 Offer 为准。个人报酬、研究资源和实验平台额度分开核。\n\n按同城同级列税前固定年薪及保证支付月数；再列项目奖、课题津贴和出差补偿各什么时候兑现，把无保证金额独立放一栏。驻场、制样、会议和复测工时同口径核。若走项目聘用，算合同结束后的空档以及重新申请的实际成本。",
+    "certs": [
+      {
+        "name": "注册电气工程师与工程签章",
+        "officialScope": "取得资格后按规定注册。2026 年 6 月起规定范围的有关中型及以上工程建设项目，由对应注册电气工程师任专业负责人并按目录签章。",
+        "workplaceBoundary": "设备厂图纸内审与工程执业责任分开核。",
+        "verificationTips": "对照项目类别、规模、注册专业和签章文件。",
+        "officialLinks": [
+          {
+            "label": "住建部注册公用设备、电气工程师执业通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+            "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+          },
+          {
+            "label": "注册电气工程师执业资格制度及考试办法",
+            "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+            "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+          }
+        ]
+      },
+      {
+        "name": "工程系列职称",
+        "officialScope": "由职称制度评价工程专业技术能力和业绩。",
+        "workplaceBoundary": "职称可用于单位评聘，和设计工作的审批权限分别核。",
+        "verificationTips": "按属地与单位公告找评审条件和受认可成果。",
+        "officialLinks": [
+          {
+            "label": "广东人社转载工程职称国家意见",
+            "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+            "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+          }
+        ]
+      },
+      {
+        "name": "自然科学研究系列职称",
+        "officialScope": "自然科学研究职称按基础研究、应用等活动分类评价。",
+        "workplaceBoundary": "研究岗位聘用、课题责任与材料报告发出范围由机构具体核。",
+        "verificationTips": "查看申报单位是否认可材料表征、技术研发或转化成果。",
+        "officialLinks": [
+          {
+            "label": "济宁市政府服务门户自然科研职称文件",
+            "href": "https://jkq.jining.gov.cn/module/download/downfile.jsp?classid=0&filename=afad295084844d95b68fd3ae1c61a220.pdf",
+            "note": "人社部发〔2019〕40 号，研究活动分类评价。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试前把这些条件列清",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工程任务",
+        "question": "用最近一次换料说明首份责任是验收计划还是表格更新。"
+      },
+      {
+        "label": "研究资源",
+        "question": "是否可以参与制样和原始数据追溯？公共仪器能否预约？"
+      },
+      {
+        "label": "兑现条件",
+        "question": "项目奖和课题津贴由什么书面条件触发，成本和时间怎么算？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分别核可学技能与可承受条件",
+    "summary": "先选四个动作中真正愿意练的一项，再核台前台后会花去什么时间。",
+    "skillsHeading": "我愿意练习的工作技能",
+    "skillsOptions": [
+      {
+        "id": "map",
+        "track": "roleA",
+        "label": "从需求追到装配图",
+        "summary": "给一块绝缘件画约束和对应文件。",
+        "interviewQuestions": [
+          "新人能拿到实际装配图和设计输入吗？"
+        ]
+      },
+      {
+        "id": "check",
+        "track": "roleA",
+        "label": "把换料差异变成验证条件",
+        "summary": "让不同文件按同一个部件号对应。",
+        "interviewQuestions": [
+          "首次验证由谁带，什么情况退回？"
+        ]
+      },
+      {
+        "id": "sample",
+        "track": "roleB",
+        "label": "追一张图谱对的是哪片试样",
+        "summary": "登记批次、试样状态和报告。",
+        "interviewQuestions": [
+          "材料来源或版本变了如何写明？"
+        ]
+      },
+      {
+        "id": "interpret",
+        "track": "roleB",
+        "label": "设计对照来辨别材料变化",
+        "summary": "给两种解释分别列支持证据。",
+        "interviewQuestions": [
+          "没有相应仪器时由哪个平台补测？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的实际工作条件",
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "track": "roleA",
+        "label": "接受可能的外勤与样机联调",
+        "summary": "分开核设计、项目现场和出差。",
+        "interviewQuestions": [
+          "最近一次驻场多久，项目之间怎么排？"
+        ]
+      },
+      {
+        "id": "change",
+        "track": "roleA",
+        "label": "接受被供应商变更打断",
+        "summary": "预留回原图和重新验证的时间。",
+        "interviewQuestions": [
+          "已采购件不合格，谁决定备选方案？"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleB",
+        "label": "接受平台预约和重复制样",
+        "summary": "把实验与等待条件一起列入工期。",
+        "interviewQuestions": [
+          "上一轮要排几次仪器，能否有替代窗口？"
+        ]
+      },
+      {
+        "id": "research",
+        "track": "roleB",
+        "label": "接受结论需要时间",
+        "summary": "做过的对照可能只能收窄范围。",
+        "interviewQuestions": [
+          "达到什么结果才会结题或继续试验？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否看一份含图纸、试样和批准记录的脱敏交付？"
+    ],
+    "crossTrackNote": "既喜欢选材又想做设备可以先找承担部件试验的岗位，验证自己对装配验收或材料机理更想深挖哪边。",
+    "offlinePrintHint": "打印时可以分别记录技能意愿、工作条件和招聘方答复。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "三十天做一套选材或设备评审作品",
+    "summary": "参考公开标准题录与岗位对象，只用合成部件和试样资料，作品靠纸面复验。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电气工程师",
+        "badge": "图纸与部件验收",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "做一张部件规格与装配图索引，同行能定位给定绝缘片在图上的条件。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "做原料与候选料的变更差异单，标出三项仍要补的组件证据。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "写一份验收计划，逐条列核对文件、阈值来源及评审归口。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "整理受控版本包，标哪些字段影响采购和装配，别人能由变更单重建图纸差异。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "材料科学研究人员",
+        "badge": "试样和材料证据",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "给两批模拟试样设计编号和台账，可从每项读数追到成品批次。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "按试验类型区分两份条件卡，明确哪两项可比、哪一项差异需补证。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "写一份构效研究备忘，对照两种材料解释与各自证据，不假定仪器结果。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一份材料使用边界摘要，同行能指出哪项可以支持材料筛选，哪项要等组件验证。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：一片绝缘材料，两张评审单",
+    "summary": "任选一轨用离线卡核对数字与状态，零设备操作，无需下载标准全文。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "绝缘材料电气强度国家标准题录",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=87A13862E96D86E34D814DAC69C161CA",
+        "note": "工频试验方法标准；题中数字为编辑模拟。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "公开国标题录说明工频电气强度试验属于方法类别。下面数字模拟材料筛选和部件评审，不能作行业门槛。"
+      },
+      {
+        "text": "\n\nK7 绝缘片的 R2 平整试样报告有三片，均厚二毫米，介电强度十九、二十一、二十二千伏每毫米。模拟筛选要求平均至少二十、每片至少十九。部件图 D3 要求在夹持状态评审，这一状态尚未取得测试结果。"
+      },
+      {
+        "text": "\n\n项目批准人决定是否换料，设计负责人复核验证计划，材料负责人复核试样报告。后续真实工作须授权，本题只作纸面结论。"
+      }
+    ],
+    "taskA": {
+      "title": "工程轨 · 部件验收便笺",
+      "instruction": "先记材料筛选的平均值、最低值和样本身份。再写部件目前缺什么、由谁复核验证和决定换料。"
+    },
+    "taskB": {
+      "title": "材料轨 · 报告转交单",
+      "instruction": "写三片记录、试样条件和两条筛选判断；写现有报告覆盖范围、哪个状态未知及交接对象。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：K7 的 R2 三片试样，平均二十又三分之二千伏每毫米，最低十九，材料筛选达标。",
+      "共用：D3 要夹持状态，平整报告覆盖不到，夹持结果未知，换料待批。",
+      "A轨：需夹持状态的组件验证证据，交设计负责人复核验证计划。",
+      "A轨：项目批准人决定换料，后续真实任务由获授权人员负责。",
+      "B轨：三片各厚二毫米，读数十九、二十一和二十二；平均过二十，最低达到十九。",
+      "B轨：材料负责人复核报告再交项目批准人，结论限现有平整试样报告。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "K7 的 R2 平整试样共三片，平均二十又三分之二千伏每毫米、最低十九，材料筛选达标。D3 需要夹持状态证据，结果仍未知，换料待批。验证计划交设计负责人复核，项目批准人决定是否换料，后续真实工作由获授权人员处理。装配验收仍须单独记录。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "K7 的 R2 有三片二毫米平整试样，实测十九、二十一、二十二千伏每毫米。平均二十又三分之二，高于二十的门槛，最低十九，正好达标。D3 的夹持结果未知，换料待批。由材料负责人复核报告后交项目批准人，结论限现有平整状态。单独留存缺项。"
+  },
+  "tools": {
+    "title": "按当前决定选下一步",
+    "summary": "比较真实工况、任务偏好或两份其他职业档案。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "查看对设备选型、材料研究和记录核验的兴趣。",
+        "purposeHint": "先辨认吸引你的职业活动。",
+        "ctaLabel": "梳理职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "对照出差、实验排期、独立研究和技术评审。",
+        "purposeHint": "适合已有方向、想核工作条件的人。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "换一对岗",
+        "meta": "两岗并排",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "把任一岗位换成测试、设备应用或材料工程方向。",
+        "purposeHint": "适合还想对照另一份职业档案的人。",
+        "ctaLabel": "手动选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "行动记录",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "写下想看的图纸、试样和可复核结果，作为面试提问。",
+        "purposeHint": "把试做感受变成面试问题。",
+        "ctaLabel": "记录下一步",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "电气工程师",
+        "href": "/zh/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "材料科学研究人员",
+        "href": "/zh/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "同一绝缘件，电气与材料先看什么？",
+      "answer": "电气先查装配和使用状态，材料先查试样身份、试验方法和报告条件。两者可交叉核验。只有平整试样的报告不能说明夹持后组件的实际表现。"
+    },
+    {
+      "id": "degree",
+      "question": "学电气能做材料方向吗？",
+      "answer": "可凭选材和失效经验进入交叉团队，仍要补材料结构、取样与表征。研究所明确招博士时查指定专业，企业应用方向则看自己的产出能否进入材料评价和试制。"
+    },
+    {
+      "id": "licence",
+      "question": "电气工程师一定要注册吗？",
+      "answer": "先看项目及职责。规定工程设计的专业负责人承担相应注册签章，制造厂的原理图、供方和设备验证按组织流程执行。单位筛选简历时可能另列职称或经历。"
+    },
+    {
+      "id": "pay",
+      "question": "拿到两岗 Offer 怎么看定级和收入？",
+      "answer": "固定薪、设备项目奖和材料研发绩效、课题津贴分列，具体固浮比以书面 Offer 为准。查主导验证、独立对照和成果转化能否计入定级。警惕长期只更新料号或只录图谱。把同城同级发薪月数、出差与实验准备工时、奖金兑现和费用都折算到同一年度。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年工具能替人做材料筛选吗？",
+      "answer": "Excel 数据验证可以限制数值和输入状态，便于整理报告。用模型给备选料时还须查数据来源、批次和材料状态；材料解释、组件验证和换料发布由对应负责人核。"
+    },
+    {
+      "id": "schedule",
+      "question": "两个方向哪个更适合少跑现场？",
+      "answer": "根据雇主实际任务筛。制造研发也可能驻设备现场，材料组也可能到供应商和产线。问近一次异常从收到报告到结束花了几天，哪些节点须到场。"
+    },
+    {
+      "id": "research",
+      "question": "企业材料研发和研究所材料岗位怎么区分？",
+      "answer": "先看成果给谁。企业应用可面向供应商、试制或部件风险，研究团队可面向实验、材料机理和后续论文。项目类型和岗位要求都按原公告核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "设备企业及材料研究岗位原件",
+      "links": [
+        {
+          "label": "上海新时达电气招聘",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/117194.html",
+          "note": "南开大学就业网，2026 年 8 月，2027 届机械臂控制柜，基础要求 1–2 为硕士及以上和电气、自动化等方向。"
+        },
+        {
+          "label": "科学院福建物构所材料招聘",
+          "href": "https://fjirsm.cas.cn/rczp/202609/t20260914_8282748.html",
+          "note": "2026 年 9 月 14 日招聘条件 1–3，特别研究助理（特种钢等）与博士后（光电转换及能源材料），博士、化学材料物理相关。"
+        },
+        {
+          "label": "科学院过程工程所材料博士后招聘",
+          "href": "https://ipe.cas.cn/rcdw/rczp/202609/t20260921_8285707.html",
+          "note": "2026 年课题方向、薪酬组成与应聘资料。"
+        },
+        {
+          "label": "国家自然科学基金委重点领域",
+          "href": "https://www.nsfc.gov.cn/bzgh_125/09.html",
+          "note": "早期规划第九章材料科学段，限基础研究对象。"
+        },
+        {
+          "label": "华中科技大学公开储能企业校招",
+          "href": "https://job.hust.edu.cn/zpinfo1/2413795.htm",
+          "note": "华中科技大学就业网，广州智光电气，储能系统研发电气方向本科及以上，电力电子研发另列研究生。"
+        },
+        {
+          "label": "教育部 2026 年普通高校本科专业目录",
+          "href": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s3882/202604/W020260427440749576927.pdf#page=17",
+          "note": "教高函〔2026〕2号附件，电子页 17（印刷页 16），工学 0806 电气类、0807 电子信息类。专业分类限培养口径。"
+        }
+      ]
+    },
+    {
+      "id": "qualification",
+      "title": "统计、职称和执业",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026 年发布，表 2、5、7，行业及宽岗位组年平均工资。"
+        },
+        {
+          "label": "广东人社转载工程职称国家意见",
+          "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+          "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+        },
+        {
+          "label": "住建部注册公用设备、电气工程师执业通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+          "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+        },
+        {
+          "label": "注册电气工程师执业资格制度及考试办法",
+          "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+          "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+        },
+        {
+          "label": "济宁市政府服务门户自然科研职称文件",
+          "href": "https://jkq.jining.gov.cn/module/download/downfile.jsp?classid=0&filename=afad295084844d95b68fd3ae1c61a220.pdf",
+          "note": "人社部发〔2019〕40 号，研究活动分类评价。"
+        },
+        {
+          "label": "重庆自然科学研究人员职称政策解读",
+          "href": "https://rlsbj.cq.gov.cn/zwgk_182/zcjd/rcrs/202111/t20211101_9912915.html",
+          "note": "2021 年重庆地方样本，研究类别和评价条件。"
+        },
+        {
+          "label": "职业技术职称评审管理暂行规定",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105496584650740.pdf",
+          "note": "人社部令第 40 号，评审范围与专业技术评价。"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "材料试验题录和表格工具",
+      "links": [
+        {
+          "label": "绝缘材料电气强度国家标准题录",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=87A13862E96D86E34D814DAC69C161CA",
+          "note": "工频试验方法标准；题中数字为编辑模拟。"
+        },
+        {
+          "label": "全国标准信息公共服务平台 GB/T 1408.1",
+          "href": "https://std.samr.gov.cn/gb/search/gbDetailed?id=ve07BxhzD%2Bg%3D&mode=p",
+          "note": "GB/T 1408.1-2016，方法标准，2023 年复审继续有效。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "限制数值、范围与允许状态。"
+        },
+        {
+          "label": "O*NET 电气工程师任务",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "美国职业任务旁证，不用于大陆准入和工资。"
+        },
+        {
+          "label": "O*NET 材料科学研究人员任务",
+          "href": "https://www.onetonline.org/link/summary/19-2032.00#Tasks",
+          "note": "美国职业任务旁证，不用于大陆准入和工资。"
+        },
+        {
+          "label": "CNAS 实验室认可申请指引",
+          "href": "https://www.cnas.org.cn/zxfwpt/zxbl/sysxgjg/art/2024/art_487dd0f0af764f3dac589d673e451de4.html",
+          "note": "认可条件六、七，授权签字人和量值溯源。限申请认可的组织与活动。"
+        },
+        {
+          "label": "测量不确定度评定和表示国家标准",
+          "href": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D8230BD3A7E05397BE0A0AB82A",
+          "note": "GB/T 27418-2017 标准信息与适用对象。"
+        }
+      ]
+    }
+  ]
+}

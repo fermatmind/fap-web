@@ -1,0 +1,649 @@
+{
+  "pairId": "craft-artists-vs-jewelers-and-precious-stone-and-metal-workers",
+  "locale": "zh",
+  "title": "工艺艺术家 vs 珠宝首饰及贵金属加工人员：胸针好看了，谁确认能交付？",
+  "shortTitle": "工艺艺术家 vs 珠宝首饰及贵金属加工人员",
+  "description": "比较工艺原型与首饰加工在小样、镶嵌工单、称重和质检上的责任，用同一件胸针练习交接。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "胸针正面已经选好了，手里却只有一张写着“足金”的标签，报告还对不上样号。工艺艺术家交设计意图和实物小样，珠宝首饰及贵金属加工人员按工单交加工件、称重和验收记录。",
+    "roleA": {
+      "badgeTitle": "工艺艺术家",
+      "riasecLabel": "霍兰德 ARE",
+      "aliases": "可从文创工坊、手工艺工作室及工艺品制作岗位找原型、材料试验和展售交件。",
+      "keywords": "材料样片 · 款式小样 · 饰面与委托"
+    },
+    "roleB": {
+      "badgeTitle": "珠宝首饰及贵金属加工人员",
+      "riasecLabel": "霍兰德 RAC",
+      "aliases": "可搜首饰样板制作师、贵金属首饰制作工或镶嵌加工，另核维修与质检分工。",
+      "keywords": "样板 · 镶嵌工单 · 批次与质检记录"
+    },
+    "interviewBoundaryTitle": "问清你亲手交的第一件成果",
+    "interviewBoundaryQuestions": [
+      "工坊要我按来样做成品，还是从材料样片开始提款式？留样与客户改稿由谁确认？",
+      "样板变更后，我负责款式尺寸、镶口、称重还是质检记录？检测与对外放行交给谁？"
+    ],
+    "riasecBoundaryNote": "本站兴趣向量前三，工艺艺术家为艺术、现实、企业，写作 ARE，另存兴趣简码 AR。加工人员为现实、艺术、常规，写作 RAC，与另存简码一致。兴趣可用来选练习，实物制作、质量责任和资格另看工作证据。"
+  },
+  "topology": {
+    "title": "同一件胸针怎样从小样走到验收",
+    "summary": "工艺方给原样编号、正面方向与表面质感要求。加工方回同编号的工单、背面限制、称重和待核报告。两边各自确认可负责的内容，再由质量人员核对外资料。",
+    "ariaLabel": "工艺小样和首饰工单交接流程",
+    "leftZoneTitle": "材料到款式留样",
+    "leftSteps": [
+      {
+        "title": "试样片",
+        "detail": "对照质感、色调和结构构思。"
+      },
+      {
+        "title": "定正面",
+        "detail": "记图案方向、展陈或佩戴用途。"
+      },
+      {
+        "title": "交外观约束",
+        "detail": "附编号、材质说明及可改范围。"
+      }
+    ],
+    "centerZoneTitle": "胸针同编号样件",
+    "upperBridge": {
+      "title": "工艺方给加工方",
+      "line1": "发样件、照片与款式批准状态",
+      "line2": "约定哪些纹理和方向要保留"
+    },
+    "lowerBridge": {
+      "title": "加工方回工艺方",
+      "line1": "发工单、质量缺口和待审方案",
+      "line2": "同号附称重、尺寸和报告状态"
+    },
+    "rightZoneTitle": "工单到验收记录",
+    "rightSteps": [
+      {
+        "title": "对工单",
+        "detail": "核尺寸、代表样、批次与材料标签。"
+      },
+      {
+        "title": "记验收",
+        "detail": "分开外观尺寸、称重和材质证据。"
+      },
+      {
+        "title": "转质检",
+        "detail": "保留差异，按权限确认和交收。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八项工作对照",
+    "summary": "两岗都可能做独件。选工艺方向看是否要解释材料与造型，选加工方向看是否要按工单做到可验收。定制、维修和批量订单在交件与返工上又不同。",
+    "roleAColumn": "工艺艺术家",
+    "roleBColumn": "珠宝首饰及贵金属加工人员",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起其余三行",
+    "rows": [
+      {
+        "id": "outputs",
+        "dimension": "核心交付",
+        "roleA": "交材料样片、款式小样、工序或饰面说明。展售、纪念品或定制委托还要说明完成效果、允许差异和包装条件，让接手人知道什么必须保留。",
+        "roleB": "交样板、加工或维修工单、镶嵌与返修记录，补产品编号、批次、称重及验收结果。报价或标签有疑义时保留来样资料交质量人员复查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "看材料样片、比例草图、表面质感和照片，随作品建立样号。做饰件时可用纸模板和对照样，其他材质项目再按岗位核实际设备。",
+        "roleB": "用图样、放大观察工具、卡尺与电子秤对照工单。三维样板岗位可用 Rhino 或 JewelCAD 表达尺寸。实物结果回量测、工单和相应的报告。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "工坊可能要反复试材质、改色，也可能兼顾接单、包装和交货。看重独立创作的人要核有多少任务按来样重做，返工料由哪方承担。",
+        "roleB": "精细操作要长时间集中注意力，镶嵌、样板与质检岗位各有工位安排。出货前的返查和返修会占工时，面试核坐姿、照明、防护及返工计件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主和订单节奏",
+        "roleA": "工作室、文创企业和独立委托都可做材料与造型开发。展出品随展期，定作品要经过确认和交付，批量后的复做与补货按合同约定。",
+        "roleB": "看首饰生产企业、定制与维修作业点。独件按来样和状态确认，批量还有首件、过程检查和出货复核。入职核当前岗位跟哪一段。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "交接与对外责任",
+        "roleA": "工艺员可提造型和饰面方案并留存样件，来料标称需写进记录并注明证据。客户外观确认与材料成色是两项不同的验收。",
+        "roleB": "加工人员按工单记尺寸与称重。质量岗位核成品与记录，检测机构按资质范围出适用报告，对外标识及交付按单位职责与标准核准。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗条件",
+        "roleA": "工坊技能可以用作品、材料对照和失败件说明。若应聘还包含展售或教学，要另核作品、客户和机构安排，别把获奖当成入职凭据。",
+        "roleB": "公开样板岗位有中专及以上、相关经历样本，也有大专质检样本。首饰设计与制作专业可提供训练，实际招聘仍要核产品、工种与经历。",
+        "defaultVisible": false
+      },
+      {
+        "id": "failures",
+        "dimension": "返工先查什么",
+        "roleA": "正面花纹偏位时，先追照片方向、表面样片和已认可的款式版本。保留原样与返样，对照哪种改动超出原来的委托要求。",
+        "roleB": "称重、印记或报告对不上时，追回样品、批次和检查记录。光泽或重量接近都无法验证贵金属纯度，不能顺手改标签。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "相邻方向的成长",
+        "roleA": "从材料试验和单件留样走到小批委托、展示或配合首饰工作室开发款式。能把配色、体量和表面变化翻成可记录的约束。",
+        "roleB": "从样板、镶嵌或返修走到能做工序复核，也可转三维样稿或首件质检。若要去检测方向，另补对应的评价、机构和质量职责。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "样品 J14 的款式可评，标签还得回查",
+    "summary": "纸面模拟。纪念胸针 J14 有款式图 D2、工单 W2 和一页检测报告。工艺组与加工组共用样号，分别向项目负责人和质量负责人交材料。",
+    "triggerLabel": "样件交接发现的问题：",
+    "triggerBody": "来样标签写“足金”，但报告样号不同。与此同时，正面图案已有方向要求。可以继续研判外观方案，但加工组应把错号报告从这件样品的验收依据中移开。",
+    "triggerCaveat": "标签、重量与照片各自说明不同事实。重量能提示工单差异，不能用来倒推材质成色。外观评审的批准只覆盖该次审样。",
+    "rows": [
+      {
+        "stage": "交款式确认与限制",
+        "roleLabel": "工艺组",
+        "tone": "roleA",
+        "verifiedFacts": "交 J14 的 D2、正面照片和图案方向，注明可讨论的背面范围。",
+        "openGaps": "来样标签所示材质尚未得到对应报告支持。",
+        "actionAndApproval": "获授权的工艺员标清候选方案，项目负责人批准内部外观评审。工艺员将 D2 与保留项随 J14 交加工组。"
+      },
+      {
+        "stage": "回工单及报告差异",
+        "roleLabel": "加工组",
+        "tone": "roleB",
+        "verifiedFacts": "回 W2 的样号、批次、称重差及报告不匹配记录。",
+        "openGaps": "待查适用于 J14 的材料、纯度和宝石名称依据。",
+        "actionAndApproval": "获授权的加工经办记录差异，交质检回查。质量负责人只在文件、实物和身份匹配且证据齐备时批准对外交付。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什么条件下可以关闭待核项",
+    "recoveryAcceptanceCriteria": "版本要能追到同号样件，报告可核出具方、适用对象及项目。再按实际执行标准核材料名称、印记与标签，确认尺寸和外观均已验收，保留质量负责人的放行记录。",
+    "defenseLayerNote": "样件可以保留为内部款式参考。开展复制、对外宣传或销售，分别按已确认的授权与质量状态办理。"
+  },
+  "payAndCerts": {
+    "title": "把技术能力、岗位待遇和检测权限分开",
+    "summary": "工艺接单要核材料承担与验收。首饰加工的用工方式要核样板、正常制作、返修和质检各计什么，材料价值与个人报酬分别算。",
+    "salaryHeading": "全国制造业参考没有两岗分别的数",
+    "salaryBody": "国家统计局2025年表7，全国规上企业制造业专业技术人员税前年均151,997元。同期同市场同单位，同一行业且同一人员类别仅一个均数，没有两套岗位数可相减。\n\n受雇可能按固定月薪、合格件数或样板绩效计酬，固浮比看书面条件。委托工艺小样另列材料、加工工时和尾款。首饰厂的返修、报废和贵重来料责任要拆开约定。\n\n同城同级先比保证发薪月数和试用待遇，把绩效、加班、社保公积金和住宿另列。再算退件返修的实际工时。独立接单用到账款扣自担材料和耗费，按全部工时折算。",
+    "certs": [
+      {
+        "name": "工艺美术系列职称",
+        "officialScope": "国家指导意见设置工艺美术员至正高级工艺美术师，属专业技术评价。所在地的申报条件决定可用材料和业绩要求。",
+        "workplaceBoundary": "可用于人才评价和单位聘用。获奖、职称和作品经历可以说明从业积累，个人加工、质检及对外放行依岗位和制度。",
+        "verificationTips": "核当年受理范围、专业及作品实绩。作品集说明自己做过哪段工序、哪里有验收记录。",
+        "officialLinks": [
+          {
+            "label": "工艺美术专业人员职称制度改革指导意见",
+            "href": "https://chinajob.mohrss.gov.cn/h5/c/2021-03-16/295752.shtml"
+          }
+        ]
+      },
+      {
+        "name": "贵金属首饰制作工职业技能评价",
+        "officialScope": "2025年颁布的贵金属首饰制作工试行国家职业标准设五个技能等级，涵盖手工制作、机制和三维建模等工种。",
+        "workplaceBoundary": "可作技能评价和用工参考。样板、镶嵌与返修按雇主分工，检测报告还需相应资质和授权。",
+        "verificationTips": "先找实际工种、评定机构和当期等级。再让雇主说明入职是跟做样板、协助加工还是承担单独验收。",
+        "officialLinks": [
+          {
+            "label": "人社部贵金属首饰制作工国家职业标准",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202510/W020251016555614991274.pdf"
+          }
+        ]
+      },
+      {
+        "name": "首饰设计师职业标准与技能等级",
+        "officialScope": "首饰设计师有独立国家职业标准。国家珠宝玉石首饰检验集团的增项备案限公告所列职业与等级。",
+        "workplaceBoundary": "可支持相应设计技能评价。制作工另有标准，产品检验和报告权限也须单独核。学校列出的相关证书属于培养面向。",
+        "verificationTips": "查备案机构、认定等级和成本。若岗位写“设计兼样板”，要求对方说清作品、现场操作和质量职责。",
+        "officialLinks": [
+          {
+            "label": "人社部与自然资源部首饰设计师标准通知",
+            "href": "https://www.baiyinqu.gov.cn/XZJDBMDW/bmdw/byqfzhggj/byqrlzyhshbzj/fdzdgknr/zcpd/art/2026/art_be13867fc0664bae955b40014f178b17.html"
+          },
+          {
+            "label": "技能人才评价工作网首饰设计师备案公告",
+            "href": "https://www.osta.org.cn/zcwj/2026-44.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "对照岗位问三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "返工",
+        "question": "退件返修算工时还是从合格件数扣，贵重材料由谁登记？"
+      },
+      {
+        "label": "薪档",
+        "question": "独立做样、跟完委托或承担质量复核能否纳入定级？"
+      },
+      {
+        "label": "交付",
+        "question": "需要客户确认时谁拿原样，检测报告和标签由谁复核？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周任选一轨",
+    "title": "用纸面作品练原型与工单思维",
+    "summary": "只用纸、彩笔、普通纸板与合成资料。工艺轨有公开作品和工坊参照，首饰轨用教育部专业标准及监管资料作字段参考。所有样签均标模拟。",
+    "tracks": [
+      {
+        "id": "craft",
+        "title": "工艺样件记录",
+        "badge": "材料、留样和交付",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "画一张材料样片选择卡。用纸描画三种肌理，写明适合的展示用途和各自局限。验收时能按图号找到说明。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "用纸贴完成两版同形胸针正面。记录哪一处允许变化，哪一处方向固定。验收时把两张图换位，别人仍能指出差异。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一页合成定制交付计划。试做、复核、包装分别列预计耗时和返工空间。验收时能用自己的底稿复算一个委托价格。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "做一套样件交接卡。给同伴原样编号、可用照片和修改边界。验收时能找回原设计，并说明哪些资料只限内审。"
+          }
+        ]
+      },
+      {
+        "id": "bench",
+        "title": "首饰样板与质检资料",
+        "badge": "工单、称重与报告",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "画纸面正背视图并编样号。给合成样板标出方向、关键尺寸和不确定处。验收时同伴能从图上定位两处复核对象。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "做三条模拟称重记录。并列含配件总重、工单参考重和测量记录，不从误差猜成色。验收时能复算每件差额并注明单位。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做合成标签与报告对照表。参考监管消费提示的字段，标出一处错样号和一处证据缺失。验收时另一人能从原表指出失败原因。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一份纸面验收准备包。串起图样、工单、修订和报告索引。验收时任取两项能从结论倒查来源并指出签收职责。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分开核技能和工作条件",
+    "summary": "一栏核能不能交成果，一栏核是否愿意接受工作节奏。各记一项，可带进面试。",
+    "skillsHeading": "哪项能力能从作品看出来",
+    "skillsOptions": [
+      {
+        "id": "material",
+        "track": "roleA",
+        "label": "解释样片的选择",
+        "summary": "能用两个对照样说明颜色、肌理、轮廓和成件效果。",
+        "interviewQuestions": [
+          "同款可容许哪类手工差异，工作室有无留样？"
+        ]
+      },
+      {
+        "id": "sample",
+        "track": "roleA",
+        "label": "让原型可回查",
+        "summary": "能将正背视图、实物样号、工序记录和变更放在一起。",
+        "interviewQuestions": [
+          "改外观后，是保留实物还是保存多角度照片和变更记录？"
+        ]
+      },
+      {
+        "id": "order",
+        "track": "roleB",
+        "label": "看懂工单与款式图",
+        "summary": "能根据样号核版本、批次、尺寸和待确认项。",
+        "interviewQuestions": [
+          "从首件到批量，谁确认图样与工单是一套？"
+        ]
+      },
+      {
+        "id": "quality",
+        "track": "roleB",
+        "label": "分清称重和纯度证据",
+        "summary": "能记录重量差、识别错号报告，并说明下一步找谁。",
+        "interviewQuestions": [
+          "标签信息有误时，制作、质检和复核团队怎样交接？"
+        ]
+      }
+    ],
+    "conditionsHeading": "哪项条件可以长期接受",
+    "conditionsOptions": [
+      {
+        "id": "repeat",
+        "track": "roleA",
+        "label": "接受返样和复做",
+        "summary": "能为材料差异留复查时间，核坏件、备料及工位负担。",
+        "interviewQuestions": [
+          "接单时由谁估当天能做多少，废样怎么算？"
+        ]
+      },
+      {
+        "id": "clients",
+        "track": "roleA",
+        "label": "接受委托期与回款沟通",
+        "summary": "愿意对外解释验收和交期变化，按订单安排工作。",
+        "interviewQuestions": [
+          "改稿超出约定时，要先写哪份确认和报价？"
+        ]
+      },
+      {
+        "id": "precision",
+        "track": "roleB",
+        "label": "接受长时间精细核对",
+        "summary": "能把持续观察、重复精细动作和休息安排考虑进去。",
+        "interviewQuestions": [
+          "日常怎样安排工位轮换、照明与操作防护？"
+        ]
+      },
+      {
+        "id": "deliver",
+        "track": "roleB",
+        "label": "接受交货前退回复查",
+        "summary": "面对错号、尺寸疑点能说明原因，按现场流程返查。",
+        "interviewQuestions": [
+          "近期有件返查工单时，如何计时和计件，谁决定重做？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "第一件能独立交的样件或工单由谁复核？"
+    ],
+    "crossTrackNote": "两边都感兴趣时，用同一件纸面作品比较。注意自己更愿意重做饰面，还是愿意逐项追工单和证据。",
+    "offlinePrintHint": "记录一项技能证据和一条需要问雇主的工作条件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟任选一轨，给胸针 J14 写复核便签",
+    "summary": "只用纸笔。按同一编号任选外观或记录复核，列出可继续和仍待核的部分。图、标签、重量、报告与权限均为模拟。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开行业原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "离线题面：",
+    "factSummary": "胸针 J14。款式图 D2 规定正面枝尖朝右上。候选照片甲朝左上，乙朝右上，两张均可读，其他外观条件相同。\n\n工单 W2 为批次 L2，含全部配件的参考总重五点八克，来样同口径称重六点二克，未给容差。来样标签写足金，附件报告只覆盖 L2 批次的 J41 单件。J14 的材质与纯度待核。\n\n获授权工艺员交款式便签，加工记录员交差异便签。项目负责人只批内部外观评审。质量负责人待 J14 的证据齐备才可批对外交付。",
+    "publicLinks": [
+      {
+        "label": "市场监管总局贵金属首饰消费提示",
+        "href": "https://www.samr.gov.cn/xw/sj/art/2025/art_4d5688e376de4085b4214ddc375462a3.html",
+        "note": "对照印记、重量与报告身份。"
+      },
+      {
+        "label": "现行贵金属纯度及命名标准登记",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=160D097531C48C91014D54AEA0D0671A",
+        "note": "看标准名称和编号。算式只用题面。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨 · 写款式对照便签",
+      "instruction": "按 D2 判断甲乙，写明选哪张、理由与可用范围，交给加工方。带上工单、报告差异、待核项和权限。"
+    },
+    "taskB": {
+      "title": "B轨 · 写工单复查便签",
+      "instruction": "算来样总重减参考总重，写单位与能否判验收。列材料、报告和外观方向记录，说明找谁回查并写清权限。"
+    },
+    "rubricTitle": "展开自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨。共用两项和本轨两项都满足即通过。",
+    "rubricItems": [
+      "共用：绑定 J14、D2、W2。J41 报告即使同批也不用于 J14，保留材质与纯度待核。",
+      "共用：列本轨经办人，项目负责人只批内审，质量负责人待证据齐才批对外交付。",
+      "A轨：甲朝左上不符，乙朝右上符合 D2。",
+      "A轨：乙只作内部外观参考，方向要求随便签交加工方。",
+      "B轨：六点二减五点八多零点四克，无容差，无法据此判重量验收。",
+      "B轨：记录枝尖朝右上，将报告错号和待核证据交质检回查。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "J14 对 D2 和 W2。甲枝尖朝左上，乙朝右上符合图样，可作内审参考。获授权工艺员把乙及方向要求交加工方，只记录外观，原标签照录。报告只覆盖同批 J41，不能支持 J14，材质、纯度待核。项目负责人只批内审，质量负责人待证据齐才批对外交付。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "J14 对 D2 和 W2，枝尖应朝右上。总重六点二减五点八，多零点四克，容差未给，不能判重量验收。同批 J41 的报告不用于本件。足金只是来样标称，获授权加工记录员交质检回查材质和纯度。项目负责人只批内审，质量负责人待证据齐才批对外交付。"
+  },
+  "tools": {
+    "title": "按当前要做的决定选工具",
+    "summary": "探索兴趣、核工作条件、另比一组职业或整理面试问题，各有入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "看兴趣",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "看自己更想多试材料、实物制作还是精细复核等职业活动。",
+        "purposeHint": "对行业有兴趣，但没决定走哪条路。",
+        "ctaLabel": "查看兴趣方向",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作偏好",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "梳理对工作活动、工作方式和条件的偏好，例如独立接单或跟组复核。",
+        "purposeHint": "方向明确，仍在筛岗位环境。",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换一组职业",
+        "meta": "双岗对照",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "手动放入两种新职业，继续对照任务、工作环境和交件。",
+        "purposeHint": "已有另一组人选要比较。",
+        "ctaLabel": "打开双岗对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "记面试问题",
+        "meta": "行动记录",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "把作品、试做疑点和一个要问的工位条件记下来。",
+        "purposeHint": "准备投递或联系从业者。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "工艺艺术家职业档案",
+        "href": "/zh/career/jobs/craft-artists"
+      },
+      {
+        "label": "珠宝首饰及贵金属加工人员职业档案",
+        "href": "/zh/career/jobs/jewelers-and-precious-stone-and-metal-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "会做手工作品，可以直接去珠宝工位吗？",
+      "answer": "可先找样板助理或有带教的加工岗。用作品说明你会控制轮廓和表面，再补一份按尺寸、样号、批次和验收留痕的纸面交件。资深样板岗位可能要求相当的实操经历。\n\n如果更关心材料变化怎样影响作品，先找有原型开发的工坊。如果更喜欢把稳定结果交给下一工序，再找样板、镶嵌或维修。"
+    },
+    {
+      "id": "materials",
+      "question": "标签写足金，能用称重或照片证明成色吗？",
+      "answer": "不能。称重记录只说明同一称量口径下的质量，照片用于回查样式和实物身份。纯度和宝石名称要查适用标准、报告项目与检测机构资质范围。\n\n同批不代表一张报告一定覆盖所有件。先看报告的对象、批次、图片和适用范围。对不上时先保留差异，交质检确认补证办法。"
+    },
+    {
+      "id": "versions",
+      "question": "贵金属和宝石名称要查哪些版本？",
+      "answer": "截至2026年12月，贵金属首饰核 GB 11887—2012 及第1号修改单。GB 11887—2026 已发布，实施日为2027年11月1日。珠宝玉石名称另查现行 GB/T 16552—2017。\n\n制作数据、标签文案和检测结果分别留日期及适用版本。换标准时先核实施日和适用要求，再由受权人员改标。"
+    },
+    {
+      "id": "pay",
+      "question": "加工计件价看起来高，怎么和工坊工资比较？",
+      "answer": "先看底薪、合格件计价、样板奖和返修怎么算，固浮比以书面录用条件为准。工坊项目另外算材料、包装、返工和验收尾款。工单上贵金属的价值与个人加工报酬分开。\n\n核独立样板、修复或质检复核是否进入定级。若只重复低附加值工序，查能否接触读图和验收。同城同级把保证年收入、奖金条件、社保公积金、加班和返修时间对齐。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年 Rhino 的厚度显示能代替样板质检吗？",
+      "answer": "不能替代。Rhino 8 的 ThicknessAnalysis 可用颜色显示模型实体的厚度范围，供团队在改样前复核模型。它也不用于测量两个独立曲面之间的距离。\n\n电子表格也可辅助比对样号、重量和缺项。工艺人员仍要看实物质感，加工和质检人员仍要核实物尺寸、工单和报告，模型无法确认成色或批准出货。"
+    },
+    {
+      "id": "credentials",
+      "question": "首饰设计师、制作工和检测岗位证书怎么选？",
+      "answer": "按目标任务分别查。要做图样和原型方案，看首饰设计技能评价和作品；要接制作和返修，看贵金属首饰制作工等相应工种。检测、质检和签发报告也需分别核岗位和机构条件。\n\n教学标准列出的专业方向适合用来选训练。评价报名、单位用人和报告签发仍走各自要求。"
+    },
+    {
+      "id": "repair",
+      "question": "定制或维修一件首饰，和批量加工有什么不同？",
+      "answer": "定制和维修先按单件记录来样状态、已有损伤、客户接受的改动和交付标准。批量更强调样板版本、批次记录及首件到出货的同口径复核。\n\n岗位是否兼顾接单、样板和售后逐岗查。让面试官展示一张脱敏工单，看能否从正面图追到背面要求和验收人。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "工艺创作、样板与质检的工作样本",
+      "links": [
+        {
+          "label": "O*NET 工艺艺术家任务",
+          "href": "https://www.onetonline.org/link/summary/27-1012.00#Tasks",
+          "note": "27-1012.00，Tasks 与工作活动，核独件制作、材料和作品交付背景。"
+        },
+        {
+          "label": "O*NET 珠宝首饰及贵金属加工人员任务",
+          "href": "https://www.onetonline.org/link/summary/51-9071.00#Tasks",
+          "note": "51-9071.00，Tasks，核首饰制作及维修背景。"
+        },
+        {
+          "label": "深圳罗湖区商务局原创珠宝企业调研",
+          "href": "https://www.sz.gov.cn/szzt2010/yhyshj/yszx/content/mpost_12915829.html",
+          "note": "2026年7月，具名企业同时涉及设计和生产加工，提供合岗环境的企业样本。"
+        },
+        {
+          "label": "玉溪市政府公开的滇绣工作室案例",
+          "href": "https://www.yuxi.gov.cn/yxs/xqymx/20251203/1637329.html",
+          "note": "2025年12月，核独立工坊创作、订制以及交货结算。"
+        },
+        {
+          "label": "深圳市伊比饰品首饰样板制作师招聘",
+          "href": "https://www.zhaopin.com/jobdetail/CC269237510J40833038005.htm",
+          "note": "雇主发布职位描述，定位尺寸、样板、软件、学历与经历。"
+        },
+        {
+          "label": "山东梦金园珠宝首饰质检招聘",
+          "href": "https://www.zhaopin.com/jobdetail/CC205969010J40816520801.htm",
+          "note": "雇主发布职位描述，定位外观、结构、镶嵌及批量出货质量分工。"
+        },
+        {
+          "label": "山东工艺美术学院珠宝企业招聘宣讲记录",
+          "href": "https://xdsgy.sdada.edu.cn/info.jsp?urltype=news.NewsContentUrl&wbnewsid=3742&wbtreeid=1024",
+          "note": "2026年5月，手工珠宝、工艺品和招聘实操经历样本。"
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "title": "现行纯度、命名与报告核对",
+      "links": [
+        {
+          "label": "国家标准公开平台 GB 11887—2012",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=160D097531C48C91014D54AEA0D0671A",
+          "note": "现行标准名称、状态与第1号修改单信息。"
+        },
+        {
+          "label": "国家标准委第1号修改单公告",
+          "href": "https://std.sacinfo.org.cn/gnoc/queryInfo?id=FB76F847163D70DC2028DA6DA8F5BB16",
+          "note": "2015年第5号公告，修改单自2016年5月4日起实施。"
+        },
+        {
+          "label": "全国标准信息平台 GB 11887—2026",
+          "href": "https://std.samr.gov.cn/gb/search/gbDetailed?id=5F461ACE4E5B57B1E06397BE0A0A3C7C",
+          "note": "2026年10月30日发布，2027年11月1日实施，届时全部代替旧版。"
+        },
+        {
+          "label": "国家标准公开平台《珠宝玉石 名称》",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=18FFB042811998A0309E05CF452B2438",
+          "note": "GB/T 16552—2017，标准名称、状态和实施日。"
+        },
+        {
+          "label": "市场监管总局珠宝贵金属首饰消费提示",
+          "href": "https://www.samr.gov.cn/xw/sj/art/2025/art_4d5688e376de4085b4214ddc375462a3.html",
+          "note": "2025年3月，核对报告、印记、标准命名和克重销售条件。"
+        },
+        {
+          "label": "上海市市场监管局金银饰品消费提示",
+          "href": "https://www.shanghai.gov.cn/nw17239/20260310/53465a904eaa421a97055b0a0816638b.html",
+          "note": "2026年3月，定位现行标准及第1号修改单所涉及的材料、纯度与印记说明。"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "制作、设计与工艺职称",
+      "links": [
+        {
+          "label": "人社部、工信部工艺美术职称改革指导意见",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2021-03-16/295752.shtml",
+          "note": "人社部发〔2021〕15号，职称等级和评价标准。"
+        },
+        {
+          "label": "人社部贵金属首饰制作工试行国家职业标准",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202510/W020251016555614991274.pdf",
+          "note": "2025年版，说明和职业概况，核6-09-03-15、五个技能等级与不同工种。"
+        },
+        {
+          "label": "首饰设计师国家职业标准通知",
+          "href": "https://www.baiyinqu.gov.cn/XZJDBMDW/bmdw/byqfzhggj/byqrlzyhshbzj/fdzdgknr/zcpd/art/2026/art_be13867fc0664bae955b40014f178b17.html",
+          "note": "人社厅发〔2025〕55号，白银区政府转载，核设计职业的独立评价。"
+        },
+        {
+          "label": "技能人才评价工作网首饰设计师增项备案",
+          "href": "https://www.osta.org.cn/zcwj/2026-44.html",
+          "note": "中就培函〔2026〕44号，仅备案公告明列的机构、工种和等级。"
+        },
+        {
+          "label": "教育部《首饰设计与制作专业教学标准》",
+          "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/zyjyzyjxbz_zz/zz_whysdl/whysdl_yssjl/202502/P020250207457813773536.pdf#page=1",
+          "note": "中等职业教育首饰设计与制作（750108），首页职业面向与证书列。"
+        }
+      ]
+    },
+    {
+      "id": "tools-pay",
+      "title": "软件边界与工资统计",
+      "links": [
+        {
+          "label": "McNeel Rhino 8 厚度分析官方帮助",
+          "href": "https://docs.mcneel.com/rhino/8/help/en-us/commands/thicknessanalysis.htm",
+          "note": "ThicknessAnalysis 适用实体模型，颜色与距离区间的说明。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7制造业行专业技术人员列，统计范围和工资总额定义见附注。"
+        }
+      ]
+    }
+  ]
+}

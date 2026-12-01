@@ -1,0 +1,662 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-validation-engineers",
+  "locale": "zh",
+  "title": "电子工程师 vs 验证工程师：常温复测过了，报告能写到哪一种工况？",
+  "shortTitle": "电子工程师 vs 验证工程师",
+  "description": "对照电子研发复测与独立产品验证，按设计、环境条件、验证报告及认证权限选择方向。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一块记录板换了物料，设计组的常温复测写通过，验证计划还有另一种环境的检查。电子工程师要找改版牵动了哪里、现有数据能解释什么，验证工程师要把计划、样品和判据逐条核对。愿意从器件和电路解释性能，先看电子；愿意从数据追证据、为报告的覆盖范围负责，先看验证。产品审批、对外证明与设计结论各由有权人处理。",
+    "roleA": {
+      "badgeTitle": "电子工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "硬件工程师、电子研发工程师",
+      "keywords": "原理图、器件、接口"
+    },
+    "roleB": {
+      "badgeTitle": "验证工程师",
+      "riasecLabel": "霍兰德 ICR",
+      "aliases": "产品验证工程师、系统测试工程师、可靠性验证",
+      "keywords": "测试判据、配置、证据"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "硬件岗位需要承担原理图、物料和选型，还是按已有测试方案跑板？哪一类变更我可以独立提？",
+      "验证岗位能设计判据和检查条件吗？是内部受控报告还是对外出具证明性数据？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "从电路变更到一张覆盖表",
+    "summary": "设计的读数要先可追到板样和条件，验证才知道能填哪一格。相同的结果也需要对应实际计划。",
+    "ariaLabel": "电子工程师与验证工程师职责流程",
+    "leftZoneTitle": "电子工程师",
+    "leftSteps": [
+      {
+        "title": "查物料",
+        "detail": "核当前元器件和板样版"
+      },
+      {
+        "title": "找读数",
+        "detail": "定位测试环境与方法"
+      },
+      {
+        "title": "留意见",
+        "detail": "写清支持范围与缺项"
+      }
+    ],
+    "centerZoneTitle": "同一块板样",
+    "upperBridge": {
+      "title": "设计交复测",
+      "line1": "定位原理图和器件变更",
+      "line2": "说明哪种条件已查"
+    },
+    "lowerBridge": {
+      "title": "验证交覆盖",
+      "line1": "锁判据和原始记录",
+      "line2": "列不足与审批路线"
+    },
+    "rightZoneTitle": "验证工程师",
+    "rightSteps": [
+      {
+        "title": "锁计划",
+        "detail": "查批准方案所需环境"
+      },
+      {
+        "title": "查样品",
+        "detail": "从编号追证据是否可比"
+      },
+      {
+        "title": "走审批",
+        "detail": "列缺项不夸大覆盖范围"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看复测与受控验证",
+    "summary": "同一次实验可以给两个团队信息。重点看电子岗手里的设计问题、验证岗手里的验收判据，以及复测当时所用的真实样品配置。",
+    "roleAColumn": "电子工程师",
+    "roleBColumn": "验证工程师",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付物",
+        "roleA": "原理图、物料清单、样品编号、改料影响和复测说明。交变更原因和波形或读数时，说明配置、环境与适用性，便于他人判断新证据。",
+        "roleB": "需求追溯矩阵、受控验证计划、样品配置、原始记录、验证判据、偏差单和报告。报告列出环境条件、数据出处、覆盖率和未覆盖范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具和材料",
+        "roleA": "用电子设计软件和器件规格书定下电路条件。按单位安排做样机复测，保留结果、设备配置或环境来源，供别组对照。",
+        "roleB": "用需求表、实验室记录系统或缺陷工单核样品及环境，工具能搜异常和串历史；方法依据、校准和签发权限由相应人员核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "回板和器件变更会影响复测时点，研发也要等物流、测试台与配套软件。变更结果可能已经好转，仍需重新形成可审的记录和后续建议。",
+        "roleB": "试验持续时间和样品资源受预约影响，参数或原始记录缺失时可能要返测。核对条件与等签审也占工作时间，编排计划时要计入。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "设计、内部报告和对外许可",
+        "roleA": "工程师起草技术修改和设计复测，按设计审批发布新文件。他可给出风险解释，归入验证或认证时另走相应程序。提交时把设计负责人确认的边界与质量负责人批准的报告范围并排留痕，方便量产和售后的人查。",
+        "roleB": "内部结论由授权者审签。对社会出具证明性报告时核事项、机构资质和能力、授权签字人；产品是否需认证按目录核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "高校公开硬件招聘示例要求电子信息、通信等相关本科及以上，涉及样机、原理图和验证。希望做设计需备电路方案和实际验证材料。",
+        "roleB": "同一雇主系统测试样本列电力电子、电气工程或应用电子类本科及以上，职责包括变更验证、制定测试方案及报告评审。",
+        "defaultVisible": true
+      },
+      {
+        "id": "workplace",
+        "dimension": "雇主和工作周期",
+        "roleA": "电子部件、工业控制和消费电子等制造企业或研发单位设硬件角色。节奏看选型、样机、设计评审和试产。",
+        "roleB": "研发服务、制造和第三方检测均可能出现相邻岗位。主要看项目开发、样品送测和实验室排期，确认实际报告的用途。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "跨岗带什么证据",
+        "roleA": "验证转硬件可带问题定位经验，再补器件评估、原理图和设计更改的因果说明，给出改版做过何种复测。",
+        "roleB": "硬件转验证可带原始记录和试验设计经验，再补判据来源、覆盖率、偏差和复核权限，作品说明旧数据还能证明哪一部分。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "常温证据怎么写进报告",
+    "summary": "研制组交来改料后的读数，验证组还没找到计划要求的另一种环境的对应记录。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "报告草稿称全条件通过，但常温来源可追、低温原始记录缺。当事团队按题设先查样品和报告版次。",
+    "triggerCaveat": "研发负责人核适用板号和物料，验证负责人核试验条件和记录。质量负责人批内部报告，授权文控发布。",
+    "rows": [
+      {
+        "stage": "设计复测",
+        "roleLabel": "电子工程师",
+        "tone": "roleA",
+        "verifiedFacts": "常温数据可查到设计配置。",
+        "openGaps": "缺低温与是否为同一物料记录。",
+        "actionAndApproval": "复核设计变更、把可引用范围写清。"
+      },
+      {
+        "stage": "验证覆盖",
+        "roleLabel": "验证工程师",
+        "tone": "roleB",
+        "verifiedFacts": "验证计划列两个环境。",
+        "openGaps": "一个环境的原始记录未回。",
+        "actionAndApproval": "登记补验及适用范围，发给质量负责人评审。"
+      },
+      {
+        "stage": "批准报告",
+        "roleLabel": "验证工程师",
+        "tone": "roleB",
+        "verifiedFacts": "内部结论可分已证与待证。",
+        "openGaps": "外部证明、产品认证及客户审批。",
+        "actionAndApproval": "内部质量批准，授权文控发，外部许可另走。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "已有试验能追到同板、方法和环境，未覆盖项有名字、有负责人和记录入口，审批后才发相应范围说明。",
+    "defenseLayerNote": "加快出报告不能补缺失证据。若报告用于证明或认证，另查主体、产品范围与实际要求。"
+  },
+  "payAndCerts": {
+    "title": "同一份测试记录，薪酬看设计还是看验证",
+    "summary": "先分清雇主自己的工程研发、第三方检测和外部认证服务。工作考核、排班与签发责任会影响报价。",
+    "salaryHeading": "制造业或科学研究和技术服务业分别参照",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，制造业非私营单位113,594元、私营单位76,055元；科学研究和技术服务业为182,064元、83,560元。均为同期全国人民币元每年，表2与表5各汇总不同单位类型。只有雇主实际属于相应行业时才使用参照，两组岗位差无法由这些均值计算。\n\n电子设计岗可拆固定、改版或量产奖、现场问题支持及差旅。验证岗可能有项目验证、工时、延时与值守津贴、报告或质量绩效。向雇主要书面固浮比例与触发节点，区分报销和实际收入。\n\n同城相近级别把保底月数、试用薪、固定补贴、可能兑现的奖金逐项折到一年。核设计变更、独立写判据和签发材料怎样进入定级，确认等待样品、试验超时和返测责任怎样计工时。",
+    "certs": [
+      {
+        "name": "工程职称",
+        "officialScope": "国家工程技术职称制度按专业评技术能力。",
+        "workplaceBoundary": "产品硬件和验证岗位可按雇主要求核职称，但内部授权及对外签发另查。",
+        "verificationTips": "先问负责的项目、文书审批和团组所需资格。",
+        "officialLinks": [
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+            "note": "人社部发〔2019〕16号，青岛人社转发"
+          }
+        ]
+      },
+      {
+        "name": "CMA 机构资质认定",
+        "officialScope": "市场监管部门按法定事项和机构条件发资质，证书规定能力范围。",
+        "workplaceBoundary": "相关证明性报告需要按范围及授权签发，不能把 CMA 写成个人通用岗位证。",
+        "verificationTips": "核报告用途、机构范围、方法和授权签字人。",
+        "officialLinks": [
+          {
+            "label": "市场监管总局检验检测机构资质认定办事指南",
+            "href": "https://zwfw.samr.gov.cn/eportal/ui?articleKey=f4c3613b3f374795832eb2c19ae39259&columnId=9d6bd9df36f04d339493018644b0631a&pageId=f11b5cdee1bf4930a99a5a43133c4e31",
+            "note": "行政许可依据、实施范围和申报条件"
+          },
+          {
+            "label": "检验检测机构监督管理办法（2025修订）",
+            "href": "https://amr.sz.gov.cn/xxgk/qt/ztlm/jljcrz/zcfg/content/post_12291928.html",
+            "note": "深圳市场监管转载部门规章全文，证据与签发责任"
+          },
+          {
+            "label": "检验检测机构资质认定管理办法（2021修订）",
+            "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=88919",
+            "note": "商务部公开规章全文，机构许可、能力及报告用途"
+          }
+        ]
+      },
+      {
+        "name": "CNAS 和产品强制性认证",
+        "officialScope": "CNAS 对实验室能力认可，强制性产品认证按目录和实施规则。",
+        "workplaceBoundary": "内部试验意见只解释本次证据。外部正式检测、认可和产品认证有不同主体。",
+        "verificationTips": "核报告流向、产品目录、实际规则与签章职责。",
+        "officialLinks": [
+          {
+            "label": "CNAS 检测和校准实验室能力认可准则",
+            "href": "https://www.cnas.org.cn/rkgf/sysrk/jbrkzz/art/2024/art_db59dc4ccd6b43858080beacbd6b0dee.html",
+            "note": "机构的实验室基本认可准则、标准版本及适用领域说明"
+          },
+          {
+            "label": "CNAS 常规检测实验室认可申请",
+            "href": "https://www.cnas.org.cn/zxfwpt/zxbl/sysxgjg/art/2024/art_487dd0f0af764f3dac589d673e451de4.html",
+            "note": "基础要求、证据与适用范围入口"
+          },
+          {
+            "label": "强制性产品认证管理规定",
+            "href": "https://isccc.gov.cn/xxgk1/zcfg_3/bmgz/202507/t20250725_8567.htm",
+            "note": "认证技术机构公开2022修订全文，按适用目录和实施规则核"
+          },
+          {
+            "label": "CNAS-CL01-G001:2024 实验室认可准则应用要求",
+            "href": "https://www.cnas.org.cn/rkgf/sysrk/rkyyzz/art/2024/art_72245f37cbac480697079c8cf78d8b4b.html",
+            "note": "第7.5与7.8节，技术记录及报告结果"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "里程碑",
+        "question": "改版试验、量产批准或报告通过哪个计绩效？"
+      },
+      {
+        "label": "工时",
+        "question": "样品延期、夜间试验及返测如何排班和计薪？"
+      },
+      {
+        "label": "资格",
+        "question": "独立出设计方案或做验证计划怎样定级，签发另有什么条件？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周交一组读数复测记录和验证缺项清单",
+    "summary": "只用模拟板样和虚设工况，不做设备测试。同行阻断错误版本后互相复核，每轨以一次改稿收尾。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电子工程师",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "画一个虚设记录板的功能关系图，给传感、采样、显示各一张卡，写图号、物料和谁确认输入。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "编一组两种配置与数值相同的读数，给环境不同的记录各写一段用途说明，设计结论需注明条件。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "给虚拟板改一项物料，把规格、样品与复测数据按两次修订对照，列正式变更前需要取得的批准。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交设计影响说明和复测申请，让同伴只靠记录追到样品、日期及配置。补齐被指出的证据断点。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "验证工程师",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "按公开的技术记录与报告应用要求做一份模拟验证表，至少给两项测试方法和三种样品环境。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "用标称与另一工况写一组覆盖矩阵，算一次分母和缺测。记录原始编号、哪一条过时和哪一条需要验证。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "把不同结果分为可用、证据不全、条件失配和空白，分别给复验请求、回执和计划状态。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交一份内部验证意见，另写外部证明与产品认证分别须谁核的四条记录，不做实际对外发件。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能栏从一份样机记录核能否追源。条件栏对照回板、试验值守和复核安排。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "component",
+        "track": "roleA",
+        "label": "能定位改料影响",
+        "summary": "写物料及原理图变化。",
+        "interviewQuestions": [
+          "是选料还是只改图？"
+        ]
+      },
+      {
+        "id": "rerun",
+        "track": "roleA",
+        "label": "能明确复测用了什么",
+        "summary": "保留样品、时间和方法。",
+        "interviewQuestions": [
+          "谁能确认复测可引用？"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleB",
+        "label": "能从报告找到原始证据",
+        "summary": "配置与所需环境字段不漏。",
+        "interviewQuestions": [
+          "哪些技术记录要长期保存？"
+        ]
+      },
+      {
+        "id": "ratio",
+        "track": "roleB",
+        "label": "能解释报告覆盖范围",
+        "summary": "给分母、缺项、批准链。",
+        "interviewQuestions": [
+          "可独立设计判据吗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "sample",
+        "track": "roleA",
+        "label": "接受供应和样机延期",
+        "summary": "问项目多条线时如何排优先项。",
+        "interviewQuestions": [
+          "预计一季改版几次？"
+        ]
+      },
+      {
+        "id": "support",
+        "track": "roleA",
+        "label": "愿意做现场问题支持",
+        "summary": "确认技术支持及出差要求。",
+        "interviewQuestions": [
+          "设计支持和量产验证各占多少？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "能适应试验排班",
+        "summary": "查人员值守和等待工时。",
+        "interviewQuestions": [
+          "延时谁接班？"
+        ]
+      },
+      {
+        "id": "sign",
+        "track": "roleB",
+        "label": "能接受反复复核",
+        "summary": "明确产品、内部与外部责任。",
+        "interviewQuestions": [
+          "签发和测试由同人承担吗？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "硬件岗位需要承担原理图、物料和选型，还是按已有测试方案跑板？哪一类变更我可以独立提？",
+      "验证岗位能设计判据和检查条件吗？是内部受控报告还是对外出具证明性数据？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟看一份读数能覆盖几种环境",
+    "summary": "任选一轨，只看虚设资料。CNAS 公开应用要求仅作原始记录与报告背景，题设与任何实际设备或作业无关。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CNAS-CL01-G001:2024 实验室认可准则应用要求",
+        "href": "https://www.cnas.org.cn/rkgf/sysrk/rkyyzz/art/2024/art_72245f37cbac480697079c8cf78d8b4b.html",
+        "note": "第7.5与7.8节，技术记录及报告结果"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周五十四点前交。获批物料清单和验证计划均乙版，计划的常温与低温为两个必测环境。十点常温复测，新板样九读数为四个演练单位，符合该环境不高于五个演练单位的判据。低温没有原始记录。十点半收到称两项都通过的丙版报告，未获批。\n\n模拟流程，研发负责人核乙版样品与器件，验证负责人核低温原始记录和方法；证据齐、配置和版次统一，由质量负责人批内部结论，授权文控发。现场无设备测试；任何对外放行另按适用程序。",
+    "taskA": {
+      "title": "电子轨 · 写复测摘要",
+      "instruction": "写时限、两份乙版、丙稿和常温比较，说明低温缺什么及该找谁。"
+    },
+    "taskB": {
+      "title": "验证轨 · 写覆盖意见",
+      "instruction": "写时限和两版状态，算当前覆盖分数，交明两项待核与批准、授权。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周五十四点前交，两份乙版，十点板样九常温四个演练单位对上限五个，十点半丙报告未批，低温原始记录缺。",
+      "共用：研发核样品物料，验证核低温记录和方法，齐证据、对齐配置版次后质量批、授权文控发。",
+      "A轨：常温仅支持本配置、温度一项。",
+      "A轨：对外放行另按实际程序。",
+      "B轨：当前覆盖一比二，丙稿全通过不成立。",
+      "B轨：批准的内部结论不能当作对外放行。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周五十四点前交，物料清单及计划乙版，十点半丙报告未批。十点板样九常温四演练单位，未超五演练单位，结果仅支持乙版所列板样九本配置的常温必测项。低温原始记录缺。研发核样品和物料，验证核低温记录与方法。齐证据、对齐版次配置，质量批内部结论，授权文控发。对外另办。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周五十四点前交。物料清单与计划乙版，十点半丙报告未批。十点板样九常温四演练单位，小于五演练单位；低温无原始记录，覆盖一比二，丙稿的全通过说法无低温证据。研发核乙样品和物料，验证核低温记录与方法，齐证据、配置和版次统一，质量批、授权文控发，对外另办。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "可先看两岗档案核一份真实工程交付，然后用工作表记住常温、配置与授权三个可在面试核对的条件。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "电子工程师",
+        "href": "/zh/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "验证工程师",
+        "href": "/zh/career/jobs/validation-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "电子研发和验证哪个更容易拿项目奖？",
+      "answer": "用同城同级及实际投入对齐固定薪、样机或验证绩效、出差和延时工时，固浮比以书面条款为准。问是否有独立设计及独立定判据的培养，别把单纯照单记录的工作当同级工程。按试用、保底、是否兑现及工时折算第一年。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能从复测表直接生成合格报告吗？",
+      "answer": "它可查编号、提取缺项和起草对照表。样品身份、环境、设备和判据均须与原始文件核，到正式签发按质量体系和权限。不得把原设备数据放进未授权工具。"
+    },
+    {
+      "id": "scope",
+      "question": "研发自己复测算不算验证？",
+      "answer": "可以作为一条证据，先查样品、配置、所用方法和环境与计划是否一致。完整验证需要见到受控计划、全部所需条件、偏差记录和批准。"
+    },
+    {
+      "id": "cma",
+      "question": "公司已经能做内部验证，还需要 CMA 吗？",
+      "answer": "先问是否向社会出具证明性数据，以及该事项是否依法须认定。内部研发检查、机构资质认定和产品认证分属不同流程，查实际报告用途再判断。"
+    },
+    {
+      "id": "transfer",
+      "question": "从验证转研发最值得展示哪项能力？",
+      "answer": "可带故障复现与追溯经验，再写一份可审阅电路决策，把物料与原理图更改对功能、风险和复测计划的影响讲清楚。"
+    },
+    {
+      "id": "work",
+      "question": "第三方实验室和产品内部验证有何区别？",
+      "answer": "实验室按受理、方法和能力范围核特定委托并留技术记录，内部团队核产品需求与项目质量结论。即便两边使用类似仪器，岗位的报告用途和签发职责也不同。面试可请对方说一份文件最后发到研发、质量、客户还是监管方，再问候选人的审批角色。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "evidence",
+      "title": "研发复测、验证与报告",
+      "links": [
+        {
+          "label": "KiCad 官方原理图手册",
+          "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+          "note": "元器件、引脚及原理图校验"
+        },
+        {
+          "label": "KiCad 官方 PCB 编辑器手册",
+          "href": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html",
+          "note": "版图的规则检查、组件与层管理"
+        },
+        {
+          "label": "古瑞瓦特硬件及系统测试校招",
+          "href": "https://job.hust.edu.cn/extxjh/961788420309677.do",
+          "note": "高校转载雇主系统测试、硬件及学历原文"
+        },
+        {
+          "label": "市场监管总局检验检测机构资质认定办事指南",
+          "href": "https://zwfw.samr.gov.cn/eportal/ui?articleKey=f4c3613b3f374795832eb2c19ae39259&columnId=9d6bd9df36f04d339493018644b0631a&pageId=f11b5cdee1bf4930a99a5a43133c4e31",
+          "note": "行政许可依据、实施范围和申报条件"
+        },
+        {
+          "label": "检验检测机构监督管理办法（2025修订）",
+          "href": "https://amr.sz.gov.cn/xxgk/qt/ztlm/jljcrz/zcfg/content/post_12291928.html",
+          "note": "深圳市场监管转载部门规章全文，证据与签发责任"
+        },
+        {
+          "label": "CNAS 检测和校准实验室能力认可准则",
+          "href": "https://www.cnas.org.cn/rkgf/sysrk/jbrkzz/art/2024/art_db59dc4ccd6b43858080beacbd6b0dee.html",
+          "note": "机构的实验室基本认可准则、标准版本及适用领域说明"
+        },
+        {
+          "label": "国家标准 GB/T 27025—2019",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4B62BB2C0A67DCEAB975CF9A012FCA49",
+          "note": "检测和校准实验室能力的通用要求"
+        },
+        {
+          "label": "CNAS 常规检测实验室认可申请",
+          "href": "https://www.cnas.org.cn/zxfwpt/zxbl/sysxgjg/art/2024/art_487dd0f0af764f3dac589d673e451de4.html",
+          "note": "基础要求、证据与适用范围入口"
+        },
+        {
+          "label": "强制性产品认证管理规定",
+          "href": "https://isccc.gov.cn/xxgk1/zcfg_3/bmgz/202507/t20250725_8567.htm",
+          "note": "认证技术机构公开2022修订全文，按适用目录和实施规则核"
+        },
+        {
+          "label": "市场监管总局调整部分强制性产品认证模式公告",
+          "href": "https://hunan.gov.cn/zqt/zcsd/202601/t20260108_33888644.html",
+          "note": "湖南省门户转载，2025年第57号，目录动态核验实例"
+        },
+        {
+          "label": "CNAS 实验室认可申请书及范围清单",
+          "href": "https://www.cnas.org.cn/rkfw/sys/rkwj/sqcl/art/2024/art_998b540654eb44d2a74a9a060010af5e.html",
+          "note": "各能力范围要求和电磁兼容等领域应用说明"
+        },
+        {
+          "label": "检验检测机构资质认定管理办法（2021修订）",
+          "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=88919",
+          "note": "商务部公开规章全文，机构许可、能力及报告用途"
+        },
+        {
+          "label": "京津冀检验检测机构授权签字人考核管理办法",
+          "href": "https://www.beijing.gov.cn/zhengce/gfxwj/202412/t20241230_3976968.html",
+          "note": "地方规则样本，授权人的能力范围与考核"
+        },
+        {
+          "label": "CNAS-CL01-G001:2024 实验室认可准则应用要求",
+          "href": "https://www.cnas.org.cn/rkgf/sysrk/rkyyzz/art/2024/art_72245f37cbac480697079c8cf78d8b4b.html",
+          "note": "第7.5与7.8节，技术记录及报告结果"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "title": "行业资格、工资及用工",
+      "links": [
+        {
+          "label": "GB/T 6988.1—2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FE198A10F973D18CF8CA9893E1E7C9E",
+          "note": "电气技术文件编制规格"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转发"
+        },
+        {
+          "label": "安康人社2026公开岗位表",
+          "href": "https://rsj.ankang.gov.cn/Content-2899295.html",
+          "note": "自动化电气设计相关本科岗位"
+        },
+        {
+          "label": "蚌埠禹会区2026公开岗位清单",
+          "href": "https://www.yuhui.gov.cn/zfxxgk/public/29601/53287816.html",
+          "note": "电子装备电气工程师本科以上与选型验证"
+        },
+        {
+          "label": "应急管理部等印发现行特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026-06-01施行，目录含电工作业与高处作业"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "培训考核与持证边界"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    }
+  ]
+}

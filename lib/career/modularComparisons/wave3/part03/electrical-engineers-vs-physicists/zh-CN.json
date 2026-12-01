@@ -1,0 +1,660 @@
+{
+  "pairId": "electrical-engineers-vs-physicists",
+  "locale": "zh",
+  "title": "电气工程师 vs 物理学家：读数超差，谁判达标谁查原因",
+  "shortTitle": "电气工程师 vs 物理学家",
+  "description": "从电气验证、物理实验和理论计算看岗位区别、学位条件、薪酬与温漂纸面练习。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "给同一测量模块升温后，屏幕上从十点一跳到十点四。电气工程师会先问它有没有超出产品规定的误差，物理学家会问偏移究竟来自样品还是仪器。一个交设计和可核验收，另一个交对照、误差和结论边界。同样的数据，可以支撑不同的决定。",
+    "roleA": {
+      "badgeTitle": "电气工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "电气研发、仪器性能验证。按设计对象和验收范围核。",
+      "keywords": "原理图、温漂、参考值、设计约束、验证报告"
+    },
+    "roleB": {
+      "badgeTitle": "物理学家",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "物理研究与计算研究。按课题、实验与建模职责区别。",
+      "keywords": "对照组、系统误差、不确定度、电子实验记录本"
+    },
+    "interviewBoundaryTitle": "面试先核两件事",
+    "interviewBoundaryQuestions": [
+      "第一份任务要改电路、定义验收阈值，还是照已有记录出周报？",
+      "若实验数据出现两种解释，谁决定下一轮对照？我能否获取仪器版本和原始数据？"
+    ],
+    "riasecBoundaryNote": "RIC 与 IRC 为费马六维向量前三，能帮助想清实作或研究偏好，胜任、准入和研究评价各按实际条件核。"
+  },
+  "topology": {
+    "title": "同一漂移记录，工程判断和物理解释分别成立",
+    "summary": "先锁参考值、温度和设备版本。工程侧写观测是否超要求，研究侧写当前证据能排除什么，两栏共享输入。",
+    "ariaLabel": "同一漂移记录，工程判断和物理解释分别成立",
+    "leftZoneTitle": "工程侧验要求",
+    "rightZoneTitle": "物理侧检验假设",
+    "centerZoneTitle": "同一测量模块的漂移",
+    "upperBridge": {
+      "title": "工程给",
+      "line1": "验证判据和偏差表",
+      "line2": "何时需要重测或再评审"
+    },
+    "lowerBridge": {
+      "title": "物理给",
+      "line1": "对照、误差与证据范围",
+      "line2": "哪些解释还无法区分"
+    },
+    "leftSteps": [
+      {
+        "title": "锁规格",
+        "detail": "确认使用范围与参考值。"
+      },
+      {
+        "title": "算偏差",
+        "detail": "对照同一单位和判断规则。"
+      },
+      {
+        "title": "交验证状态",
+        "detail": "记录通过、失败或待资料。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "提出假设",
+        "detail": "分样品变化和仪器基线。"
+      },
+      {
+        "title": "找对照",
+        "detail": "要求独立基准与同一测量设置。"
+      },
+      {
+        "title": "留不确定度",
+        "detail": "标哪些分量还没得到。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工程验证与物理研究的八项区别",
+    "summary": "精密仪器、实验硬件、凝聚态实验和计算模型可以相互支撑，但验证产品要求与归因的证据门槛不同。",
+    "roleAColumn": "电气工程师",
+    "roleBColumn": "物理学家",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "每天面对的对象",
+        "roleA": "围绕设备功能、接口、性能和工作环境。测量电子要看偏移、分辨率和读出，工业电气还要看控柜、传感器和现场约束，项目对象决定方法。",
+        "roleB": "围绕现象、模型和可检验的解释。凝聚态研究可问样品属性，理论或计算方向可问模型能否解释原始观测。设备趋势本身还不等于物理机制。",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverable",
+        "dimension": "可验收的产出",
+        "roleA": "交原理图、输入约束、验证报告和异常清单。下游能找到参考值和当前支持的产品工况。若有超差，只能先说在对应条件观察到问题。",
+        "roleB": "交研究问题、实验或计算设计、误差和不确定度分析及可复核结论。对照结果或模型须写来源和假设，以便其他人独立验证。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具和材料",
+        "roleA": "用设计文件、器件规格、读出与数据记录。可借电路仿真先扫参数，后续确认真实版次、工作区间和信号模式。在合格线附近要查单位和边界是否包含。",
+        "roleB": "可用电子实验记录本、分析脚本、拟合、对照材料和不确定度预算。系统误差要看独立比较，重复读数体现某些分量，无法代替全部来源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "ownership",
+        "dimension": "谁核对和批准",
+        "roleA": "工程人员可提交误差和修订方案，由验证负责人复核。适用建设工程才另核执业签章；产品工程使用单位内部评审与发布流程。",
+        "roleB": "研究人员提出假设、对照和数据解释，课题负责人按研究流程审核。同行评审针对研究可信度，产品合不合格由相关项目另判。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "仪器或设备试制可能追交付窗口，设计与联调之间来回。持久返工来自规格不明或原始数据丢失；问清是否需要团队外现场和高峰时段。",
+        "roleB": "实验岗有平台时间和样件约束，理论计算可能长时间建模与修订。负结果也需记录，论文与阶段审查的时间未必可预测，先看导师支持和可用工具。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与项目阶段",
+        "roleA": "仪器设备、工业控制、电子硬件可做控制和信号设计。产品验证和长期维护的边界取决于项目阶段，实际工况确认需跨团队沟通。",
+        "roleB": "高校、研究机构与部分企业研究部门可做实验、理论或计算。选题形成、方法验证和成果报告周期不同，岗位有科研与工程服务之分。",
+        "defaultVisible": false
+      },
+      {
+        "id": "education",
+        "dimension": "学历与转行分水岭",
+        "roleA": "上海新时达面向 2027 届的电气工程样本要求硕士及以上，电气、自动化等相关专业；任务含原理图、联调和验证。该门槛限机械臂和控制柜岗位。",
+        "roleB": "中科院物理所博士后样本覆盖凝聚态和理论等方向，要求获得博士学位，获学位一般不超过三年，并接受全职安排。企业实验支持和工程岗按各自公告查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "哪些能力能迁移",
+        "roleA": "有控制、测量和排查经验，可转实验仪器组。要转物理研究还需训练假设检验、研究设计和误差解释，制度化的学位要求要看雇主。",
+        "roleB": "有建模、验证和数据判断基础可以转仪器研发。作品需把现象变成器件约束和验收项，补选型、团队分工、故障交接和设计责任。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟温漂：设备超限和样品变了是两回事",
+    "summary": "一批模块在高温记录偏高。工程组有约定误差，物理组还不知道偏差来自仪器，还是样品在升温后真的变化。",
+    "triggerLabel": "参考值与测量基线不同：",
+    "triggerBody": "高温样本读数高于模拟允差，但没有高温参考件的独立监测，缺少证据区分样品变化和测量链偏移。",
+    "triggerCaveat": "模拟由验证负责人复核误差，课题负责人审核对照请求，项目经理批准补证安排，由获授权人员执行。",
+    "rows": [
+      {
+        "stage": "形成工程判读",
+        "roleLabel": "电气工程师",
+        "tone": "roleA",
+        "verifiedFacts": "按温度、版本、读数、参考值及允差整理偏差。",
+        "openGaps": "需同一版次的额外高温验证与基线资料。",
+        "actionAndApproval": "将观察结果交验证负责人复核，勿以无归因记录关闭工程问题。"
+      },
+      {
+        "stage": "形成研究请求",
+        "roleLabel": "物理学家",
+        "tone": "roleB",
+        "verifiedFacts": "能够确认升温时输出不同，但样品与仪器都有可能贡献。",
+        "openGaps": "申请合适的对照对象、独立基准和重复测量记录。",
+        "actionAndApproval": "课题负责人核对照可比性，项目经理确认资源，执行方有权限后再安排。"
+      },
+      {
+        "stage": "复核下一轮材料",
+        "roleLabel": "项目经理",
+        "tone": "roleA",
+        "verifiedFacts": "验证记录和对照请求都应可追同一版本和时段。",
+        "openGaps": "还缺对照、参考溯源或授权时，明确待补资料和负责人。",
+        "actionAndApproval": "项目经理批准补证并留审批记录。补证后，由验证负责人复核工程结果，课题负责人复核研究对照。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何恢复技术评审",
+    "recoveryAcceptanceCriteria": "新的记录能回到参考值、版本、温度和原始数据，并支持适用条件下判读。工程是否达标和研究能否区分原因由对应人员验收。",
+    "defenseLayerNote": "纸面结论仅用于练习。真实实验与设备应按单位安全及授权管理。"
+  },
+  "payAndCerts": {
+    "title": "薪酬和证照怎么核",
+    "summary": "比较仪器工程与科研岗位时，工期、聘期、技术成果和实际报酬应分开。",
+    "salaryHeading": "统计口径、计薪和书面 Offer",
+    "salaryBody": "国家统计局 2025 年中国大陆城镇单位工资只给人民币年平均工资，按行业、单位登记类型分表，规上另给专业技术等宽组，属于行业与宽岗位代理。表二和表五的制造业分别为 113,594 元与 76,055 元，科学研究和技术服务业分别为 182,064 元与 83,560 元，均按非私营、私营的顺序列示。相同年份与单位可比较汇总分组；同属科研单位或制造业时没有两套精确职名数，不能相减为岗位工资差。\n\n电气岗位可有固定薪、项目绩效或现场补助；物理研究可有岗位工资、阶段绩效和机构约定的课题津贴，博士后聘期还要核项目承诺。具体固浮比以书面 Offer 为准，科研经费、个人津贴与机构投入分账。\n\n同城同级对齐税前固定收入和发放月数，再看阶段奖、现场费和科研津贴写在哪份文件。加上试验或实验工时、差旅自付和聘期结束的空档。科研资源、导师支持及成果归属可并列作为工作条件，不能折成保证收入。",
+    "certs": [
+      {
+        "name": "工程系列职称与电气注册",
+        "officialScope": "职称用于专业技术评价。适用的工程建设设计才依法核相应注册专业负责人和签章。",
+        "workplaceBoundary": "仪器或实验电子的工程职责按单位流程，研究或测量没有自动沿用注册要求。",
+        "verificationTips": "查工程类别、职称申报公告、注册工作范围。",
+        "officialLinks": [
+          {
+            "label": "广东人社转载工程职称国家意见",
+            "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+            "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+          },
+          {
+            "label": "住建部注册公用设备、电气工程师执业通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+            "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+          }
+        ]
+      },
+      {
+        "name": "自然科学研究人员职称",
+        "officialScope": "国家研究系列按基础研究、应用研究等活动分类评价。",
+        "workplaceBoundary": "取得学位和入职后专业技术评聘分别办理，课题签批按机构授权。",
+        "verificationTips": "问代表作、技术成果及数据复核能否进入当期评审。",
+        "officialLinks": [
+          {
+            "label": "济宁市政府服务门户自然科研职称文件",
+            "href": "https://jkq.jining.gov.cn/module/download/downfile.jsp?classid=0&filename=afad295084844d95b68fd3ae1c61a220.pdf",
+            "note": "人社部发〔2019〕40 号，研究活动分类评价。"
+          }
+        ]
+      },
+      {
+        "name": "博士后与研究设施权限",
+        "officialScope": "中科院物理所博士后样本要求已获博士学位，获学位一般不超过三年，并全职开展研究。",
+        "workplaceBoundary": "入站是特定科研安排，人员能用哪些设备还需单位培训与授权。",
+        "verificationTips": "核相应公告里的学位取得、导师与课题，以及设备支持范围。",
+        "officialLinks": [
+          {
+            "label": "中科院物理所博士后招聘",
+            "href": "https://www.iop.cas.cn/zszp/zp/202104/t20210427_5999597.html",
+            "note": "2026 年 5 月更新，第三部分第 2 项为博士学位及获学位一般不超过三年，第 3 项为全职要求；研究方向含凝聚态、理论等。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试前把这些条件列清",
+    "interviewChecklistQuestions": [
+      {
+        "label": "实际贡献",
+        "question": "首年有哪些仪器验证、原始数据、课题设计或模型复核可交？"
+      },
+      {
+        "label": "验收节奏",
+        "question": "偏差问题要当周给工程主管还是由课题组安排后续对照？"
+      },
+      {
+        "label": "合同兑现",
+        "question": "阶段奖、课题津贴、住房和出差费用是否写进实际书面约定？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "喜欢找原因，也要分清想交什么",
+    "summary": "技能和条件各自核对，不用科研热情代替对出差或长周期的判断。",
+    "skillsHeading": "我愿意练习的工作技能",
+    "skillsOptions": [
+      {
+        "id": "spec",
+        "track": "roleA",
+        "label": "把参考值变成验收条件",
+        "summary": "给误差规则写单位、边界和记录样本。",
+        "interviewQuestions": [
+          "试做结果由谁验证？"
+        ]
+      },
+      {
+        "id": "device",
+        "track": "roleA",
+        "label": "对齐设备与图纸版本",
+        "summary": "比较两版读数前先列共同设置。",
+        "interviewQuestions": [
+          "图纸变更会变掉哪些验收项？"
+        ]
+      },
+      {
+        "id": "hypothesis",
+        "track": "roleB",
+        "label": "写两个可操作的备选假设",
+        "summary": "给每种解释各安排一个有区分力的对照。",
+        "interviewQuestions": [
+          "课题组如何处置无法归因的观测？"
+        ]
+      },
+      {
+        "id": "uncertainty",
+        "track": "roleB",
+        "label": "列不确定度来源",
+        "summary": "把重复性、仪器和参考值分别记录。",
+        "interviewQuestions": [
+          "能否共享校准或既往实验记录？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的实际工作条件",
+    "conditionsOptions": [
+      {
+        "id": "production",
+        "track": "roleA",
+        "label": "接受样机节奏和可能驻场",
+        "summary": "核设计、验证和联调排期的差异。",
+        "interviewQuestions": [
+          "上次现场复核用了多少工时？"
+        ]
+      },
+      {
+        "id": "rework",
+        "track": "roleA",
+        "label": "接受设计返工和跨组确认",
+        "summary": "保护原始记录，追谁改过配置。",
+        "interviewQuestions": [
+          "证据缺了由谁排优先级？"
+        ]
+      },
+      {
+        "id": "lab",
+        "track": "roleB",
+        "label": "接受仪器时间与长观察",
+        "summary": "分开看排队、制样和真正能读数的窗口。",
+        "interviewQuestions": [
+          "多课题如何共享平台？"
+        ]
+      },
+      {
+        "id": "publication",
+        "track": "roleB",
+        "label": "接受结论修订和同行意见",
+        "summary": "明示证据不足之处以及下一步。",
+        "interviewQuestions": [
+          "论文和项目报告的复核节奏差多少？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否找一份脱敏的实验记录或验证报告，说说谁核数据和版次？"
+    ],
+    "crossTrackNote": "若更喜欢测量系统又想保留研究问题，可看科研仪器或测量工程岗位，先核真实的交付角色和成果权利。",
+    "offlinePrintHint": "打印时可以分别记录技能意愿、工作条件和招聘方答复。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "三十天做出仪器验收或物理研究记录",
+    "summary": "参考公开计量方法与合成读数，无需搭仪器。每周交一份独立材料，让同伴只凭材料复核。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电气工程师",
+        "badge": "工程规格与验证",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "选一份模拟仪器工作要求，写参考、允许偏差和边界，旁人能复算两条判断。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "构造两批读数、图纸版次和条件，交一份可追到来源的差异记录。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "配一份部件验证和停止条件清单，明确每个发现应交何人。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "做交付复盘，把误差、阈值和发版条件分栏，给异常留未决状态。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "物理学家",
+        "badge": "对照与解释",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "对同一合成现象写两个假设，逐项写出能够区分两者的观察。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "参考不确定度预算，分列模拟数据的重复性、参考与仪器项，避免混用。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一个按条件分组的小图表，附读数、样本号和可以复算的说明。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "写短研究记录，给出能支持与尚不能支持的解释，另存拟做对照。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：高温读数意味着什么",
+    "summary": "任选一轨纸面作答，记录偏差和证据边界。公开原件用于识别不确定度来源，题中数字由编辑模拟。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NIST 不确定度预算例",
+        "href": "https://itl.nist.gov/div898/handbook/mpc/section5/mpc565.htm",
+        "note": "计量方法 §2.5.6.5，区分重复性等不确定度分量。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "NIST 的方法案例分开列重复性和仪器偏差等来源。本题不要求评定不确定度，项目允许误差由模拟规定。"
+      },
+      {
+        "text": "\n\n同一测量模块 W2 在常温读得十点一与十点零，在高温读得十点三与十点四，单位均为毫伏。唯一参考值十点零毫伏。模拟产品要求绝对误差不超过零点二毫伏。两次高温读数均无独立基线组，也没有记录哪一项贡献了偏差。"
+      },
+      {
+        "text": "\n\n验证负责人复核工程结果，课题负责人复核研究对照；项目经理批准补证，获授权人员才执行。"
+      }
+    ],
+    "taskA": {
+      "title": "工程轨 · 有限工况验收",
+      "instruction": "按四条记录逐项计算，标超差和不是超差的结果，写现在可下什么工程结论，交谁复核。"
+    },
+    "taskB": {
+      "title": "研究轨 · 给下一轮对照一个理由",
+      "instruction": "也写四条绝对偏差与超差记录，分开样品变化和仪器基线，写可区分的对照及复核路径。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：W2 常温绝对偏差零点一和零，高温零点三和零点四，单位毫伏；仅高温两次超差。",
+      "共用：无独立高温基线，偏差来源未知。",
+      "A轨：写这组高温记录未通过模拟工程判据，交验证负责人复核。",
+      "A轨：项目经理批补证，获授权人员执行。",
+      "B轨：比较样品变化与仪器基线两种解释，提出独立高温基线对照。",
+      "B轨：课题负责人复核对照，当前不归因。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "W2 常温绝对偏差为零点一及零毫伏，高温为零点三及零点四毫伏，两次高温超零点二上限，两次常温均未超限。无独立高温基线，偏差原因未知。高温记录未通过，交验证负责人复核；项目经理批补证，后续仅由获授权人员执行。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "W2 常温绝对偏差为零点一及零毫伏，高温零点三及零点四毫伏，仅两次高温超零点二毫伏上限，常温两次均在范围内。样品变化和仪器基线变化尚不能区分，无独立高温基线。补一个独立高温基线对照，交课题负责人复核，项目经理批准后由获授权人员执行，现有读数不支持单一归因。"
+  },
+  "tools": {
+    "title": "按当前决定选下一步",
+    "summary": "根据你想了解的工程责任或研究活动选一项工具。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "比较对设计验证、研究解释和实验活动的兴趣。",
+        "purposeHint": "先辨认吸引你的职业活动。",
+        "ctaLabel": "梳理职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "核联调、项目进度、实验空间和长周期工作的偏好。",
+        "purposeHint": "适合已有方向、想核工作条件的人。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "换一对岗",
+        "meta": "两岗并排",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "手动选两岗，或把研究岗换成仪器开发岗位比较。",
+        "purposeHint": "适合还想对照另一份职业档案的人。",
+        "ctaLabel": "手动选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "行动记录",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记录实验条件、设计权限和聘期问题，供面试核验。",
+        "purposeHint": "把试做感受变成面试问题。",
+        "ctaLabel": "记录下一步",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "电气工程师",
+        "href": "/zh/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "物理学家",
+        "href": "/zh/career/jobs/physicists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "different",
+      "question": "电气工程师和物理学家都做实验，区别在哪？",
+      "answer": "电气侧用实验核一套设备是否按约定运行，物理侧检验解释和可复核范围。两侧可用同一组观察，但超差不足以确认原因，研究结论也不足以独立放行产品。"
+    },
+    {
+      "id": "study",
+      "question": "想转物理研究，需要先拿博士吗？",
+      "answer": "岗位明确招博士后时需要满足博士学位条件，其他研究或技术支持岗位按实际公告核。先看课题需要方法、设备或模型哪一侧，再选适配的研究训练。"
+    },
+    {
+      "id": "unknown",
+      "question": "发现温漂超限就要更换元器件吗？",
+      "answer": "先核参考、环境和测量链。超差可支持推进工程问题，是否需换件还要看电路、元件与仪器表现及相应技审。"
+    },
+    {
+      "id": "pay",
+      "question": "研究和工程 Offer 的固定收入如何比较？",
+      "answer": "把固定工资、技术节点奖、科研绩效、驻场与津贴列开，具体固浮比以书面 Offer 为准。核独立验收、数据质量或研究贡献怎样定级。警惕长期只抄读数、不能接触验证或研究设计。按同城同级核算年度保证月数、项目支付和工时、差旅以及聘期空档。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年自动取数与 AI 助手能确认物理机制吗？",
+      "answer": "电子实验记录本和数据流水线可保存条件和版次，分析工具可辅助整理候选假设。仍要研究人员设计能区分解释的对照，并由工程人员复核设备实际条件。草案或相关性不足以证明原因。"
+    },
+    {
+      "id": "career",
+      "question": "研发仪器可以是两个方向的交叉吗？",
+      "answer": "可以。仪器团队会碰到信号、测量条件与科研问题。投递时按首份交付分清电路设计、实验平台工程和课题研究的时间及责任。"
+    },
+    {
+      "id": "hours",
+      "question": "担心课题长期没结果和工程时间紧，怎么选？",
+      "answer": "先看最近一个项目的工期、主要困扰和复核节奏。你可能愿意承受样机节点，或更能接受长周期的解释变动，实际用人条件分别核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "工程及物理研究样本",
+      "links": [
+        {
+          "label": "上海新时达电气招聘",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/117194.html",
+          "note": "南开大学就业网，2026 年 8 月，2027 届机械臂控制柜，基础要求 1–2 为硕士及以上和电气、自动化等方向。"
+        },
+        {
+          "label": "科学院物理所凝聚态物质科学数据中心招聘",
+          "href": "https://www.iop.cas.cn/zszp/zp/202602/t20260202_8122230.html",
+          "note": "2026 年 2 月，研究方向、数据版本、电子实验记录本和实验验证。"
+        },
+        {
+          "label": "中科院物理所博士后招聘",
+          "href": "https://www.iop.cas.cn/zszp/zp/202104/t20210427_5999597.html",
+          "note": "2026 年 5 月更新，第三部分第 2 项为博士学位及获学位一般不超过三年，第 3 项为全职要求；研究方向含凝聚态、理论等。"
+        },
+        {
+          "label": "O*NET 电气工程师任务",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "美国职业任务旁证，不用于大陆准入和工资。"
+        },
+        {
+          "label": "O*NET 物理学家任务",
+          "href": "https://www.onetonline.org/link/summary/19-2012.00#Tasks",
+          "note": "美国职业任务旁证。"
+        },
+        {
+          "label": "华中科技大学公开储能企业校招",
+          "href": "https://job.hust.edu.cn/zpinfo1/2413795.htm",
+          "note": "华中科技大学就业网，广州智光电气，储能系统研发电气方向本科及以上，电力电子研发另列研究生。"
+        },
+        {
+          "label": "教育部 2026 年普通高校本科专业目录",
+          "href": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s3882/202604/W020260427440749576927.pdf#page=17",
+          "note": "教高函〔2026〕2号附件，电子页 17（印刷页 16），工学 0806 电气类、0807 电子信息类。专业分类限培养口径。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "薪资、职称和工程执业",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026 年发布，表 2、5、7，行业及宽岗位组年平均工资。"
+        },
+        {
+          "label": "广东人社转载工程职称国家意见",
+          "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+          "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+        },
+        {
+          "label": "住建部注册公用设备、电气工程师执业通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+          "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+        },
+        {
+          "label": "注册电气工程师执业资格制度及考试办法",
+          "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+          "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+        },
+        {
+          "label": "济宁市政府服务门户自然科研职称文件",
+          "href": "https://jkq.jining.gov.cn/module/download/downfile.jsp?classid=0&filename=afad295084844d95b68fd3ae1c61a220.pdf",
+          "note": "人社部发〔2019〕40 号，研究活动分类评价。"
+        },
+        {
+          "label": "职业技术职称评审管理暂行规定",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105496584650740.pdf",
+          "note": "人社部令第 40 号，评审范围与专业技术评价。"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "测量不确定度和复核",
+      "links": [
+        {
+          "label": "NIST 不确定度预算例",
+          "href": "https://itl.nist.gov/div898/handbook/mpc/section5/mpc565.htm",
+          "note": "计量方法 §2.5.6.5，区分重复性等不确定度分量。"
+        },
+        {
+          "label": "NIST B 类不确定度评定",
+          "href": "https://pml.nist.gov/cuu/Uncertainty/typeb.html",
+          "note": "可参考此前数据、仪器与参考资料；非题设允差。"
+        },
+        {
+          "label": "测量不确定度评定和表示国家标准",
+          "href": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D8230BD3A7E05397BE0A0AB82A",
+          "note": "GB/T 27418-2017 标准信息与适用对象。"
+        },
+        {
+          "label": "JCGM 计量出版物",
+          "href": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+          "note": "官方目录，GUM 与相关指南。"
+        },
+        {
+          "label": "KiCad 电气规则检查文档",
+          "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+          "note": "KiCad 9.0 电气规则检查范围，以设定规则为准。"
+        },
+        {
+          "label": "CNAS 实验室认可申请指引",
+          "href": "https://www.cnas.org.cn/zxfwpt/zxbl/sysxgjg/art/2024/art_487dd0f0af764f3dac589d673e451de4.html",
+          "note": "认可条件六、七，授权签字人和量值溯源。限申请认可的组织与活动。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "限制数值、范围与允许状态。"
+        }
+      ]
+    }
+  ]
+}

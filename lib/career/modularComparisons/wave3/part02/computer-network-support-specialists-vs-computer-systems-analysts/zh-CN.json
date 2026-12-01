@@ -1,0 +1,605 @@
+{
+  "pairId": "computer-network-support-specialists-vs-computer-systems-analysts",
+  "locale": "zh",
+  "title": "网络技术支持专员 vs 计算机系统分析师：先恢复连接，还是改业务流程？",
+  "shortTitle": "网络技术支持专员 vs 计算机系统分析师",
+  "description": "从仓库扫码重试看两岗如何用工单和验收规格交接，再比较中国大陆的薪酬口径、软考和转行作品。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "仓库扫码后屏幕一直转圈，出库员不知道这单入账没有。网络技术支持专员查哪些点位受影响并记录恢复，计算机系统分析师查扫码后应显示什么、重试时库存该怎么记。",
+    "roleA": {
+      "badgeTitle": "网络技术支持专员",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "也可看写有网络运维或技术支持、内部 IT 支持的招聘。前者可能兼现场交付，后者可能兼终端和账号支持，看岗位实际维护哪一段。",
+      "keywords": "网络工单、接口计数器、链路、恢复留痕"
+    },
+    "roleB": {
+      "badgeTitle": "计算机系统分析师",
+      "riasecLabel": "霍兰德 ICR",
+      "aliases": "也可搜系统分析师、需求分析师。偏系统的职位会写接口或集成规则，偏需求的职位可能把重心放在访谈、规格和验收，具体看交付。",
+      "keywords": "需求基线、状态图、非功能约束、验收条件"
+    },
+    "interviewBoundaryTitle": "面试先问交给谁",
+    "interviewBoundaryQuestions": [
+      "离职同事留下的一张网络工单，哪一条信息能让你接着判断影响范围？谁能批准变更和结单？",
+      "需求评审后业务又改口，谁定最终规则，有哪些异常场景必须写进验收？"
+    ],
+    "riasecBoundaryNote": "本站兴趣向量前三位为网络技术支持 CIR、计算机系统分析 ICR。O*NET 独立简码分别为 CIR 和 IC。兴趣能提示活动偏好，能力、岗位资格和录用条件须分别核对。"
+  },
+  "topology": {
+    "title": "从现象到两种交付",
+    "summary": "网络支持把用户说的卡住换成可核的范围和时间。系统分析把同一现象拆成业务状态、接口行为和验收约束。两份记录都要让接手人明确哪些信息还有待补齐。",
+    "ariaLabel": "网络支持和计算机系统分析的工作交付及交接",
+    "leftZoneTitle": "网络支持 · 当次服务",
+    "leftSteps": [
+      {
+        "title": "界定影响",
+        "detail": "把地点、终端、服务和时间记在工单。能确认的只有一处，就先写这一处；没有其他地点的记录时继续标待核。"
+      },
+      {
+        "title": "复核窗口",
+        "detail": "将接口计数器和链路记录按时间放在一起。看清设备、接口和记录范围，避免把累计读数当成这次事件的增量。"
+      },
+      {
+        "title": "交恢复依据",
+        "detail": "记录哪项服务在何处恢复、谁确认、还缺哪些观测。恢复条件没到时保留未结状态，方便下一班跟进。"
+      }
+    ],
+    "centerZoneTitle": "共享工单与业务证据",
+    "upperBridge": {
+      "title": "给系统分析",
+      "line1": "交影响范围、时间线及用户看到的提示。",
+      "line2": "把未核地点和未证实的原因标出来。"
+    },
+    "lowerBridge": {
+      "title": "给网络支持",
+      "line1": "交经确认的状态含义和复验条件。",
+      "line2": "约定业务回查与网络复核分别由谁负责。"
+    },
+    "rightZoneTitle": "系统分析 · 流程与验收",
+    "rightSteps": [
+      {
+        "title": "还原业务流程",
+        "detail": "从扫码、提交到库存记账，访谈谁会看到哪个状态、谁有权限确认。记录成功、等待和结果未知的不同后续动作。"
+      },
+      {
+        "title": "写进需求基线",
+        "detail": "把业务规则和响应时限等非功能约束分别写明。对界面提示、重试和数据一致性逐项编号，并记下仍未定的条件。"
+      },
+      {
+        "title": "留下验收证据",
+        "detail": "把验收条件连到规格版本、负责验证的人和通过记录。上线结束后若仍有例外，交由业务或工程负责人确认处理。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工作对象、工具和入行代价",
+    "summary": "遇到两份写着排障的招聘，可以看用人单位究竟要一份网络恢复凭据，还是一套可推进实现的规格与验收。两边都可能参与复盘，责任边界要落实到交付。",
+    "roleAColumn": "网络技术支持专员",
+    "roleBColumn": "计算机系统分析师",
+    "expandButtonLabel": "展开其余2行",
+    "collapseButtonLabel": "收起这2行",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "交网络工单、受影响点位和服务、交接事项与恢复记录。证据应能对应这一班、这一段链路和这一批用户观察。",
+        "roleB": "交业务流程、需求基线、接口约束和验收条件。也要记录谁采用哪个方案，哪些异常和性能要求留到下一次评审。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "可在 Jira Service Management 写事项和事件时间线，再关联接口计数器、链路状态或确认记录。字段含义回设备文档。",
+        "roleB": "可用 Visio 画状态图，配合要求对照表把每条异常路径挂到验收记录。状态图能呈现分支，再用文字写清超时和数据范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "负责与签审",
+        "roleA": "整理范围、说明可能的线索并交接。涉及变更时，区分谁复核证据、谁批准，以及哪位经授权人员可按计划执行和记录。",
+        "roleB": "组织业务、工程和测试对齐约束，维护变更记录。业务负责人确认规则和优先级，技术负责人复核实现边界，按项目流程验收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与业务节奏",
+        "roleA": "企业内部 IT、软件服务商和现场服务团队都有相近职责。内部岗位可以兼终端支持，服务商岗位要看覆盖客户和现场交接。",
+        "roleB": "软件交付团队、甲方信息化部门或系统集成团队可设系统分析方向。入职前看需求来源是一个部门，还是多个客户和业务条线。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "要能接受正常任务被突发故障打断。有的岗位要交下一班或去现场，先看排班与出勤条款，以及是否有人接手未关闭工单。",
+        "roleB": "需求说法冲突时要反复拉齐，会上达成的共识还得落到规格。若你抗拒长时间沟通或文档返工，问清评审频次与改动止点。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转行门槛",
+        "roleA": "面向网络支持的招聘可看计算机或通信背景，也有岗位要实际处理过连接问题。作品可以是一份剥去真实标识的模拟工单。",
+        "roleB": "部分招聘明确计算机或软件相关本科。一份流程作品可以说明业务目标，留下正常路径、异常分支以及可复核的验收条件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "进阶分水岭",
+        "roleA": "从接单和记录走向承接一类服务的交接与复盘。应聘时看自己能否设计复核记录，以及处理超出权限的异常时由谁接手。",
+        "roleB": "从访谈纪要走向独立负责一个子流程，串起需求、数据约束和验收。看岗位是否让分析师参与确认取舍以及上线后的回查。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "仓库扫码重试如何交接",
+    "summary": "模拟一个上午的出库班。值班员收到扫码重试报告，运营又问会不会重复扣库存。网络工单记录受影响范围，系统规格保留要验证的业务约束。",
+    "triggerLabel": "值班记录：",
+    "triggerBody": "上午十点十分至十点二十分，仓库甲台的二十次出库扫码提交中有三次出现重试提示。只提供甲台记录。既有需求要求同一单据只记账一次，实际记账结果还没有核实。",
+    "triggerCaveat": "窗口内的数据只描述甲台观察到的提示。其他点位、其他时间是否同样受影响，网络是否引起重试，以及有没有重复记账，都需要各自的证据。",
+    "rows": [
+      {
+        "stage": "收敛范围",
+        "roleLabel": "网络技术支持专员",
+        "tone": "roleA",
+        "verifiedFacts": "甲台在这十分钟有三次重试提示，分母是二十次扫码提交。记录来源是仓库值班单，可交给下一班按同一口径读。",
+        "openGaps": "当前没有其他点位资料，也没有同窗口可用的接口记录。工单保留链路原因未知、服务恢复未验，并注明还缺哪些证据。",
+        "actionAndApproval": "向网络负责人交工单和待核范围。若确有批准的处置需求，由获授权同事执行并回填，恢复是否成立看复验和仓库反馈。"
+      },
+      {
+        "stage": "核业务规则",
+        "roleLabel": "计算机系统分析师",
+        "tone": "roleB",
+        "verifiedFacts": "既有需求写明同一单据只记账一次。重试提示只能描述用户看见的状态，拿到记录后才有依据确认库存是否已经变动。",
+        "openGaps": "缺同一单据的提交回执和入账证据。先保留需求基线，把超时后用户看到什么、能否再提交列为须由业务确认的问题。",
+        "actionAndApproval": "交接待确认规则和验收草案。由仓库业务负责人确认规则，技术负责人复核实现约束，授权测试人员按确认版本验证。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "恢复与验收各看一份凭据",
+    "recoveryAcceptanceCriteria": "恢复留痕写复验点位、时间、业务结果和确认人，未查点位保留未知。系统验收用同一单据的回执和库存记录确认只记一次，并验证提示符合审定规则。",
+    "defenseLayerNote": "即使甲台后来恢复，也要把工单关闭范围与规格变更分开。可以结当前事件的已验证部分，仍将重复记账疑点和验收归属交给业务与工程负责人。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与证书怎么读",
+    "summary": "先看两份职位的行业、职责与覆盖范围。网络支持的差别可能在轮班或驻场，系统分析的差别可能在交付阶段与项目责任，头衔相似时尤其要核清。",
+    "salaryHeading": "同一行业岗位大组，共用一次背景数据",
+    "salaryBody": "2025年中国大陆规上信息传输、软件和信息技术服务业专业技术人员税前年均275,504元。该行业岗位大组只公布一格代理数，不能相减。两岗是否落在同一格，要按单位与职责核对。\n\n网络支持可有固定月薪、值班或驻场津贴。系统分析可有固定月薪、项目绩效或驻场补贴。能否计入薪酬及固定与浮动的比例，按书面 Offer 核对。\n\n先把同城同级的固定月薪乘保证发薪月数，再分开算条件性奖金、津贴和加班或调休。首年要单列试用期差额，差旅报销和长期留任待遇也各记一栏。",
+    "certs": [
+      {
+        "name": "软考 · 中级网络工程师",
+        "officialScope": "这是计算机技术与软件专业技术资格的中级项目。考试取得相应资格，可作为单位按需要聘任相应专业技术职务的依据。",
+        "workplaceBoundary": "厂内支持、客户现场与正式运维变更授权分别由单位明确。软考资格可补充履历，也须核实际负责的岗位、设备和流程。",
+        "verificationTips": "查当地当期考试安排，以及目标单位怎样使用中级资格。",
+        "officialLinks": [
+          {
+            "label": "工信部软考暂行规定",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html"
+          },
+          {
+            "label": "上海市2026年下半年软考通知",
+            "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html"
+          }
+        ]
+      },
+      {
+        "name": "软考 · 高级系统分析师",
+        "officialScope": "这是计算机技术与软件专业技术资格的高级项目。软考的任职资格与具体聘任分开，岗位名称同样可以由单位按职责设置。",
+        "workplaceBoundary": "考到资格可说明接受过水平评价。项目需求基线、验收和上线的审批或签署，仍按目标单位和项目合同的授权办理。",
+        "verificationTips": "核当期科目、报名条件和单位聘任办法，再检查招聘的作品要求。",
+        "officialLinks": [
+          {
+            "label": "广州市2026年软考报考问答",
+            "href": "https://rsj.gz.gov.cn/ywzt/rcgz/rsks/bmtz/content/post_10736860.html"
+          }
+        ]
+      },
+      {
+        "name": "Cisco CCNA · 厂商认证",
+        "officialScope": "CCNA 是 Cisco 的网络认证。考试内容和续证条件由厂商发布，准备时按计划应考日期核对官方版本与考试安排。",
+        "workplaceBoundary": "面向 Cisco 网络环境的招聘可把认证列为履历参考，设备访问、网络变更和工作验收各自按岗位或项目给出的权限执行。",
+        "verificationTips": "先确认企业实际使用什么设备，再读发证方考试和续证页面。",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA 认证",
+            "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核对两个会改变合约的细节",
+    "interviewChecklistQuestions": [
+      {
+        "label": "值班",
+        "question": "待命、现场处理和跨班支援分别如何记录，按津贴、加班还是调休处理？"
+      },
+      {
+        "label": "项目",
+        "question": "验收延期时，奖金以提交流程、签收结果还是回款为节点，离开项目怎么算？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30天桌面作品",
+    "title": "四周做出可复核的模拟作品",
+    "summary": "网络轨参考厂商计数口径和事件时间线，系统轨参考状态图。全程使用合成记录和离线材料，请同学追一次来源并写下查不到的环节。",
+    "tracks": [
+      {
+        "id": "support",
+        "title": "网络支持作品集",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "画合成办公点位图。标出两类业务终端和三处点位，逐格说明哪些影响范围能从点位图读出，哪些要靠值班工单补证。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "写接口记录读数卡。参考厂商文档，为自拟字段标时间、设备类型和统计范围。让复核人指出一项不能跨设备套用的解释。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做交接时间线。以三张合成值班单为输入，逐点标已核、未核与来源；让同学按顺序找回首次报告与后续确认。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "做恢复判定表。给两组事先写好的离线结果，交代何时仍应待核及谁确认。复核人能据结果找到该留存的记录。"
+          }
+        ]
+      },
+      {
+        "id": "analysis",
+        "title": "系统分析作品集",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "画一张入库流程图。用自己写的仓管与客服访谈稿，标出每次交接的输入、输出以及决定人，让复核人能找到一处意见冲突。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "给出一版需求基线。针对回执超时写编号、等待状态、返回信息和待确认时限，至少两条规则能追到第一周记录。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "写一张方案取舍单。以纸面延迟回执为输入，比较两个提示方案，写影响、仍缺证据和谁拍板。保留需重新评审的条件。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交一份验收对照。拿合成数据回执，将正常和异常情境挂到对应需求编号，每条写期望、负责验证者和通过凭据。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分别勾技能和工作条件",
+    "summary": "左栏记能拿出什么作品，右栏记愿意接受什么节奏。会写工单的人也可能不喜欢夜间待命，擅长画流程的人也可能不想承担反复评审，分开判断。",
+    "skillsHeading": "我有哪些可以展示的技能",
+    "skillsOptions": [
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "标清影响范围",
+        "summary": "能把有人说网络坏了改写为地点、时间、终端和业务现象，注明哪些只是转述。在自己未见复验结果时，能够明确写当前证据支持到哪里。",
+        "interviewQuestions": [
+          "团队发给下一班的工单必须保留哪些证据？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "交接未关闭事项",
+        "summary": "能用一条时间线写出谁做过什么、哪组记录能复核、还缺什么。把待命或等反馈的时间与事件发生时间分开，留给接手人继续判断。",
+        "interviewQuestions": [
+          "夜班移交时，谁接手网络未恢复或范围未查清的事项？"
+        ]
+      },
+      {
+        "id": "spec",
+        "track": "roleB",
+        "label": "把需要写成规格",
+        "summary": "能从同一需求拆出业务规则和非功能约束，给异常分支写出可观察的期望结果，并说明哪个角色确认版本、谁负责验证。",
+        "interviewQuestions": [
+          "新人能看到已验收的规格和测试结果对应表吗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我愿意接受哪些条件",
+    "conditionsOptions": [
+      {
+        "id": "rotation",
+        "track": "roleA",
+        "label": "白班之外的支援",
+        "summary": "愿意把交接时点、夜间待命和客户现场分别核清。若目标岗位服务多个地点，算一算出行、临时加班和跨班协调对自己生活的影响。",
+        "interviewQuestions": [
+          "是否轮值或驻场，谁处理超出响应窗口的事项？"
+        ]
+      },
+      {
+        "id": "negotiation",
+        "track": "roleB",
+        "label": "重复开会与返工",
+        "summary": "能接受需求评审后仍有异议。把两方冲突写成要选择的方案，再跟踪决策人是否确认；如果长期只转达意见，要核岗位可承担的决定范围。",
+        "interviewQuestions": [
+          "谁能确定需求冻结，谁有权批准新增范围？"
+        ]
+      },
+      {
+        "id": "period",
+        "track": "roleB",
+        "label": "项目节点与现场验收",
+        "summary": "能接受在验收或上线窗口调整工作节奏。面试时应核是否要驻场、上线后要支持多久，以及业务和工程各负责哪些未完工作。",
+        "interviewQuestions": [
+          "上线支持到哪一天，项目结束后谁接验收遗留项？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请用一件已交付的脱敏工作讲讲，新人首月要留哪些记录，谁会复核？",
+      "出现证据缺口或跨团队分歧，由哪位负责人明确下一步？"
+    ],
+    "crossTrackNote": "如果两个方向都想试，先用同一事件分别写一张工单和一条验收条件。看自己更想继续核影响范围，还是更想画清状态和决策路径。",
+    "offlinePrintHint": "打印前给每个选项附一个作品或面试问题，两栏分开记录。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟桌面试做：一次扫码，两个交付",
+    "summary": "任选一轨，在纸上写一张小卡。先用题面算清重试提示的比例，再将证据、未知项与责任写成接手人能读懂的记录。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Cisco 接口计数口径",
+        "href": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/12027-53.pdf#page=11",
+        "note": "只读计数器定义和适用设备说明。"
+      },
+      {
+        "label": "Visio 状态机图说明",
+        "href": "https://support.microsoft.com/zh-cn/visio/create-a-uml-state-machine-diagram",
+        "note": "可把等待回执画成一个状态，纸笔即可重放。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummary": "合成仓库值班卡。甲台十点十分至十点二十分，二十次扫码提交有三次出现重试提示。其他点位无资料，未提供接口记录或入账凭据。\n\n现有需求是同一单据只记账一次。本题指定网络负责人审批拟议处置，授权值班员负责执行留痕；仓库负责人确认业务规则，授权测试人员用纸面记录核验。",
+    "taskA": {
+      "title": "A轨 · 写网络交接卡",
+      "instruction": "记甲台时间与比例，点出其他点位、链路原因和恢复均待核，说明提示能否确认入账。再写谁批准、谁经授权执行，以及恢复要附什么凭据。"
+    },
+    "taskB": {
+      "title": "B轨 · 写系统验收卡",
+      "instruction": "记甲台时间与比例，点出其他点位、链路原因和恢复均待核，说明提示能否确认入账。保留原规则，写谁确认，谁用什么纸面材料复核。"
+    },
+    "rubricTitle": "核对纸面交付",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，通过全部共用项和本轨项。每轨四项，未提供的证据保持待核。",
+    "rubricItems": [
+      "共用：甲台十点十分至十点二十分，二十次提交中三次重试提示，比例为百分之十五。",
+      "共用：其他点位、链路原因和恢复保持待核，重试提示本身无法证明入账。",
+      "A轨：写清网络负责人批准，获授权值班员执行并留记录。",
+      "A轨：恢复凭据要能定位复验点位、时间、业务是否恢复和确认人。",
+      "B轨：保留同一单据只记账一次，由仓库负责人确认业务规则。",
+      "B轨：由授权测试人员核同一单据的重试回执与入账笔数。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "甲台十点十分至十点二十分，三次重试提示除以二十次提交等于百分之十五。其他点位、链路原因和恢复待核，提示本身无法证明入账。处置由网络负责人批准，获授权值班员执行并留痕。复验后在工单写点位、复验时间、业务结果及确认人。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "甲台十点十分至十点二十分，三次重试提示除以二十次提交等于百分之十五。其他点位、链路原因和恢复待核，提示本身无法证明入账。保留同一单据只记账一次，由仓库负责人确认业务规则。授权测试人员用纸面回执与入账记录逐笔对照，成功与重试合计只产生一笔入账才满足该项。"
+  },
+  "tools": {
+    "title": "按下一步选一个入口",
+    "summary": "没有方向时先整理活动偏好。已有候选岗位时，可以直接核工作条件、换两个职业对比，或把读到的工单与规格要求记入面试清单。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣方向",
+        "meta": "60题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "在思考排查、梳理流程和整理记录之间，看看哪些活动更愿意多花时间，再订一个可以复做的小任务。",
+        "purposeHint": "给想试的活动排序",
+        "ctaLabel": "查看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "工作方式",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "方向有了，但在意待命、协作或工作节奏时，用职业测试梳理工作方式和条件的偏好，再读职位描述。",
+        "purposeHint": "核工作条件与节奏",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "两岗对照",
+        "meta": "职业工具",
+        "tone": "roleA",
+        "title": "换一对职业比较",
+        "description": "同时在看系统运维、软件测试或业务分析时，可以另挑两岗比较，看看各自交付哪些文档和现场记录。",
+        "purposeHint": "选新的两岗",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面试行动",
+        "meta": "职业工具",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "把面试要确认的值班安排、接手人、项目验收条件写下来，拿到回复后记一条能支撑去留决定的证据。",
+        "purposeHint": "记录面试与行动",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗完整档案",
+    "profileLinks": [
+      {
+        "label": "网络技术支持专员",
+        "href": "/zh/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "计算机系统分析师",
+        "href": "/zh/career/jobs/computer-systems-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "career-change",
+      "question": "网络运维转系统分析，先补代码还是补需求？",
+      "answer": "如果你能读技术记录，先练用业务对象、状态和规则写规格。拿一个授权可展示的脱敏案例或自拟工单，给它补上异常分支、可验收结果和决策人。"
+    },
+    {
+      "id": "pay",
+      "question": "两岗薪酬结构有什么差别？定级时该看什么？",
+      "answer": "两岗都可有固定薪和浮动薪。网络岗的轮值、驻场和额外响应可按补贴或调休处理；分析岗可按阶段给项目绩效。固定与浮动比例及给付方式以书面 Offer 为准。\n\n网络岗定级核独立交接范围、复杂事件或跨站点责任。分析岗核是否能负责完整规格与验收，参与需求变更取舍。若岗位只负责转派、抄纪要或催签，问清何时能承担核心成果。\n\n同城同级对照首年税前保底、经常性津贴和达标总额，另标试用期折扣和跨年奖金。值班夜数、驻场天数与项目奖金等待期，最好对应到同一个年度。"
+    },
+    {
+      "id": "automation",
+      "question": "2026年，工单平台和绘图软件能帮我做到哪一步？",
+      "answer": "Jira Service Management 可把事件活动排成时间线。在已开放功能的环境中，Rovo 可辅助起草复盘。支持人员仍需确认影响边界、恢复凭据、关闭条件与交班人。\n\nVisio 可以用状态机图表达等待、重试与成功。图形和自动摘要不能替业务方选规则，也不能替测试人员核回执与记账。最终采用哪个规格版本须由项目确认。"
+    },
+    {
+      "id": "scope",
+      "question": "端到端系统卡住时，两岗会同时参与吗？",
+      "answer": "会有交集，取决于现象和现有证据。网络支持可以交连接和影响范围，系统分析接着梳理异常提示、系统状态和业务约束。一次重试尚不足以把责任归给接口或网络。"
+    },
+    {
+      "id": "certification",
+      "question": "拿了软考证书，就能直接担任同名岗位吗？",
+      "answer": "录用看招聘任务和单位用人标准。网络工程师与系统分析师软考资格可作为相应专业水平和聘任参考，单位另行决定工作分工、工程权限和项目签审责任。"
+    },
+    {
+      "id": "junior",
+      "question": "没有实习时，用什么作品让面试官知道我会做？",
+      "answer": "网络方向可以交一个可复核的模拟工单和恢复记录，系统方向可以交小流程、三条规格及对应验收。选一份讲清证据来源、权限与交接，胜过只列软件名称。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "career-tasks",
+      "title": "职业任务与大陆招聘样本",
+      "links": [
+        {
+          "label": "O*NET 计算机网络支持职业资料",
+          "href": "https://www.onetonline.org/link/summary/15-1231.00",
+          "note": "2026更新；网络支持任务及 CIR 简码，美国职业参考。"
+        },
+        {
+          "label": "O*NET 计算机系统分析师职业资料",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00",
+          "note": "任务、集成支持和 IC 简码，美国职业参考。"
+        },
+        {
+          "label": "绩溪县2026年9月企业招聘信息",
+          "href": "https://www.cnjx.gov.cn/OpennessContent/show/3827904.html",
+          "note": "Movex IT 招聘中的本地连接、基础设施和供应商协作工作。"
+        },
+        {
+          "label": "集美大学诚毅学院2027届秋招样本",
+          "href": "https://cyxx.jmu.edu.cn/info/1111/2054.htm",
+          "note": "2026-11-09，网络与安全运维技术支持职位的专业及认证条件。"
+        },
+        {
+          "label": "中软信息技术创新需求分析师招聘",
+          "href": "https://career.hebut.edu.cn/home/correcruit/content/id/81050.html",
+          "note": "2026-09-21，企业发布于高校就业网；核规格、进度台账及验收支持。"
+        },
+        {
+          "label": "广东亿迅科技有限公司招聘",
+          "href": "https://jx.gcut.edu.cn/2026/1118/c428a216016/page.htm",
+          "note": "需求分析岗核 Visio、规格说明书、评审及功能验证任务。"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "事件记录、接口与状态建模",
+      "links": [
+        {
+          "label": "Cisco 交换机接口计数文档",
+          "href": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/12027-53.pdf#page=11",
+          "note": "PDF第11页，计数实现会随设备平台和版本变化，具体字段回设备资料核对。"
+        },
+        {
+          "label": "Atlassian 事件时间线",
+          "href": "https://support.atlassian.com/jira-service-management-cloud/docs/what-is-the-incident-timeline/",
+          "note": "核界面保留事件活动和历史过程的用途。"
+        },
+        {
+          "label": "Atlassian 事故后复盘方法",
+          "href": "https://support.atlassian.com/jira-service-management-cloud/docs/post-incident-review-best-practices/",
+          "note": "核时间线、来源引用和后续工作记录。"
+        },
+        {
+          "label": "Atlassian Incident Command Center",
+          "href": "https://support.atlassian.com/jira-service-management-cloud/docs/investigate-incidents-with-rovo/",
+          "note": "核 Rovo 的复盘草稿示例和当前早期体验、套餐条件。"
+        },
+        {
+          "label": "Microsoft Visio 状态机图说明",
+          "href": "https://support.microsoft.com/zh-cn/visio/create-a-uml-state-machine-diagram",
+          "note": "核状态和事件关系及模板支持版本。"
+        },
+        {
+          "label": "OMG UML 2.5.1 官方规范",
+          "href": "https://www.omg.org/spec/UML/2.5.1/PDF#page=58",
+          "note": "按状态机、活动等建模概念定位规范。"
+        },
+        {
+          "label": "国家标准平台 GB/T 45803-2025",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=71384EFE6C3998903A1455692F3754FC",
+          "note": "核统一架构建模语言标准名称、现行状态和实施时间。"
+        }
+      ]
+    },
+    {
+      "id": "pay-cert",
+      "title": "统计口径与考试认证",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7信息传输、软件和信息技术服务业专业技术人员列为275,504元；附注区分大岗位组和税前工资。"
+        },
+        {
+          "label": "国家统计局解读2025年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963706.html",
+          "note": "正文首节核工资总额与税前构成。"
+        },
+        {
+          "label": "工信部软考暂行规定及实施办法",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+          "note": "第9至11条核资格及用人单位聘任；考试名称回当年安排。"
+        },
+        {
+          "label": "上海2026年下半年软考公告",
+          "href": "https://rsj.sh.gov.cn/tkwap_17826/20260811/t0035_1443017.html",
+          "note": "考试设置表对应中级网络工程师与高级系统分析师。"
+        },
+        {
+          "label": "广州2026年软考官方问答",
+          "href": "https://rsj.gz.gov.cn/ywzt/rcgz/rsks/bmtz/content/post_10736860.html",
+          "note": "核另一考区报考安排及级别。"
+        },
+        {
+          "label": "Cisco CCNA 认证",
+          "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+          "note": "核考证及续证条件，厂商认证。"
+        }
+      ]
+    }
+  ]
+}

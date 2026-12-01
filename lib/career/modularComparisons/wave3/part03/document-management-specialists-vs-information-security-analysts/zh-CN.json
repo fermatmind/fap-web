@@ -1,0 +1,577 @@
+{
+  "pairId": "document-management-specialists-vs-information-security-analysts",
+  "locale": "zh",
+  "title": "文档管理专员 vs 信息安全分析师：文件交给供应商后，谁确认版本与可见范围？",
+  "description": "用项目移交时的一份共享清单比较文档管理专员与信息安全分析师的职责、入行与薪资。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "工程组刚把交付文件发给供应商，一位同事发现链接里的表格还是草稿。更麻烦的是，共享清单上出现了不在本次项目名单里的人。\n\n文档管理专员先确认哪一版准许发、批准给谁，并把旧链接和当前目录写清。信息安全分析师核查实际共享、访问证据与潜在影响，提出风险分级和下一步。两条线各自拿到结论，项目负责人才能判断怎样恢复外部协作。",
+    "roleA": {
+      "badgeTitle": "文档管理专员",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "单岗档案用名为企业文档与知识管理专员；下文简称文档管理专员。",
+      "keywords": "版本历史、分发清单、归档元数据"
+    },
+    "roleB": {
+      "badgeTitle": "信息安全分析师",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "按工作产出辨认安全运营、风险复核或二者兼顾的岗位。",
+      "keywords": "审计日志、风险研判、预案升级"
+    },
+    "interviewBoundaryTitle": "用两个交付物核对岗位说明",
+    "interviewBoundaryQuestions": [
+      "第一份独立交付是批准版清单和归档资料，还是审计时间线、分级意见和事件记录？",
+      "共享例外、文件替换和外部访问限制分别由谁批准，谁执行，谁留复核证据？"
+    ],
+    "riasecBoundaryNote": "霍兰德徽章按费马发布的六维职业兴趣向量取前三，帮助你比较喜欢的活动。兴趣结果无法判断是否胜任，也不能预测是否录用。"
+  },
+  "topology": {
+    "title": "分享记录里有三个状态要确认",
+    "summary": "文件可由业务签发生效，链接可向外部开放，收件人也可能已有一次可证访问。质量文控、档案交接和安全分析各有用的字段，不能把几个状态合成一个“已完成”。",
+    "ariaLabel": "分享记录里有三个状态要确认的双岗流程",
+    "leftZoneTitle": "文档管理专员",
+    "leftSteps": [
+      {
+        "title": "核批准版",
+        "detail": "按文件编号、版本历史和审批记录确认生效版及适用对象。"
+      },
+      {
+        "title": "核分发与留痕",
+        "detail": "把共享路径、受众、保管要求与原移交清单对照。"
+      },
+      {
+        "title": "交更正包",
+        "detail": "列需更换、撤回和仍待审批的条目，补资料负责人和下一次复查。"
+      }
+    ],
+    "centerZoneTitle": "一次外部共享移交",
+    "upperBridge": {
+      "title": "文件状态交给安全",
+      "line1": "版本、批准、接收范围",
+      "line2": "分清原始清单和变动"
+    },
+    "lowerBridge": {
+      "title": "研判结果反馈业务",
+      "line1": "访问证据以及未知点",
+      "line2": "带审批状态交更正动作"
+    },
+    "rightZoneTitle": "信息安全分析师",
+    "rightSteps": [
+      {
+        "title": "定位事件时间",
+        "detail": "从审计日志还原共享动作、来源、权限主体与记录空档。"
+      },
+      {
+        "title": "确认影响范围",
+        "detail": "对照接收人与允许名单，区分链接创建、潜在访问与已证访问。"
+      },
+      {
+        "title": "按预案升级",
+        "detail": "写出风险分级建议，并列需要维护人、业务负责人补证的事项。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同一文档库的八个工作差别",
+    "summary": "SharePoint 文档库既能记录版本，也能因共享配置产生外部访问。文控和安全的区别，要用两份产出和两个审批边界核，不靠谁拿到后台账号来判断。",
+    "roleAColumn": "文档管理专员",
+    "roleBColumn": "信息安全分析师",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心交付物",
+        "roleA": "批准版清单、分发和撤回记录、归档移交及差异表。接手的人可以据其找当前版、原批准者和待整改件。",
+        "roleB": "访问研判、时间线、受众影响和建议。接手人可以从初始线索回到记录来源，并判断下一步要找谁。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具与材料",
+        "roleA": "SharePoint 版本历史、内容审批、文档编号和元数据。也可用企业文控系统和归档清单管理已有批准件。",
+        "roleB": "Microsoft Purview 审计日志、事件平台和授权清单。操作类型、记录来源、时间和账户归属有不同证据强度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "项目换版时要反复找业务签批、核回收、催回执；文件负责人不明确可能拖住整批移交。",
+        "roleB": "响应窗口有时间压力，也会遇到信息有限的告警，需连续查证和交班。若轮班值守是红线，要先拿真实排期核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "雇主与工作周期",
+        "roleA": "制造质量文控、工程交付和企业知识管理。既有持续维护，也有每批检查、投产前换版和项目归档。",
+        "roleB": "企业在线安全运营、风险和合规复核、托管安全服务。岗位可能按事件轮转，也可能围绕项目或审计周期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "职责与签审",
+        "roleA": "核内容状态、分发记录和材料完整性；业务所有者确认该发哪版、给谁以及什么时候发。",
+        "roleB": "对风险意见和证据来源负责；指定事件负责人判定处置与报告路径，系统管理员按授权执行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "学历与入行分水岭",
+        "roleA": "要能交出第三方可查的版本、分发和回收记录。一则制造文控招聘列出本科以上学历及一至三年文控或体系管理经验，适用于该岗位。",
+        "roleB": "要能说明日志、身份和权限的关系。一则兼平台建设与告警研判的安全运营招聘要求相关专业本科及以上，并列两年以上相关经验。分析岗是否也兼这些任务，按招聘核对。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "怎么发现遗漏",
+        "roleA": "目录里有一份文件未列入档案范围，需要确认是否应保管及对应元数据，而不能仅根据当前检索决定留不留。",
+        "roleB": "链接可开放给一类受众，实际访问却仍需证据。核日志启用、保留范围和可识别的外部主体。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "后续发展的交付",
+        "roleA": "从编号和流转走向知识治理、流程配置或专门档案工作，可以用一次换版和一批移交两种成果说明能力。",
+        "roleB": "从告警分诊走向应急协调或风险治理，能力从核日志延伸到写复盘、提出控制改进和跟进复验。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "发现旧链接和陌生收件人以后",
+    "summary": "模拟工程项目移交。约定业务所有者批准接收名单和正式版，安全值班负责人决定升级策略，外部共享变更交给授权管理员。",
+    "triggerLabel": "模拟工单：",
+    "triggerBody": "对账发现文件包中有旧版链接；站点同时有创建外部共享链接的记录，暂未获得谁实际打开的证据。",
+    "triggerCaveat": "链接配置、版本可见性和审计范围以部署和组织授权为准。案例中只做纸面工单，并将“未见”与“证实没有”分开。",
+    "rows": [
+      {
+        "stage": "确定当前版与名单",
+        "roleLabel": "文档管理专员",
+        "tone": "roleA",
+        "verifiedFacts": "从内容审批和验收清单确认批准版本、接收者和允许用途。",
+        "openGaps": "旧链接是谁发出，以及切换后是否仍有存量分发。",
+        "actionAndApproval": "交当前和历史链接清单并请业务所有者核签，建议复核完成前暂停继续转发旧件。"
+      },
+      {
+        "stage": "查已发生和可能发生",
+        "roleLabel": "信息安全分析师",
+        "tone": "roleB",
+        "verifiedFacts": "从审计日志核共享创建，向应用维护方确认是否还能识别外部访问。",
+        "openGaps": "共享类型、受众范围、保留窗口以及是否已有人访问。",
+        "actionAndApproval": "交风险分级依据及未知点；按应急预案由负责人确定临时限制或是否报告。"
+      },
+      {
+        "stage": "接回发放",
+        "roleLabel": "文档管理专员",
+        "tone": "roleA",
+        "verifiedFacts": "确定正确链接映射到批准版，技术管理员回报旧共享的处理状态。",
+        "openGaps": "有无授权供应商因旧入口关停失去必要访问。",
+        "actionAndApproval": "以已获批接收者重做纸面验收，正式恢复由业务所有者确认，并留通知与回执。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "恢复前怎样验收",
+    "recoveryAcceptanceCriteria": "至少核对批准版本、授权范围、旧入口状态及新入口能否被批准名单内人员使用。待调查的风险写复核期限，未获批受众及缺证事项继续留在记录中，由业务与安全依各自职责签审。",
+    "defenseLayerNote": "版本历史解释文件如何演进，共享设置解释哪些人可能打开，审计证据回答在覆盖范围内记录了什么动作。这三者一起看，才不会把旧版误发、扩大可见范围和证实访问混成一个结论。"
+  },
+  "payAndCerts": {
+    "title": "项目移交和安全响应属于不同考核",
+    "summary": "企业文控可以在制造、协作平台或工程交付组织，安全分析可由甲方自聘，也可能由托管服务机构提供。用工主体、合同与职责决定面对的是哪种考核。",
+    "salaryHeading": "数据口径、计薪和同城折算",
+    "salaryBody": "国家统计局 2025 年全国城镇单位年平均工资以行业为组。非私营、私营单位在制造业为 113,594 和 76,055 元，在信息传输、软件和信息技术服务业为 248,752 和 128,166 元。同年、同为元每年，都是行业代理；如果两岗同属一门类，没有两套职业数，也不能用跨行业均值相减判两岗差额。\n\n文控岗可能按固定月薪和入库、项目移交或质量绩效计。同样叫文控，有人核质量体系，有人只围绕交付批次计量。安全分析可拆固定月薪、值班与出勤、托管服务或风险评估绩效。能否独立复核和提出建议需要看岗位定级，固浮比以书面 Offer 为准。\n\n两家企业同城同级就把固定年发放和附条件薪酬分开比较。文控留项目结束或续约空档、驻场成本和返工结算；安全岗留年内夜班、应急出勤、倒休和补贴规则。用工主体与发薪地不同，还要分别核保险和合同期限。",
+    "certs": [
+      {
+        "name": "档案专业职称 · 评价与聘任",
+        "officialScope": "档案专业人员职称按层级评价，申报受当地规则、专业工作等条件约束。",
+        "workplaceBoundary": "档案岗位可能明确聘任条件；工程／制造文控是按本单位文件和业务流程工作，文件发布仍须业务授权。",
+        "verificationTips": "核属地职称政策及是否接受当前工作业绩，另核目标岗位招聘条件。",
+        "officialLinks": [
+          {
+            "label": "档案专业人员职称制度改革指导意见",
+            "href": "https://www.saac.gov.cn/daj/tzgg/202004/0fa809785abb4c8492d9e6338f93d8b3.shtml",
+            "note": "档案系列评价与聘用衔接。"
+          }
+        ]
+      },
+      {
+        "name": "数据安全管理员 · 职业技能等级",
+        "officialScope": "数据安全管理员标准设置技能等级，覆盖管理、防护、监控和处置技能。",
+        "workplaceBoundary": "技能评价帮助举证。有权限查看哪些审计、谁审批外部共享，与责任清单和制度相关。",
+        "verificationTips": "核职业工种、评价机构备案、等级和单位写明的使用条件。",
+        "officialLinks": [
+          {
+            "label": "数据安全管理员国家职业标准",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202402/W020240227604801668472.pdf",
+            "note": "数据安全监控、管理与处置任务。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "薪资核对时带上两笔账",
+    "interviewChecklistQuestions": [
+      {
+        "label": "项目结束后",
+        "question": "移交或归档复验不通过时，奖金延期、返工工作时间和驻场补贴怎样安排？"
+      },
+      {
+        "label": "实际值班条款",
+        "question": "候命、值班、应急参与和风险结案是否分别计量，哪些有书面补偿？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周桌面作品",
+    "title": "四周做可交的版本治理或研判作品",
+    "summary": "两条路线独立完成，全部使用合成项目和角色。第三方应能看懂每个输出的输入、复核条件和下一责任人。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "文档管理专员",
+        "badge": "甲轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "设计六份文件的元数据表。字段至少包含形成部门、版本和批准状态，逐行核完整。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "画审批和替代关系。用一份自编流程说明换版、撤回和重发如何留下记录。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做归档移交包。将电子文件和元数据放在同一清单，列两项缺失和补件路径。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "写交付验收页。用两组自编的接收人和版本发现一次误发，记录回收回执。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "信息安全分析师",
+        "badge": "乙轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "做共享事件词汇表。用三条纸面事件区分生成链接、送给谁和接收人访问。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "写覆盖核查记录。给两类日志列时间、来源、保留窗口和未知字段。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做分级建议。用一条模拟授权记录和一条日志各提出待核项，不写无法证实的受众。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交结案备忘。用自编状态区分待验证、已限制和恢复，给每项标谁可决定。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你擅长归档和版本，还是证据和风险",
+    "summary": "同一份岗位说明里的“权限管理”可能包含文档状态维护、安全复核和管理审批。选你做过的一项案例，指出自己留下的证据，另列必须有人批准的动作。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "把生效与分发分开",
+        "summary": "同一份文件填版本、批准、生效与接收对象，能解释如何避免把草稿发给外部。",
+        "interviewQuestions": [
+          "要参与批准规则治理，还是只维护目录？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "能交元数据包",
+        "summary": "把文件、附件及缺项分开记录，给每项标形成部门和移交判断。",
+        "interviewQuestions": [
+          "会核归档范围与移交质量吗？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "把共享与访问分开",
+        "summary": "从时间线注明哪条只是创建链接，哪条能支持实际访问。",
+        "interviewQuestions": [
+          "能查看哪些审计数据？谁帮助核身份？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "能说明分级依据",
+        "summary": "把证实范围、潜在范围和下一步分别列明，保留未知和复核期限。",
+        "interviewQuestions": [
+          "谁批准升级与最终通报？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可以接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "移交批次节奏",
+        "summary": "版本复核和催回执可能占掉一整次交付窗口，先问团队怎样协调迟交。",
+        "interviewQuestions": [
+          "正式发布与归档由谁分别负责？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleB",
+        "label": "夜间响应与交班",
+        "summary": "查是否覆盖安全监测、事件处置或两个都要，以及能否交接。",
+        "interviewQuestions": [
+          "服务规定什么时候必须回报？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "等待业务取证",
+        "summary": "范围难查时容易出现长期待核。核对谁帮忙追收件人和系统，是否有明确记录规范。",
+        "interviewQuestions": [
+          "下班前谁接待核事项？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "第一份独立交付是批准版清单和归档资料，还是审计时间线、分级意见和事件记录？",
+      "共享例外、文件替换和外部访问限制分别由谁批准，谁执行，谁留复核证据？"
+    ],
+    "crossTrackNote": "喜欢整理流程也能做安全内控；擅长证据追踪也可做文控审计。投递时说清你想承担文件治理还是风险结论，两栏分别评估。",
+    "offlinePrintHint": "打印或复制清单时，给每项写上已做过的交付、还缺的证据和一个准备核实的岗位条件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟核对一份外发清单",
+    "summary": "任选一轨，先找版本、受众和日志各是什么，再写能交接的一条记录。材料全在题面，外链只用来核工具概念。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "题面：",
+    "factSummary": "模拟移交 D-26。文控台账列三版已批准，仅供应商甲可读；项目清单仍列二版旧入口。十四点有旧入口创建外部共享记录，配置单未标接收者，未取得实际访问证据。学员只有记录权。项目文件所有者批准版本与接收范围；安全值班负责人决定升级，授权管理员执行共享变更。",
+    "publicLinks": [
+      {
+        "label": "SharePoint 版本控制",
+        "href": "https://support.microsoft.com/zh-cn/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries",
+        "note": "区分版本历史、审批状态和可见性。"
+      },
+      {
+        "label": "Microsoft Purview 审核日志活动",
+        "href": "https://learn.microsoft.com/zh-cn/purview/audit-log-activities",
+        "note": "核对操作类型含义，包括特殊工作流产生的记录。"
+      }
+    ],
+    "taskA": {
+      "title": "给项目组写版本复核条目",
+      "instruction": "写批准版、接收者和旧入口冲突。把仍需补查的外发清单和记录发给相应负责人，并写出旧入口在复核前的建议状态。"
+    },
+    "taskB": {
+      "title": "给安全值班写共享研判条目",
+      "instruction": "按时刻将已见的共享动作和缺失的访问信息分开。写一条要求补证的建议、一条升级与执行的授权边界。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和本轨两项检查。逐条对照证据再展开答案。",
+    "rubricItems": [
+      "共用：写 D-26、批准三版和旧二版入口的差异。",
+      "共用：写学员仅可记录，不执行共享变更。",
+      "A轨：写供应商甲及交文件所有者核签发和旧件状态。",
+      "A轨：待复核期间要求先不继续用二版外发。",
+      "B轨：记录十四点创建共享，不据此判定已访问。",
+      "B轨：提受众和访问证据缺口，交安全值班负责人。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "D-26 应发三版，批准给供应商甲，清单却指二版旧入口。建议先暂停继续发旧入口，向文件所有者提交版本和接收名单，核签发及撤回状态，再按批准的入口更新清单。我只有记录权，旧共享具体变更交有权管理员并留回执。 文件状态与共享状态分别登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "D-26 批准三版却出现二版旧入口，十四点记录创建外部共享。接收者未知，尚未证实实际访问。请应用负责人补共享受众和访问记录，交安全值班负责人判断升级。我只记录，若批准调整共享，由获授权管理员执行。 日志覆盖边界也一起记入研判单。"
+  },
+  "tools": {
+    "title": "按眼下的决定选一个入口",
+    "summary": "对本页最多带走一个下一步。兴趣未定先选活动偏好；已有岗位说明时，把审批权限和响应节奏写成具体行动。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "霍兰德 60",
+        "meta": "方向未定",
+        "tone": "accent",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用对工作活动的兴趣缩小探索范围。",
+        "purposeHint": "适合还没确定要优先看技术、运营还是服务方向。",
+        "ctaLabel": "探索活动偏好",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "职业测试 94",
+        "meta": "已缩小方向",
+        "tone": "neutral",
+        "title": "职业测试",
+        "description": "核对日常活动、工作方式和工作条件。",
+        "purposeHint": "适合已经理解职责差异，想挑出自己的工作条件底线。",
+        "ctaLabel": "核对工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "想换选项",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "更换一个岗位，继续对照两岗的工作特点。",
+        "purposeHint": "适合本页其中一岗明显不合适、手上还有另一个候选时。",
+        "ctaLabel": "比较另一组岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索工作表",
+        "meta": "准备投递",
+        "tone": "neutral",
+        "title": "职业兴趣工作表",
+        "description": "把实际面试问题、答复和下一步集中记录。",
+        "purposeHint": "适合已有真实岗位说明，想留下一次可以复盘的行动。",
+        "ctaLabel": "记录核对结果",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看具体岗位",
+    "profileLinks": [
+      {
+        "label": "文档管理专员",
+        "href": "/zh/career/jobs/document-management-specialists"
+      },
+      {
+        "label": "信息安全分析师",
+        "href": "/zh/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "文控和安全分析岗都写绩效，怎么换算？",
+      "answer": "把同城同级现有的固定保底和条件奖金分开。文控再看移交款、质量绩效与驻场，安全岗位查班次津贴、响应和风险项目奖，固浮比以书面 Offer 为准。重点核独立治理规则或独立事件分级能否作为定级证据，分辨纯搬录和纯转工单。最后补工资月数、出勤时段、驻场净支出及项目后安排。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年的工具能自动把外发问题处理完吗？",
+      "answer": "版本化工具能保存文件状态与候选差异，日志平台可按操作或时间聚合安全记录，文本工具能帮助整理工单。业务授权、日志空档、实际受众和是否报告仍需负责人员核对；自动标签与 AI 摘要都只作为待验证材料。"
+    },
+    {
+      "id": "version",
+      "question": "文件已在版本历史里标为新版，能直接对外发吗？",
+      "answer": "先确认内容审批、业务生效和外发范围是否都已批准。版本号和发布日期有助于定位，不能单独代表接收者有权看到。遇到历史链接，核受众、等待复核的状态以及是否还在用。"
+    },
+    {
+      "id": "audit",
+      "question": "看到一条共享记录，就是供应商下载了吗？",
+      "answer": "共享记录可能描述链接、邀请或权限变更。核有没有能对应主体、对象和时间的访问证据，以及工具覆盖哪些操作。若记录缺失或受众不明，应把未知列在研判，而不能断言已下载或没有影响。"
+    },
+    {
+      "id": "move",
+      "question": "做过文控能转安全分析吗？",
+      "answer": "可以先把已有换版、审计和分发核查转成证据练习。再补身份识别、日志语义和分级依据，证明能写清风险与数据范围。原来会追审批人是底子，但安全研判还要处理证据冲突和日志覆盖边界。"
+    },
+    {
+      "id": "staff",
+      "question": "小团队由同一人管理文档和审计，岗位算什么？",
+      "answer": "先看给工资的是哪份主要交付。若负责版本、流转和档案，主体偏文档治理；若要核实际访问、事件证据和风险升级，偏安全分析。混合岗值不值得投，还要核最终权限与另一人复核的办法。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "practice",
+      "title": "岗位现场与原件",
+      "links": [
+        {
+          "label": "电子档案管理办法",
+          "href": "https://www.saac.gov.cn/daj/xzfgk/202412/41b270e9dfc44f48a09adcc5f4fe8296.shtml",
+          "note": "电子文件与元数据共同归档、清点和检测。"
+        },
+        {
+          "label": "电子文件归档与电子档案管理规范",
+          "href": "https://www.dajs.gov.cn/art/2022/3/1/art_58_40837.html",
+          "note": "拟制、办理与归档时应保留的元数据。"
+        },
+        {
+          "label": "企业档案管理规定",
+          "href": "https://www.saac.gov.cn/daj/xzfgk/202309/12176c4c839b4d8cb972724d67f10b37.shtml",
+          "note": "企业档案系统衔接、元数据捕获与一并归档，以及电子和传统载体文件的关联。"
+        },
+        {
+          "label": "SharePoint 版本控制",
+          "href": "https://support.microsoft.com/zh-cn/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries",
+          "note": "区分版本历史、审批状态和可见性。"
+        },
+        {
+          "label": "Microsoft 365 外部共享概述",
+          "href": "https://learn.microsoft.com/zh-cn/sharepoint/external-sharing-overview",
+          "note": "链接类型、组织与站点策略的适用范围。"
+        },
+        {
+          "label": "Microsoft Purview 审核日志活动",
+          "href": "https://learn.microsoft.com/zh-cn/purview/audit-log-activities",
+          "note": "核对操作类型含义，包括特殊工作流产生的记录。"
+        },
+        {
+          "label": "网络数据安全管理条例",
+          "href": "https://www.cac.gov.cn/2024-09/30/c_1729384452307680.htm",
+          "note": "网络数据处理者的安全保护责任、技术措施与事件预案。"
+        },
+        {
+          "label": "国家网络安全事件报告管理办法",
+          "href": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+          "note": "按事件分级、主体及行业规定判断报告。"
+        },
+        {
+          "label": "乐纯生物人才招聘",
+          "href": "https://lepurebiotech.com.cn/contact-us/recruitment/",
+          "note": "雇主文控样本涉及审批发布、发放回收与版本更新。"
+        },
+        {
+          "label": "广期科技 2026 年秋季招聘启事",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/118970.html",
+          "note": "金融科技雇主发布的数据库运维及安全岗位样本，仅说明这类分工存在。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-qualification",
+      "title": "中国大陆工资口径与资格",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表二、表五是同年分单位类型的行业均值，单位为元。"
+        },
+        {
+          "label": "档案专业人员职称制度改革指导意见",
+          "href": "https://www.saac.gov.cn/daj/tzgg/202004/0fa809785abb4c8492d9e6338f93d8b3.shtml",
+          "note": "档案系列评价与聘用衔接。"
+        },
+        {
+          "label": "数据安全管理员国家职业标准",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202402/W020240227604801668472.pdf",
+          "note": "数据安全监控、管理与处置任务。"
+        }
+      ]
+    }
+  ]
+}

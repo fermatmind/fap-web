@@ -1,0 +1,638 @@
+{
+  "pairId": "electrical-and-electronics-drafters-vs-electronics-engineers-except-computer",
+  "locale": "zh",
+  "title": "电气与电子制图员 vs 电子工程师：板卡要改版，谁对图，谁验证接口？",
+  "shortTitle": "电气与电子制图员 vs 电子工程师",
+  "description": "比较电气与电子制图员和电子工程师（计算机除外）：原理图、PCB、物料和硬件验证如何衔接。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "板卡上一个连接器换了物料号，调试同事拿着旧原理图，供应商又在问能不能下单。电气与电子制图员先查图纸、物料清单和封装引用，电子工程师要判断器件、接口和验证计划能否一起更改。喜欢把差异查到每个文档位置，先看制图；想解释接口为什么能用以及如何证明，再看硬件研发。这里的电子工程师指电子电路与装置方向，计算机工程岗位另看。",
+    "roleA": {
+      "badgeTitle": "电气与电子制图员",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "工业自动化企业可见电气画图，也可查原理图、电子制图岗位",
+      "keywords": "电气原理图、端子表、版本"
+    },
+    "roleB": {
+      "badgeTitle": "电子工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "电子工程师（计算机除外），可按硬件、板卡或电子电路研发筛查",
+      "keywords": "电路设计、器件、板卡验证"
+    },
+    "interviewBoundaryTitle": "面试时核对交付物",
+    "interviewBoundaryQuestions": [
+      "我是否维护元件库与封装？图纸变更依据从哪个人或系统来？",
+      "板卡换料时，谁定接口要求和验证条件，谁批准新版给采购？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三来自费马职业兴趣的六维向量排序，用于描述活动偏好。胜任力、任职资格与实际录用另行核对。"
+  },
+  "topology": {
+    "title": "从器件号到硬件验证",
+    "summary": "两岗可能打开同一个原理图编辑器。制图核图页、网表和物料对不对得上；电子工程师核方案、器件和物理接口能否满足需求。",
+    "ariaLabel": "电气与电子制图员与电子工程师工作流",
+    "leftZoneTitle": "电气与电子制图员",
+    "leftSteps": [
+      {
+        "title": "确认来源",
+        "detail": "看原理图版次及库路径"
+      },
+      {
+        "title": "交叉检查",
+        "detail": "核物料清单、网表与封装"
+      },
+      {
+        "title": "移交文件",
+        "detail": "将图纸状态与变更条目成组交付"
+      }
+    ],
+    "centerZoneTitle": "板卡变更",
+    "upperBridge": {
+      "title": "制图交引用",
+      "line1": "图页、符号、封装和物料齐",
+      "line2": "发放仍看批准状态"
+    },
+    "lowerBridge": {
+      "title": "工程交结果",
+      "line1": "数据手册和接口要求能互查",
+      "line2": "签审前有验证记录"
+    },
+    "rightZoneTitle": "电子工程师",
+    "rightSteps": [
+      {
+        "title": "整理需求",
+        "detail": "找接口定义及工作条件"
+      },
+      {
+        "title": "核设计",
+        "detail": "比较器件数据、设计与风险"
+      },
+      {
+        "title": "拟验收",
+        "detail": "列硬件验证计划并依权限交审"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度分清图纸岗位和板卡岗位",
+    "summary": "制图有电子产品，也有工业设备接线和端子表。电子工程在传感器、仪器、工业硬件和消费电子有不同验证目标。两岗重合在图样，职位含不含电路决策要看实际描述。",
+    "roleAColumn": "电气与电子制图员",
+    "roleBColumn": "电子工程师",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "outputs",
+        "dimension": "核心交付物",
+        "roleA": "受控原理图、端子表、符号与封装库对照和物料清单。库对象调整后能定位引用的哪些单页和装配资料，再给出版次表。",
+        "roleB": "接口说明、器件选型依据、板卡原理图与样机验证记录。硬件版本要同时能说明工程依据、已知弱点和后续验证安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "用电气 CAD 或原理图编辑器，查看符号库、封装、网表与物料表。电气规则检查可标记部分连线问题，还需人工查实际物料是否匹配。",
+        "roleB": "用器件数据手册、接口规格、PCB 设计及验证工具；经授权的实验室还会用仪器留测试证据。工具的检查结果依赖实际输入、模型和测试条件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "可能长时间坐班核连接器编号、库引用和重复改图。项目转向量产时，赶交付也必须避免让采购收到草稿。希望主要做研发的人应先核能不能参与设计评审。",
+        "roleB": "原理设计可能反复进实验室验证，硬件版本、测试工装和样机返改会叠加。对结果负责意味着解释一次失败究竟来自设计、样品、工装还是测法。",
+        "defaultVisible": true
+      },
+      {
+        "id": "auth",
+        "dimension": "复核、批准与执行",
+        "roleA": "按确认的技术输入修改并登记版本。即使软件可以发布，图样、封装和替代件的正式批准仍以企业配置管理为准。",
+        "roleB": "在职责范围内对硬件准备、技术评估和验证意见负责。项目的备料、打样和量产批准依授权分层，工程师可提出结论并接受复核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转行分界",
+        "roleA": "工业自动化雇主制图样本要求大专及以上、电气或机电相关。电子图纸方向还要懂符号、引脚和元件表，可以从掌握部件数据管理开始。",
+        "roleB": "公开招聘有电气电子相关本科及以上、具备硬件电路和 PCB 经验的样本。制图转研发要补电路原理、器件限制、接口及验证策略。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主与周期",
+        "roleA": "设计支持、自动化设备和需要维护电子图样的车间项目可设此类工作。工程图纸从输入冻结到批量发放，每次变更都要确认引用范围。",
+        "roleB": "设备、模块及仪器厂商有硬件研发或电子工程任务。项目可按原理设计、样机验证、试产再到量产转段，每一阶段的接受依据不同。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "能带走的成果",
+        "roleA": "可展示一次断点追踪：从采购询问返回失效物料号，再把差异定位到图页和库版本。若职位只描图，主动了解配置审查能否参与。",
+        "roleB": "可展示用一项验证改变器件选择的说明，把输入、条件和结论写全。若岗位只协调测试进度，核自己是否能读原始验证结果。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一个连接器，改图和改设计何时都算完成",
+    "summary": "一家模拟仪器制造商要换新版板卡的连接器。输入是器件料号替代建议，不是已批准的设计变更。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "样机原理图更新了料号，但物料清单仍引用旧件，替代件的封装和机械间隙没有关联复核。",
+    "triggerCaveat": "本例授权硬件负责人批准技术变更，配置管理员按许可发布图纸，采购只有在正式发布后才能用新版。真实权限以项目为准。",
+    "rows": [
+      {
+        "stage": "查配置",
+        "roleLabel": "电气与电子制图员",
+        "tone": "roleA",
+        "verifiedFacts": "原理图一处变化，封装库及物料未同步确认。",
+        "openGaps": "要查引用了旧件的其余图页和导出列表。",
+        "actionAndApproval": "形成差异并交硬件负责人，依据经确认的变更修订全部关联文件。"
+      },
+      {
+        "stage": "核接口",
+        "roleLabel": "电子工程师",
+        "tone": "roleB",
+        "verifiedFacts": "待换料同属一个接口用途，机械与电气配合仍未核。",
+        "openGaps": "尺寸、引脚、验收输入和测试结果尚不完整。",
+        "actionAndApproval": "形成器件审查和验证任务，交有权人员审批。"
+      },
+      {
+        "stage": "交付",
+        "roleLabel": "电子工程师",
+        "tone": "roleB",
+        "verifiedFacts": "受控版和验证记录应能据同一标识追溯。",
+        "openGaps": "正式采购批次和版本何时启用待确认。",
+        "actionAndApproval": "获批准后由获授权配置人员发包，采购使用正式发布的包。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接完成的验收条件",
+    "recoveryAcceptanceCriteria": "同一项目版本下，原理图、PCB、采购清单和试验计划交叉引用一致。获得硬件负责人确认并留待验证的界线，配置管理员只发已批准包，采购及时停用草稿。",
+    "defenseLayerNote": "若替代料需要不同验证检查，结构和采购条件也进入记录。复核不能只看元件表行数有没有变化。"
+  },
+  "payAndCerts": {
+    "title": "工资结构与工程资格",
+    "summary": "图样工作和板卡研发都可进入制造业。职业报价先分用人单位、职级和能独立承担的交付。",
+    "salaryHeading": "同制造门类没有两套职业平均工资",
+    "salaryBody": "国家统计局2025年城镇单位分行业就业人员年平均工资是行业代理。制造业非私营单位113,594元，私营单位76,055元，均为同期全国人民币元每年。覆盖单位人群不同。两岗同在制造业时这不是两套岗位数据，不能相减当成职位工资差。\n\n制图薪酬可列固定月薪、图样交付或配置维护绩效。电子工程可列固定工资、项目绩效、现场或试产约定补贴，复核绩效绑定样机、试产还是量产验收。实际固浮比、兑现节点和适用条件以书面 Offer 为准。\n\n比较同城同级报价时，先用保底计薪月数换算固定现金并扣试用差异，再列绩效的触发条件、实验室和现场工时、通勤、值班与可确定补贴。培训报销或一次性签约金另列，不滚入第二年的保底薪。",
+    "certs": [
+      {
+        "name": "工程技术职称",
+        "officialScope": "工程系列按技术员、助理工程师、工程师等层级评价。部分地方专业方向与标准细化。",
+        "workplaceBoundary": "可作雇主聘用、定级参考。项目的硬件批准和文件发放权限依企业职责。",
+        "verificationTips": "核目标单位工程系列和职称使用条件。",
+        "officialLinks": [
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+            "note": "人社部发〔2019〕16号，青岛人社转载，职称分级及聘用"
+          }
+        ]
+      },
+      {
+        "name": "建设工程注册电气工程师",
+        "officialScope": "符合住建规定项目范围时由相应注册工程师承担专业签章。",
+        "workplaceBoundary": "板卡研发和制图的内部签审走企业流程。业务具体落入建设工程专业负责范围时，另核注册要求。",
+        "verificationTips": "以项目规模、设计资质与附件签章目录判断适用性。",
+        "officialLinks": [
+          {
+            "label": "住房城乡建设部注册公用设备、电气工程师执业通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/art/2026/art_2063777831.html",
+            "note": "2026年6月施行，明确适用项目与签字盖章"
+          },
+          {
+            "label": "住建部勘察设计注册工程师管理规定",
+            "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763864.html",
+            "note": "注册制度和相应执业权责"
+          }
+        ]
+      },
+      {
+        "name": "软件能力与企业验证",
+        "officialScope": "制图和硬件岗位样本可要求软件、相关专业和设计验证经历。",
+        "workplaceBoundary": "软件下载或工具使用证明可辅助展示能力，样机批准和产品合规验证需要实际工程证据。",
+        "verificationTips": "给出项目截图或自制材料，再解释具体负责的输入、输出和复核。",
+        "officialLinks": [
+          {
+            "label": "工业自动化电气画图雇主发布",
+            "href": "https://www.zhaopin.com/jobdetail/CC202698480J40871204610.htm",
+            "note": "雇主招聘片段，苏州，明确专科、工具和版本职责"
+          },
+          {
+            "label": "安康人社公开用人岗位表",
+            "href": "https://rsj.ankang.gov.cn/Content-2899295.html",
+            "note": "2026年自动化设计工程师及电子工程样本"
+          },
+          {
+            "label": "蚌埠禹会区用人岗位公开信息",
+            "href": "https://www.yuhui.gov.cn/zfxxgk/public/29601/53287816.html",
+            "note": "2026年电气及板卡相关岗位，学历限定是样本"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿书面条款对照",
+    "interviewChecklistQuestions": [
+      {
+        "label": "绩效",
+        "question": "发布图册与样机验证通过是否分别计入绩效？"
+      },
+      {
+        "label": "成长",
+        "question": "初级人员可以做封装审查或器件代替评估吗？"
+      },
+      {
+        "label": "班次",
+        "question": "试产现场、实验室排班和外地支持如何计工时？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周作品，从图页差异到工程验证计划",
+    "summary": "用公开数据手册和自拟版本试练。所有项目只做文件与离线操作，不连接硬件，不上传公司文件。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电气与电子制图员",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "用 KiCad 文档绘制一组自编符号和连接表，交两个图页及相互引用，找同伴以页号和位号定位两条输入。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "按官方原理图编辑文档导出纸面网表及模拟物料清单，放入一项料号不一致，交差异和需要复核的位置。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "用 PCB 编辑器说明做一份模拟封装库台账，比较符号、封装和图纸版次，让另一人确认三种身份没有混写。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "查电气技术文件编制入口，设计一个从草稿到批准的交接包。交图号、版本、配置说明和旧版保留条件，不制作实际投产文件。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "电子工程师",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "结合 TI 公开数据手册选一个学习用器件，做一页接口表，标注适用条件以及无法用资料答实的约束。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "用厂商布局教学做设计取舍卡，给两种虚设元件布局写出风险、应查资料和需通过的验证，不给实物操作步骤。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "从国家标准目录区分现行和将实施条目，为一个自编板卡写验收计划。各列目标、证据载体、负责人与不能靠工具确认的条件。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "根据软件规则检查说明设计一份独立评审记录，从库引用、接口与测量结果三个维度解释哪项需复测、谁批准下一阶段。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用招聘描述核对岗位",
+    "summary": "制图擅长把差异定位到受控文件，硬件擅长让设计背后的判断可复核。挑一个岗位先做最能分辨的事。",
+    "skillsHeading": "看你能交什么",
+    "skillsOptions": [
+      {
+        "id": "xref",
+        "track": "roleA",
+        "label": "回到图号和位号",
+        "summary": "能从清单和网表定位一处不一致。",
+        "interviewQuestions": [
+          "有没有独立的元件库维护角色？"
+        ]
+      },
+      {
+        "id": "release",
+        "track": "roleA",
+        "label": "按状态发放文件",
+        "summary": "从批准版本逆查变更记录。",
+        "interviewQuestions": [
+          "制图人员会跟采购追溯吗？"
+        ]
+      },
+      {
+        "id": "interface",
+        "track": "roleB",
+        "label": "解释接口适配条件",
+        "summary": "用数据手册和需求列待核项。",
+        "interviewQuestions": [
+          "技术路线由谁发起或复核？"
+        ]
+      },
+      {
+        "id": "test",
+        "track": "roleB",
+        "label": "给验证写清证据",
+        "summary": "说明计划条件和缺少的结果。",
+        "interviewQuestions": [
+          "负责独立设计试验还是汇编数据？"
+        ]
+      }
+    ],
+    "conditionsHeading": "看你愿意接受什么",
+    "conditionsOptions": [
+      {
+        "id": "desk",
+        "track": "roleA",
+        "label": "愿意反复看引用",
+        "summary": "用一套自编图册练耐心。",
+        "interviewQuestions": [
+          "批量变更或量产图册高峰怎么安排？"
+        ]
+      },
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "接受发布受限",
+        "summary": "保留草稿和已生效档案，确认批准再交文件。",
+        "interviewQuestions": [
+          "临时出图可否在授权内独立处理？"
+        ]
+      },
+      {
+        "id": "lab",
+        "track": "roleB",
+        "label": "接受软硬件迭代工期",
+        "summary": "会遇到改板排期、设备预约和结果等待。",
+        "interviewQuestions": [
+          "实验室开放和试产加班怎样安排？"
+        ]
+      },
+      {
+        "id": "discussion",
+        "track": "roleB",
+        "label": "愿意解释测试偏差",
+        "summary": "能耐心交代未闭环的验证。",
+        "interviewQuestions": [
+          "评审缺项怎么反馈给结构及采购？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我是否维护元件库与封装？图纸变更依据从哪个人或系统来？",
+      "板卡换料时，谁定接口要求和验证条件，谁批准新版给采购？"
+    ],
+    "crossTrackNote": "分别记录能做的任务与能接受的条件。把一条技能证据和一条未确认条件带到下一次面试。",
+    "offlinePrintHint": "可打印清单，在每项旁边记下证据、联系人与确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟审一张板卡换料卡",
+    "summary": "任选一轨，只用纸和笔。官方编辑器文档提供字段背景，以下图号、器件、脚位和授权均为模拟。任务不接触实际设备，也不修改任何真实文件。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "KiCad 原理图编辑器文档",
+        "href": "https://docs.kicad.org/6.0/user/eeschema/eeschema.html",
+        "note": "原理图、网表、元件库和电气规则检查"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "项目讯一的原理图和物料清单批准版均为乙版，连接器位号接三，料号旧一。周四九点采购收到丙版原理图草稿，显示新二；物料清单仍为乙版。模拟接口表写需求脚甲为信号，供应商给的新二摘要只写脚甲用途待核，未确认是否可替换。需要补引脚确认和封装检查。\n\n周四十二点前交状态。硬件负责人批准设计状态，获授权配置人员登记并发布。只有引脚及封装有确认、图表版本一致且正式批准才可换发，新版批准前继续用乙版。",
+    "taskA": {
+      "title": "制图轨 · 写文件差异单",
+      "instruction": "列出位号、两个料号、两个批准版及采购来件。给出受影响文件、待办、时限、谁批准和谁发放。"
+    },
+    "taskB": {
+      "title": "电子工程轨 · 写接口验证意见",
+      "instruction": "写出脚甲需要确认的条件和应补材料。记录同一版本事实和采购时点，说明哪一步可提交和谁能发布。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周四十二点前报，两表乙版有效，采购九点收丙稿。",
+      "共用：两项证据齐、版本一致后，写出硬件负责人批准及授权配置登记发放。",
+      "A轨：位号接三，旧一与新二所在的文件状态准确。",
+      "A轨：拟同步原理图、物料表和封装引用。",
+      "B轨：脚甲要求是信号，新二用途未确认。",
+      "B轨：保留旧版，列两项待证据并写明正式批准后才换。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周四十二点前报，原理图和物料表均为批准乙版，接三是旧一。采购九点收到丙稿写新二，先沿用乙版。拟同步两表及封装引用，等脚甲用途和封装获确认，图表一致后由硬件负责人批准，授权配置人员登记发放，旧版保留以便查记录。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周四十二点前报，脚甲要求信号，新二摘要用途未核，待补引脚确认和封装检查。原理图与物料表乙版获批仍有效，采购九点收到丙稿。证据齐、图表一致后交硬件负责人批准，由授权配置人员登记发版，未获准不得改用，给采购的状态仍为暂缓。"
+  },
+  "tools": {
+    "title": "选一个下一步工具",
+    "summary": "两个方向都爱画原理图时，用档案和交付物细节重新区分，然后按求职阶段选一项工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣六维",
+        "meta": "方向未定",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "先梳理你愿意反复做的活动，用兴趣代码缩小职业探索范围。",
+        "purposeHint": "想先弄清自己偏好什么活动",
+        "ctaLabel": "探索职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "职业测试",
+        "meta": "工作偏好",
+        "tone": "roleB",
+        "title": "职业测试 94",
+        "description": "已有目标岗位时，看看其中的工作方式和条件与你的偏好是否相符。",
+        "purposeHint": "想核对工作活动、工作方式与条件",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "更换候选",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "有第三个候选职业时，挑两岗并排查看任务和条件。",
+        "purposeHint": "已有另一个要比较的职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记下可验证的证据、还缺的材料和下一场面试要问的问题。",
+        "purposeHint": "已经有岗位信息，需要记录行动",
+        "ctaLabel": "填写探索记录",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "电气与电子制图员",
+        "href": "/zh/career/jobs/electrical-and-electronics-drafters"
+      },
+      {
+        "label": "电子工程师",
+        "href": "/zh/career/jobs/electronics-engineers-except-computer"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "电子硬件研发和制图，收入如何比？",
+      "answer": "同城同级的报价先分固定工资、配置或研发绩效以及试产驻点的补贴。固浮比等看书面 Offer。问库维护、独立设计或验证责任是否被用于定级，避开只复制图框或只交测试汇总的职位。把试用期、保底月份、报销、条件绩效与工时按同一年比较。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年原理图工具和 AI 能自己决定替代料吗？",
+      "answer": "先交工具做已定义规则校对。KiCad 能标记一些图中电气规则异常，也能帮助核对原理图和 PCB 的网络关联。文本工具可在授权数据范围内草拟差异摘要。工程人员要从原始资料核引脚、封装及实际接口，企业授权人员负责批准与发布。"
+    },
+    {
+      "id": "boundary",
+      "question": "画 PCB 就一定是电子工程师吗？",
+      "answer": "看是否承担电路与接口的技术取舍。PCB 工程交付可包括布局、规则维护和制造接口，也可与硬件设计同岗。面试时选一个换料情境请对方列负责的文件和批准人。"
+    },
+    {
+      "id": "study",
+      "question": "从 CAD 转电子工程找什么工作？",
+      "answer": "先找能从图页追到样机评审的岗位。将文件版本习惯迁移到原理图和元器件清单，补器件数据手册阅读与测试计划，积累能说明取舍的项目证据。"
+    },
+    {
+      "id": "tool",
+      "question": "电气规则检查无错误，可以直接投产吗？",
+      "answer": "仍要检查真实器件、规格、机械封装和实践验证。规则检查覆盖软件可识别条件，质量要求和审批还涉及工程人员、生产与配置状态。按授权发布新版。"
+    },
+    {
+      "id": "domain",
+      "question": "工业电气图和板卡原理图可以共用一套流程吗？",
+      "answer": "版本与审批观念能复用。图样数据有不同侧重点，端子和设备清单服务外部接线，板卡原理图、封装和网表追踪器件及制造数据。切换目标岗位时用一套合适的文件演示。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "draft",
+      "title": "图纸、职业评价与招聘",
+      "links": [
+        {
+          "label": "国家标准信息 GB/T 4728.1—2018",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AFB34DDA789F637546166983140B34C5",
+          "note": "电气简图图形符号第一部分，目录页，不提供正文"
+        },
+        {
+          "label": "国家标准信息 GB/T 6988.1—2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FE198A10F973D18CF8CA9893E1E7C9E",
+          "note": "电气技术用文件编制规则，目录页"
+        },
+        {
+          "label": "住房城乡建设部注册公用设备、电气工程师执业通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/art/2026/art_2063777831.html",
+          "note": "2026年6月施行，明确适用项目与签字盖章"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转载，职称分级及聘用"
+        },
+        {
+          "label": "住建部勘察设计注册工程师管理规定",
+          "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763864.html",
+          "note": "注册制度和相应执业权责"
+        },
+        {
+          "label": "工业自动化电气画图雇主发布",
+          "href": "https://www.zhaopin.com/jobdetail/CC202698480J40871204610.htm",
+          "note": "雇主招聘片段，苏州，明确专科、工具和版本职责"
+        },
+        {
+          "label": "安康人社公开用人岗位表",
+          "href": "https://rsj.ankang.gov.cn/Content-2899295.html",
+          "note": "2026年自动化设计工程师及电子工程样本"
+        },
+        {
+          "label": "蚌埠禹会区用人岗位公开信息",
+          "href": "https://www.yuhui.gov.cn/zfxxgk/public/29601/53287816.html",
+          "note": "2026年电气及板卡相关岗位，学历限定是样本"
+        },
+        {
+          "label": "AutoCAD Electrical 项目工具文档",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Electrical/files/GUID-54861097-CA39-4D32-AB52-DCE2972D7C24.htm",
+          "note": "软件可用功能按文档及版本核验"
+        }
+      ]
+    },
+    {
+      "id": "pcb",
+      "title": "板卡工具和公开资料",
+      "links": [
+        {
+          "label": "KiCad 原理图编辑器文档",
+          "href": "https://docs.kicad.org/6.0/user/eeschema/eeschema.html",
+          "note": "原理图、网表、元件库和电气规则检查"
+        },
+        {
+          "label": "KiCad PCB 编辑器文档",
+          "href": "https://docs.kicad.org/master/en/pcbnew/pcbnew.html",
+          "note": "布局与设计规则检查，版本标为 master"
+        },
+        {
+          "label": "TI TPS53647 数据手册",
+          "href": "https://www.ti.com/lit/ds/symlink/tps53647.pdf",
+          "note": "芯片原理图复核清单，只作项目文件示例"
+        },
+        {
+          "label": "TI 电源 PCB 布局检查实例",
+          "href": "https://www.ti.com/document-viewer/lit/html/SSZTC72/GUID-7835BB37-3208-49E3-90C9-7E833B2E36D7",
+          "note": "芯片厂商资料，特定电源设计示例"
+        },
+        {
+          "label": "TI 原理图与版图衔接教程",
+          "href": "https://www.ti.com/video/6244977695001",
+          "note": "网络关系及布局交接的软件案例"
+        },
+        {
+          "label": "国家标准平台印制板目录",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=%E5%8D%B0%E5%88%B6&p.p90=circulation_date&p.p91=desc",
+          "note": "识别已发布和即将实施标准，不引全文"
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "title": "工程与工资口径",
+      "links": [
+        {
+          "label": "EPLAN 端子管理帮助",
+          "href": "https://www.eplan.help/en-us/Infoportal/Content/Plattform/2025/Content/htm/terminalgui_k_verwaltung.htm",
+          "note": "2025版本，体现端子、跨表示与编号"
+        },
+        {
+          "label": "国家统计局2025年工资发布解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "行业与单位统计口径，支持工资比较阅读"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2及表5，全国行业门类代理，单位人民币元每年"
+        }
+      ]
+    }
+  ]
+}

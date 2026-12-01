@@ -1,0 +1,572 @@
+{
+  "pairId": "database-administrators-vs-librarians-and-media-collections-specialists",
+  "locale": "zh",
+  "title": "数据库管理员 vs 图书馆员与媒体馆藏专员：目录迁移后找错书，谁来验收？",
+  "description": "从馆藏目录迁移比较数据库管理员与图书馆员及媒体馆藏专员的分工、薪资和入行证据。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "学校图书馆换了目录系统。老师搜同名教材，结果能打开，却跳到旧版，页面还显示一本已下架的书可以借。\n\n数据库管理员查迁移有没有漏行或错连，交新旧系统的主键与关联抽验。图书馆员与媒体馆藏专员查读者能否找到正确的版次、馆藏及使用方式，交书目修订与检索验收。目录是否可以换新，需要技术与服务各自通过。",
+    "roleA": {
+      "badgeTitle": "数据库管理员",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "英文缩写 DBA；中国职业分类可参照数据库运行管理员，职责按招聘原文核对。",
+      "keywords": "主键、迁移对账、接回验证"
+    },
+    "roleB": {
+      "badgeTitle": "图书馆员与媒体馆藏专员",
+      "riasecLabel": "霍兰德 CSI",
+      "aliases": "涵盖书目、数字资源及音视频馆藏相关任务，按实际招聘分工辨认。",
+      "keywords": "书目著录、馆藏状态、读者检索"
+    },
+    "interviewBoundaryTitle": "用两个交付物核对岗位说明",
+    "interviewBoundaryQuestions": [
+      "这岗迁移后只对数量，还是要验主键、馆藏关联、查阅路径和回退？",
+      "馆藏岗主要交书目记录、采购与使用报告，还是在服务台回答读者检索问题？"
+    ],
+    "riasecBoundaryNote": "霍兰德徽章按费马发布的六维职业兴趣向量取前三，帮助你比较喜欢的活动。兴趣结果无法判断是否胜任，也不能预测是否录用。"
+  },
+  "topology": {
+    "title": "一次目录迁移的两条验收线",
+    "summary": "数据库和目录服务可以一起上线，但不适合共用一个通过指标。数据库要确认记录关系还在，馆方则用读者问题验证版次、位置和可借阅或可访问状态。",
+    "ariaLabel": "一次目录迁移的两条验收线的双岗流程",
+    "leftZoneTitle": "数据库管理员",
+    "leftSteps": [
+      {
+        "title": "确认连接关系",
+        "detail": "梳理书目和馆藏表的关联字段，确定迁移批次、记录数和基准。"
+      },
+      {
+        "title": "对账和追差异",
+        "detail": "核对主键、孤立关联及状态转换，把差异按可重放字段登记。"
+      },
+      {
+        "title": "交切换证据",
+        "detail": "留迁移时间、范围、结果及回退检查，标出业务验收依赖。"
+      }
+    ],
+    "centerZoneTitle": "新版馆藏目录",
+    "upperBridge": {
+      "title": "数据库交状态",
+      "line1": "记录与关系是否完整",
+      "line2": "把差异清单交馆方"
+    },
+    "lowerBridge": {
+      "title": "馆方交业务回归",
+      "line1": "读者能否找到正本",
+      "line2": "服务恢复须由馆方确认"
+    },
+    "rightZoneTitle": "图书馆员与媒体馆藏专员",
+    "rightSteps": [
+      {
+        "title": "确认著录对象",
+        "detail": "按版次、责任者及 ISBN 等材料查重，保持资料版本独立可检索。"
+      },
+      {
+        "title": "用读者路径验证",
+        "detail": "检查同名资料、借阅状态、媒体入口和资源许可字段。"
+      },
+      {
+        "title": "交可用目录报告",
+        "detail": "汇总编目更正、疑难著录和仍需馆方核定的服务范围。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "别用数据库指标替代馆藏服务指标",
+    "summary": "同一馆有采编、读者服务、数字资源及信息技术等任务。分别看你愿意处理异常记录，还是愿意把检索失败解释给有具体需求的人。",
+    "roleAColumn": "数据库管理员",
+    "roleBColumn": "图书馆员与媒体馆藏专员",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心交付物",
+        "roleA": "迁移对账、关联抽验、运行和回退记录。能凭这些材料复算哪些结果已验证，哪些要等馆方判断。",
+        "roleB": "书目著录、馆藏记录中的位置和状态修订、检索验收，以及需要时面向读者的服务说明。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具与材料",
+        "roleA": "PostgreSQL 约束、主键、外键和差异报告牵住书目到单册的映射；系统接回前核非法关联和读写路径。",
+        "roleB": "采编流程可用书目系统、ISBN、版次项、分类与主题字段。核目标馆使用的 CNMARC 或其他格式及本地著录规则。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "上线窗口会受服务时段和借阅记录约束，遇到迁移差异可能要按批反复重核；技术工作一天不全是写查询。",
+        "roleB": "服务线可能有晚间或周末开放班；编目会遇到同名异版及积压，媒体资料管理还要兼顾格式和使用权。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "典型雇主与节奏",
+        "roleA": "机构信息技术部门、目录系统服务商或数据库平台。升级迁移可安排集中验收，日常工作还要看系统运行责任。",
+        "roleB": "公共馆、高校馆与数字资源团队。读者活动、采购、编目及资源续订是不同节奏，问目标团队岗位所处环节。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "职责和审批",
+        "roleA": "数据库管理员出具差异和技术意见，系统负责人批准切换或回退。能否继续旧系统录入由系统与馆方共定。",
+        "roleB": "馆员核版次、位置及读者入口；对公众开放范围、采购或资源许可由馆方规定的责任人确认。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "学历与入行分水岭",
+        "roleA": "应能解释键与约束、批次重放和回退。一则金融科技数据库运维招聘要求相关专业本科及以上，其他岗位可能按不同条件招人。",
+        "roleB": "一所高校图书馆的文献采编应届岗位要求研究生毕业、硕士及以上学位，工作涉及查重、著录、分类和主题标引。投其他馆或服务岗，应核对应学历、专业和职责。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "异常如何定位",
+        "roleA": "一批数据相同记录数但关联换错，仍可能让借阅系统把馆藏归到另一本书，需要按外键与源映射复核。",
+        "roleB": "即使表外键合法，错把新版挂旧条目也会造成读者误选。用题名、版次和馆藏状态从读者路径抽查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "下一步发展",
+        "roleA": "从批次迁移、运维或支持走向系统集成、高可用和灾备，验收证据可能跨多套目录与服务。",
+        "roleB": "从基础编目、流通走向资源建设、专题馆藏、学科服务或许可管理。不同方向积累的是不同证据。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "目录迁移后的旧版书怎样查",
+    "summary": "一次模拟迁移。旧系统两条同名书目分别接两条馆藏，新系统行数仍相同，但读者检索根据版次筛选时得到错误的可借状态。",
+    "triggerLabel": "模拟工单：",
+    "triggerBody": "馆员拿到样本，发现新目录把新版的馆藏挂到旧版书目上。数据库主键没有重复，引用也指向一条存在的书目。",
+    "triggerCaveat": "案例只演示记录核对。版权许可、检索排序、上架条件各馆有差异，服务切换由馆方与系统团队按约定签审。",
+    "rows": [
+      {
+        "stage": "追旧新映射",
+        "roleLabel": "数据库管理员",
+        "tone": "roleA",
+        "verifiedFacts": "核迁移前后的主键和关联关系，确认两套记录存在。",
+        "openGaps": "原映射为何改变，是否其他书目也使用同一转换规则。",
+        "actionAndApproval": "发差异清单和抽查范围，请系统负责人审批进一步处理。"
+      },
+      {
+        "stage": "回查版本与单册",
+        "roleLabel": "图书馆员与媒体馆藏专员",
+        "tone": "roleB",
+        "verifiedFacts": "用书目号、实物本或可确认来源核版次，抽查馆藏位置和可借信息。",
+        "openGaps": "同名电子书是否在同一索引展示，是否另有许可限制。",
+        "actionAndApproval": "交更正建议、检索词和预期结果，让服务负责人抽验读者入口。"
+      },
+      {
+        "stage": "合并技术和业务复核",
+        "roleLabel": "数据库管理员",
+        "tone": "roleA",
+        "verifiedFacts": "恢复了新旧条目的对应，留记录与可重复的验收查询结果。",
+        "openGaps": "检查更多主题或不同媒介中是否有类似错误，区分全面修复与局部核准。",
+        "actionAndApproval": "提交回退条件及业务抽验结果，由系统负责人批准切换，馆方确认可面向读者。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "恢复前怎样验收",
+    "recoveryAcceptanceCriteria": "新旧系统的书目和馆藏关系可以由另一人重算。用同题名但不同版次、不同可借状态和一个数字资源入口复查。如果条目映射和读者查找中任何一项失配，保持问题开放，注明受影响范围和签审人。",
+    "defenseLayerNote": "主键和外键能约束记录及引用是否存在；它们不会验证一本书是不是应挂那个版次。馆藏验收要把数据库关系、著录字段和读者检索分开核。"
+  },
+  "payAndCerts": {
+    "title": "企业工资与馆方聘用要分别读",
+    "summary": "馆藏方向可能遇到事业单位专业技术岗位、合同聘用和外包支持。数据库方向也可能由学校直接聘、由供应商驻场或作为企业平台岗位招聘。用工关系会改变薪酬与发展问题。",
+    "salaryHeading": "数据口径、计薪和同城折算",
+    "salaryBody": "国家统计局 2025 年城镇单位年平均工资，信息传输、软件和信息技术服务业非私营、私营单位分别为 248,752 元和 128,166 元；文化、体育和娱乐业分别为 129,447 元和 64,015 元。同期且同为元每年，均是行业代理。高校馆所在单位可能归教育，同一高校中也没有两套职业数；两门类不可相减作两岗差额。\n\n数据库岗可拆固定工资、维护值守和迁移交付绩效。馆方聘用应看合同与岗位类别：事业单位看岗位聘用及与岗位关联的工资、薪级和绩效；合同岗位可能按月加服务班次或项目兑现。单位定级是否认数据库灾备、数据治理或编目、资源服务，须看书面规则；固浮比以书面 Offer 为准。\n\n同城同级先比税前保证年发放、保证月数、考核与补贴，再把社会保险、合同期限和夜间或周末负担另列。事业单位与企业的定级路径很难等同；先核入职后的岗位等级、续聘或调薪窗口，再评估服务与迁移经验能否积累。",
+    "certs": [
+      {
+        "name": "软考数据库系统工程师 · 水平评价",
+        "officialScope": "软考数据库系统工程师属于水平评价，考务科目以当地当期为准，用人单位可以择优聘任。",
+        "workplaceBoundary": "馆藏系统服务商可将资格用作技术条件或履历信号，岗位权限须由机构按实际职责批准。",
+        "verificationTips": "查本地考务和招录单位是否采用资格对应的专业技术职务。",
+        "officialLinks": [
+          {
+            "label": "计算机技术与软件专业技术资格考试规定",
+            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/200310/t20031018_780173.html",
+            "note": "报考、能力评价与单位择优聘任。"
+          }
+        ]
+      },
+      {
+        "name": "图书资料职称 · 评价与聘任",
+        "officialScope": "图书资料专业职称分层评价，工作实绩、岗位方向及当地标准影响评审。",
+        "workplaceBoundary": "获得职称和取得岗位聘任是两个环节。高校馆、公共馆与合同服务的使用方式由实际岗位和聘用政策决定。",
+        "verificationTips": "查馆方招聘原文与属地职称政策，分别核学历专业、申报要求和聘任条件。",
+        "officialLinks": [
+          {
+            "label": "图书资料专业人员职称制度改革指导意见",
+            "href": "https://zwgk.mct.gov.cn/zfxxgkml/rsxx/rcgl/202107/t20210712_926369.html",
+            "note": "图书资料评价层级、业绩和聘用。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "薪资核对时带上两笔账",
+    "interviewChecklistQuestions": [
+      {
+        "label": "馆方用工",
+        "question": "入职聘什么岗位类别与等级？周末开放或读者活动怎么排班并补休？"
+      },
+      {
+        "label": "数据库项目",
+        "question": "迁移上线结束后由谁长期支持？奖金依据回归验收、驻场时长还是合同回款？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周桌面作品",
+    "title": "四周做出目录迁移或馆藏检索作品",
+    "summary": "用自编资料完成作品。书目描述可参照《中国机读书目格式》，单册编号、流通状态和迁移映射单独放在模拟馆藏表。每周保留原始资料、结果和复核方法。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "数据库管理员",
+        "badge": "甲轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "画书目与馆藏关系。为五条自编书目分配主键，并用四条馆藏说明关联理由。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做一次映射差异。手动植入错连和缺件各一项，差异清单能指出变更前后的值。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "写状态对账表。把在馆、已借出和暂停使用三个状态分开统计，能用原始记录复算。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交迁移验收报告。让另一个人照步骤找到两个异常，说明何时切换或暂停。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "图书馆员与媒体馆藏专员",
+        "badge": "乙轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "参照机读书目格式，为四种自编载体设计书目模板，查题名、责任者和版本信息各从哪里取得。单册与借阅状态另列。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做同名资料检索卡。自编两版书，用读者口吻写两条查询并验证查到指定版。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "做单册馆藏更正记录。用三条流通状态夹具，区分馆内可用和无法外借。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交一页咨询手册。给一个数字资源条目标授权边界及引导语，读者可找到负责人。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你的成果更偏数据迁移还是读者服务",
+    "summary": "从真实岗位说明找两个交付动词，再用清单核是否满足相应入行条件。偏数据的馆员与会写查询的系统管理员可以共用技能，但承担的服务责任会不同。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "能核数据对象",
+        "summary": "通过标识和关联字段解释哪条记录挂错；不能只汇报总数。",
+        "interviewQuestions": [
+          "迁移上线由岗位负责对账还是承接供应商结果？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "能交回退条件",
+        "summary": "能说清哪些借还记录转换后须复核，回退会影响哪些时段。",
+        "interviewQuestions": [
+          "谁确认停止写入和恢复服务？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "会核同名异版",
+        "summary": "用规范字段及较可靠的载体比较版次、责任者和单册编号。",
+        "interviewQuestions": [
+          "编目岗位使用哪套格式和本地细则？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "会按读者路径验收",
+        "summary": "从书名或版次检索，核最终位置、可借状态或电子资源的服务入口。",
+        "interviewQuestions": [
+          "需要兼读者咨询或资源宣传吗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可以接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "上线窗口",
+        "summary": "接受服务结束后迁移和记录校验前，先核实际可用的维护时段。",
+        "interviewQuestions": [
+          "项目上线周结束后是否还要待命？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleB",
+        "label": "服务班次",
+        "summary": "开放时间与编目排班可以不同，需分别弄清晚间、周末和节假日。",
+        "interviewQuestions": [
+          "面向读者还是集中采编？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "不同岗位的聘用路径",
+        "summary": "同一馆的项目、事业单位岗位和派遣服务可能有不同合同和岗位等级。",
+        "interviewQuestions": [
+          "公告列明的学历和专业限制对应哪个岗位？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "这岗迁移后只对数量，还是要验主键、馆藏关联、查阅路径和回退？",
+      "馆藏岗主要交书目记录、采购与使用报告，还是在服务台回答读者检索问题？"
+    ],
+    "crossTrackNote": "如果对系统有兴趣，也喜欢服务，可以找明确包含系统验收与读者资源检索的混合岗位，拿两种小作品给对方看，并要求说清主要交付。",
+    "offlinePrintHint": "打印或复制清单时，给每项写上已做过的交付、还缺的证据和一个准备核实的岗位条件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟查出一本同名书挂错位置",
+    "summary": "任选一轨，先圈书目与馆藏的编号，再写给责任人的核对记录。题面可离线完成。原件供核主外键与书目描述，单册状态按本题设定。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "题面：",
+    "factSummary": "模拟：书目 S1 是《沿河走》二版，馆藏 C1 可外借；书目 S2 是同名三版，馆藏 C2 不外借。旧目录 C1 连 S1、C2 连 S2；新目录 C1 和 C2 都连 S1，两边仍各有两条书目和两条馆藏。值班者仅能填核对单。系统负责人批准切换或重跑，馆方负责人确认对读者展示的信息。 二版、三版属于书目描述；单册编号、外借状态和迁移映射都是本题的模拟数据。",
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 18 约束",
+        "href": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+        "note": "主键与外键约束。"
+      },
+      {
+        "label": "中国机读书目格式 GB/T 33286-2016",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=82F3F8B2D6F9612D03542ABE2A9AA2BA",
+        "note": "国家标准公开入口。书目描述参照机读书目格式，单册编号、借阅状态和迁移映射由本题另行设定。"
+      }
+    ],
+    "taskA": {
+      "title": "写迁移差异记录",
+      "instruction": "写记录数和关联的差异。列出两条目标关系、当前错例，以及切换前必须重查的证据，提交给系统负责人。"
+    },
+    "taskB": {
+      "title": "写书目与服务验收单",
+      "instruction": "写针对三版的读者检索条件，并从两版的书目与单册关系推导预期借阅状态。记录谁确认服务可以重新开放。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和本轨两项检查。逐条对照证据再展开答案。",
+    "rubricItems": [
+      "共用：同时保留两个同名版次，指出 C2 接错。",
+      "共用：学员只记录，注明两个负责人不同。",
+      "A轨：说清相同记录数不能证明关联一致。",
+      "A轨：复核修正后两条关系并提交切换负责人。",
+      "B轨：按版次检索并正确列二版和三版的借阅状态。",
+      "B轨：把读者可见验收交馆方负责人。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "同为两条书目两条馆藏，数量一致却接错。S1 二版应连 C1，S2 三版应连 C2；当前 C2 错连 S1。我只填核对记录，在重新映射后核两条关系，交系统负责人判断是否切换，再等馆方负责人核切换后读者所见。 将对账结果附在同一张工单，以便另一人重算。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "检索《沿河走》再选三版，应返回 S2 的 C2，标不外借；二版 S1 的 C1 可外借。当前 C2 接在二版，不能据新系统显示发借阅说明。我只填核对单，系统负责人先确定切换，馆方负责人确认两版显示与预期相同后再开放。 暂把新目录的借阅状态标为待复验。"
+  },
+  "tools": {
+    "title": "按眼下的决定选一个入口",
+    "summary": "想判断自己更喜欢系统，还是愿意围绕具体读者做资料服务，可先看活动兴趣；已经有具体岗位时，把编目工作、上线支持和聘任相关问题写进工作表。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "霍兰德 60",
+        "meta": "方向未定",
+        "tone": "accent",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用对工作活动的兴趣缩小探索范围。",
+        "purposeHint": "适合还没确定要优先看技术、运营还是服务方向。",
+        "ctaLabel": "探索活动偏好",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "职业测试 94",
+        "meta": "已缩小方向",
+        "tone": "neutral",
+        "title": "职业测试",
+        "description": "核对日常活动、工作方式和工作条件。",
+        "purposeHint": "适合已经理解职责差异，想挑出自己的工作条件底线。",
+        "ctaLabel": "核对工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对比",
+        "meta": "想换选项",
+        "tone": "neutral",
+        "title": "职业对比",
+        "description": "更换一个岗位，继续对照两岗的工作特点。",
+        "purposeHint": "适合本页其中一岗明显不合适、手上还有另一个候选时。",
+        "ctaLabel": "比较另一组岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索工作表",
+        "meta": "准备投递",
+        "tone": "neutral",
+        "title": "职业兴趣工作表",
+        "description": "把实际面试问题、答复和下一步集中记录。",
+        "purposeHint": "适合已有真实岗位说明，想留下一次可以复盘的行动。",
+        "ctaLabel": "记录核对结果",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看具体岗位",
+    "profileLinks": [
+      {
+        "label": "数据库管理员",
+        "href": "/zh/career/jobs/database-administrators"
+      },
+      {
+        "label": "图书馆员与媒体馆藏专员",
+        "href": "/zh/career/jobs/librarians-and-media-collections-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "馆员聘用和数据库合同工资怎样放在同一张表？",
+      "answer": "先对同城同级的保证年收入。数据库按月薪、值班款和上线绩效分列；馆岗按聘用档位、岗位工资及服务或项目绩效分列，具体固浮比以书面 Offer 为准。看灾备验收或专题编目是否有成果定级，避开只有搬录或盯屏且见不到核心责任的岗位。表里补保证月数、保险、用工主体、周末或夜间时间和续聘条件。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年的工具能自动把书目迁对吗？",
+      "answer": "数据库约束可拦一部分无效引用，目录工具可按字段找疑似重复，文本工具可整理候选。例外在于两份不同版次的同名书可以都合规，但单册绑错仍会误导。馆员核实物和版次，技术人独立验证迁移，服务负责人确认展示。"
+    },
+    {
+      "id": "isbn",
+      "question": "有 ISBN 就能在迁移时用它当数据库主键吗？",
+      "answer": "它是著录与识别线索之一。馆方还要考虑版次、载体、单册和本馆编号，尤其是同一书目可能有多册。迁移主键以当前系统的数据模型和验收规则决定，不能靠一个识别字段替代。"
+    },
+    {
+      "id": "media",
+      "question": "媒体馆藏也要守编目和访问两条线吗？",
+      "answer": "要。音视频资源的内容、载体和可用版本需要有记录，访问许可则核平台或资源合同。比如能检索到某段录音，并不意味着可复制出馆或对外公开；服务说明应明确谁能在哪个入口使用。"
+    },
+    {
+      "id": "degree",
+      "question": "转行做编目必须先考馆员吗？",
+      "answer": "先看目标公告要求的岗位类型、历年或当次专业学历和工作经历。职称反映不同层级的专业能力，但获得职称不等于得到岗位。做小型书目与检索作品能证明后续学习深度，招聘门槛仍要满足。"
+    },
+    {
+      "id": "bad-record",
+      "question": "馆员查到错书，能直接叫数据库管理员改一行吗？",
+      "answer": "先记录错挂的书目、馆藏与读者表现，并查清是源编目错误还是迁移映射问题。馆方修订著录与技术修正跨批映射各有审批及回归。按分工确认谁要负责整批影响，避免局部修正掩盖其他条目。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "practice",
+      "title": "岗位现场与原件",
+      "links": [
+        {
+          "label": "PostgreSQL 18 约束",
+          "href": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "note": "主键与外键约束。"
+        },
+        {
+          "label": "PostgreSQL 18 连续归档与时间点恢复",
+          "href": "https://www.postgresql.org/docs/18/continuous-archiving.html",
+          "note": "基础备份、WAL 和恢复目标。"
+        },
+        {
+          "label": "职业分类大典数字职业清单",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2022-10-28/363399.shtml",
+          "note": "数据库运行管理员等职业名称。"
+        },
+        {
+          "label": "中华人民共和国公共图书馆法",
+          "href": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/bmgz/202012/t20201204_905335.html",
+          "note": "公共图书馆的收集、整理、查询和借阅职责。"
+        },
+        {
+          "label": "中国机读书目格式 GB/T 33286-2016",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=82F3F8B2D6F9612D03542ABE2A9AA2BA",
+          "note": "国家标准公开入口。书目描述参照机读书目格式，单册编号、借阅状态和迁移映射由本题另行设定。"
+        },
+        {
+          "label": "北京大学 2026 年度应届毕业生公开招聘公告（三）",
+          "href": "https://hr.pku.edu.cn/rczp/yjbys/f748d8ca1dbf404d8a442a884b1ec065.htm",
+          "note": "基本条件含学历学位；文献采编行列出查重、著录、分类与主题标引。"
+        },
+        {
+          "label": "广期科技 2026 年秋季招聘启事",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/118970.html",
+          "note": "金融科技雇主发布的数据库运维及安全岗位样本，仅说明这类分工存在。"
+        },
+        {
+          "label": "全国图书馆联合编目中心编目工作",
+          "href": "https://olcc.nlc.cn/standard.html",
+          "note": "提供 CNMARC 相关国家标准的 XML Schema 与编目工作资料。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-qualification",
+      "title": "中国大陆工资口径与资格",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表二、表五是同年分单位类型的行业均值，单位为元。"
+        },
+        {
+          "label": "计算机技术与软件专业技术资格考试规定",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/200310/t20031018_780173.html",
+          "note": "报考、能力评价与单位择优聘任。"
+        },
+        {
+          "label": "图书资料专业人员职称制度改革指导意见",
+          "href": "https://zwgk.mct.gov.cn/zfxxgkml/rsxx/rcgl/202107/t20210712_926369.html",
+          "note": "图书资料评价层级、业绩和聘用。"
+        },
+        {
+          "label": "2026 年北京软考上半年考务文件",
+          "href": "https://rsj.beijing.gov.cn/ywsite/bjpta/zcwj/2026zc/202603/P020260313494078895513.pdf",
+          "note": "地区考务示例；实际报名看当次本地计划。"
+        }
+      ]
+    }
+  ]
+}

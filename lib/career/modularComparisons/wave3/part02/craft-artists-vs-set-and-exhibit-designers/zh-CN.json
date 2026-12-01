@@ -1,0 +1,661 @@
+{
+  "pairId": "craft-artists-vs-set-and-exhibit-designers",
+  "locale": "zh",
+  "title": "工艺艺术家 vs 布景与展陈设计师：你想做作品，还是设计它怎么被看见？",
+  "description": "工艺艺术家交作品和材料说明，布景与展陈设计师交空间图纸和展示方案。比较两岗的日常、薪酬与入行门槛，再用五分钟纸面任务试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "展览快定稿了，一件编织作品只适合正面观看，位置图却还画着绕行箭头。工艺艺术家把作品做成并说明它该怎么被看见，布景与展陈设计师把观看要求画进展位图和观众流线。\n\n想改器型、纹样或材料，先看工艺美术制作。想改观看顺序，先看展馆或会展设计。舞台布景也在范围内，接收的是剧本和场景要求。",
+    "roleA": {
+      "badgeTitle": "工艺艺术家",
+      "riasecLabel": "霍兰德 ARE",
+      "aliases": "可检索工艺美术制作、工艺美术品设计、陶瓷工艺品制作",
+      "keywords": "材质、小样、工艺记录、作品使用授权"
+    },
+    "roleB": {
+      "badgeTitle": "布景与展陈设计师",
+      "riasecLabel": "霍兰德 AER",
+      "aliases": "可检索展陈设计、展馆设计、会展设计；舞台布景单核项目",
+      "keywords": "位置图、展具、观众流线、图纸版次"
+    },
+    "interviewBoundaryTitle": "拿岗位的第一份交付问面试官",
+    "interviewBoundaryQuestions": [
+      "工艺岗入职后，我会先做材料选择和样稿修订，还是按已定稿的款式制作？哪件样品能作为批次验收基准？",
+      "展陈岗入职后，我能跟一版平面图从布置提案走到设计交接吗？有人改展件清单时，谁通知图纸接收方？"
+    ],
+    "riasecBoundaryNote": "前三字母按本站六维向量排序。工艺岗独立简码为 AR，展陈岗为 A。兴趣用来挑想试的任务。录用仍看作品、岗位要求和资格。"
+  },
+  "topology": {
+    "title": "一件作品怎样走到观众面前",
+    "summary": "工艺的工作单位可以是一件作品，也可以是一批同款。展陈的工作单位可以是一段参观路线，也可以是一组要同时看懂的展台。文博看作品与说明能否对应，商展还要看品牌信息在哪里出现。",
+    "ariaLabel": "工艺艺术家与布景展陈设计师的六步工作和两个交接点",
+    "leftZoneTitle": "工艺侧｜让作品成形",
+    "leftSteps": [
+      {
+        "title": "定小样",
+        "detail": "把使用者或展览主题转换成材质、尺寸、纹样和表面处理，留一份对照样稿记录试错。"
+      },
+      {
+        "title": "做成并验收",
+        "detail": "把图样落实到实物或批次，记录哪些差异可接受，哪些问题需要重新提交给委托方。"
+      },
+      {
+        "title": "交作品信息",
+        "detail": "用展件编号绑定照片、规格、可视面与安装说明。待权利人确认的用途单列。"
+      }
+    ],
+    "centerZoneTitle": "交换展件资料与位置回执",
+    "upperBridge": {
+      "title": "作品卡给设计侧",
+      "line1": "同一编号带材质、外廓和正面",
+      "line2": "可用的照片版本与用途一并写清"
+    },
+    "lowerBridge": {
+      "title": "方案回到作品侧",
+      "line1": "回传展具编号、位置图与版次",
+      "line2": "作者复核朝向和作品描述，场地方确认项目事项"
+    },
+    "rightZoneTitle": "展陈侧｜组织观看顺序",
+    "rightSteps": [
+      {
+        "title": "定内容与空间关系",
+        "detail": "读展览大纲或委托需求，用平面底图找入口、观看面、展件组合和需要保留的区域。"
+      },
+      {
+        "title": "画样图并对位",
+        "detail": "用比例平面和立面核展具占位，用展项清单核展签、图像和原件有没有指向同一编号。"
+      },
+      {
+        "title": "回收旧版",
+        "detail": "收齐内容与项目意见后整理变更，注明哪张图、哪份表作废，让接收方可以复核同一版。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八项工作差异",
+    "summary": "先比较交付、工具、工作代价、雇主和职责边界。再展开三行，看入行证据、返工源头与往哪条路积累。",
+    "roleAColumn": "工艺艺术家",
+    "roleBColumn": "布景与展陈设计师",
+    "expandButtonLabel": "展开 3 行",
+    "collapseButtonLabel": "收起 3 行",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "核心交付物",
+        "roleA": "独件交作品、过程样和材质说明。小批委托再附确认样、批次记录和交付清单。看记录能找出成品哪处沿用原稿、材料变动时哪处重做。",
+        "roleB": "交平面、立面、图文版面和展具对位。拿一张总平面追到某件展品，应能找到展签位置、观看面和待确认事项。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "陶瓷岗可以用泥料、釉色小样和模具。纸样比较外形，实样对照色泽、触感和比例。交接照片配尺寸和小样编号，便于对应实物。",
+        "roleB": "用 AutoCAD 图层分开底图、展具、尺寸和流线。用 Illustrator 输出图文校样，发给接收方前核文字、图号和版次。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "久站、手腕反复用力、工作台清理和等待下一道工序都占时间。若喜欢构思但难接受重复收尾，先核具体工序分配及防护。",
+        "roleB": "画图之外还有踏勘、审图和供应商问询。临近开幕，一次内容变动可能牵连多张图表。核驻场和改稿响应范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主、案源与周期",
+        "roleA": "目标可看工作室、工艺品制作企业和文创项目。独立作者还可接委托、小批供货或参加展销。首件打样和小批收尾各有自己的节奏。",
+        "roleB": "目标可看展览服务商、会展团队和文博项目。文博有大纲、审稿与开放节点，商展有场馆交付与撤展时间，舞台还需对齐排练。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "确认、签审与交接",
+        "roleA": "作者或制作方确认作品状态、可视面和安装说明。原件展示和图像使用按权利归属与合同逐项核，交接资料跟着展件走。",
+        "roleB": "设计师提交位置图和变更单。馆方或客户按项目流程确认事项，结构和消防等专项由相应责任方核实。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历、作品集与转行门槛",
+        "roleA": "先挑一类材料，把初样、失败样和最后版摆在一起，解释哪一步由自己完成。职称申报另核当地的业绩和经历要求。",
+        "roleB": "展示艺术设计课程可作为训练线索。作品集放带比例的图、完整流线和改版记录。学历筛选回具体招聘条件核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rework",
+        "dimension": "返工从哪里开始",
+        "roleA": "要换材质，先看样品能否保住用途。若验收看色差或尺寸，重新确认样稿与交付边界，在台账里留住旧批次。",
+        "roleB": "尺寸、作品使用授权或内容顺序变动时，先找受影响的图、展签和导出件。留两版差异，注明改了哪几张。",
+        "defaultVisible": false
+      },
+      {
+        "id": "path",
+        "dimension": "往下一层积累什么",
+        "roleA": "沿材料与技法深挖，可以积累复杂作品的取舍记录。做独立委托或文创开发，补确认样、损耗、包装和报价证据。",
+        "roleB": "文博陈列积累内容和空间的对应，商展积累品牌、场地和时间的取舍。舞台作品还应说明换景与制作分工。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一件编织作品，双方分别改哪一张纸",
+    "summary": "模拟文博小展用 W07 指代一件合成纤维编织作品。作品卡只给正面观看，场地方收到的 V1 位置图却把 W07 画在岛式展具上，观众会按箭头走到背面。项目负责人发现了冲突，把 W07 标为待审。",
+    "triggerLabel": "设计回审触发点：",
+    "triggerBody": "场地方把 V1 位置图、现有展签稿和暂未确认的网宣需求同时送回。先确认哪些文件受影响，再决定向谁发改版。",
+    "triggerCaveat": "以下编号、条件、人员权限和版次为桌面模拟。用纸面文件说明责任，实际项目的开放事项由馆方及相应责任人员按流程确认。",
+    "rows": [
+      {
+        "stage": "拿旧图核作品卡",
+        "roleLabel": "工艺艺术家",
+        "tone": "roleA",
+        "verifiedFacts": "收到 W07 的 V1 位置图与展签稿，作品档案已注明正面观看。",
+        "openGaps": "图像用于网宣的权利范围未确认，备选位置是否保留观看面还待看图。",
+        "actionAndApproval": "交还 W07 修订作品卡，写明材质、正面、背面限制及安装说明的适用范围。将网宣用途另列待权利人核对，回执只确认作品信息。"
+      },
+      {
+        "stage": "拿新卡回画位置",
+        "roleLabel": "布景与展陈设计师",
+        "tone": "roleB",
+        "verifiedFacts": "收到 W07 修订作品卡和馆方给的可用纸面区域。",
+        "openGaps": "备选位仍须馆方核整体布置，网宣图未获书面确认。",
+        "actionAndApproval": "回交 W07 的 V2 位置图、更新的观众流线和展具对位表，改为正面停留，标明 V1 作废。请原作者在 V2 回填作品朝向，送馆方项目负责人确认纸面方案。"
+      },
+      {
+        "stage": "复读变更回执",
+        "roleLabel": "布景与展陈设计师",
+        "tone": "roleB",
+        "verifiedFacts": "核对作品侧回件与项目负责人记录均引用 W07 和 V2。",
+        "openGaps": "宣传范围和实际开放事项继续留在各自确认流程。",
+        "actionAndApproval": "项目负责人确认纸面方案后，由指定文档接收人替换评审包中的 V1，通知图纸与表单接收方核对当前版本。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪一步算纸面交接完成",
+    "recoveryAcceptanceCriteria": "W07 在作品卡、位置图和展件清单中一致。V2 保留正面停留箭头，展签位置与观看面一致，旧版可识别为作废。作者和馆方负责人各有回执，网宣传播资料仍标待权利人核对。接收人能据这些记录复核纸面包。",
+    "defenseLayerNote": "若实际场地、作品状态或授权范围变化，馆方和相关责任人按项目流程重新核对。"
+  },
+  "payAndCerts": {
+    "title": "工资怎样比较，证书有什么作用",
+    "summary": "单位工资、展项设计服务费和作品销售回款分栏记录。展陈总价可能覆盖制作和服务，作品卖价含成本，个人待遇回合同。",
+    "salaryHeading": "从统计背景到手里的书面报价",
+    "salaryBody": "国家统计局2025年表7，全国规上企业文化、体育和娱乐业全体人员税前年均127,925元。同市场同期的行业参照没有两套岗位数，无法相减。个体和自由职业收入另核。\n\n雇员先锁固定工资。工艺岗核计件、合格件和返工，展陈岗核项目奖、驻场津贴和支付节点，固浮比例看书面条件。独立合作另列约定收款和材料成本。\n\n同城同级先按相同雇用方式算全年保底，奖金和津贴各列发放条件。另核试用期、驻场、加班和补休；独立委托扣材料、渠道与返工成本，再把空档折进工时。",
+    "certs": [
+      {
+        "name": "工艺美术师职称",
+        "officialScope": "专业技术水平评价。国家指导意见给出层级与基本门槛，申报还看所在地年度通知和评价材料。",
+        "workplaceBoundary": "可作为单位定级、岗位聘任或评价的依据之一。工作室招聘时仍会看目标工序和实物表现。",
+        "verificationTips": "先确认申报地、专业组、代表作和工作经历。报名要求、通过评审和收到聘任文件是三个节点。",
+        "officialLinks": [
+          {
+            "label": "人社部、工信部工艺美术职称指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138588.shtml"
+          }
+        ]
+      },
+      {
+        "name": "陶瓷工艺品制作师职业技能等级",
+        "officialScope": "国家职业标准试行文本列出成型、彩绘和雕塑三个工种，以及对应的技能等级和能力要求。",
+        "workplaceBoundary": "适合用来读陶瓷制作的能力台阶；编织、木作和展陈方案分别看对应任务。报考条件和评价机构另核。",
+        "verificationTips": "看现行职业标准、鉴定范围、发证与查询渠道。对雇主先问它在应聘岗位用于哪类工艺考核。",
+        "officialLinks": [
+          {
+            "label": "陶瓷工艺品制作师国家职业标准",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202402/W020240201347751323191.pdf"
+          }
+        ]
+      },
+      {
+        "name": "展陈设计职称方向与项目签审",
+        "officialScope": "地方职称评价可以设展示设计相关专业。项目实际涉及的准入类资格，按对应工种、签署行为和适用规则另查。",
+        "workplaceBoundary": "能出一份展陈方案，体现空间设计能力。图纸提报、工程专项审核和组织批准分别取决于项目合同和授权。",
+        "verificationTips": "把地方职称申报通知、招聘学历和作品集要求、项目所需个人或单位资格分别查清。确认目标职位实际要签哪份文件。",
+        "officialLinks": [
+          {
+            "label": "上海 2026 年工艺美术中级职称评审通知",
+            "href": "https://rsj.sh.gov.cn/tzjjszwpstz_17413/20260713/t0035_1442326.html"
+          },
+          {
+            "label": "国家职业资格目录",
+            "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用交付节点把条件谈具体",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工艺岗",
+        "question": "试用期会独立做哪道工序？确认样和余料记录谁签收？若是计件，返工件和废品怎么记？"
+      },
+      {
+        "label": "展陈岗",
+        "question": "方案、深化、对接供应商有哪些是本岗位指标？在哪个节点认定业绩，驻场及改图时间如何记录？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四周自选作品",
+    "title": "带什么去聊入门岗位",
+    "summary": "拿公开征集和项目资料练记录方式，素材可自绘或选可用的公开素材。四周末比较作品证据，而后找一位同学复核你给的交接记录。",
+    "tracks": [
+      {
+        "id": "craft",
+        "title": "工艺轨｜留一套作品档案",
+        "badge": "纸面提案",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从公开征集选一种工艺，自绘三张小稿，各标用途与材料，写一句为什么留下其中一张。该理由须能指到图中对应细节。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "围绕入选稿做两种材质的纸面对照卡。各写一条预期与一条待验证限制，分开记下观察与假设。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "用公开征集字段整理模拟送展档案，交作品说明、规格、署名与自绘图。让同学从同一编号定位正面与细节。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "为单件和小批各写一张报价结构卡，留材料、时间、交付与用图范围。同学模拟加单时，能从卡里找出回签人。"
+          }
+        ]
+      },
+      {
+        "id": "exhibit",
+        "title": "展陈轨｜留一套位置和版本证据",
+        "badge": "纸面方案",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "参考公开展陈交付要求，在自绘展厅里为四条自写内容排三站，标入口和结束位置。请同学按图找出自己的顺序。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "把四件自拟展件编号，画一张比例平面，核四行清单都能找到对应的展位和观看面。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "给一个站点画展签立面和图文校样。用一致的编号连接平面、立面和清单，让同学能按编号找到原图。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "让同学模拟换标题和撤展件。交新资料包与变更表，逐条标改过的图表、作废件和待回件。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把能力和可接受条件分开检查",
+    "summary": "技能栏找下一份作品要补的证据。条件栏核你能否持续接受岗位的工序和节奏。两栏各自判断，适合单独带进面试。",
+    "skillsHeading": "我能交出的工作证据",
+    "skillsOptions": [
+      {
+        "id": "swatch",
+        "track": "roleA",
+        "label": "把选材理由写给别人",
+        "summary": "用两张小样照片配规格卡，圈出纹理、色差或边缘。写清照片能证明到哪一步。",
+        "interviewQuestions": [
+          "这组作品的出样要交实样、色样还是工艺记录？遇到换材谁确认新的样品？"
+        ]
+      },
+      {
+        "id": "batch",
+        "track": "roleA",
+        "label": "说清单件和批量的差别",
+        "summary": "拿一次材料修订，分开写客户要求、自己改的步骤，以及还待验收的品质。",
+        "interviewQuestions": [
+          "新人能跟到确认样吗？工序偏差交谁判断并记录？"
+        ]
+      },
+      {
+        "id": "route",
+        "track": "roleB",
+        "label": "能画出一条观看顺序",
+        "summary": "在带入口的图上给三站标编号和观看方向，请同学照图复述，看他会不会跳过关键一站。",
+        "interviewQuestions": [
+          "面试作品需要给比例图、观众流线还是深化节点？进组后会先接哪一种？"
+        ]
+      },
+      {
+        "id": "revision",
+        "track": "roleB",
+        "label": "能追同一项改动进哪几份文件",
+        "summary": "拿一次展件变更，指出图纸、清单、版面各改哪处，并给新旧版不同编号。",
+        "interviewQuestions": [
+          "改完展签和位置图后，团队用什么形式确认制作方收到的是同一版？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能维持的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "working-time",
+        "track": "roleA",
+        "label": "能接受材料的等待和重复检查",
+        "summary": "给试样、制作和收尾分别估时，再单列等待、返工、站立和重复操作。",
+        "interviewQuestions": [
+          "实际由谁承担重复加工、清台和检测？目标工序的操作台和防护安排是什么？"
+        ]
+      },
+      {
+        "id": "cash",
+        "track": "roleA",
+        "label": "愿意承担委托和销售的时间成本",
+        "summary": "独立接单还要为报价、改稿和回款留时间。按日常支出估自己能留多少空档。",
+        "interviewQuestions": [
+          "谁负责确认委托范围？遇到加单或重做，费用和交期怎么重新确认？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "接受场地与节点带来的改图",
+        "summary": "设想已经确认的内容被换掉，自己是否愿意改到位置编号并让接收方更新旧版。",
+        "interviewQuestions": [
+          "现场踏勘与临近开幕的支持谁轮值？跨城和非工作时间支持怎样记工？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请挑一份可脱敏的最近交付，让我从收到要求一直看到最后一次回件。试用期岗位负责的是哪两个环节？"
+    ],
+    "crossTrackNote": "从工艺转展陈可带材料判断和样品经验，补从内容到位置图的可见证据。从展陈转工艺可带出图和协作经验，补用一种材料持续完成和解释几件作品的证据。",
+    "offlinePrintHint": "可打印两栏，每栏圈一个要试的动作和一个要问的条件。带着实际作品或比例图去谈，方便让对方指出岗位用得到的部分。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：给 W07 写一份回件",
+    "summary": "任选一轨。第一分钟读卡，三分钟写回件，最后一分钟按共用项和本轨项检查。数据为合成题设，全程纸笔。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "新疆传统工艺展示活动征集通知",
+        "href": "https://wlt.xinjiang.gov.cn/wlt/tzgg/202509/ac642bf46f89406fa9068bf6105da202.shtml",
+        "note": "看作品要求和报名两节，读取材质、尺寸、工艺技法字段。"
+      },
+      {
+        "label": "上海大学博物馆展览采购需求",
+        "href": "https://bidding.shu.edu.cn/sy/xtgg_detail.jsp?gglx2bh=KCGG_C&wid=202510280028396335",
+        "note": "看服务流程里的展品编号、平面图、参观动线和辅助展具。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "W07 为合成纤维编织作品，最大外廓宽 32 厘米，只允许正面观看。旧位置图 V1 上，岛式展具占宽 45 厘米，箭头引向背面。\n\n预留观众区域之外只有 40 厘米纸面可用宽，备选单面展位占宽 38 厘米。题目只比平面占宽。馆方项目负责人确认纸面评审，指定文档接收人更新评审包。网宣照片权限未知，留给权利人确认。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨｜作品卡回件",
+      "instruction": "写 W07 的材质、外廓宽、可视面和旧箭头冲突。说明要收哪份新图、核对什么。写明网宣、纸面确认与换稿归谁。"
+    },
+    "taskB": {
+      "title": "B轨｜位置图改版提案",
+      "instruction": "算两种展具各超出或余下多少厘米。说明观众怎样看正面、新旧版如何识别。写明纸面确认、换稿和网宣归谁。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨。共用两项和本轨两项全部满足，纸面交接过关。",
+    "rubricItems": [
+      "共用：写明 W07、旧版 V1 以及这份回件的当前版次。",
+      "共用：馆方项目负责人确认纸面评审，指定文档接收人换稿，网宣用途待权利人确认。",
+      "A轨：材质、外廓宽和正面观看准确，指出 V1 绕行的冲突。",
+      "A轨：要求展陈岗回传新版位置图，以便核对正面观看。",
+      "B轨：比较两种展具占宽，写出超出与富余的厘米差。",
+      "B轨：新版保留正面观看，明确旧图作废并提交纸面方案。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "W07 作品卡回件 V2。合成纤维编织，最大外廓宽 32 厘米，仅正面观看。V1 让观众绕到背面，请展陈岗回传新版位置图，供我逐项核对作品朝向和正面停留的箭头。馆方项目负责人确认纸面评审，由指定文档接收人更新评审包。网宣用途留待权利人确认。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "W07 位置图 V2 提案。可用宽 40 厘米，V1 展具 45 厘米，超 5 厘米。备选位 38 厘米，余 2 厘米，数字仅说明平面占宽。把观众箭头改为正面停留并标旧位置图作废。提交馆方项目负责人确认纸面评审，由指定文档接收人更新评审包。网宣用途留待权利人确认。"
+  },
+  "tools": {
+    "title": "按自己还有哪件事没想清选入口",
+    "summary": "如果已经有作品和目标岗位，直接记录面试问题即可。探索阶段可单独使用任一工具。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "定兴趣",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "看兴趣六维，整理自己想优先体验的活动。",
+        "purposeHint": "适合还没决定先去工作室还是看展馆设计岗位的人。",
+        "ctaLabel": "看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核条件",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "梳理对工作活动、方式和条件的偏好。",
+        "purposeHint": "适合喜欢两边创作，却纠结工序重复或现场协调的人。",
+        "ctaLabel": "看工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换岗位",
+        "meta": "两岗对照",
+        "tone": "roleB",
+        "title": "职业对比工具",
+        "description": "把本页任一职业和你在投递的另一岗并排查看。",
+        "purposeHint": "适合已经有两个具体候选岗位的人。",
+        "ctaLabel": "换一对职业",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "记行动",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "记录一张作品和一个访谈问题",
+        "description": "记下试做结果、下一份作品和要核的交接人，再按需导出。",
+        "purposeHint": "适合已经试过一轨或找到目标团队的人。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两岗档案",
+    "profileLinks": [
+      {
+        "label": "工艺艺术家",
+        "href": "/zh/career/jobs/craft-artists"
+      },
+      {
+        "label": "布景与展陈设计师",
+        "href": "/zh/career/jobs/set-and-exhibit-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "hire",
+      "question": "职位只写“文创设计”，怎样判断更接近哪边？",
+      "answer": "要你出器型、材料样和试产确认，优先按工艺方向准备。要你把一批作品排进场景、定观看顺序和导视，优先准备展陈图。岗位把两组任务都放在一起时，核试用期要交哪份文件，以及哪类改动由你决定。"
+    },
+    {
+      "id": "pay",
+      "question": "应届生怎么谈薪，作品卖得贵就更容易涨薪吗？",
+      "answer": "雇员先看保证月薪和可兑现变量，独立作者先看项目实收减成本。工艺岗的计件、展陈岗的节点奖金和各自占比，都以书面录用条件为准。\n\n工艺岗核独立打样、批次验收和职称是否计入定级，展陈岗核完整展区交付和跨团队对位是否计入考核。若长期只描稿或录尺寸，问何时能接完整交件。\n\n把同城同级书面待遇摊到同一年，保证薪单列，奖金保留兑现前提。单列试用期、差旅与晚间改图，计件岗位还要核废品扣减和返工归属。"
+    },
+    {
+      "id": "tools-2026",
+      "question": "2026 年熟练用软件，就能省掉哪些重复核对？",
+      "answer": "Illustrator 可按图层组织校样并导出PDF，AutoCAD 2026 可分组显示图层、设布局视口比例。它们能少做手动整理，便于对照内容版本。\n\n工艺岗还要核材质、实样色泽及拍摄来源。展陈岗要把图面和现场底图、展件现状、观众流线及最新交接清单逐项对照，由获授权人员确认。"
+    },
+    {
+      "id": "photo",
+      "question": "作品交给主办方后，可以直接把图放上宣传页吗？",
+      "answer": "先核实具体使用权。作品原件所有权和著作权有各自归属，美术及摄影作品原件的展览权依法由原件所有人享有。委托创作另按合同查权利归属。\n\n若要给官网、画册或广告用图，还须查覆盖相应用途的许可。把媒介、传播用途、使用期限和署名单独写进交接表，便于馆方和创作者按同一记录核对。"
+    },
+    {
+      "id": "first",
+      "question": "没有项目经历，从什么作品开始做比较能说明能力？",
+      "answer": "工艺方向先交一个材料样和一份解释取舍的改稿，展陈方向先交一张比例图和一份改版记录。写清自己的角色、收到的约束与改稿理由。拿公开需求练习时标出哪些是自拟素材、哪些条件尚待验证。"
+    },
+    {
+      "id": "scope",
+      "question": "剧场布景和博物馆展陈都需要设计空间，作品集能通用吗？",
+      "answer": "基本的比例、立面、材质表达与协作记录能复用。剧场布景需补读剧本，说明场景转换与制作分工，文博展陈需补展览大纲、展件清单和观看顺序。投到展台设计时，另让客户信息、入口视线和交付时间在作品集里能被找到。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "职业范围、工艺交付与训练",
+      "links": [
+        {
+          "label": "O*NET 工艺艺术家职业任务",
+          "href": "https://www.onetonline.org/link/summary/27-1012.00#Tasks",
+          "note": "美国职业描述的 Tasks。用于职业内核、材料与成品任务。"
+        },
+        {
+          "label": "O*NET 布景与展陈设计师职业任务",
+          "href": "https://www.onetonline.org/link/summary/27-1027.00#Tasks",
+          "note": "美国职业描述的 Tasks。用于剧本、展位、制图与提交方案范围。"
+        },
+        {
+          "label": "职业分类大典 2022 年版",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=367",
+          "note": "工艺美术品制造人员及所辖职业，说明中国职业分类颗粒度。"
+        },
+        {
+          "label": "教育部工艺美术专业教学标准",
+          "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_bk/bk_whysdl/whysdl_yssjl/202502/P020250207568084025781.pdf",
+          "note": "职业面向、工艺设计制作和文创产品开发。"
+        },
+        {
+          "label": "教育部展示艺术设计专业教学标准",
+          "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_zk/zk_whysdl/whysdl_yssjl/202502/P020250207552345561338.pdf",
+          "note": "职业面向及培养规格。"
+        },
+        {
+          "label": "2026 新疆传统工艺展示活动通知",
+          "href": "https://wlt.xinjiang.gov.cn/wlt/tzgg/202509/ac642bf46f89406fa9068bf6105da202.shtml",
+          "note": "第四、五部分用于作品实物与工艺说明字段。"
+        },
+        {
+          "label": "中国轻工联 2026 工艺美术博览会通知",
+          "href": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/ztzl/qzsczjtgylhs/xxgk/202601/P020260128416905916708.pdf#page=3",
+          "note": "第 3 页现代工艺品、同期活动和展位费用用于展销场景。"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-sources",
+      "title": "展陈项目的文件样本",
+      "links": [
+        {
+          "label": "上海大学博物馆玉见文明特展采购需求",
+          "href": "https://bidding.shu.edu.cn/sy/xtgg_detail.jsp?gglx2bh=KCGG_C&wid=202510280028396335",
+          "note": "服务流程，展品编号、平面、动线、图纸与展具清单。"
+        },
+        {
+          "label": "南通博物苑新展馆采购需求",
+          "href": "https://wgxj.nantong.gov.cn/ntswgxj/upload/92546757-284a-4f54-943a-c262eb7ebb59.pdf#page=21",
+          "note": "艺术品展项与初步设计成果要求。"
+        },
+        {
+          "label": "怀化市博物馆新馆展陈项目答疑",
+          "href": "https://ggzy.huaihua.gov.cn/ggzyjyzx/c116114/202506/024bb35b46674daba676048a6ad73ab5.shtml",
+          "note": "问题 17，底图、尺寸、标高及展件资料。"
+        },
+        {
+          "label": "中国近现代新闻出版博物馆展陈招标文件",
+          "href": "https://sh-gov-open-doc.oss-cn-shanghai.aliyuncs.com/1108QZ/9b4e048d-f6dd-4024-a391-b3ee5399a07a.pdf#page=48",
+          "note": "陈列形式设计、展区及参观路线的交付样本。"
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "工资、职称与使用权依据",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位年平均工资",
+          "href": "https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html",
+          "note": "表7文化、体育和娱乐业行、全体人员列为127,925元，全国规上税前年均；附注说明个体工商户与自由职业者不在调查对象内。"
+        },
+        {
+          "label": "国家统计局单位就业人员工资计算方法",
+          "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202411/t20241128_1957598.html",
+          "note": "工资总额项目、用工统计分母及非工资口径。"
+        },
+        {
+          "label": "劳动合同法条文",
+          "href": "https://rsj.sh.gov.cn/cmsres/89/897868aff05241d4b088ff3db7f1b142/007c2cffa946772c6c52fe4e582c1fe3.pdf#page=31",
+          "note": "第十七条，工作内容地点、工时和劳动报酬。"
+        },
+        {
+          "label": "工艺美术职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138588.shtml",
+          "note": "人社部发〔2021〕15 号及评价基本标准。"
+        },
+        {
+          "label": "上海 2026 年工艺美术中级职称评审",
+          "href": "https://rsj.sh.gov.cn/tzjjszwpstz_17413/20260713/t0035_1442326.html",
+          "note": "展示设计、传统工艺学科分组和年度申报条件。"
+        },
+        {
+          "label": "北京市工艺美术职称改革实施办法",
+          "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717158.html",
+          "note": "特艺美术与展陈设计类别及分方向评价。"
+        },
+        {
+          "label": "国家职业资格目录 2021 年版",
+          "href": "https://www.gov.cn/zhengce/zhengceku/2021-12/03/5655553/files/86876724c6ee4cdcb3d0be524aee036f.pdf",
+          "note": "用于区分准入和水平评价。"
+        },
+        {
+          "label": "陶瓷工艺品制作师国家职业标准试行",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202402/W020240201347751323191.pdf",
+          "note": "工种与技能要求，及成型、彩绘和雕塑工作内容。"
+        },
+        {
+          "label": "中华人民共和国著作权法 2020 年修正",
+          "href": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+          "note": "第十条、第十九条至第二十条，展览、委托与原件权属。"
+        },
+        {
+          "label": "博物馆条例",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_27dc2eaa77ab480d84bfa38adf13e33b.html",
+          "note": "第四章陈列展览，适用于条例所定义的博物馆。"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "设计工具的官方操作范围",
+      "links": [
+        {
+          "label": "Autodesk AutoCAD 2026 图层",
+          "href": "https://help.autodesk.com/view/ACD/2026/ENU/?guid=GUID-FA005756-B8F5-4A78-988F-31335A68D77C",
+          "note": "对象组织及成组显示。"
+        },
+        {
+          "label": "Autodesk AutoCAD 2026 布局视口比例",
+          "href": "https://help.autodesk.com/view/ACD/2026/ENU/?caas=caas/documentation/ACD/2014/ENU/files/GUID-A576A246-5D21-45C8-8C12-F1FA2F9E373D-htm.html",
+          "note": "布局视口可设显示比例。"
+        },
+        {
+          "label": "Adobe Illustrator PDF 导出",
+          "href": "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/save-and-export-adobe-pdf-files.html",
+          "note": "顶层图层与分层 PDF 选项。"
+        }
+      ]
+    }
+  ]
+}

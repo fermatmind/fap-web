@@ -1,0 +1,538 @@
+{
+  "pairId": "occupational-therapists-vs-orthotists-and-prosthetists",
+  "locale": "zh-CN",
+  "title": "作业治疗师 vs 矫形器与假肢师：工作任务做完了，辅具档案为什么还不能签收",
+  "shortTitle": "作业治疗师 vs 矫形器与假肢师",
+  "description": "作业治疗师核日常与返岗任务的参与记录，矫形器与假肢师核配置、反馈和质量档案。比较授权、返修、职业技能评价和薪酬。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "书店模拟柜台留了一张“盖章完成”的观察卡，辅具档案却写着“返修已收件”，还没有交付回执。作业治疗师关心活动在什么情况下完成，矫形器与假肢师关心器具版本和责任能不能回查。完成一次活动与配置档案完结，是两件事。两岗合作的价值在把两份证据接起来。",
+    "roleA": {
+      "badgeTitle": "作业治疗师",
+      "riasecLabel": "霍兰德 SIR",
+      "aliases": "作业治疗、活动参与、返岗与日常任务观察",
+      "keywords": "作业分析、活动观察、功能复评、任务证据"
+    },
+    "roleB": {
+      "badgeTitle": "矫形器与假肢师",
+      "riasecLabel": "霍兰德 RIS",
+      "aliases": "假肢配置、矫形器装配与辅助器具服务职责分开核",
+      "keywords": "辅具适配、服务版本、返修回执、配置质量"
+    },
+    "interviewBoundaryTitle": "面试时，把权限问具体",
+    "interviewBoundaryQuestions": [
+      "项目最终要我交活动观察、功能复评还是机构的协作文书？返回工作场景的目标由谁复核？",
+      "机构做假肢配置、矫形器装配、售后文控还是工伤保险协议服务？返修、质量签认与最终交付分别由谁确认？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字码可帮助辨认工作兴趣，岗位胜任和授权还要看证据、经验与单位分工。"
+  },
+  "topology": {
+    "title": "同一个返岗目标，分作活动和器具两条证据链",
+    "summary": "日常任务的成功要看真实环境和支持条件，器具服务则需核版本和归口。转介材料说明自己知道什么，不替对方签结果。",
+    "ariaLabel": "作业治疗师和矫形器与假肢师两条工作链",
+    "leftZoneTitle": "作业治疗师",
+    "leftSteps": [
+      {
+        "title": "说明任务与情境",
+        "detail": "把工作目标和活动观察写出来，记录支持条件、已完成的内容和仍未观察的任务。"
+      },
+      {
+        "title": "组织复评材料",
+        "detail": "同一任务条件如果变了，要保留观察时间、文书版本和组别，避免把记录差异说成能力变化。"
+      },
+      {
+        "title": "给团队报告边界",
+        "detail": "把功能观察、本人反馈和已经核准且能共享的资料交指定人员；临床决定仍走相应机构权限。"
+      }
+    ],
+    "centerZoneTitle": "共同对象：返岗服务个案的已批准记录",
+    "upperBridge": {
+      "title": "活动观察给器具组",
+      "line1": "提供上岗任务类别、环境与可分享的观察摘要",
+      "line2": "保留不同日期和工作条件的差别"
+    },
+    "lowerBridge": {
+      "title": "配置服务给康复组",
+      "line1": "回传器具服务版本、质量状态和未结返修",
+      "line2": "没有复核回执时明确说仍待核"
+    },
+    "rightZoneTitle": "矫形器与假肢师",
+    "rightSteps": [
+      {
+        "title": "对齐器具服务身份",
+        "detail": "先核属于假肢、矫形器还是其他辅具，适用服务标准、保险协议和机构工作范围可能不同。"
+      },
+      {
+        "title": "跟踪批次和版本",
+        "detail": "把配置记录、工单、返修号、质量回执和授权交付分开保存。已接件只是状态链中的一项。"
+      },
+      {
+        "title": "向有权者交案",
+        "detail": "说明哪件资料可以支持当前交付，哪项仍需受控复核。仅有现场任务表现不足以替代器具质量签收。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "活动观察、配置服务和售后的八项工作差别",
+    "summary": "默认先看产出、工具、权限、职业体感与节奏。展开后看雇主去向、入行与跨岗门槛。",
+    "roleAColumn": "作业治疗师",
+    "roleBColumn": "矫形器与假肢师",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起延伸对照",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "defaultVisible": true,
+        "dimension": "交付物",
+        "roleA": "活动观察和参与限制报告，记录当时条件及可支持说法。团队复评再决定后续，活动记录不会声明器具质量已通过。",
+        "roleB": "假肢或矫形器服务档案、配置版本、反馈与质量记录，包含返修是否闭合。器具记录要能逐件找到被认可的版本和责任人。"
+      },
+      {
+        "id": "comparison-2",
+        "defaultVisible": true,
+        "dimension": "一线工具与材料",
+        "roleA": "活动观察表、作业分析记录、功能复评与受控康复文书。若引用器具反馈，注明收到的版本与权限。",
+        "roleB": "服务台账、配置和售后工单、质量档案、标准信息和已批准的工作交接。账上“已接收”不是“已签发”。"
+      },
+      {
+        "id": "comparison-3",
+        "defaultVisible": true,
+        "dimension": "批准与执行",
+        "roleA": "专业人员按综合医院或所在机构的团队职责，形成观察并参加复核。治疗方案与临床实施由相关人员按授权进行。",
+        "roleB": "服务人员可报告版本与未结疑问，适用配置标准、组织质量授权和保险经办属于不同层级。签收不凭职业称谓自动产生。"
+      },
+      {
+        "id": "comparison-4",
+        "defaultVisible": true,
+        "dimension": "真实环境与劝退代价",
+        "roleA": "同一任务要在不同场合复核，信息可能来自患者、家属或协作方。配合场地与时间，长期面对并不整齐的结果。",
+        "roleB": "服务岗可能在门店、配置机构和售后之间奔走。既要追返工和交付，又要维护不被旧版本破坏的档案，一两次交件可能要反复确认。"
+      },
+      {
+        "id": "comparison-5",
+        "defaultVisible": true,
+        "dimension": "工作节奏",
+        "roleA": "按团队评定、日常活动观察和阶段复评推进。跨机构或返岗时还要配合工作场地与授权规划。",
+        "roleB": "按服务受理、交付回访、返修和跟进推进。纳入工伤保险场景时，协议机构和费用经办还可能增加文书节点。"
+      },
+      {
+        "id": "comparison-6",
+        "defaultVisible": false,
+        "dimension": "机构与去向",
+        "roleA": "医院康复医学科、专业康复机构、社区团队可承担不同职责。返岗现场的协调与医疗团队复评需要分别核。",
+        "roleB": "辅具配置服务机构、相关医院团队及工伤保险协议机构承担的服务不同，雇主是否还负责生产、售后或结算，也会影响岗位。"
+      },
+      {
+        "id": "comparison-7",
+        "defaultVisible": false,
+        "dimension": "入行与作品",
+        "roleA": "核康复相关学历、专业技术资格和训练，根据岗位把活动参与的目标、证据及限制一次写清。",
+        "roleB": "核对应装配工种、技能等级、服务记录和雇主实际人员要求。可用合成售后表证明档案能力，不能用它证明器具操作胜任。"
+      },
+      {
+        "id": "comparison-8",
+        "defaultVisible": false,
+        "dimension": "转岗分水岭",
+        "roleA": "从配置服务转来，版本意识与本人需求沟通可以迁移；需要补康复团队职责、活动分析与实际专业训练。",
+        "roleB": "从活动康复转来，理解使用情境有帮助；还要补器具服务标准、质量追溯、岗位训练与当地协议用途，不能把临床权力迁过去。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "返岗卡已经完成一栏，售后单仍未闭合",
+    "summary": "模拟书店返岗协调。康复组收到纸面柜台观察，服务组收到配置档案摘要。任务表现和器具质量分别走审批，先给接手人留可以复核的条件。",
+    "triggerLabel": "情境起点：",
+    "triggerBody": "活动摘要强调只在模拟时段完成一项，另一项缺记录；服务摘要列了两个版本，当前返修工单有接收回执，但没有新质量确认。",
+    "triggerCaveat": "案例只读匿名的合成文书和汇总，不指导佩戴、检测、维修或改造。",
+    "rows": [
+      {
+        "roleLabel": "作业治疗师",
+        "tone": "roleA",
+        "stage": "解释活动结果",
+        "verifiedFacts": "有已观察时段和任务名称，已确认一个环节完成。",
+        "openGaps": "其他场地和时段未被本次观察覆盖，无法判断是否能独立返岗。",
+        "actionAndApproval": "治疗师把可知和待核交康复负责人，有权经办照决定更新。"
+      },
+      {
+        "roleLabel": "矫形器与假肢师",
+        "tone": "roleB",
+        "stage": "核器具状态",
+        "verifiedFacts": "档案给当前编号、上版和返修收件记录。",
+        "openGaps": "没有本次质量复核和新版本交付回执。",
+        "actionAndApproval": "配置人员报配置服务负责人核查，指定质控或文控人员按授权记录回执。"
+      },
+      {
+        "roleLabel": "作业治疗师",
+        "tone": "roleA",
+        "stage": "留下交叉引用",
+        "verifiedFacts": "活动表可标配置档案编号及核准分享材料时间。",
+        "openGaps": "当前活动是否与某版因果相关无证据。",
+        "actionAndApproval": "治疗师给合适的证据范围，负责人确认可共享字段，授权者发送。"
+      },
+      {
+        "roleLabel": "矫形器与假肢师",
+        "tone": "roleB",
+        "stage": "保留开项到下一步",
+        "verifiedFacts": "可以显示目前有人接件，但未取得正式交付证据。",
+        "openGaps": "是否能结返修尚待质量角色完成审核。",
+        "actionAndApproval": "服务团队按内部权限确认后留版本、日期和责任人，不以活动进步作替代。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "一份返岗观察与一项器具返修应如何分别关单",
+    "recoveryAcceptanceCriteria": "活动线写时间、任务、观察条件和未覆盖，负责人复核后授权人员归档。服务线核同版本并取得相应质量和交付回执；器具交付和专业决定按各自的组织流程处理。两条状态单并列保留。",
+    "defenseLayerNote": "看是否“完成”先问完成了哪种责任。任务可重复和器具服务可追溯，都是跨团队交接条件，不能交换结论。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与岗位准入",
+    "summary": "工作环境与合同不同，既比较年保证收入，也比较跨场地、配置项目及售后的实际成本。",
+    "salaryHeading": "哪套工资数据可以拿来做比较",
+    "salaryBody": "国家统计局 2025 年全国城镇单位年平均工资按行业门类、单位类型分类。卫生和社会工作、制造业或相应服务业各是行业代理，同期同全国市场和人民币年均也没法相减为双岗精确差。两岗若同属一个门类及单位类型，只有一套汇总，没有两套工资，也不能说工资差为零。\n\n作业治疗可按书面固定薪、班次或岗位补偿、科室绩效拆开。配置服务可按固定工资、项目或服务绩效、到院或跨点的津贴判断。返修工时、交通支出与专业培训是否计入钱要逐条列，实际固浮结构以书面 Offer 为准。\n\n同城同级报价对齐保底月数、全年保证税前和试用期差异，绩效验收或取消项目形成单列。再看驻点、回访、夜间或节假日召回的成本和报销边界，不把尚未满足条件的班次或项目奖计成保底。",
+    "certs": [
+      {
+        "name": "康复医学治疗技术专业资格",
+        "officialScope": "2026 卫生资格考试目录列初级（师）209 康复医学治疗技术，适用报考条件另核。",
+        "workplaceBoundary": "考试和聘任不跨到器具服务权限。综合医院作业与其他康复服务由团队依其资质和职责开展。",
+        "verificationTips": "查当期单位、考区与内部权限，问谁复核活动材料及归档。",
+        "officialLinks": [
+          {
+            "label": "2026 卫生专业技术资格目录",
+            "href": "https://wjw.fujian.gov.cn/jggk/csxx/rsc/gzdt/202512/P020251212753866907793.pdf#page=14",
+            "note": "初级师209，报考与授权分开。"
+          },
+          {
+            "label": "卫生部公报综合医院康复医学科建设与管理指南",
+            "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+            "note": "作业和团队范围。"
+          }
+        ]
+      },
+      {
+        "name": "矫形器装配工职业技能评价",
+        "officialScope": "国家职业技能标准为相应工种提供分级依据，属于职业能力评价。",
+        "workplaceBoundary": "评价证书与假肢配置标准、产品合规和地方协议机构的人员要求分列。曾取消的省级企业资格认定也不是个人证书。",
+        "verificationTips": "核产品和机构范围、岗位对应工种、报考与聘用条件；保险项目另查当地协议。",
+        "officialLinks": [
+          {
+            "label": "矫形器装配工国家职业技能标准",
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911e2bad3d09.pdf#page=3",
+            "note": "技能等级，不是产品许可。"
+          },
+          {
+            "label": "国务院取消和下放一批行政许可事项决定",
+            "href": "https://www.ndrc.gov.cn/xwdt/gdzt/sczrfmqd/tzggg1/201904/t20190403_1022309.html",
+            "note": "原生产装配企业资格认定取消一项。"
+          },
+          {
+            "label": "工伤保险辅助器具配置管理办法",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229535597091712.pdf#page=1",
+            "note": "工伤保险适用主体与配置机构。"
+          }
+        ]
+      },
+      {
+        "name": "假肢配置服务标准",
+        "officialScope": "强制性国家标准 GB 22457—2025 自 2026 年 11 月 1 日实施，标准对象是假肢配置服务。",
+        "workplaceBoundary": "矫形器、产品合规、当地保险协议和个人雇主条件另看。标准实施不会给某人自动签认权。",
+        "verificationTips": "先问业务是服务、生产、售后还是保险协议；再查项目主管、资料归口和质量授权。",
+        "officialLinks": [
+          {
+            "label": "国家标准 GB 22457—2025 假肢配置服务",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CBB9AC9774CF0D25BE96A300FFF78E0F",
+            "note": "2026-11-01 实施，只核服务对象。"
+          },
+          {
+            "label": "工伤保险辅助器具配置管理办法",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229535597091712.pdf#page=1",
+            "note": "工伤保险适用主体与配置机构。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用书面条件核对这份岗位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "服务和返修信息",
+        "question": "项目奖金是否按签收、回款或售后期结束算？返修工时由谁确认？"
+      },
+      {
+        "label": "场地与补偿",
+        "question": "双方到院、到厂、到工作点各怎么安排和报销，是否影响可以实际到手的钱？"
+      },
+      {
+        "label": "定级依据",
+        "question": "单位是否把复评、适配服务文书与质量闭合分别纳入岗位等级？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想练的技能，与你能接受的工作条件",
+    "summary": "有能力核档案和接受工点安排可以分别变化。先判断你想做哪个核心交付，再问现场安排。",
+    "skillsHeading": "核对能否做出交付",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "结构化活动记录",
+        "summary": "知道何时何地、哪个任务及还缺什么。",
+        "interviewQuestions": [
+          "是否可看合成带教例？",
+          "轨迹由谁复核？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "label": "配置版本识别",
+        "summary": "能把同名工单放回正确版本，识别接收与交付差异。",
+        "interviewQuestions": [
+          "谁保管返修记录？",
+          "变更谁签？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "label": "双向协作",
+        "summary": "能用少量、获准的字段说出尚待另一方确认的问题。",
+        "interviewQuestions": [
+          "通过哪个接口传递？",
+          "出记录后谁签收？"
+        ]
+      }
+    ],
+    "conditionsHeading": "核对工作方式与代价",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "跨场地时间",
+        "summary": "同一个服务可能跨医院和工作现场。",
+        "interviewQuestions": [
+          "每月到场多少次？",
+          "安排、交通与加班怎么算？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "label": "返工与隐私",
+        "summary": "反复回查本来是职责，也需遵守个人资料权限。",
+        "interviewQuestions": [
+          "什么可以复制？",
+          "谁批准取数？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "label": "团队责任压力",
+        "summary": "看谁为最终验收负责，意见分歧由谁交接。",
+        "interviewQuestions": [
+          "是否夜间待命？",
+          "项目结案后谁处理重开？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "这份工作平时要跟哪两类人沟通？谁有权确认状态？",
+      "是按治疗计划走，还是按器具服务项目签收？"
+    ],
+    "crossTrackNote": "你可以擅长现场沟通但不想承担售后，也可以喜欢质量闭合而不想做长期活动观察，两栏无需合成公式。",
+    "offlinePrintHint": "把已有作品与待核的工作条件分别记下，便于看下一份岗位时对照。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟核一张返岗记录和一张返修记录",
+    "summary": "任选一轨。只研究书面状态、时间和责任，原件用于对照组织分工与标准范围。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "模拟 7 月 15 日北京时间 14:00–16:00。书店场景汇总有 10 条任务单，6 条有同场合已复核观察，另 3 条只给自述，1 条日期未知。规则仅计具同场合已复核观察的记录，柜台之外的情况未覆盖。"
+      },
+      {
+        "text": "器具台账同窗有 12 个服务件号，7 件的当前版本有质量和交付回执，3 件仅有返修接收，2 件当前版未核。只把有两种回执的件号计为本轮档案齐，不称已安全适配。"
+      },
+      {
+        "text": "模拟角色：康复负责人核活动范围、获授权治疗师登记；配置负责人核服务状态、授权文控人员登记。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "卫生部公报综合医院康复医学科建设与管理指南",
+        "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+        "note": "综合医院团队分工。"
+      },
+      {
+        "label": "国家标准 GB 22457—2025 假肢配置服务",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CBB9AC9774CF0D25BE96A300FFF78E0F",
+        "note": "标准仅为假肢配置服务。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨：写活动观察范围",
+      "instruction": "列同场复核比例，另两类记录和复核边界，明确时间、日期、分母、决定与授权执行。"
+    },
+    "taskB": {
+      "title": "B轨：写配置档案状态",
+      "instruction": "算双回执比例，区分返修接收和未核版本，用时点、分母和角色写为什么不能判断真实适配。"
+    },
+    "rubricTitle": "做完后检查每轨四项",
+    "rubricPassRule": "任选一轨，通过两项共用检查及所选轨两项。",
+    "rubricItems": [
+      "共用：写日期、北京时间、单位与覆盖条件。",
+      "共用：待核和已有记录分列，写批准和授权执行。",
+      "A轨：6/10=60%，另三条自述、一条日期未知。",
+      "A轨：柜台外未覆盖，康复负责人确认、授权治疗师登记。",
+      "B轨：7/12约58.3%，三仅接收、两版本未核。",
+      "B轨：不能判真实适配，配置负责人确认、授权文控登记。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "7 月 15 日京时十四点至十六点，柜台场合 10 条任务单中 6 条有同场复核，占 60%；3 条只给自述，1 条缺日期，保留两类。柜台外未覆盖。由康复负责人确认采用范围，授权治疗师登记完整时段，另列未覆盖。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "7 月 15 日京时十四点至十六点，12 个件号中 7 件的当前版双回执齐，占约 58.3%。3 件仅收返修，2 件的当前版未知。纸面只是这批台账的齐备率，不能判真实适配。配置负责人确认服务状态，授权文控人员登记。"
+  },
+  "tools": {
+    "title": "按眼下卡住的问题继续",
+    "summary": "还在设施、康复和产品质量之间摇摆时，先辨认你想花时间核什么，再读实际招聘职责。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "看看自己想做什么",
+        "ctaLabel": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "description": "看看自己喜欢跟踪参与观察、设备文书还是质量交接。",
+        "purposeHint": "还未决定方向使用。"
+      },
+      {
+        "id": "career94",
+        "badge": "已挑出方向",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "对照工作方式和条件",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "description": "核对现场频次、返工与日常文书的接受度。",
+        "purposeHint": "已选目标岗位使用。"
+      },
+      {
+        "id": "c1",
+        "badge": "名单还有第三岗",
+        "meta": "职业对比",
+        "tone": "roleA",
+        "title": "换一对职业继续看",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare",
+        "description": "继续换一个康复或辅助器具岗位深入比较。",
+        "purposeHint": "需要缩小选择时使用。"
+      },
+      {
+        "id": "c2",
+        "badge": "准备聊具体岗位",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "留下可用的面试记录",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "description": "记下交付、售后和复评各是哪人签认。",
+        "purposeHint": "面试前使用。"
+      }
+    ],
+    "profileLinksLabel": "回看这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "作业治疗师",
+        "href": "/zh/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "矫形器与假肢师",
+        "href": "/zh/career/jobs/orthotists-and-prosthetists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision-1",
+      "question": "辅助器具在活动中完成一项，能证明适配质量吗？",
+      "answer": "只能说明那项活动当时的观察结果。器具服务还要核当前版本、已有记录、负责人员与实际质量验收。活动观察给复评参考，不替器具签认。"
+    },
+    {
+      "id": "decision-2",
+      "question": "作业治疗和配置服务 Offer 怎么拆薪酬？",
+      "answer": "治疗岗核固定薪、班次和科室绩效；配置岗核固定薪、驻点、项目及售后绩效，按书面 Offer 的条件判断。看是否以复评、质量闭合、交付责任定级，避开只能搬表、不进入正式审阅的岗位。同城同级按年保底、试用、责任津贴、售后时间与报销比较。"
+    },
+    {
+      "id": "decision-3",
+      "question": "矫形器装配的技能等级是不是假肢配置许可？",
+      "answer": "技能等级说明相应职业能力，服务标准管相应业务。假肢、矫形器、工伤保险协议机构及一般服务有各自范围，岗位训练与签认要看实际规则。"
+    },
+    {
+      "id": "decision-4",
+      "question": "2026 年哪些环节可交给工具或 AI？",
+      "answer": "Excel COUNTIF 能按已有状态核数量，台账可提示缺件，批准的文字工具可整理合成或公开内容。真正的活动表现、版本一致、配置安全与交付须由有权人员按凭据复核。"
+    },
+    {
+      "id": "decision-5",
+      "question": "工伤保险配置和普通购买是一样的服务吗？",
+      "answer": "工伤保险配置按相应办法核主体和协议机构，属于特定制度，其他配置可能有其他路径。不要把该办法下的办理条件扩展为所有购买或个人职业的门槛。"
+    },
+    {
+      "id": "decision-6",
+      "question": "想从康复机构转到辅具服务，作品怎么准备？",
+      "answer": "拿完整合成返修和交付记录，展示你会追版本、回执和授权，也能写场景限制。真实的适配能力要靠相应岗位的训练和监督，纸面作品只呈现文书能力。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "china-mainland",
+      "title": "中国大陆原始资料与适用范围",
+      "links": [
+        {
+          "label": "卫生部公报综合医院康复医学科建设与管理指南",
+          "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+          "note": "作业和团队范围。"
+        },
+        {
+          "label": "2026 卫生专业技术资格目录",
+          "href": "https://wjw.fujian.gov.cn/jggk/csxx/rsc/gzdt/202512/P020251212753866907793.pdf#page=14",
+          "note": "初级师209，报考与授权分开。"
+        },
+        {
+          "label": "国家标准 GB 22457—2025 假肢配置服务",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CBB9AC9774CF0D25BE96A300FFF78E0F",
+          "note": "2026-11-01 实施，只核服务对象。"
+        },
+        {
+          "label": "矫形器装配工国家职业技能标准",
+          "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911e2bad3d09.pdf#page=3",
+          "note": "技能等级，不是产品许可。"
+        },
+        {
+          "label": "工伤保险辅助器具配置管理办法",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229535597091712.pdf#page=1",
+          "note": "工伤保险适用主体与配置机构。"
+        },
+        {
+          "label": "国务院取消和下放一批行政许可事项决定",
+          "href": "https://www.ndrc.gov.cn/xwdt/gdzt/sczrfmqd/tzggg1/201904/t20190403_1022309.html",
+          "note": "原生产装配企业资格认定取消一项。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "行业代理。"
+        },
+        {
+          "label": "Microsoft Excel COUNTIF 官方帮助",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/use-the-countif-function-in-microsoft-excel",
+          "note": "按状态统计，不作为签审。"
+        }
+      ]
+    }
+  ]
+}

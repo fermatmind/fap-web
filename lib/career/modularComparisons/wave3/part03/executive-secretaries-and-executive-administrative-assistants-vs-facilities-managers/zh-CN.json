@@ -1,0 +1,647 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-facilities-managers",
+  "locale": "zh",
+  "title": "执行秘书与执行行政助理 vs 设施经理：会议临时换场，谁安排日程，谁确认场地能用？",
+  "shortTitle": "执行秘书与执行行政助理 vs 设施经理",
+  "description": "比较管理层日程与会务支持、写字楼设施运行、工单与验收责任，以及中国大陆入行和计薪。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "会还剩两小时，原会议室要暂停使用。执行秘书与执行行政助理要排日历、参会与材料；设施经理要查替代场地的容量、可用时段与验收状态。愿意处理人的优先级和敏感文件，先看行政；愿意对办公场地、设备、维保和供应商交付负责，先看设施。同一个人可能兼做协调，审批角色依单位分工。",
+    "roleA": {
+      "badgeTitle": "执行秘书与执行行政助理",
+      "riasecLabel": "霍兰德 CES",
+      "aliases": "高管助理、总经理助理、总裁办行政支持",
+      "keywords": "日历、会议、跟进"
+    },
+    "roleB": {
+      "badgeTitle": "设施经理",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "楼宇设施经理、物业工程主管、企业设施运营",
+      "keywords": "工单、巡检、维保"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "是替一位管理层管日程与重点事项，还是给多部门做一般行政？会议涉及保密内容时谁批准变动与发送？",
+      "设备与场地覆盖几个点位？有多少时间做供应商和工单，还有哪些实际操作或验收要我承担？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "会务安排怎样接收设施状态",
+    "summary": "用户只想让会继续。设施先给能确证的空间，助理再根据人员、时限和授权发更新，老场地仍走工单。",
+    "ariaLabel": "执行秘书与执行行政助理与设施经理职责流程",
+    "leftZoneTitle": "执行秘书与执行行政助理",
+    "leftSteps": [
+      {
+        "title": "核要求",
+        "detail": "锁参会人、时段与准入"
+      },
+      {
+        "title": "对场地",
+        "detail": "核容纳人数和实际可用"
+      },
+      {
+        "title": "发变更",
+        "detail": "负责人批后发通知并收回执"
+      }
+    ],
+    "centerZoneTitle": "同一个活动",
+    "upperBridge": {
+      "title": "助理处理人和时间",
+      "line1": "维护日历及议程",
+      "line2": "留通知、人员和材料状态"
+    },
+    "lowerBridge": {
+      "title": "设施处理房间",
+      "line1": "查停用和替选",
+      "line2": "交工单及验收证据"
+    },
+    "rightZoneTitle": "设施经理",
+    "rightSteps": [
+      {
+        "title": "核状态",
+        "detail": "从巡检和工单看可用"
+      },
+      {
+        "title": "给替选",
+        "detail": "回容量、状态及未结"
+      },
+      {
+        "title": "走复验",
+        "detail": "核维修回执与审批状态"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看管理层支持和设施运营",
+    "summary": "两边都和供应商打交道，但输出落点不同。从真实招聘里核雇主、汇报对象和可自行批准的任务。",
+    "roleAColumn": "执行秘书与执行行政助理",
+    "roleBColumn": "设施经理",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付物",
+        "roleA": "维护日历、议程、参会名单和会议纪要，追管理层议定事项。临时变动时先确认覆盖人员、通知范围、材料版本与待回执。",
+        "roleB": "给出场地可用清单、巡检记录、维修工单、维保计划和场地验收记录。遇到服务中断，要写暂停、复核、恢复和报告各自状态。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一线工具和材料",
+        "roleA": "用办公日历、会议资源系统、文档和访问清单，做议程草稿、参会回执和决议动作表。资料授权需跟活动变动一起调整。",
+        "roleB": "用工单系统、设备台账或楼宇管理平台，结合服务合同及维保验收记录。问是纯协调岗位还是会被安排现场检查及作业。检查台账记录设备停运与应急接替的边界，不能拿维保单位的自报状态代替使用方已验收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "管理层或关键参会人变更安排时，要短时重排、通知和追回执。核随行、保密与晚间响应条件。涉及不同管理层不能只按回复快慢排序，先问谁能调整优先级并确认抄送范围。",
+        "roleB": "非营业时段可能安排维保，且多点位会增加现场交接和夜间响应。供应商到场后仍可能因缺证据或验收退回而延长工期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁能发通知或开放场地",
+        "roleA": "秘书或执行助理在领导或会议负责人授权内调日历和通知。代签、采购和访问权限另按单位权限表及流程。",
+        "roleB": "设施经理核场地与维保条件，按单位权限履行启用或停用。合同金额、验收、施工与恢复审批可能分配给多名负责人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转岗分水岭",
+        "roleA": "高校公开总经理助理校招写相关本科方向，职责含日程、会议和要务。实际单位可另设行政助理专科或经验条件，先对照岗位公告。",
+        "roleB": "高校公开的鸿荣源物业工程管培样本列全日制大专及以上及相关专业。南宁税务办公物业采购对工程主管列大专及工程类初级职称，是具体合同配员条件。设施职位的工程范围和证件用途按工作对象核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "workplace",
+        "dimension": "工作对象和节奏",
+        "roleA": "企业总裁办、事业单位、项目负责人团队等可见管理层行政支持。管理层出行和董事级会议会影响日程及信息密度。",
+        "roleB": "自营办公区、写字楼、产业园区物业和机构后勤设设施或工程岗位。关注楼宇数、合同服务范围和驻场模式。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "两岗如何相互转",
+        "roleA": "行政去设施可带通知、供应商和服务协调，补巡检、工单、合同条款及安全职责。把是否能独立验收和恢复列清。",
+        "roleB": "设施去行政可带场地协调、物资和风险记录，补管理层日程、保密、议程和纪要，避免把正式维修回执写成会议决策。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "会议换场可以继续，原房间仍有工单",
+    "summary": "原房间正在处理问题，会议不能无限等。先交合规替选和已知状态，两个批准分别走。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "设施发现原房尚在停用，承接方只交了临时意见。行政收到替选信息，但还没确认人数和材料权限。",
+    "triggerCaveat": "设施负责人按授权确认状态和恢复。会议负责人批准活动变更，行政助理按授权分发；两者在各自系统留记录。",
+    "rows": [
+      {
+        "stage": "给场地",
+        "roleLabel": "设施经理",
+        "tone": "roleB",
+        "verifiedFacts": "原房停用及替选容量能查。",
+        "openGaps": "复验和维修回执。",
+        "actionAndApproval": "先报 备选厅的可用性，跟工单复验。"
+      },
+      {
+        "stage": "重排",
+        "roleLabel": "执行秘书与执行行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "人员、日程和候选会场明确。",
+        "openGaps": "会议负责人批准仍待。",
+        "actionAndApproval": "确认材料及参会范围，获批后通知。"
+      },
+      {
+        "stage": "落状态",
+        "roleLabel": "设施经理",
+        "tone": "roleB",
+        "verifiedFacts": "名单和场地通知已经分开。",
+        "openGaps": "旧场地实际恢复时间。",
+        "actionAndApproval": "拿齐证据后由设施负责人审批，授权运维更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "新场须同时满足容量、时段和可用状态，已批准的变更发给最小必要人员。原房待签复验及维保回执另跟。",
+    "defenseLayerNote": "会场发生更改不会自动结束设备工单。以后复核查两个记录的批准人、时间及相关证据。"
+  },
+  "payAndCerts": {
+    "title": "行政和设施的工资、证照与权限",
+    "summary": "先确认雇主与合同。内部行政看雇主本身行业，外包设施看签约服务方和实际任务。",
+    "salaryHeading": "办公园区两岗可以先对齐雇主门类",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，房地产业非私营单位89,679元、私营单位53,338元；租赁和商务服务业为110,162元、68,919元。表2和表5同期全国人民币元每年。物业承接方和内部行政可能不同单位，只在实际行业相符时分别作代理，不算岗位差。\n\n行政岗可以拆固定、绩效、管理层助理津贴和出差；设施岗可以拆固定、工程或驻场津贴、晚间值守和项目绩效。核书面 Offer 里的固浮比、计时和是否报销，把外包项目奖金的兑现条件单列。\n\n同城同级对齐保底月份、试用工资和实际工时。行政问随行时程、晚间通知和额外待命；设施问夜间维保、跨楼巡查、应急支援和节假日。项目在外包公司时另看换项目、待岗及续签。月度项目奖、业主扣款与个人出勤考核分开核，有的人同时接企业本部任务和客户场地，支援能否报销也问清。",
+    "certs": [
+      {
+        "name": "会议与用印授权",
+        "officialScope": "会议负责人、业务负责人及授权发送人员按单位制度运行。",
+        "workplaceBoundary": "发通知、处理保密材料与代签合同是不同权限。",
+        "verificationTips": "核议程、席位、纪要、外发和用印各由谁核。",
+        "officialLinks": [
+          {
+            "label": "总经理助理雇主公开招聘",
+            "href": "https://job.xidian.edu.cn/job/view/id/1523993",
+            "note": "西安电子科技大学招聘样本，核总经理助理职能类别及本科需求。"
+          },
+          {
+            "label": "总经理助理岗位汇编（四川师范大学）",
+            "href": "https://jy.sicnu.edu.cn/video/2026/10/24/1792814346545.pdf#page=6",
+            "note": "第21项会务日程与本科要求"
+          }
+        ]
+      },
+      {
+        "name": "物业服务和验收",
+        "officialScope": "财政部办公采购标准和具体采购文件对服务内容、督导和验收给出依据。",
+        "workplaceBoundary": "物业经理不因有项目头衔获得机关采购人验收权。企业按自有合同和权限核对。",
+        "verificationTips": "查看要求、服务记录与采购方验收职责，分清承接方与使用方。",
+        "officialLinks": [
+          {
+            "label": "财政部办公物业采购需求标准（试行）",
+            "href": "https://www.mof.gov.cn/jrttts/202406/t20240607_3936777.htm",
+            "note": "财政部财办库〔2024〕113号及可下载正式附件"
+          },
+          {
+            "label": "太仓市税务局办公物业采购需求",
+            "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+            "note": "具体采购人公开需求、维保和验收条款"
+          },
+          {
+            "label": "广州市财政局规范物业采购通知",
+            "href": "https://czj.gz.gov.cn/gkmlpt/content/10/10623/post_10623258.html",
+            "note": "服务范围、人员资质、应急及考核"
+          }
+        ]
+      },
+      {
+        "name": "特种作业与设备服务",
+        "officialScope": "电工、高处等按实际特种作业项目及用人单位授权。",
+        "workplaceBoundary": "管理维保、验收见证和实际操作要分开；电梯等设备另核对应安全规则。",
+        "verificationTips": "问本人是否需操作、由谁监管、实际要查哪类作业资格与供应商资质。",
+        "officialLinks": [
+          {
+            "label": "应急管理部等印发现行特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "2026-06-01施行，目录含电工作业与高处作业"
+          },
+          {
+            "label": "应急管理部第19号令",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "培训考核与持证边界"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "安排",
+        "question": "高管出差、早晚会议和临时通知如何计时和给补贴？"
+      },
+      {
+        "label": "驻场",
+        "question": "夜间维修与多楼宇巡查占多少，跨点交通何时补？"
+      },
+      {
+        "label": "授权",
+        "question": "可独立签会议通知、验收报告或管理供应商的条件各是什么？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周交一套可办会议的文档或一套设施运行交付",
+    "summary": "仅用模拟人员和场地台账，不挂真实会议系统，不接触设备或供应商。互相复核两轨取舍和权限。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "执行秘书与执行行政助理",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "做一份模拟日历和议程，列四名关键人的冲突与不可改约束，用编号标材料、发送范围和状态。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "把更换会议室的结果写进变更表，给出分开的人数、安全与时段条件。只用模拟信息计算容量。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "给三个角色写不同收件范围，一份草稿和一份已批准通知不要混发。让同伴查哪条何时已确认。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "模拟交会议纪要和待办，注明经谁同意、向谁发、多久催。把安排已变与场地未恢复两状态分开。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "设施经理",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "按办公物业采购原件整理场地、设备、巡检和资产字段，做一张虚设台账及合同范围表。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "写三张设施工单的限时、状态和经办人，给其中一张保留复核没回。核替代场地可用证据。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "对照公开需求的验收条目，写一次模拟检查与一份缺项单，由同伴按合同核谁负责复验。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交两间房的状态图及后续维保验收表。把使用方授权与施工人员资格单列，留谁同意启用和谁登记。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "技能栏看能否交日程或独立验收服务。条件栏对照高管临时响应和设施值守。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "meet",
+        "track": "roleA",
+        "label": "会在约束中换场",
+        "summary": "写必到人员、时段和各场地限制。",
+        "interviewQuestions": [
+          "是否允许代定关键日程？"
+        ]
+      },
+      {
+        "id": "follow",
+        "track": "roleA",
+        "label": "能做纪要和保密分发",
+        "summary": "核谁可看文件，谁需回执。",
+        "interviewQuestions": [
+          "会议结果发送怎样审？"
+        ]
+      },
+      {
+        "id": "asset",
+        "track": "roleB",
+        "label": "能追工单到台账",
+        "summary": "明确暂停、替选及复验状态。",
+        "interviewQuestions": [
+          "日常用何种设施系统？"
+        ]
+      },
+      {
+        "id": "verify",
+        "track": "roleB",
+        "label": "区分报告与服务验收",
+        "summary": "能指清负责人、承包方和检查范围。",
+        "interviewQuestions": [
+          "合同里的验收谁签？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "urgent",
+        "track": "roleA",
+        "label": "接受临时变更响应",
+        "summary": "时间和任务优先级随管理层改变。",
+        "interviewQuestions": [
+          "晚间应答和出差频率如何？"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleA",
+        "label": "接受严格保密工作",
+        "summary": "核材料分发、可借权限及办公室要求。",
+        "interviewQuestions": [
+          "高管更换后岗位范围怎么变？"
+        ]
+      },
+      {
+        "id": "sites",
+        "track": "roleB",
+        "label": "接受多点和夜班维护",
+        "summary": "分清驻点、到场和排班。",
+        "interviewQuestions": [
+          "园区覆盖几楼，夜间遇事谁值守？"
+        ]
+      },
+      {
+        "id": "supplier",
+        "track": "roleB",
+        "label": "能等供应商复验",
+        "summary": "问题未结时需跟责任及合同。",
+        "interviewQuestions": [
+          "后续议价和验收各到哪一级？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "是替一位管理层管日程与重点事项，还是给多部门做一般行政？会议涉及保密内容时谁批准变动与发送？",
+      "设备与场地覆盖几个点位？有多少时间做供应商和工单，还有哪些实际操作或验收要我承担？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟核换场与放行",
+    "summary": "任选一轨，只读模拟工单。采购文件是服务及验收背景。以下不接入真实日程或楼控，不启用场地。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "太仓市税务局办公物业采购需求",
+        "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+        "note": "具体采购人公开需求、维保和验收条款"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "周三十五点是回报截止，会议周四十点，需八个席位。批准日程与场地状态表均为乙版。北厅停用，检查复验未签，维保回执未收到。东厅周四十点可用十座，西厅同时间可用六座。周三九点收到写北厅恢复的丙草稿，未获批准。\n\n模拟流程，设施负责人核状态、复验和回执，授权运维登记。会议负责人批准场地改动，授权助理按批准消息发及记通知。原北厅恢复必须两项证据齐且由设施负责人批准，不能因变更会议就视为恢复。",
+    "taskA": {
+      "title": "行政轨 · 写换场通知待批回执",
+      "instruction": "列备选、数量和选厅依据，写旧版、草稿、时限、两个未结及各授权。"
+    },
+    "taskB": {
+      "title": "设施轨 · 写可用场地和工单状态",
+      "instruction": "同样列两厅与所需座位，说明现用版、北厅授权和会议另由谁批准。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周三十五点前交，乙版日程、场地；周三九点丙稿未批，周四十点需八座，东十西六。",
+      "共用：北厅待具签复验和维保回执，设施负责人批、授权运维登记；会议负责人批改场、授权助理发送登记。",
+      "A轨：选东厅报批，西厅容量不足。",
+      "A轨：通知仍待批，北厅停用。",
+      "B轨：北厅工单未闭，必须两证齐才能报恢复。",
+      "B轨：可用东厅和会议改场批准各自处理。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周三十五点前回，日程和场地乙版；周三九点丙稿未批。周四十点需八座，东十够、西六不足。北厅停用，缺已签复验和维保回执。设施负责人核两证后批恢复，授权运维登记。换东厅报会议负责人批，授权助理按批件发并登记，通知仍待批，北厅继续停用。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周三十五点前回。两表乙版，九点丙稿未批。周四十点需八座，东十可用，西六不够。北厅停用到复验签与维保回执齐，经设施负责人批再由授权运维登记。北厅工单未闭，东厅仅作替选，会议负责人另批改场，由授权助理通知、登记。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "可先从职业档案挑出自己偏好的日程或楼宇任务。用工作表记一份交付、一个响应条件和一个授权问题。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "执行秘书与执行行政助理",
+        "href": "/zh/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "设施经理",
+        "href": "/zh/career/jobs/facilities-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "管理层助理一定比设施经理工资高吗？",
+      "answer": "锁同城同级及用工合同，拆助理固定薪、管理层支持绩效和差旅，拆设施固定、驻场、夜间值守和工程绩效。固浮比看书面报价，确认独立排会还是跑腿、独立做验收还是只转工单各怎样定级。按第一年实发、保底、试用和工时算。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年系统和 AI 能自动完成换场吗？",
+      "answer": "会议系统可比空闲时段及座位，工单工具可提示缺复验或回执。人核实际场地状态、负责人同意、参会及保密范围。不能让工具替负责方批准恢复或对外发布敏感材料。"
+    },
+    {
+      "id": "role",
+      "question": "两岗都处理供应商，面试怎么区分？",
+      "answer": "问验收对象。行政支持对接会议服务与人员通知，关注会能不能按约开展；设施对接楼宇工程与维保，关注设备和场地是否达到合同及使用条件。还需问谁签。"
+    },
+    {
+      "id": "skill",
+      "question": "行政可以从哪里转设施？",
+      "answer": "从企业综合行政、人事后勤或办公服务中的场地交付经验切入，补设备台账、供应商合同、巡检与验收证据。经营场地和特种设备工作的任职要求须另看。"
+    },
+    {
+      "id": "sign",
+      "question": "助理经常代发就能代签吗？",
+      "answer": "查看公司授权流程、审批范围、合同或会议材料适用对象。员工可以据明确权限代发内容，签署、用印和预算权限由对应负责人和制度决定。"
+    },
+    {
+      "id": "restore",
+      "question": "工单显示完成就能开放房间吗？",
+      "answer": "先确认该状态是维修自报、质量复验还是授权确认恢复。检查证据、相关负责人批准和场地台账更新后再按单位流程对使用方通知。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "workplace",
+      "title": "办公设施、验收及行政样本",
+      "links": [
+        {
+          "label": "财政部办公物业采购需求标准（试行）",
+          "href": "https://www.mof.gov.cn/jrttts/202406/t20240607_3936777.htm",
+          "note": "财政部财办库〔2024〕113号及可下载正式附件"
+        },
+        {
+          "label": "太仓市税务局办公物业采购需求",
+          "href": "https://jiangsu.chinatax.gov.cn/art/2025/3/18/art_15969_494795.html",
+          "note": "具体采购人公开需求、维保和验收条款"
+        },
+        {
+          "label": "广州市财政局规范物业采购通知",
+          "href": "https://czj.gz.gov.cn/gkmlpt/content/10/10623/post_10623258.html",
+          "note": "服务范围、人员资质、应急及考核"
+        },
+        {
+          "label": "机关办公区物业监管和评价国家标准目录",
+          "href": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=0DF2F72AE38A403DE06397BE0A0A87C4",
+          "note": "国家标准信息入口"
+        },
+        {
+          "label": "总经理助理雇主公开招聘",
+          "href": "https://job.xidian.edu.cn/job/view/id/1523993",
+          "note": "西安电子科技大学招聘样本，核总经理助理职能类别及本科需求。"
+        },
+        {
+          "label": "湖南机电职业技术学院发布鸿荣源物业招聘",
+          "href": "https://www.hnjdzy.edu.cn/zhinengzb/contents/1507/660.html",
+          "note": "工程管培及工程实习等岗位，校招列全日制大专及以上"
+        },
+        {
+          "label": "湖北省住建厅办公物业采购意向",
+          "href": "https://zjt.hubei.gov.cn/zfxxgk/fdzdgknr/zfcg/jzcgmlbzcgssqk/202512/t20251201_5823840.shtml",
+          "note": "会务与环境保障采购范围实例"
+        },
+        {
+          "label": "教育部政府采购办公物业条目",
+          "href": "https://hudong.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/202012/t20201218_506380.html",
+          "note": "历史中央采购目录所列服务对象"
+        },
+        {
+          "label": "总经理助理岗位汇编（四川师范大学）",
+          "href": "https://jy.sicnu.edu.cn/video/2026/10/24/1792814346545.pdf#page=6",
+          "note": "第21项会务日程与本科要求"
+        },
+        {
+          "label": "北京公共资源交易网办公物业采购样本",
+          "href": "https://ggzyfw.beijing.gov.cn/cmsbj/u/cms/cn.gov.bjggzyfw.www/202601/19160540czx4.pdf#page=38",
+          "note": "具体采购文件中的办公区设备、服务目标和要求"
+        },
+        {
+          "label": "武汉财政局公开办公物业采购需求标准正文",
+          "href": "https://czj.wuhan.gov.cn/ZTZL/CZPFZL/202408/t20240821_2444402.html",
+          "note": "同文网页含使用说明、服务、履约与验收要求"
+        },
+        {
+          "label": "国家税务总局南宁税务局物业招标文件",
+          "href": "https://guangxi.chinatax.gov.cn/nanning/tzgg/xjtzgg/202601/P020260119623921850387.pdf#page=86",
+          "note": "第86页工程主管的大专及初级工程职称是特定采购条件"
+        }
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "服务授权、工种与工资",
+      "links": [
+        {
+          "label": "应急管理部等印发现行特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026-06-01施行，目录含电工作业与高处作业"
+        },
+        {
+          "label": "应急管理部第19号令",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "培训考核与持证边界"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转发"
+        },
+        {
+          "label": "安全生产法公布文本",
+          "href": "https://www.mem.gov.cn/fw/flfgbz/fg/202107/t20210716_416558.shtml",
+          "note": "安全教育培训及相应作业规定"
+        },
+        {
+          "label": "GB/T 6988.1—2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FE198A10F973D18CF8CA9893E1E7C9E",
+          "note": "电气技术文件编制规格"
+        },
+        {
+          "label": "住建部勘察设计注册工程师管理规定",
+          "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763864.html",
+          "note": "注册与适用工程签审"
+        }
+      ]
+    }
+  ]
+}

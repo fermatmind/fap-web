@@ -15,6 +15,7 @@ type ModularCareerComparisonProps = {
   spec: ModularComparisonSpec;
   locale: FixedComparisonLocale;
   pair: FixedComparisonPair;
+  hasAllModularLocales?: boolean;
   pluginFlags: ModularPluginFlags;
 };
 
@@ -410,6 +411,7 @@ export function ModularCareerComparison({
   spec,
   locale,
   pair,
+  hasAllModularLocales = true,
   pluginFlags,
 }: ModularCareerComparisonProps) {
   const view = useMemo(() => buildModularComparisonView(spec, pluginFlags), [spec, pluginFlags]);
@@ -504,7 +506,7 @@ export function ModularCareerComparison({
                   key={language}
                   href={fixedComparisonPath(language, pair)}
                   prefetch={false}
-                  hrefLang={language === "zh" ? "zh-CN" : language}
+                  hrefLang={hasAllModularLocales ? (language === "zh" ? "zh-CN" : language) : undefined}
                   lang={language === "zh" ? "zh-CN" : language}
                   aria-current={language === locale ? "page" : undefined}
                   className="underline underline-offset-4 hover:text-[var(--mc-role-a)]"

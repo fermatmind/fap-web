@@ -1,0 +1,665 @@
+{
+  "pairId": "electrical-engineers-vs-photonics-engineers",
+  "locale": "zh",
+  "title": "电气工程师 vs 光子学工程师：样机读数偏低，先追光路还是读出",
+  "shortTitle": "电气工程师 vs 光子学工程师",
+  "description": "用探测器输出、光学设计、入行岗位、薪酬与纸面计算比较电气工程师和光子学工程师。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一台光学样机换完支架，屏幕上的读数低了一截。光可能没有进到该进的位置，电路也可能换了增益设置。电气工程师交探测信号的读出和验证，光子学工程师交光路、对准和光学响应的证据。两个岗位都理解信号，却从探测器的两侧交付。",
+    "roleA": {
+      "badgeTitle": "电气工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "电气研发、硬件工程方向，按系统给的工作对象辨认。",
+      "keywords": "光电二极管、跨阻放大器、增益、读出接口"
+    },
+    "roleB": {
+      "badgeTitle": "光子学工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "光学系统设计、光电测试和光子器件是相邻方向，实际任务分开看。",
+      "keywords": "波长、响应度、暗电流、对准、光学仿真、样机版次"
+    },
+    "interviewBoundaryTitle": "面试先核两件事",
+    "interviewBoundaryQuestions": [
+      "用一份脱敏样机记录说明，首月我要验供电和增益，还是只接测试工单？",
+      "岗位先选光学结构、开发对准夹具，还是重复按说明采数？哪份报告要由我提交？"
+    ],
+    "riasecBoundaryNote": "两岗均按费马兴趣向量给出 RIC，工作偏好可通过具体任务再区分，代码不能决定技能或准入。"
+  },
+  "topology": {
+    "title": "输出低了，沿探测器两侧找证据",
+    "summary": "让电端增益、暗态和光端入射条件都指向同一台样机，再分清可以比较的数和需要重测的状态。",
+    "ariaLabel": "输出低了，沿探测器两侧找证据",
+    "leftZoneTitle": "电气侧验读出",
+    "rightZoneTitle": "光子侧验光路",
+    "centerZoneTitle": "同一只光电二极管",
+    "upperBridge": {
+      "title": "电气给出",
+      "line1": "接口、增益和暗态记录",
+      "line2": "读数适用的电气范围"
+    },
+    "lowerBridge": {
+      "title": "光子给出",
+      "line1": "样机、波长和对准条件",
+      "line2": "入射与测量可比性"
+    },
+    "leftSteps": [
+      {
+        "title": "找输入范围",
+        "detail": "核探测电流和记录单位。"
+      },
+      {
+        "title": "认接口版本",
+        "detail": "核跨阻级增益及有效配置。"
+      },
+      {
+        "title": "交验证偏差",
+        "detail": "区分可用记录与待复核。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "锁样机身份",
+        "detail": "对应光路、支架和探测面。"
+      },
+      {
+        "title": "标测量设置",
+        "detail": "写波长、入射功率与暗态。"
+      },
+      {
+        "title": "交报告",
+        "detail": "指出哪些对准条件可比较。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "电气读出和光学设计的八项区别",
+    "summary": "精密成像、光电计量和光子器件开发都可能碰到同一信号。用输出能否追到电信号或光学条件辨岗位。",
+    "roleAColumn": "电气工程师",
+    "roleBColumn": "光子学工程师",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "每天面对什么",
+        "roleA": "面对供电、读出电路、噪声、采样和接口约束。成像设备中还要关注控制、线缆或数字采集。一次换支架也要查图纸或固件的同步变化。",
+        "roleB": "面对光路、入射光谱、探测器接收条件及实物装调。光学系统设计看像质与公差，光电量测看标定，器件研发看响应与实现条件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverable",
+        "dimension": "交付与验收重点",
+        "roleA": "交清楚读出增益、动态范围、接口版次及相同输入的输出证据。下游能从读数回到电路条件，异常时可以判断哪项声明仍待查证。",
+        "roleB": "交光学布局、样机版次、测量条件和响应报告。必须写明光是从哪里来的、探测面实际接受什么、旧版记录为何能或不能一起比较。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "用原理图、器件手册和仿真看电信号。跨阻放大器把光电流转换为电压，读出误差与输入光学变化要分开排查。图中模型不代替暗态和整机记录。",
+        "roleB": "用光学仿真、测量卡和样机记录核对准与响应度。招聘可见 Zemax 等工具；仿真给的是设置条件下预测，实物公差和暗电流仍要看具体报告。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "谁形成意见和发版",
+        "roleA": "可提交读出判据、验证计划和接口修正。适用建设工程的注册责任另核；产品读出何时发版，由系统项目的批准角色处理。",
+        "roleB": "可提交布局公差和测量结论。光学负责人核模型和实测可比性，业务或项目负责人决定样机变更是否进入验证或发布。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作环境和劝退代价",
+        "roleA": "面对多轮联调、记录难复现和系统交付节点，设备岗位还可能去客户现场。重走一次试验前要找齐版本和噪声条件，不能把所有输出偏差归到电路。",
+        "roleB": "实验空间、光机对准和仪器排队会制约节奏，做公差和样机反馈要反复迭代。先问独立设计时间、现场装调批次以及是否同时支撑多个方向。",
+        "defaultVisible": true
+      },
+      {
+        "id": "places",
+        "dimension": "雇主和项目赛道",
+        "roleA": "设备与仪器厂、控制和光电读出团队可设工程岗。新研发定义接口，样机阶段验板与装调，试量产验配置一致性。",
+        "roleB": "研究所、成像仪器和光电产品团队可设光学系统与测试岗。精密测量到哪一步、器件选型还是独立开发，按真实项目拆。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与转行分水岭",
+        "roleA": "上海新时达面向 2027 届的机械臂电气招聘样本要求硕士及以上，电气、自动化等专业，职责含控制柜设计。仪器读出岗按各自公告核，转岗作品可交双版接口与误差验证。",
+        "roleB": "上海光机所微纳光学制造岗位样本要求硕士及以上，微纳光学、光学工程等背景优先，并列仿真与数据分析要求。此为具体岗位，转岗先做光路、公差或测量证据作品。",
+        "defaultVisible": false
+      },
+      {
+        "id": "hybrid",
+        "dimension": "怎样识别光机电混合岗",
+        "roleA": "能看光学测量有助于判断参数，但首份验收可能仍是增益、读出和配置。请雇主分列电路职责与样机协调。",
+        "roleB": "光学研究岗位也可做光机电集成。可把份内结果标为光路、对准、测量或控制，区分谁采购、谁调试、谁签认。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟成像样机：新支架到位，输出偏低",
+    "summary": "新样机收到一条输出下降记录，旧的光强来源用的是上个支架版本，跨阻读出仍有明确设置。两侧要同时校对，不把旧光端数据当新证据。",
+    "triggerLabel": "可比的只有部分电气记录：",
+    "triggerBody": "同一新样机的读出记录有参考差值，光学入射功率未按新版支架复核。换支架可能影响光路，也未排除其他影响。",
+    "triggerCaveat": "此模拟由光学负责人复核光路证据，电气负责人复核读出设置，项目经理批准新验证任务，获授权人员执行。",
+    "rows": [
+      {
+        "stage": "归整电气侧记录",
+        "roleLabel": "电气工程师",
+        "tone": "roleA",
+        "verifiedFacts": "登记样机版次、光电流等效值和读出配置，说明与对照值差异。",
+        "openGaps": "需要同时拿到同一版样机的暗态、光学条件和可比测量。",
+        "actionAndApproval": "交电气负责人，不按单点读数直接调整现场设置。"
+      },
+      {
+        "stage": "定位光侧证据",
+        "roleLabel": "光子学工程师",
+        "tone": "roleB",
+        "verifiedFacts": "确定可追踪的旧光路条件，按新支架列未核项目。",
+        "openGaps": "补新支架版入射功率、波长和对准记录。",
+        "actionAndApproval": "光学负责人复核光侧，对照通过才向项目经理汇报。"
+      },
+      {
+        "stage": "复核联合结果",
+        "roleLabel": "项目经理",
+        "tone": "roleA",
+        "verifiedFacts": "同一台样机，两侧记录用同一版本和时间窗口。",
+        "openGaps": "未确认输入前保留可能原因，指定补证人。",
+        "actionAndApproval": "项目经理批准新验证；相应权限人员复核证据。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎么恢复样机验收",
+    "recoveryAcceptanceCriteria": "需要新支架实测输入、明确读出配置和相应原始记录，都能对到相同机号与工况。由复核人确认测试是否覆盖目标范围，项目经理再决定。",
+    "defenseLayerNote": "本例只复核纸面数据、无光源、无仪器和无带电操作。"
+  },
+  "payAndCerts": {
+    "title": "薪酬和证照怎么核",
+    "summary": "不同项目把系统交付、样机验证与研究工作计入薪资的方式不同，先把职级与时间问清。",
+    "salaryHeading": "统计口径、计薪和书面 Offer",
+    "salaryBody": "国家统计局 2025 年公告按行业、登记类型给出中国大陆城镇单位的人民币年均工资，规上另有专业技术人员等宽岗位组。表二和表五的制造业分别为 113,594 元与 76,055 元，科学研究和技术服务业分别为 182,064 元与 83,560 元，均按非私营、私营的顺序列示。单位与年度一致可作行业背景参照。两岗同在仪器制造或研究服务企业时没有两套精确职名数，跨行业也不能相减成岗位差。\n\n电气读出岗位可在固定薪之外有整机项目奖和现场补偿，光学设计可列样机交付奖或科研岗位绩效。具体固浮比以书面 Offer 为准；设计项目是按方案、测试、试制还是合同结果算，决定何时可能兑现。\n\n按同城同级统一税前固定年薪、保证月数和发放周期。另列待兑现的样机奖金、驻场补贴、设备预约等待、差旅和自付费用。对照两侧在项目高峰的工作时段，再比较同一年度可预期报酬。",
+    "certs": [
+      {
+        "name": "注册电气工程师与签章",
+        "officialScope": "规定范围的有关中型及以上建设工程设计需相应注册负责人并按目录签章。",
+        "workplaceBoundary": "仪器的读出电路、光学实验不因职位含工程师就需要这类注册。",
+        "verificationTips": "按单位真实工程类型、文件和注册专业核对。",
+        "officialLinks": [
+          {
+            "label": "住建部注册公用设备、电气工程师执业通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+            "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+          },
+          {
+            "label": "注册电气工程师执业资格制度及考试办法",
+            "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+            "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+          }
+        ]
+      },
+      {
+        "name": "工程系列职称",
+        "officialScope": "工程技术人才职称按标准评价能力和业绩。",
+        "workplaceBoundary": "职称可进入评聘，项目设计权限及样机批准另核。",
+        "verificationTips": "问光学报告和电气系统验收分别能被哪种评审认可。",
+        "officialLinks": [
+          {
+            "label": "广东人社转载工程职称国家意见",
+            "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+            "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+          }
+        ]
+      },
+      {
+        "name": "产品实验与设备权限",
+        "officialScope": "产品手册给型号和技术条件，单位决定实际测试权限。",
+        "workplaceBoundary": "懂软件或有职称也须核场所、设备和授权。",
+        "verificationTips": "确认谁能审核光路和读出证据以及谁能记录结果。",
+        "officialLinks": [
+          {
+            "label": "滨松硅光电二极管技术手册",
+            "href": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/si_pd_kspd9001e.pdf",
+            "note": "技术手册第 2 章的光谱响应和暗电流，题设数值为编辑模拟。"
+          },
+          {
+            "label": "科学院上海光机所微纳光学制造岗位",
+            "href": "https://siom.cas.cn/jgsz/shgxjmjxyjssyswz/rczp/zpxx/202410/t20241022_7405791.html",
+            "note": "2024 年 10 月，光学系统设计及迭代，硕士及以上和优先专业。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试前把这些条件列清",
+    "interviewChecklistQuestions": [
+      {
+        "label": "第一份作品",
+        "question": "新人负责方案、做公差、改电路还是只运行现成脚本？"
+      },
+      {
+        "label": "数据链",
+        "question": "从样机读数怎样找回机号、测试设置和复核者？"
+      },
+      {
+        "label": "项目补偿",
+        "question": "试制、调试或实验窗口是否计入派驻与绩效，按哪份规则？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分别比较想练的信号任务和真实条件",
+    "summary": "从一份可复核记录开始，不把兴趣测试当技能证明。工作节奏要看真实团队。",
+    "skillsHeading": "我愿意练习的工作技能",
+    "skillsOptions": [
+      {
+        "id": "gain",
+        "track": "roleA",
+        "label": "从电流追到输出",
+        "summary": "写电气输入、配置和范围，按合成数据算一次。",
+        "interviewQuestions": [
+          "输出异常时能否看到读出版本？"
+        ]
+      },
+      {
+        "id": "condition",
+        "track": "roleA",
+        "label": "写复核所需电气条件",
+        "summary": "为暗态、饱和、噪声选不同证据。",
+        "interviewQuestions": [
+          "谁允许改变输出配置？"
+        ]
+      },
+      {
+        "id": "alignment",
+        "track": "roleB",
+        "label": "把光学条件放进同一份报告",
+        "summary": "写波长、样机与对准身份。",
+        "interviewQuestions": [
+          "光学设计和试验分工如何？"
+        ]
+      },
+      {
+        "id": "model",
+        "track": "roleB",
+        "label": "核仿真与样机的关系",
+        "summary": "从图纸标某项误差和需验证的公差。",
+        "interviewQuestions": [
+          "上一轮因何改光路？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的实际工作条件",
+    "conditionsOptions": [
+      {
+        "id": "field",
+        "track": "roleA",
+        "label": "接受现场联调",
+        "summary": "按设备阶段核长时现场或客户支持。",
+        "interviewQuestions": [
+          "上市前驻场时段如何安排？"
+        ]
+      },
+      {
+        "id": "data",
+        "track": "roleA",
+        "label": "接受跨方反复追记录",
+        "summary": "出现异常时须拉通多个输入和版本。",
+        "interviewQuestions": [
+          "一份日志缺一项设置时由谁补？"
+        ]
+      },
+      {
+        "id": "lab",
+        "track": "roleB",
+        "label": "接受暗室与仪器时间窗",
+        "summary": "核真实排队和首批样机可用时段。",
+        "interviewQuestions": [
+          "站点是否需复核对准和新夹具？"
+        ]
+      },
+      {
+        "id": "iter",
+        "track": "roleB",
+        "label": "接受反复更换光学版本",
+        "summary": "既要保存仿真设置，也要复核样机报告。",
+        "interviewQuestions": [
+          "试制后还有多长时间能改设计？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否看到同一件样机新旧版的读出和对准证据？"
+    ],
+    "crossTrackNote": "若喜欢光和电，可以先找光电验证岗，确认至少能参加一个电气或光学评审，再辨别哪份交付更想长期做。",
+    "offlinePrintHint": "打印时可以分别记录技能意愿、工作条件和招聘方答复。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "双轨作品",
+    "title": "三十天双轨完成电信号或光响应小作品",
+    "summary": "用公开厂商资料、官方手册和合成样机。全程纸面或软件，不操作光源及设备。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电气工程师",
+        "badge": "电气接口",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "画出一页探测器至数据的接口表，另注增益、暗态和单位来源。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "造三组信号输入和电压读数，用计算表指出哪里超出预定范围。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "做一份读出配置差异记录，能说明为何两个信号值不能直接比较。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交整机验证包，列三项可追溯判据及每项回读证据。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "光子学工程师",
+        "badge": "光学证据",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "根据公开手册整理波长、响应度和暗态的字段卡，能回指原文。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "画两份模拟光路和支架版本，标出现有试验能和不能引用的版次。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "用合成光强和探测值写一份报告，给一处不同设置安排对照。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交下一轮测量的资料清单，逐项写谁复核、如何判断可用。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：新版样机偏低，证据够不够",
+    "summary": "选一轨用模拟卡算一次。不使用光源、仪器或电路，也不需要软件。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "滨松硅光电二极管技术手册",
+        "href": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/si_pd_kspd9001e.pdf",
+        "note": "技术手册第 2 章的光谱响应和暗电流，题设数值为编辑模拟。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "公开手册区分硅光电二极管的入射光响应、波长和暗电流。下列使用编辑模拟数据；假设相同波长下响应度乘入射功率得到净光电流。"
+      },
+      {
+        "text": "\n\n旧版支架 L1 的波长为五百五十纳米、入射五微瓦；假设此波长响应度零点四安每瓦，计算值作参考。新版 L2 的同一探测器读出折算净光电流一点四微安，电路编号 E3。L2 实际入射功率和对准未测，不能套旧值作新样机实测。"
+      },
+      {
+        "text": "\n\n电气负责人复核 E3，光学负责人复核 L2 的入射证据。项目经理批补测。后续由获授权人员执行。"
+      }
+    ],
+    "taskA": {
+      "title": "电气轨 · 读出核对单",
+      "instruction": "列旧版的参考电流和新版净光电流差，把缺少条件交给相应的人核。标明批准和执行职责。"
+    },
+    "taskB": {
+      "title": "光学轨 · 光学记录范围说明",
+      "instruction": "用波长和测量条件核旧版参考，并写明新版为什么无法据此归因。给后续补测写归口。"
+    },
+    "rubricTitle": "自检与双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：L1 的五微瓦乘零点四安每瓦得二微安；L2 的 E3 为一点四微安，差零点六微安。",
+      "共用：L2 实际入射功率与对准未知，不能断定偏低由吸光或电路引起。",
+      "A轨：把 E3 读出交电气负责人复核，保留 L2 光学缺项。",
+      "A轨：项目经理批补测，获授权人员执行，当前仍待核。",
+      "B轨：将五百五十纳米与旧版 L1 参考条件关联，交光学负责人核 L2。",
+      "B轨：项目经理批补测，获授权人员执行，当前仍待核。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "L1 五百五十纳米时五微瓦乘零点四安每瓦得二微安，L2 由 E3 读出净光电流一点四微安，差零点六微安。L2 入射功率与对准未知，待核原因。把 E3 交电气负责人复核，光学缺项交光学负责人核，项目经理批准补测，获授权人员执行。保留两版来源，差值列作待核偏差。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "旧支架 L1 的五百五十纳米、五微瓦按零点四安每瓦得二微安。L2 的 E3 读出净光电流一点四微安，差零点六微安，无法据此归因。L2 实际入射功率和对准未知，交光学负责人核；目前待证，项目经理批补测，获授权人员执行。旧版参考值只对应 L1 的条件。"
+  },
+  "tools": {
+    "title": "按当前决定选下一步",
+    "summary": "按你目前能核的信号、团队和入行条件继续。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "梳理电路、光路、物理模型和团队合作兴趣。",
+        "purposeHint": "先辨认吸引你的职业活动。",
+        "ctaLabel": "梳理职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "比较案头设计、调试、暗室排程和项目节点的偏好。",
+        "purposeHint": "适合已有方向、想核工作条件的人。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "换一对岗",
+        "meta": "两岗并排",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "手动选现有两岗或换成仪器测试和电路开发。",
+        "purposeHint": "适合还想对照另一份职业档案的人。",
+        "ctaLabel": "手动选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "行动记录",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记下想看的报告和样机版次，面试时逐一核实。",
+        "purposeHint": "把试做感受变成面试问题。",
+        "ctaLabel": "记录下一步",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看两份单岗档案",
+    "profileLinks": [
+      {
+        "label": "电气工程师",
+        "href": "/zh/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "光子学工程师",
+        "href": "/zh/career/jobs/photonics-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "roles",
+      "question": "光子学和电气工程都做光电仪器，有什么不同？",
+      "answer": "电气侧解释电源、信号和读出配置，光子侧解释光路、光谱响应与对准。系统交接须在同一探测器上约定，两边各自能提供独立证据。"
+    },
+    {
+      "id": "transfer",
+      "question": "电路做熟了能转光学工程吗？",
+      "answer": "可从探测器、光电量测和仪器集成切入。再补光学建模、样件误差与测量记录。遇招聘明确限定学位或专业时优先查岗位条款。"
+    },
+    {
+      "id": "measure",
+      "question": "读数下降就说明光源有问题吗？",
+      "answer": "先看入射、暗态与读取增益。在相同输入和配置下比较才有解释价值；改光路的同时改了外壳却没有记录，先找回每次设置。"
+    },
+    {
+      "id": "pay",
+      "question": "两岗的总包怎么折算？",
+      "answer": "固定薪、样机项目奖、现场联调费用与研究绩效分开，具体固浮比以书面 Offer 为准。问谁能独立交接口与光学验收，是否计入定级。避免只录数或反复改图没有设计反馈；用同城同级的年度保证月数、奖金条件、差旅和实验加时核实际收入。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年光学仿真与 AI 可替代样机校核吗？",
+      "answer": "光学设计工具可比较设置条件下的候选方案，电路仿真可预估读出。模型或生成的说明仍需人工核输入波长、器件版本、对准与环境，并由有权人员判断能否发样。"
+    },
+    {
+      "id": "entry",
+      "question": "光学硕士优先看设计岗还是测试岗？",
+      "answer": "愿意迭代模型、研究公差可看光学设计；更愿意核装调和测量复现可看测试。岗位真正的边界在入职后能否设计验证还是只处理固定步骤。"
+    },
+    {
+      "id": "hours",
+      "question": "哪个方向现场压力更大？",
+      "answer": "按设备和工作安排比较。电气侧可去系统联调，光学侧可有实验平台和样机装配，查看实际项目从交付前至维修的排期与进场权限。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "设备与光学研究岗位",
+      "links": [
+        {
+          "label": "上海新时达电气招聘",
+          "href": "https://career.nankai.edu.cn/correcruit/content/id/117194.html",
+          "note": "南开大学就业网，2026 年 8 月，2027 届机械臂控制柜，基础要求 1–2 为硕士及以上和电气、自动化等方向。"
+        },
+        {
+          "label": "科学院上海光机所微纳光学制造岗位",
+          "href": "https://siom.cas.cn/jgsz/shgxjmjxyjssyswz/rczp/zpxx/202410/t20241022_7405791.html",
+          "note": "2024 年 10 月，光学系统设计及迭代，硕士及以上和优先专业。"
+        },
+        {
+          "label": "科学院西安光机所光学成像人才招聘",
+          "href": "https://opt.cas.cn/gb2019/jg/kytx/yqysk/rczpsktc/",
+          "note": "长焦成像与光机系统方向，只作任务样本。"
+        },
+        {
+          "label": "科学院苏州医工所医用光学博士后招聘",
+          "href": "https://sibet.cas.cn/rczp2020/202611/t20261118_8311490.html",
+          "note": "2026 年 11 月，成像、光机电集成与控制方向。"
+        },
+        {
+          "label": "O*NET 电气工程师任务",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "美国职业任务旁证，不用于大陆准入和工资。"
+        },
+        {
+          "label": "O*NET 光子学工程师任务",
+          "href": "https://www.onetonline.org/link/summary/17-2199.07#Tasks",
+          "note": "美国任务旁证。"
+        },
+        {
+          "label": "华中科技大学公开储能企业校招",
+          "href": "https://job.hust.edu.cn/zpinfo1/2413795.htm",
+          "note": "华中科技大学就业网，广州智光电气，储能系统研发电气方向本科及以上，电力电子研发另列研究生。"
+        },
+        {
+          "label": "教育部 2026 年普通高校本科专业目录",
+          "href": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s3882/202604/W020260427440749576927.pdf#page=17",
+          "note": "教高函〔2026〕2号附件，电子页 17（印刷页 16），工学 0806 电气类、0807 电子信息类。专业分类限培养口径。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "薪资与工程执业",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026 年发布，表 2、5、7，行业及宽岗位组年平均工资。"
+        },
+        {
+          "label": "广东人社转载工程职称国家意见",
+          "href": "https://ggfw.hrss.gd.gov.cn/rhsph/loginfirst/zczdgg.pdf",
+          "note": "人社部发〔2019〕16 号，工程技术人才基本标准及条件。"
+        },
+        {
+          "label": "住建部注册公用设备、电气工程师执业通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7d211729479f4811ab793ba62601275c.html",
+          "note": "建市规〔2026〕1 号，适用建设工程及专业负责人签章，自 2026 年 6 月 1 日起。"
+        },
+        {
+          "label": "注册电气工程师执业资格制度及考试办法",
+          "href": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717377.html",
+          "note": "2003 年发布，北京人社转载；资格、考试、注册与执业。"
+        },
+        {
+          "label": "职业技术职称评审管理暂行规定",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105496584650740.pdf",
+          "note": "人社部令第 40 号，评审范围与专业技术评价。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "光电探测与光学设计实务",
+      "links": [
+        {
+          "label": "滨松硅光电二极管技术手册",
+          "href": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/si_pd_kspd9001e.pdf",
+          "note": "技术手册第 2 章的光谱响应和暗电流，题设数值为编辑模拟。"
+        },
+        {
+          "label": "滨松 Photo IC 选型指南",
+          "href": "https://www.hamamatsu.com.cn/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/photo_ic_kpic0001e.pdf",
+          "note": "电子页 5 的增益、光谱响应范围与暗电流等参数。"
+        },
+        {
+          "label": "Ansys Zemax 光学设计",
+          "href": "https://www.ansys.com/products/optics/ansys-zemax-opticstudio",
+          "note": "产品所列设计、仿真与优化。"
+        },
+        {
+          "label": "ADI 精密光电二极管电路设计指南",
+          "href": "https://www.analog.com/en/resources/technical-articles/optimizing-precision-photodiode-sensor-circuit-design.html",
+          "note": "厂商指南，跨阻读出与误差。"
+        },
+        {
+          "label": "KiCad 电气规则检查文档",
+          "href": "https://docs.kicad.org/9.0/en/eeschema/eeschema.html",
+          "note": "KiCad 9.0 电气规则检查范围，以设定规则为准。"
+        },
+        {
+          "label": "CNAS 实验室认可申请指引",
+          "href": "https://www.cnas.org.cn/zxfwpt/zxbl/sysxgjg/art/2024/art_487dd0f0af764f3dac589d673e451de4.html",
+          "note": "认可条件六、七，授权签字人和量值溯源。限申请认可的组织与活动。"
+        },
+        {
+          "label": "微软 Excel 数据验证",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+          "note": "限制数值、范围与允许状态。"
+        }
+      ]
+    }
+  ]
+}

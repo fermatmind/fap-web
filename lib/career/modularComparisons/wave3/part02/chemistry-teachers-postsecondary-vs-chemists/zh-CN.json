@@ -1,0 +1,643 @@
+{
+  "pairId": "chemistry-teachers-postsecondary-vs-chemists",
+  "locale": "zh",
+  "title": "高校化学教师 vs 化学家：解释误差还是交出结果？",
+  "description": "同一张滴定表，教师拿它评学生怎样处理误差，化学家拿它核样品和方法能否支撑报告。对照课程、课题与化学检测三条工作线，了解聘任、薪酬与交接责任。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "学生交来两次滴定读数，第二行漏了单位。实验室里，同样的漏项会让结果待核。高校化学教师要给得出可执行的学习反馈，化学家要交能追到样品、方法和原始记录的结论。",
+    "roleA": {
+      "badgeTitle": "高校化学教师",
+      "riasecLabel": "霍兰德 ISR",
+      "aliases": "高校化学教师",
+      "keywords": "课程大纲、实验教学、报告评分、学生项目"
+    },
+    "roleB": {
+      "badgeTitle": "化学家",
+      "riasecLabel": "霍兰德 IRC",
+      "aliases": "化学分析、方法开发、质量检测方向",
+      "keywords": "样品追溯、校准曲线、分析方法、原始记录"
+    },
+    "interviewBoundaryTitle": "两份岗位说明里，找两种交付",
+    "interviewBoundaryQuestions": [
+      "新教师第一学期是否独立负责一门实验课？实验报告由谁制定评分量规，带过的学生项目怎样计入考核？",
+      "新人交的是仪器输出还是完整的方法与质控记录？发现样品超出方法适用范围时，由谁批准补验证和报告复核？"
+    ],
+    "riasecBoundaryNote": "霍兰德代码来自职业兴趣维度的排序，可用来比较喜欢教人理解还是喜欢查证结果。教师资格、方法能力和入职表现需要各自的证据，兴趣不等于胜任力。"
+  },
+  "topology": {
+    "title": "同一张实验表，两种交付",
+    "summary": "高校岗位可以同时承担教学和课题，两笔账分别核对。化学分析岗位也有写报告和带新人的工作，那些动作最终服务的是哪项任务、报告交给谁，才决定实际岗位重心。",
+    "ariaLabel": "化学实验记录在高校教学和化学分析中的使用路径",
+    "leftZoneTitle": "课程与学生反馈",
+    "leftSteps": [
+      {
+        "title": "决定本节课评什么",
+        "detail": "在实验教学大纲写清量具读数、误差解释和有效数字分别对应什么学习目标，否则学生容易只追一个标准答案。"
+      },
+      {
+        "title": "把结果拆开给分",
+        "detail": "评分量规分列原始数据、计算依据和讨论，允许学生保留自己的错误推理，并给出能够复算的修订建议。"
+      },
+      {
+        "title": "根据交件调整下次教学",
+        "detail": "汇总同一失误究竟来自读数、计算还是题意，再决定改实验前示范、练习安排，还是评分说明。"
+      }
+    ],
+    "centerZoneTitle": "可追溯的实验记录",
+    "upperBridge": {
+      "title": "分析记录成为案例",
+      "line1": "去掉单位和人员识别信息后，保留方法边界与原记录结构。",
+      "line2": "课堂针对能追到的证据评分。"
+    },
+    "lowerBridge": {
+      "title": "教学错误指向质量风险",
+      "line1": "把漏单位、漏样品号等失误抽成可复核的核对项。",
+      "line2": "实际方法修订仍按实验室审批。"
+    },
+    "rightZoneTitle": "样品与分析结果",
+    "rightSteps": [
+      {
+        "title": "锁样品和方法",
+        "detail": "确认样品编号、基体、目标物与方法范围。紫外可见分光光度计给的是响应，结果还取决于空白、校准和方法是否适配。"
+      },
+      {
+        "title": "用质量记录解释异常",
+        "detail": "把试剂空白、校准曲线和适用时的加标回收记录连回批次。加标回收只用于方法适合的质控场景。超范围先提交偏差。"
+      },
+      {
+        "title": "形成可复核的报告",
+        "detail": "按单位认可或项目要求上交数据与限制。实验室报告由相应获授权人员复核签发，后续产品处置由业务流程规定的责任岗位决定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "看岗位真正收什么",
+    "summary": "先看交付与上手任务，再展开环境、权限和经历要求。投递时尤其要看院系教学、课题组聘用与企业项目分析分别归哪个岗位。",
+    "roleAColumn": "高校化学教师",
+    "roleBColumn": "化学家",
+    "expandButtonLabel": "展开工作环境、审核和入行材料",
+    "collapseButtonLabel": "收起工作环境、审核和入行材料",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "交付物",
+        "roleA": "课前大纲、实验任务、报告评分和修订记录。课程有人接手时，应能说明为什么这样给分，并用学生交件记录证明反馈做过。",
+        "roleB": "样品、方法版本、仪器原始数据、质量记录及结论。交到方法负责人或客户复核时，应从结论追回样品和具体测定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "岗位去向",
+        "roleA": "高校岗位可分教学为主与教学科研。以陕西师范大学公开样本为例，两类岗位分开招聘，材料要求也分开。投递时再核目标院系的学历、课时和代表作要求。",
+        "roleB": "分析检测、化学研发、企业质量岗位和科研实验室。确认岗位交付是按已有方法测定、验证新方法，还是带一个研究问题。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tooling",
+        "dimension": "一线工具与材料",
+        "roleA": "天平、移液管、滴定管、课前安全说明、实验教学大纲和评分量规。仪器操作指导和教学评分各有自己的记录。",
+        "roleB": "按方法用天平、紫外可见分光光度计或色谱工作站。样品编号、校准曲线和空白等记录使仪器读数可以复查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "results",
+        "dimension": "常被误判的结果",
+        "roleA": "学生一页报告里算对了数，也可能没有说明采用哪次读数。评分要能指出证据缺在哪一行，留出根据反馈改写的机会。",
+        "roleB": "空白合格只覆盖相应检查项。方法擅长测某类样品，也不会自动覆盖另一种基体。把需要补的记录列到复核单，并注明原结果的用途边界。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cycle",
+        "dimension": "周期与协作",
+        "roleA": "学期排课、预习、安全准入、课内指导与评阅各有交点。带学生项目时，另核小组研究和实验室资源。",
+        "roleB": "研发按问题和试验进展推进，检测按样品与报告交期推进，质控还要与来样和异常处置对接。仪器日程和复测会改变工期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "工作环境",
+        "roleA": "上课要互动与现场解释，课后要恢复材料、检查学生的记录并完成评阅。连续面对许多份不同错误的报告，是具体时间成本。",
+        "roleB": "归档和复核需要长时间盯原始记录。某批样品的偏差可能把下一轮测定延后。现场暴露及防护看实验室风险告知，不能从岗位名推断。",
+        "defaultVisible": false
+      },
+      {
+        "id": "review",
+        "dimension": "审核",
+        "roleA": "教师可按其课程职责提出评分并给反馈，课程大纲、实验准入与学术成果各按学校指定流程审核。确认岗位是否拥有相应权限。",
+        "roleB": "分析员可以按授权提交记录，复测、变更方法和签发报告分别有责任人。应在入职时确认自己能做哪一段以及复核交谁。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行材料",
+        "roleA": "展示一页教案、两份带评分理由的匿名反馈和一次试讲。科研任务另备研究设计、项目和成果证据。",
+        "roleB": "展示一种方法的样品范围、校准与质量记录，把一次异常从发现写到处置建议。只展示仪器截图不足以说明怎样判断输出。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "漏了单位，下一步由谁接手",
+    "summary": "这次演练共用一张残缺记录，分别走教学反馈与实验室复核。它可以帮助你在面试时区分编写反馈、提交异常和批准报告三类责任。",
+    "triggerLabel": "暂停使用的字段：",
+    "triggerBody": "模拟酸碱滴定记录中有两次读数，第二次漏单位，量具记录仍可追查。教师要处理学生的方法解释，化学家要防止同一张表被当作完整的结果记录。",
+    "triggerCaveat": "例中的角色和批准条件由演练设定，实际课程成绩、实验室复核与报告签发依学校或单位授权执行。",
+    "rows": [
+      {
+        "stage": "识别缺项",
+        "roleLabel": "实验课授课教师",
+        "tone": "roleA",
+        "verifiedFacts": "看到两行读数和学生初稿，可以定位缺项。",
+        "openGaps": "哪一行是照抄，哪一行来自亲自读取？",
+        "actionAndApproval": "按现有量规记录发现，再由课程负责人确认是否计入正式成绩。"
+      },
+      {
+        "stage": "安排可复算的修订",
+        "roleLabel": "课程负责人",
+        "tone": "roleA",
+        "verifiedFacts": "公开教学大纲支持数据记录、计算和讨论作为学习材料。",
+        "openGaps": "学生能否用原始记录补齐证据并重新解释？",
+        "actionAndApproval": "由课程负责人批准本次反馈方式，教师给出补交要求并复核。"
+      },
+      {
+        "stage": "提交实验室偏差",
+        "roleLabel": "化学分析员",
+        "tone": "roleB",
+        "verifiedFacts": "目前只见两条同编号记录，第二次读数没有单位。样品、方法与原始测定的对应关系要调原始页核对。",
+        "openGaps": "原始仪器记录或量具记录能否证实单位，补记是否需要复测？",
+        "actionAndApproval": "按授权提交异常，保留原版并等待复核决定。"
+      },
+      {
+        "stage": "决定结果用途",
+        "roleLabel": "实验室报告获授权复核人",
+        "tone": "roleB",
+        "verifiedFacts": "已收到原有记录、缺项说明及调查证据。",
+        "openGaps": "证据能否支撑被测样品、单位、方法和发布范围？",
+        "actionAndApproval": "按模拟规则批准更正或要求复测。获授权分析员完成记录，获授权签发岗位再按流程处理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什么时候能恢复使用",
+    "recoveryAcceptanceCriteria": "课堂稿可用于反馈的条件是缺项已定位，量规区分记录、计算和解释，修订者能指出来处。分析结果恢复处理的条件是原版仍可追溯、字段更正有依据，指定人员完成复核。证据不足就让该样品继续待查。",
+    "defenseLayerNote": "课堂评分可以让错误保留在学习过程中。检测报告需要把被解释的结果和审核记录同时交付。申请转岗时，挑一份材料写明自己能形成、能复核、能提交的部分。"
+  },
+  "payAndCerts": {
+    "title": "高校任教、化学分析怎样谈薪与资格",
+    "summary": "把学校聘任、项目聘用和企业用工拆开。教师资格、职称评审与对应岗位的实验室授权，各自解决不同问题，工资统计也用不同观察单位。",
+    "salaryHeading": "同城报价先比哪些成分",
+    "salaryBody": "国家统计局表7是2025年全国规模以上企业税前年均工资，单位为元。它仅按行业和大岗位组汇总，不能直接给公办高校报价。两职若同查一格，只有一套均值。缺同城同级岗位数据，不能相减。\n\n高校报价可拆基本薪酬、岗位绩效及另列的课时或课题奖励，核聘期任务与兑现条件。企业分析或研发拆底薪、奖金、加班和岗位补贴，看按样品批次、方法任务还是项目节点评绩效。\n\n把同城同级两份报价折成年度保障性税前现金，按保底、达标及未达标三种情形另列奖金。用授课备课或实验工时比较投入，再核住房、通勤、试用期和转正条件。",
+    "certs": [
+      {
+        "name": "高等学校教师资格",
+        "officialScope": "高等学校任教资格的认定层。条例与实施办法分别提供制度和实施程序。",
+        "workplaceBoundary": "资格认定、收到聘书、承担指定课程以及实验室准入分别核对。实验室安全培训和准入要求按学校安排。",
+        "verificationTips": "先核教育主管部门认定通知，再看高校人事公告何时要求提交、聘任岗位是否含独立授课。",
+        "officialLinks": [
+          {
+            "label": "教育部教师资格条例",
+            "href": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyxzfg/202204/t20220422_620496.html",
+            "note": "高等学校教师资格及认定。"
+          },
+          {
+            "label": "教育部教师资格条例实施办法",
+            "href": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585106.html",
+            "note": "实施与认定主体。"
+          },
+          {
+            "label": "教育部高等学校实验室安全规范",
+            "href": "https://www.moe.gov.cn/srcsite/A16/moe_784/202302/W020230220303827581190.pdf",
+            "note": "2023年，总则的教学与科研范围及人员准入。"
+          }
+        ]
+      },
+      {
+        "name": "高校教师职称与工程技术职称",
+        "officialScope": "高校教师系列及工程技术人才系列都有各自的评价政策。后者覆盖文件列明的相关技术领域。",
+        "workplaceBoundary": "按目标岗位系列核单位评价、聘任与考核规则。工程系列评价证明专业水平，检测签发授权另核。",
+        "verificationTips": "先在单位公告查岗位系列，再核业绩材料和聘期考核的说明，到主管部门核正式文件。",
+        "officialLinks": [
+          {
+            "label": "人社部与教育部高校教师职称指导意见",
+            "href": "https://www.mohrss.gov.cn/wap/zc/zcwj/202101/t20210127_408522.html",
+            "note": "2020年，教学为主型、教学科研型及聘期分类。"
+          },
+          {
+            "label": "人社部与工信部工程技术职称指导意见",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/wjfb/art/2020/art_09bb59c2df974722a8ee3441976f37d2.html",
+            "note": "2019年，工程系列适用领域与职称评价。"
+          }
+        ]
+      },
+      {
+        "name": "实验室人员与签发授权",
+        "officialScope": "CNAS 化学应用说明是认可范围内的具体专业要求，人员能力确认与授权覆盖的任务需逐项核。",
+        "workplaceBoundary": "报告审核和签发跟着本机构批准的范围走。具体岗位可另有仪器、技术或职称条件。",
+        "verificationTips": "向单位核测试项目、方法版本、人员授权清单和报告审批流程，区分培训合格与可独立承担。",
+        "officialLinks": [
+          {
+            "label": "CNAS 化学检测应用说明",
+            "href": "https://www.cnas.org.cn/cms_files/filemanager/328304128/attach/202412/F007DEDD6A15262A4A32005BDE998EEB.pdf",
+            "note": "查看人员授权、方法与结果有效性要求，阅读纸面数据时无需进行测定。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核对合同里的差额",
+    "interviewChecklistQuestions": [
+      {
+        "label": "高校岗位",
+        "question": "第一年度基础工资和绩效如何写入合同，首期聘期收哪些课时、学生指导和科研材料？"
+      },
+      {
+        "label": "化学分析岗",
+        "question": "岗位工资与津贴如何写入合同，绩效按批次、方法责任还是项目验收评定？"
+      },
+      {
+        "label": "两份报价",
+        "question": "试用期和绩效未达标时有多少税前现金能按月兑现？需要自付的通勤或迁居成本是多少？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "独立作品练习",
+    "title": "四周各交一件能复核的作品",
+    "summary": "可选一轨。教学线以公开课程大纲为骨架，分析线只用公开认可文件和编辑模拟记录。全程在桌面整理，采用自编案例，避开学生或客户真实信息。",
+    "tracks": [
+      {
+        "title": "实验课作品组合",
+        "badge": "教学线",
+        "id": "roleA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读公开实验大纲做一页教学目标表。分别列操作理解、记录规范和误差解释，并为每项目标配一个学生交件，第三方能按表核对。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "选一页自行编写的滴定报告做量规，配两份示例反馈。请同伴盲评，保留任何评分分歧和改写的依据。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "写实验前材料和准入核对条目，列进入实验室前要知道的规则和应找的人。让未上过该课的人只凭说明指出漏项。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一套十五分钟试讲材料，把同一个读数错误分别处理成现场追问和课后反馈。保留可读的版本表与两条后续教学修改。"
+          }
+        ]
+      },
+      {
+        "title": "化学分析作品组合",
+        "badge": "方法线",
+        "id": "roleB",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读 CNAS 化学应用说明，画样品号、方法版本、仪器原记录与报告字段之间的追踪图。任选三条报告字段能追到输入。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "根据公开说明列方法范围与验证项目，写一个模拟基体变化的确认计划。将检出限、定量限、正确度和精密度分成不同问题。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "使用自编的试剂空白与校准记录做审核表，给一条异常加上责任岗位、需补记录和接受条件，供同行复核结论。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一份带版本的模拟报告包，附原数据索引、适用范围和待复核事项，给同伴五分钟从一个结论向上追回原始证据。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把技能和工作条件分开勾",
+    "summary": "技能清单记录你能拿出来的证据，工作条件清单记录你愿意长期承受的任务。两栏分别查看，一边答不出的问题可以留到面试。",
+    "skillsHeading": "我已经能展示什么",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "拆一个教学目标",
+        "summary": "用一条离线实验记录证明自己能把读数、计算和解释分成不同反馈。",
+        "id": "1",
+        "interviewQuestions": [
+          "能否试做一份匿名报告的评分？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "组织一次实验课",
+        "summary": "写出课前说明、课堂检查点和交件要求，让另一个老师照稿接手。",
+        "id": "2",
+        "interviewQuestions": [
+          "谁负责实验室准入和教学材料更新？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "核一条记录链",
+        "summary": "把送样编号、方法版本、原始记录和最终单位连起来。",
+        "id": "3",
+        "interviewQuestions": [
+          "能否看一份脱敏后的报告复核清单？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "解释方法限制",
+        "summary": "用一个样品落在范围以外的例子写清空白、校准和待核项。",
+        "id": "4",
+        "interviewQuestions": [
+          "这个岗位会参与方法验证吗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我愿意接受什么安排",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "学期高峰集中交付",
+        "summary": "课程、评阅与学生指导可同时挤到同一周，先确认自己能承受的接触时间。",
+        "id": "1",
+        "interviewQuestions": [
+          "实验集中周的班量与评阅周怎么排？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "按样品与仪器排期",
+        "summary": "来样、保管、仪器预约和复测彼此影响，需接受计划因数据而变化。",
+        "id": "2",
+        "interviewQuestions": [
+          "谁批准插单及异常复测？"
+        ]
+      },
+      {
+        "label": "记录和复核占时间",
+        "summary": "高校与实验室都要留存材料，问清哪个岗位整理原始记录和版本。",
+        "id": "3",
+        "interviewQuestions": [
+          "交件保存在哪里、复核等待多长时间？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我上岗三个月需要交第一份怎样的材料？",
+      "哪些交件由我提交，哪些有专人签发？"
+    ],
+    "crossTrackNote": "如果同时想教课和做研究，请把两类成果投入的时间各写一行，再向具体院系核对岗位考核。",
+    "offlinePrintHint": "打印时在各项旁写一个真实作品名和一条需要面试确认的问题。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟读一张缺单位的滴定记录",
+    "summary": "任选一轨做五分钟。两轨共用一张纸面记录，你只需要指出缺项、写出本轨一句交件和下一位复核人。公开教学大纲与认可文件提供工作结构，题面为编辑模拟。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "查看公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面记录：",
+    "factSummarySegments": [
+      {
+        "text": "酸碱滴定的纸面记录给出两行平行数据。第一行记录耗用体积为十二点四毫升，第二行记录十二点六但缺单位。两行均有同一记录编号。另有原始页可查，但本题没给原始页内容。\n\n编辑模拟：课堂按记录、计算和解释分别给反馈，由课程负责人确定是否计入成绩。实验室把异常交获授权复核人，核对原始页后才决定补记还是复测。不得假定遗漏单位已被证实，也不用补写试验步骤。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "重庆大学实验教学大纲",
+        "href": "https://chemlab.cqu.edu.cn/__local/D/E0/02/99AB5FEC60B1132C50DD191EF99_299A74E5_3AFA9.pdf",
+        "note": "查看数据记录、计算与讨论在大纲中的位置，题面无需打开附件即可完成。"
+      },
+      {
+        "label": "CNAS 化学检测应用说明",
+        "href": "https://www.cnas.org.cn/cms_files/filemanager/328304128/attach/202412/F007DEDD6A15262A4A32005BDE998EEB.pdf",
+        "note": "查看人员授权、方法与结果有效性要求，阅读纸面数据时无需进行测定。"
+      }
+    ],
+    "taskA": {
+      "title": "给学生一句能执行的反馈",
+      "instruction": "标出具体缺项，写学生要补交什么、这次结论怎样留待修订。写给课程负责人一行说明，区分记录项和解释项，并标明谁决定是否计入正式成绩。"
+    },
+    "taskB": {
+      "title": "给分析实验室写复核便条",
+      "instruction": "写清是哪行记录缺项、现有信息能证实什么。保留原记录并列出补证材料，交给指定角色。分别写原始页支持更正和证据不足时的两条处理路径，不代签报告。"
+    },
+    "rubricTitle": "按所选角色自查",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，共用两项加本轨两项，全部命中才算完成。",
+    "rubricItems": [
+      "共用：准确定位第二行缺失的单位。",
+      "共用：区分已见内容和未见原始页，不补猜单位。",
+      "A轨：分别交代记录与解释的反馈，写出可执行的补交要求。",
+      "A轨：把是否计入正式成绩交课程负责人。",
+      "B轨：保留原记录，指出核原始页后两条处理路径。",
+      "B轨：把更正或复测交获授权复核人，并保留报告签发步骤。"
+    ],
+    "sampleAnswerALabel": "课堂反馈样答：",
+    "sampleAnswerA": "第二行只有十二点六，单位缺失。原始页未给，我先标记录项待补。请学生带回对应原记录，注明哪次读数对应哪行，再分别解释缺项怎样影响计算和比较。保留第一次提交的说明，并在反馈单上写明记录待完善、解释可修订。是否计入正式成绩交课程负责人确认。",
+    "sampleAnswerBLabel": "分析复核样答：",
+    "sampleAnswerB": "记录中第二行的十二点六没有单位，当前只能确认填过数值。保存现版和时间，提请获授权复核人调出对应原始页。原件若支持更正，留原值和更正依据。证据不足就提出复测，结果继续待查。只有获授权复核与签发步骤都完成，该结果才可能进入已批准用途。"
+  },
+  "tools": {
+    "title": "选一个能帮你继续查证的工具",
+    "summary": "你可以按眼下的问题选一个动作。已有方向也可以直接看两份职业档案。",
+    "profileLinksLabel": "查看两岗的完整职业档案",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "方向未定",
+        "meta": "60 题",
+        "tone": "roleB",
+        "title": "霍兰德职业兴趣测试",
+        "description": "回想自己更想向别人解释实验，还是沿一条数据链追出缺项，用六个兴趣维度整理线索。",
+        "purposeHint": "方向还没定，先看喜欢的活动。",
+        "ctaLabel": "开始霍兰德测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核对工作条件",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "对照连续授课、逐项评分和按样品排期等工作条件，整理愿意长期承担的工作方式。",
+        "purposeHint": "已有目标，要核对工作方式。",
+        "ctaLabel": "开始职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "准备换一对",
+        "meta": "对比岗位",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "换入另一份工作档案，例如材料研发，核对任务结构、选岗标准和下一步要看的材料。",
+        "purposeHint": "手上还有第三个岗位，先换一对。",
+        "ctaLabel": "比较两种职业",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备投递",
+        "meta": "记录行动",
+        "tone": "roleA",
+        "title": "职业探索工作表",
+        "description": "把一条待核的签审边界和一条能展示的作品写下来，用同样问题问两份岗位。",
+        "purposeHint": "准备投递或面试，记录行动。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "高校化学教师",
+        "href": "/zh/career/jobs/chemistry-teachers-postsecondary"
+      },
+      {
+        "label": "化学家",
+        "href": "/zh/career/jobs/chemists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "lab-and-class",
+      "question": "高校教师也参与课题，怎样判断投哪个岗位？",
+      "answer": "看下一阶段交的材料和考核人。若岗位要求在规定学期开课、形成课程与评分材料，又要求按聘期交科研成果，就要给两类工作分别留时间。如果考核直接按方法确认、实验记录或技术报告，先看分析岗位。"
+    },
+    {
+      "id": "instrument-proficiency",
+      "question": "会操作很多仪器，申请化学家岗位有多大帮助？",
+      "answer": "能用在对应的方法和样品上才有帮助。面试材料先展示一个样品的基体和浓度是否在方法范围内、校准与空白如何检查，再选一次异常说明你怎样留住原数据、把问题交给谁。"
+    },
+    {
+      "id": "research-output",
+      "question": "研究组的结论能直接写进对外检测报告吗？",
+      "answer": "先判断报告用途以及实验室当前认可或授权覆盖的项目。研究结果可以作为方法评估或初步证据。正式检测报告另核样品、环境、方法确认、质量记录及获授权人员，超出用途的结果保留原有的适用范围。"
+    },
+    {
+      "id": "pay-comparison",
+      "question": "高校和分析岗的薪酬，怎样核定级和调薪？",
+      "answer": "高校看课时、聘期绩效和独立开课是否计入定级。分析岗看固定薪酬、方法任务及批次绩效，核完整方法确认能否计入晋级。实际固浮比以书面报价为准。\n\n警惕长期只录学生分数或只导仪器峰表。把同城同级两份报价的发薪月数、试用期保底、奖金领取条件和加班结算并列，再看哪些工作能积累下次晋级的材料。"
+    },
+    {
+      "id": "ai-and-automation",
+      "question": "2026 年评分系统和仪器软件能替你做多少？",
+      "answer": "Moodle 量规可按预设等级汇分，教师仍需确定评分依据并反馈个案。OpenLab CDS 可整理色谱和记录处理轨迹。分析人员仍要核方法范围、基体、质控与异常，报告交相应授权人签发。"
+    },
+    {
+      "id": "career-switch",
+      "question": "从化学分析转高校，最值得带哪份材料？",
+      "answer": "先带能拆成学习目标的案例。选一个学生可以从纸面理解的误差，写出两种推理错误和各自的反馈。分析经历可以变成课例，同时按目标高校公告核资格认定、试讲和科研材料。"
+    },
+    {
+      "id": "cert-timing",
+      "question": "先拿教师资格，再决定是否申请高校行不行？",
+      "answer": "优先找目标高校人事公告与属地认定通知，看认定时点、任用条件与院系考核。课程教学、实验室准入和聘期科研各有条件。如果岗位以课题组合同聘用为主，核合同里有没有独立授课责任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "course-safety",
+      "title": "高校课程及安全",
+      "links": [
+        {
+          "label": "陕西师范大学化学化工学院2026年招聘",
+          "href": "https://chem.snnu.edu.cn/info/1022/26376.htm",
+          "note": "2026年招聘示例，分列教学科研与教学为主岗位，不外推全国学历要求。"
+        },
+        {
+          "label": "重庆大学实验教学大纲",
+          "href": "https://chemlab.cqu.edu.cn/__local/D/E0/02/99AB5FEC60B1132C50DD191EF99_299A74E5_3AFA9.pdf",
+          "note": "查看数据记录、计算与讨论在大纲中的位置，题面无需打开附件即可完成。"
+        },
+        {
+          "label": "南京大学化学实验教学大纲",
+          "href": "https://chemlabs.nju.edu.cn/syjx/sykc/dxhxsy/jxdg/index.html",
+          "note": "无机、定性、定量实验与安全教育。"
+        },
+        {
+          "label": "厦门大学基础化学实验教学大纲",
+          "href": "https://hxsyzx.xmu.edu.cn/syjx/jchxsy_y_/jxdg.htm",
+          "note": "实验原理、基本仪器和课前预习。"
+        },
+        {
+          "label": "教育部高等学校实验室安全规范",
+          "href": "https://www.moe.gov.cn/srcsite/A16/moe_784/202302/W020230220303827581190.pdf",
+          "note": "2023年，总则的教学与科研范围及人员准入。"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "人员资格及岗位评价",
+      "links": [
+        {
+          "label": "教育部教师资格条例",
+          "href": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyxzfg/202204/t20220422_620496.html",
+          "note": "高等学校教师资格及认定。"
+        },
+        {
+          "label": "教育部教师资格条例实施办法",
+          "href": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585106.html",
+          "note": "实施与认定主体。"
+        },
+        {
+          "label": "人社部与教育部高校教师职称指导意见",
+          "href": "https://www.mohrss.gov.cn/wap/zc/zcwj/202101/t20210127_408522.html",
+          "note": "2020年，教学为主型、教学科研型及聘期分类。"
+        },
+        {
+          "label": "人社部与工信部工程技术职称指导意见",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/wjfb/art/2020/art_09bb59c2df974722a8ee3441976f37d2.html",
+          "note": "2019年，工程系列适用领域与职称评价。"
+        }
+      ]
+    },
+    {
+      "id": "analysis-workflow",
+      "title": "分析证据和工具",
+      "links": [
+        {
+          "label": "CNAS 化学检测应用说明",
+          "href": "https://www.cnas.org.cn/cms_files/filemanager/328304128/attach/202412/F007DEDD6A15262A4A32005BDE998EEB.pdf",
+          "note": "查看人员授权、方法与结果有效性要求，阅读纸面数据时无需进行测定。"
+        },
+        {
+          "label": "OpenLab 色谱数据系统",
+          "href": "https://www.agilent.com/en/p/software-informatics/chromatography/openlab-cds",
+          "note": "设备数据整理和工具范围。"
+        },
+        {
+          "label": "OpenLab 数据分析审计轨迹",
+          "href": "https://openlab.help.agilent.com/2.7/en/mergedProjects/DataAnalysis/iDA_DataAnalysis_AuditTrail.htm",
+          "note": "2.7官方文档，方法与处理参数变更留痕。"
+        },
+        {
+          "label": "Moodle 5.0 量规模块",
+          "href": "https://github.com/moodle/moodle/blob/MOODLE_500_STABLE/grade/grading/form/rubric/lib.php",
+          "note": "按预设等级与条目分数计算成绩的开源实现。"
+        }
+      ]
+    },
+    {
+      "id": "compensation",
+      "title": "税前年平均工资统计",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位就业人员平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表7为规模以上企业按行业及大岗位分组的税前年均工资，无法精确到两岗。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+{
+  "pairId": "electrical-engineers-vs-solar-energy-systems-engineers",
+  "locale": "zh",
+  "title": "电气工程师 vs 太阳能系统工程师：屋顶能多放组件，接入方案就能加容量吗？",
+  "shortTitle": "电气工程师 vs 太阳能系统工程师",
+  "description": "比较电气工程师和太阳能系统工程师，从厂房负荷、屋顶遮挡、逆变器与并网点判断各自交付。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一座厂房，屋顶看起来还能多摆一排板，配电人员却说接入位置仍在核。电气工程师要交现有供配电基线与接入约束，太阳能系统工程师要把屋面、遮挡、组件布置、发电量估算和并网意见放进同一方案。愿意深挖电网和设备条件，先看电气；愿意在场址、发电量及接网条件之间取舍，先看太阳能系统。下面限定工商业分布式屋顶光伏，光热与地面电站另作比较。",
+    "roleA": {
+      "badgeTitle": "电气工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "可搜供配电设计、变配电及电气工程，按设计范围核职责",
+      "keywords": "负荷计算、选型和供配电"
+    },
+    "roleB": {
+      "badgeTitle": "太阳能系统工程师",
+      "riasecLabel": "霍兰德 RIC",
+      "aliases": "以光伏发电为例，可搜光伏系统设计、光伏电气设计与开发技术岗",
+      "keywords": "场址、发电估算、接网"
+    },
+    "interviewBoundaryTitle": "面试时核实实际交付",
+    "interviewBoundaryQuestions": [
+      "你们的电气工程师负责用户侧负荷和接入校核，还是也直接参与屋顶阵列方案？",
+      "光伏岗位的发电量假设由谁确认，谁负责将并网意见带回布置和估算？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三取自费马职业兴趣六维向量的排序，用于识别活动偏好。岗位胜任力、资格和录用另行核实。"
+  },
+  "topology": {
+    "title": "屋顶方案与配电基线怎样才能对齐",
+    "summary": "把项目能摆的组件数量、电气允许的接入和审批状态分别记录。三个结果可能同时改变，确认前按版本保留不确定项。",
+    "ariaLabel": "电气工程师与太阳能系统工程师职责流程",
+    "leftZoneTitle": "电气工程师",
+    "leftSteps": [
+      {
+        "title": "找基线",
+        "detail": "认现有负荷和配电边界"
+      },
+      {
+        "title": "核接口",
+        "detail": "查并网点资料、配电与设备约束"
+      },
+      {
+        "title": "交书面意见",
+        "detail": "说明适用范围和待批条件"
+      }
+    ],
+    "centerZoneTitle": "同一屋顶项目",
+    "upperBridge": {
+      "title": "电气接口",
+      "line1": "按单线图和负荷表核并网点",
+      "line2": "给保护与测量资料的边界"
+    },
+    "lowerBridge": {
+      "title": "光伏系统方案",
+      "line1": "按遮挡和屋顶条件排布",
+      "line2": "列出逆变器及发电估算输入"
+    },
+    "rightZoneTitle": "太阳能系统工程师",
+    "rightSteps": [
+      {
+        "title": "读场址",
+        "detail": "记可用屋顶与遮挡输入"
+      },
+      {
+        "title": "建方案",
+        "detail": "形成组件布置、逆变器及估算"
+      },
+      {
+        "title": "核增量",
+        "detail": "把并网和结构意见带回方案"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七个维度看供配电和光伏方案",
+    "summary": "两个岗位都可能出电气图。在工商业屋顶项目中，电气岗看供用电能否支撑设计，太阳能系统岗把场址发电目标、电气配置和并网约束合成可行动的方案。",
+    "roleAColumn": "电气工程师",
+    "roleBColumn": "太阳能系统工程师",
+    "expandButtonLabel": "展开其余 2 行",
+    "collapseButtonLabel": "收起补充维度",
+    "rows": [
+      {
+        "id": "outputs",
+        "dimension": "交付物",
+        "roleA": "负荷表、单线图、接入设备选型和保护复核意见。说明用户侧系统的影响以及哪项并网条件仍需确认。",
+        "roleB": "组件布置、遮挡输入、逆变器及发电量估算、方案对比与设计交接。写清发电量取决于哪些输入，避免把模拟值写成承诺。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "配电图、计量点资料、负荷记录、设备手册、CAD 和设计计算软件。接入文件要能按版次核到产权与外部接口。",
+        "roleB": "场址勘测、建筑资料、光伏布置图、组件和逆变器数据及 PVsyst 等仿真工具。用明确模型和天气输入复核多种方案。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实工作环境与劝退代价",
+        "roleA": "设备资料、现有图纸和现场标识可能不同，需要往复查证。现场有进场及审核窗口，长期工作也可能横跨办公室、工地与供应商。",
+        "roleB": "光照、遮挡和可用屋面会随输入变化，容易反复调布置和重跑算量。现场踏勘及和业主、电网协作可能占工时，核实际出差与跨地区项目。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "签审和批准",
+        "roleA": "在项目岗位授权内形成技术复核。适用建设工程签章时查相应注册电气工程师、专业负责人及文件目录；接入审批不由工程岗位自签。",
+        "roleB": "组织场址方案和报送材料，投资主体及电网企业依适用规则办理并网申请与意见。屋顶设计、结构核验、并网点和发电量说明各自有负责人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与入行分水岭",
+        "roleA": "装备企业公开电气招聘有本科及以上、电气或自动化相关专业的样本。转光伏需要加上接入、逆变设备和场址要求。",
+        "roleB": "开平市人社局公开的一则光伏设计工程师招聘列大专及以上、两年以上相关经验；另有光伏售前方案岗列相关本科及以上。高职专科培养也有光伏设计课程，实际门槛随雇主、项目与签审职责而变。",
+        "defaultVisible": true
+      },
+      {
+        "id": "workplace",
+        "dimension": "雇主和周期",
+        "roleA": "设计院、装备和电力工程服务商可有电气岗位。工作从设计、设备选型到配合施工、验收和改造，进度取决于项目。",
+        "roleB": "光伏开发企业、设计或 EPC 等可以配置系统设计岗位。项目从前期选址、接入协调到设计、施工和并网，有不同的阶段责任。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "半年后能证明的成长",
+        "roleA": "能用负荷表和现状图实证一项接口受限，写出决策必须用的补充资料。只做材料整理时问能否跟项目校核。",
+        "roleB": "能用两套方案知道结果差来自遮挡、逆变器还是接网假设。若仅在平面上排阵列，核是否能参与输入确认与接网文件复核。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一套屋顶方案和一份配电意见怎样交接",
+    "summary": "模拟工厂希望在不影响原有生产的前提下比较两种屋顶布置。现有单线图和两个估算结果均可读取，但外部并网意见仍待回。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "屋面候选布局分别留设备通道和遮挡记录，拟用接入点尚未核到批准资料。没有该项目的结构核验结果和电网并网意见。",
+    "triggerCaveat": "练习中的设计负责人只批准内部评审版，文控负责发放。真实项目由投资主体按类别办理并网申请及工程流程，现场审批不能从模拟推导。",
+    "rows": [
+      {
+        "stage": "查配电",
+        "roleLabel": "电气工程师",
+        "tone": "roleA",
+        "verifiedFacts": "现有单线图和负荷表可追溯，接入点仍是候选。",
+        "openGaps": "并网点、计量和保护条件还缺已有确认。",
+        "actionAndApproval": "列设计待核项，交设计负责人和项目方补件。"
+      },
+      {
+        "stage": "查场址",
+        "roleLabel": "太阳能系统工程师",
+        "tone": "roleB",
+        "verifiedFacts": "两份组件布置有可比的面积与相同估算方法。",
+        "openGaps": "屋面结构和并网意见尚未确认，模型也只能算候选。",
+        "actionAndApproval": "整理估算差异，标允许下一环的明确条件。"
+      },
+      {
+        "stage": "汇总计划",
+        "roleLabel": "太阳能系统工程师",
+        "tone": "roleB",
+        "verifiedFacts": "案卷包括场址、接入条件和估算输入。",
+        "openGaps": "需要留下一版触发条件及办理进度。",
+        "actionAndApproval": "记录投资主体与电网企业的交接，在适用批准范围内交文控发布。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎样确认交接完成",
+    "recoveryAcceptanceCriteria": "报告保持配电和布置同一版本，结构、并网条件和估算前提经各自负责人确认，并取得依法所需的外部意见。相应批准后发布可用方案。",
+    "defenseLayerNote": "若屋面可用范围、配电条件或上网方式改动，分别更新场址图、电气方案和发电估算，再核需不需要走外部流程。"
+  },
+  "payAndCerts": {
+    "title": "工资怎么看，证书与接网权限怎么区分",
+    "summary": "光伏系统方案可落设计、发电运营或建设环节。先问雇主所属行业、雇佣还是项目合同，再核对计薪项。",
+    "salaryHeading": "行业工资估不出配电和光伏设计的岗位差",
+    "salaryBody": "国家统计局2025年全国城镇单位就业人员年平均工资，科学研究和技术服务业非私营单位182,064元、私营单位83,560元。电力、热力、燃气及水生产和供应业分别160,897元与66,451元。都是同期全国人民币元每年，单位人群不同，属于行业参照。两岗在同一门类没有两套岗位数，跨门类也不能相减算职位价差。\n\n电气岗可拆固定月薪、配电设计或工程绩效、现场补贴。光伏系统可拆底薪、按项目阶段的约定绩效，以及跨地踏勘和施工配合的报销或津贴。固浮比和兑现窗口以书面 Offer 为准，估算发电量与实际回款不要直接折成个人绩效。\n\n同城同级报价统一到年度税前固定现金，先算保底薪数和试用期折扣。再单独列差旅、现场时间、并网或交付节点的奖金、住房及交通。两家单位同用项目奖时也要比较触发条件和时间。",
+    "certs": [
+      {
+        "name": "注册电气工程师",
+        "officialScope": "建设工程中适用项目的专业负责人要按住建通知签字及加盖执业印章。",
+        "workplaceBoundary": "工程师称谓、参与光伏设计及法定签章可以是三件事；需由实际项目范围判断。",
+        "verificationTips": "查资质标准、项目规模、注册范围与签章目录。",
+        "officialLinks": [
+          {
+            "label": "住建部注册公用设备、电气工程师执业通知",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/art/2026/art_2063777831.html",
+            "note": "2026年6月起适用的项目及签章角色"
+          },
+          {
+            "label": "住建部勘察设计注册工程师管理规定",
+            "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763864.html",
+            "note": "注册与适用工程签审"
+          }
+        ]
+      },
+      {
+        "name": "工程技术人才职称",
+        "officialScope": "职称制度评价工程技术能力与业绩，评审条件可按地区与单位细化。",
+        "workplaceBoundary": "职称可用于岗位评聘，不自行赋予并网审批或专业签章。",
+        "verificationTips": "核目标单位的专业序列及聘任条件。",
+        "officialLinks": [
+          {
+            "label": "工程技术人才职称制度改革指导意见",
+            "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+            "note": "人社部发〔2019〕16号，青岛人社转发"
+          }
+        ]
+      },
+      {
+        "name": "并网申请和工程权限",
+        "officialScope": "分布式光伏的投资主体、电网企业依适用办法办理并网申请与意见。",
+        "workplaceBoundary": "个人设计师可编制技术材料，政策规定的机构职责与团队内部审批分开。",
+        "verificationTips": "核分布式类别、项目备案、并网意见与签发者。",
+        "officialLinks": [
+          {
+            "label": "分布式光伏发电开发建设管理办法全文",
+            "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=101798",
+            "note": "国家能源局国能发新能规〔2025〕7号全文"
+          },
+          {
+            "label": "国家能源局分布式光伏管理办法问答",
+            "href": "https://www.nea.gov.cn/20250411/dca28f9186e848dda1d690d192fa50f8/c.html",
+            "note": "类别、接入及验收问答发布及附件"
+          },
+          {
+            "label": "光伏发电站接入电力系统 GB/T 19964—2024",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=40D8691DFD7EC3CBA423CCBA65D262F3",
+            "note": "技术标准目录，须按项目对象和场景确认适用性"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把计薪问到合同字段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "项目奖",
+        "question": "什么条件触发，是设计交付、开工、并网验收还是回款？"
+      },
+      {
+        "label": "职级",
+        "question": "独立接入复核和独立发电量估算是否计入定级？"
+      },
+      {
+        "label": "踏勘",
+        "question": "跨县踏勘、驻点、车辆和差旅分别如何核算？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "选配作品",
+    "title": "四周作品，从配电约束和场址估算分别试",
+    "summary": "所有材料用公开说明与自绘屋顶。作品是面试样例，留数据来源、证据边界和审批角色，不应用在真实项目。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "电气工程师",
+        "badge": "A 轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从电气技术文件目录和供电营业规则做一张虚设工厂的用电输入表。说明已有负荷和待核并网点如何标识。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "看住建建筑电气规范公告，拟一张接口责任图，把现有配电、设备、现场和接网办理分开。给同一设备留两个资料入口。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "读 ETAP 短路分析说明，核模拟单线图上的故障类型、自编电缆台账的线路长度、设备表的阻抗三项输入。交纸面会签表，标出缺项和责任人，选型判断另按项目复核。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "根据分布式开发建设全文写电气评审条目。逐项区分已有技术依据、需电网意见和需现场测量的内容，保存一个未通过案例。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "太阳能系统工程师",
+        "badge": "B 轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "用 PVsyst 官方教程做遮挡因素说明。给两份手绘候选布局写同口径输入表和需由现场确认的假设，并保留可能复现的输入。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "阅读电站设计标准公告和学校公开训练项目，为同一个模拟屋顶写系统材料包，含组件布置、逆变器约束和变更序。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "按能源局问答设计送交并网材料索引，核两份模拟项目的类型、申请主体及待审批记录。让第三人对每条定位公开证据。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "按地方实施细则作项目边界比较，拟一张条件变化后的待办表，记录需改图、需重跑估算及需重新核接网意见的原因。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "对照招聘要求做两份记录",
+    "summary": "先把配电客观约束和场地布局当成两件事。分别对照技术产出和你愿意承担的现场节奏。",
+    "skillsHeading": "我能证明的技能",
+    "skillsOptions": [
+      {
+        "id": "power",
+        "track": "roleA",
+        "label": "会整理供配电基线",
+        "summary": "从单线图和负荷表核进口资料。",
+        "interviewQuestions": [
+          "能参与现状与接网点确认吗？"
+        ]
+      },
+      {
+        "id": "design",
+        "track": "roleA",
+        "label": "会说明设备约束",
+        "summary": "给候选方案写本次仍欠的前提。",
+        "interviewQuestions": [
+          "系统更改由谁实际到场验证？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "会记录屋面和遮挡",
+        "summary": "写出估算固定假设和待核场地条件。",
+        "interviewQuestions": [
+          "谁确认结构与位置图？"
+        ]
+      },
+      {
+        "id": "energy",
+        "track": "roleB",
+        "label": "会解释估算为何变了",
+        "summary": "两案对比时保持同一计量口径。",
+        "interviewQuestions": [
+          "会交发电量假设与敏感性吗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "接受频繁核输入",
+        "summary": "旧图和接入文件不同会打断设计。",
+        "interviewQuestions": [
+          "报批后还经常改哪类文件？"
+        ]
+      },
+      {
+        "id": "field",
+        "track": "roleA",
+        "label": "接受设施现场协调",
+        "summary": "先核是否跨项目出差及见证。",
+        "interviewQuestions": [
+          "设备选型和验证在哪些时段？"
+        ]
+      },
+      {
+        "id": "roof",
+        "track": "roleB",
+        "label": "接受设计与踏勘相接",
+        "summary": "不同屋面和产权资料会形成多个输入方。",
+        "interviewQuestions": [
+          "结构现场谁提供，不齐怎样排期？"
+        ]
+      },
+      {
+        "id": "near",
+        "track": "roleB",
+        "label": "愿意处理外部条件变化",
+        "summary": "估算和客户目标要反复核。",
+        "interviewQuestions": [
+          "实际并网意见由哪个岗位跟进？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "你们的电气工程师负责用户侧负荷和接入校核，还是也直接参与屋顶阵列方案？",
+      "光伏岗位的发电量假设由谁确认，谁负责将并网意见带回布置和估算？"
+    ],
+    "crossTrackNote": "技能和条件分别记录。选一件作品和一个工作条件，到招聘现场逐项核实。",
+    "offlinePrintHint": "可打印后记录证据、权限或排班的确认日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟做屋顶光伏的纸面初筛",
+    "summary": "任选一轨，手写状态单。国家标准页面用于辨别光伏电站接入标准名称与适用性，下面的面积、估算和授权都是模拟。不进场、不接设备，读题面即可。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "光伏发电站接入电力系统 GB/T 19964—2024",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=40D8691DFD7EC3CBA423CCBA65D262F3",
+        "note": "技术标准目录，须按项目对象和场景确认适用性"
+      }
+    ],
+    "factSummaryHeading": "离线材料卡：",
+    "factSummary": "工厂甲的批准单线图和负荷表为乙版。周三九点收到丙版接入草稿。屋面布局甲有十组，布局乙有十二组。题设以每组两模拟单位比较，不包含实际遮挡模型或工程效率。项目纸面初筛上限二十二。屋面结构证明、并网意见当前都未回。\n\n周三十五点前交。设计负责人批准内部方案，获授权文控发下一版。仅当结构证明和并网意见取得、同一版本关联图一致时才可批准发放。拟并网按投资主体及电网企业的实际流程，纸面筛选不判实施。",
+    "taskA": {
+      "title": "电气轨 · 写接入版次复核",
+      "instruction": "查两份乙版与周三草稿，算两个候选的纸面值和上限。写待验证资料、截止、批准与发行权限。"
+    },
+    "taskB": {
+      "title": "系统轨 · 写布局取舍",
+      "instruction": "同口径比较两种布局，给能留作纸面下一轮的选项，写未证项、同版状态与内部批准边界。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查及本轨两项检查。",
+    "rubricItems": [
+      "共用：周三十五点前交，九点收丙草稿，单线图和负荷表乙批准保持。",
+      "共用：结构证明和并网意见待补，关联图一致。设计负责人批，授权文控发。",
+      "A轨：甲二十、乙二十四，纸面上限二十二，说明实际并网另走流程。",
+      "A轨：未获批准前不发新版接入图。",
+      "B轨：每组两模拟单位，选择甲留作下一轮。",
+      "B轨：纸面合格不表示可实施，结构与接网条件仍需核。"
+    ],
+    "sampleAnswerALabel": "甲轨样答：",
+    "sampleAnswerA": "周三十五点前交。单线图和负荷表乙版有效，九点收丙接入草稿。甲二十可留，乙二十四超二十二。结构证明、并网意见未回。两项齐且图纸同版才请设计负责人批准，再由授权文控发新版。仅作初筛，实际并网走投资主体和电网流程。",
+    "sampleAnswerBLabel": "乙轨样答：",
+    "sampleAnswerB": "周三十五点前交。九点收丙接入草稿，批准单线图及负荷表乙版有效。按每组两模拟单位，甲二十低于二十二，乙二十四超，先留甲比较。结构证明和并网意见齐、图纸同版后，由设计负责人批准，授权文控才发新版。只留作纸面比较，实际仍需办理接网。"
+  },
+  "tools": {
+    "title": "选一个职业探索工具",
+    "summary": "用档案找到想练的一项资料。想核工作方式选测试，有具体面试就拿工作表记录决定和待确认条件。",
+    "cards": [
+      {
+        "id": "holland",
+        "title": "霍兰德职业兴趣测试 60",
+        "description": "从日常活动找感兴趣的方向，作为探索入口。",
+        "purposeHint": "方向还不明确",
+        "ctaLabel": "探索兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "badge": "兴趣六维",
+        "meta": "职业活动",
+        "tone": "roleA"
+      },
+      {
+        "id": "career94",
+        "title": "职业测试 94",
+        "description": "对照目标职位的工作活动、工作方式与现场条件。",
+        "purposeHint": "已经有目标岗位",
+        "ctaLabel": "核对工作偏好",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "badge": "工作偏好",
+        "meta": "职业测试",
+        "tone": "roleB"
+      },
+      {
+        "id": "compare",
+        "title": "职业对比工具",
+        "description": "挑两份职业档案，核对各自任务和任职条件。",
+        "purposeHint": "想替换其中一个职业",
+        "ctaLabel": "选择两岗",
+        "href": "/zh/career/compare",
+        "badge": "双岗对比",
+        "meta": "换候选",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "title": "职业探索工作表",
+        "description": "记录已验证的一项能力、工作条件和下次面试的问题。",
+        "purposeHint": "已有具体岗位信息",
+        "ctaLabel": "填写行动记录",
+        "href": "/zh/career/interest-worksheet",
+        "badge": "探索记录",
+        "meta": "面试准备",
+        "tone": "accent"
+      }
+    ],
+    "profileLinksLabel": "查看两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "电气工程师",
+        "href": "/zh/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "太阳能系统工程师",
+        "href": "/zh/career/jobs/solar-energy-systems-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "光伏设计比通用电气设计的工资高吗？",
+      "answer": "先看同城同级的岗位与合同。电气岗拆固定、专业设计考核和现场补贴，光伏拆固定、项目奖与踏勘补贴，固浮比以书面 Offer 为准。了解独立接入校核或发电量模型是否计入定级，避开仅抄单线图或按屋面数量排板又不参与校核的岗位。把试用期、保底月数、现场工时、差旅和条件奖金折为同一年度。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年发电量软件和 AI 能替谁作接网决定？",
+      "answer": "工具可以按既定输入算发电量、列图纸差异或生成草稿，但无法替你确认场址产权、天气、结构、负荷依据或并网条件。设计人员核输入及结果，实际接入由相应主体按程序办理。"
+    },
+    {
+      "id": "standard",
+      "question": "每个分布式屋顶项目都只看 GB/T 19964 吗？",
+      "answer": "先核项目类型与电气接入。GB/T 19964 是光伏发电站接入的标准入口，具体工程还要查适用的分布式、建筑及电网要求，按规则选择。"
+    },
+    {
+      "id": "course",
+      "question": "从自动化电气转光伏需要重学哪些内容？",
+      "answer": "供配电与控制系统经验可以复用，重点补遮挡、逆变器及直交流接口、接网意见和发电量估算。用同一个模拟屋面写两个有不同假设的结果。"
+    },
+    {
+      "id": "space",
+      "question": "屋面能放更多板，工程师就能把容量做高吗？",
+      "answer": "只有同时核实体空间、结构、用电及接网条件后才能决定。几何能摆多少适合做设计备选，最终配置受技术、审批与实际项目目标约束。"
+    },
+    {
+      "id": "permit",
+      "question": "设计文件完工就可以开工吗？",
+      "answer": "分布式项目先查投资主体是否按适用办法取得并网意见及完成相应手续。设计和勘测材料能说明工程准备程度，是否可开工还要查其余项目条件。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "solar",
+      "title": "光伏设计、接入与用人",
+      "links": [
+        {
+          "label": "分布式光伏发电开发建设管理办法全文",
+          "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=101798",
+          "note": "国家能源局国能发新能规〔2025〕7号全文"
+        },
+        {
+          "label": "国家能源局发布分布式光伏管理办法",
+          "href": "https://app.www.gov.cn/govdata/gov/202502/18/524700/article.html",
+          "note": "管理办法的官方附件入口"
+        },
+        {
+          "label": "国家能源局分布式光伏管理办法问答",
+          "href": "https://www.nea.gov.cn/20250411/dca28f9186e848dda1d690d192fa50f8/c.html",
+          "note": "类别、接入及验收问答发布及附件"
+        },
+        {
+          "label": "光伏发电站接入电力系统 GB/T 19964—2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=40D8691DFD7EC3CBA423CCBA65D262F3",
+          "note": "技术标准目录，须按项目对象和场景确认适用性"
+        },
+        {
+          "label": "住建部《光伏发电站设计规范》局部修订",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_96bd1b03e8d54760b4dff9ad60352ddc.html",
+          "note": "2025-04-01施行的局部修订与标准名称"
+        },
+        {
+          "label": "PVsyst 8.1 光伏并网系统官方教程",
+          "href": "https://www.pvsyst.com/pdf/pdf-tutorials/pvsyst-8.1/pvsyst-tutorial-v8-1-grid-connected-en.pdf",
+          "note": "遮挡建模、布局和发电量仿真的软件示例"
+        },
+        {
+          "label": "国家能源局分布式光伏设备适用答复",
+          "href": "https://www.nea.gov.cn/20250730/30f3a8b4af5f4e9d98bb8754ededc701/c.html",
+          "note": "设施设计、施工、验收、并网不同阶段及标准"
+        },
+        {
+          "label": "光伏工程技术专业培养实践",
+          "href": "https://lsny.cjit.edu.cn/info/1028/2578.htm",
+          "note": "院校原页，专科培养可覆盖设计、施工、运维"
+        },
+        {
+          "label": "开平市人社局光伏设计工程师岗位样本",
+          "href": "https://www.kaiping.gov.cn/kpsrlzyhshbzj/jycyxx/zpxx/content/post_3136621.html",
+          "note": "2024 年江门市赛为电力岗位列大专及以上、相关经验两年及以上；限该用人样本。"
+        },
+        {
+          "label": "古瑞瓦特光伏方案和系统测试招聘",
+          "href": "https://job.hust.edu.cn/extxjh/961788420309677.do",
+          "note": "华中科技大学发布的岗位样本，光伏售前方案和系统测试均需相关本科及以上"
+        },
+        {
+          "label": "国家能源局山东监管办光伏接入答复",
+          "href": "https://sdb.nea.gov.cn/hdhy/lyxd/t_301363.html",
+          "note": "分布式自发自用和配网容量的适用实例"
+        },
+        {
+          "label": "湖南省分布式光伏开发建设实施细则",
+          "href": "https://hunan.gov.cn/hnszf/szf/hnzb_18/2026/202603/szfbmwj_98721_88_1urmmqrurrdbvpccutqhrmsteguugvmdqkupkguegktvspfmfnnccnmvnkhnueqhqrmcrunhkbqgcqshkecsrgbnercksgkvunnqqdqv/202602/t20260214_33918303.html",
+          "note": "地方流程样本，不把细则泛化全国"
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "title": "工程文件、资格、招聘与工资",
+      "links": [
+        {
+          "label": "GB/T 6988.1—2024",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FE198A10F973D18CF8CA9893E1E7C9E",
+          "note": "电气技术文件编制规格"
+        },
+        {
+          "label": "住建部注册公用设备、电气工程师执业通知",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/art/2026/art_2063777831.html",
+          "note": "2026年6月起适用的项目及签章角色"
+        },
+        {
+          "label": "工程技术人才职称制度改革指导意见",
+          "href": "https://hrss.qingdao.gov.cn/ztzl_47/zcpd_47/zczc_47/202206/t20220613_6138568.shtml",
+          "note": "人社部发〔2019〕16号，青岛人社转发"
+        },
+        {
+          "label": "住建部勘察设计注册工程师管理规定",
+          "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763864.html",
+          "note": "注册与适用工程签审"
+        },
+        {
+          "label": "住建部公告 GB 55024—2022",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_765632.html",
+          "note": "建筑电气与智能化适用标准"
+        },
+        {
+          "label": "安康人社2026公开岗位表",
+          "href": "https://rsj.ankang.gov.cn/Content-2899295.html",
+          "note": "自动化电气设计相关本科岗位"
+        },
+        {
+          "label": "蚌埠禹会区2026公开岗位清单",
+          "href": "https://www.yuhui.gov.cn/zfxxgk/public/29601/53287816.html",
+          "note": "电子装备电气工程师本科以上与选型验证"
+        },
+        {
+          "label": "国家发展改革委供电营业规则",
+          "href": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20347",
+          "note": "适用工程供电与用户报装"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2与表5为单位行业代理，单位元/年"
+        },
+        {
+          "label": "国家统计局对2025年平均工资数据的解读",
+          "href": "https://www.stats.gov.cn/sj/sjjd/202605/t20260515_1963706.html",
+          "note": "单位统计与平均工资口径"
+        }
+      ]
+    },
+    {
+      "id": "thirty-day-etap",
+      "title": "30 天作品原件",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "ETAP 短路分析软件说明",
+          "href": "https://etap.com/product/short-circuit-software",
+          "note": "短路分析的设备能力和模型参数示例；作品仅做纸面输入审查。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,6 @@
 import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
+import manifest from "@/content/career-comparisons/manifest.json";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import { isSharedDiscoverabilityDeniedPath } from "@/lib/seo/discoverabilityExposurePolicy";
@@ -66,13 +68,22 @@ describe("public sitemap route", () => {
   it("lists exactly the released comparison cohort with source dates in root and career XML", async () => {
     vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", "1");
     const specs = listModularComparisonSpecs();
-    expect(specs).toHaveLength(45 + 207);
-    expect(new Set(specs.map(({ pairId }) => pairId)).size).toBe(15 + 69);
+    expect(specs).toHaveLength(252 + 251);
+    expect(new Set(specs.map(({ pairId }) => pairId)).size).toBe(84 + 251);
     const expected = specs.map(({ locale, pairId, dateModified }) => [
       `${locale}/career-compare/${pairId}`,
       new Date(dateModified).toISOString(),
     ]).sort();
     const payload = backendSitemapPayload();
+    const registered = new Set(expected.map(([path]) => path));
+    const wave3Pairs = new Set(wave3ComparisonSpecs.map(({ pairId }) => pairId));
+    const unregistered = manifest.flatMap(({ id }) => ["zh", "en", "zh-TW"]
+      .map(locale => `${locale}/career-compare/${id}`)
+      .filter(path => !registered.has(path))
+    );
+    expect(unregistered).toHaveLength(502 + 1200);
+    expect(unregistered.filter(path => wave3Pairs.has(path.split("/")[2]))).toHaveLength(502);
+    payload.items.push(...unregistered.map(path => ({ loc: `https://fermatmind.com/${path}` })));
     for (const locale of ["en", "zh", "zh-TW"]) {
       for (const suffix of ["", "/computer-systems-analysts-vs-database-architects",
         "/electricians-vs-electrical-engineers", "/electrical-engineers-vs-electricians"]) {
@@ -89,7 +100,7 @@ describe("public sitemap route", () => {
       const xml = await response.text();
       const comparisons = [...xml.matchAll(/<loc>https:\/\/fermatmind\.com\/([^<]*\/career-compare\/[^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)];
       expect(comparisons.map(([, path, lastmod]) => [path, lastmod]).sort()).toEqual(expected);
-      expect(xml.match(/\/career-compare(?:\/|<)/g)).toHaveLength(45 + 207);
+      expect(xml.match(/\/career-compare(?:\/|<)/g)).toHaveLength(252 + 251);
     }
     for (const name of PUBLIC_SITEMAP_FAMILIES.filter((name) => name !== "career")) {
       expect(await (await family(name)).text()).not.toContain("/career-compare");

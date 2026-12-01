@@ -1,0 +1,687 @@
+{
+  "pairId": "data-warehousing-specialists-vs-database-administrators",
+  "locale": "zh",
+  "title": "数据仓库专家 vs 数据库管理员：报表没更新，先查数据批次还是数据库",
+  "shortTitle": "数据仓库专家 vs 数据库管理员",
+  "description": "在中国大陆的数据平台、零售报表和业务数据库场景中，比较数据仓库专家与数据库管理员的交付、技能、值班和薪酬。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "周一一早，页面能打开，销售主管看见的却仍是上周五的数字。这里要先分清数据库还能不能回答查询，以及今天的数据有没有完成核对。数据仓库专家交数据批次、指标和可追溯的数据血缘，数据库管理员交运行证据、维护记录与恢复结果。报表过时与数据库不可用有时同时发生，也可以分别出现，先看各自证据。",
+    "roleA": {
+      "badgeTitle": "数据仓库专家",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "数据仓库工程师、数仓开发方向，具体看建模和加载比例。",
+      "keywords": "ETL、数据血缘、数据集市、Airflow、SQL"
+    },
+    "roleB": {
+      "badgeTitle": "数据库管理员",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "数据库运行管理员、数据库管理岗、DBA。名称不能决定生产权限。",
+      "keywords": "PostgreSQL、pg_stat_activity、备份、恢复演练"
+    },
+    "interviewBoundaryTitle": "面试先核两件事",
+    "interviewBoundaryQuestions": [
+      "报表晚到时我需核上游到数、重算口径，还是只处理调度任务？能否给一个最近的脱敏交付？",
+      "这个数据库岗位是否覆盖自动告警、恢复演练和待命？跨团队故障由谁批准变更，谁检查报表恢复？"
+    ],
+    "riasecBoundaryNote": "两个岗位在费马的兴趣向量前三均为 CIE，分岔要从愿意长期做的交付与工作条件中找，不能只比代码。 代码依费马岗位六维向量排序。它描述活动兴趣，胜任力、资格及录用由实际条件验证。"
+  },
+  "topology": {
+    "title": "一张旧报表，两条能独立核查的线",
+    "summary": "数仓追从来源到报表的批次，DBA 追接收查询的数据库服务。两条证据按时间对齐，找出先补数据还是先处理基础服务。",
+    "ariaLabel": "一张旧报表，两条能独立核查的线",
+    "leftZoneTitle": "数仓侧核数据生产",
+    "rightZoneTitle": "DBA 侧核运行",
+    "centerZoneTitle": "同一次报表刷新",
+    "upperBridge": {
+      "title": "数仓报给运维",
+      "line1": "来源范围、批次和异常步骤",
+      "line2": "哪一段需要运行证据"
+    },
+    "lowerBridge": {
+      "title": "运维回给数仓",
+      "line1": "服务时间、会话和等待摘要",
+      "line2": "能回查的观测窗口"
+    },
+    "leftSteps": [
+      {
+        "title": "核上游",
+        "detail": "记应到批次、实际到达和有效版本。"
+      },
+      {
+        "title": "找加工状态",
+        "detail": "区分 DAG 终态、关键任务和发布标记。"
+      },
+      {
+        "title": "对口径",
+        "detail": "核行数、业务日期和指标能否公开给下游。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "核查询对象",
+        "detail": "定位数据库和观测时段。"
+      },
+      {
+        "title": "取运行证据",
+        "detail": "按授权看会话、等待和可用状态。"
+      },
+      {
+        "title": "回报限制",
+        "detail": "写清数据库侧看到和没看到的证据。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "数仓与数据库运行怎么分工",
+    "summary": "零售分析、机构数据集市和业务平台运维都处理数据。能否产出可信业务数字，与数据库能否在预期条件下服务，要分别核验。",
+    "roleAColumn": "数据仓库专家",
+    "roleBColumn": "数据库管理员",
+    "expandButtonLabel": "展开其余3行对照",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常工作对象",
+        "roleA": "对接来源表和分析逾期问题，把订单、库存或业务台账加工成可复核批次。读需求先定义每行代表什么、退款要落在哪天，以及多个数据源迟到时怎样标记。",
+        "roleB": "围绕具体数据库实例、会话、容量和备份恢复工作。关心连接有没有到、数据库正在做什么、剩余空间和时间是否能满足团队安排。数据库服务保障不替业务确定退款口径。",
+        "defaultVisible": true
+      },
+      {
+        "id": "delivery",
+        "dimension": "验收时交什么",
+        "roleA": "提供数仓模型、作业、数据血缘、批次核对结果和对下游的可用通知。即便任务显示成功，仍需确认期待的数据区间、新鲜度与关键记录完整性。",
+        "roleB": "交监控记录、备份可靠性及恢复演练证据、故障与变更交接。备份写完和恢复验证属于两项交付，后者还须和指定还原时点、数据及运行证据对照。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "用 SQL 验批次和口径，用 Airflow 读任务和 DAG 运行，用数据血缘反查某个字段从哪里来。ETL 拆抽取、转换、加载，可按任务切开判断哪个阶段需要补证。",
+        "roleB": "PostgreSQL 的 pg_stat_activity 每个服务端进程一行，可读采样时的当前活动。要核此前会话须找当时留存的采样或日志，事后查看这个视图不能追回。恢复另对照备份记录、恢复点和演练用例。",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "谁确认及批准",
+        "roleA": "数仓工程人员给出批次结论，指标变更交数据所有人确认，工作流重跑或报表发布按实际团队授权。数据仓没有批准也可能保留一份待核结果，避免下游错把试算当正式数。",
+        "roleB": "DBA 提供连接、资源、等待及故障范围，计划性运维或生产变更须按权限批准。若仓库显示缺数据，可提示该找上游或调度，不能替数仓确认报表完整。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作环境和劝退代价",
+        "roleA": "调数与对齐业务口径会占时间。月结、节庆销售或新报表赶发布时，可能需要处理晚到数据、复算与解释差异。问什么时候算法或口径会变、谁能提供第一手数据、返工如何记。",
+        "roleB": "值守、备份或低流量变更窗口可能不在固定工作时段，故障时要持续交接和复测。问实际值班频次、告警范围、能不能替班、生产故障授权链有多少人及待遇。",
+        "defaultVisible": true
+      },
+      {
+        "id": "places",
+        "dimension": "雇主和周期去向",
+        "roleA": "零售经营分析、金融数据集市、云或行业数据平台可配置相关角色。新主题从源字段和规则设计开始，运行中的主题可能更重批次、质量和旧口径兼容。",
+        "roleB": "企业信息中心、云与运维服务商、项目维护团队可安排数据库管理。新系统期核上线验收和恢复准备，稳定运行期核定期演练、健康检查和供应商交接。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行和进阶准备",
+        "roleA": "华为云公开的数仓工程师样本要求计算机、数学、统计等相关专业毕业，以及四年以上大型数仓架构经验。刚入行可先做一份小数据集作品，说清业务日期、去重规则和质量检查，从模型或批次验收积累项目经历。",
+        "roleB": "吉林省高速公路集团数据库管理岗样本要求统招本科及以上、计算机或数学相关专业，以及三年以上数据库开发、维护管理经历。可先练 SQL、会话观察及恢复演练，按目标岗位权限逐步参与生产工作。",
+        "defaultVisible": false
+      },
+      {
+        "id": "hybrid",
+        "dimension": "混合岗如何判断",
+        "roleA": "有的招聘会写建模、ETL 与数据仓周边运维。实际分界可用一份报表刷新故障来辨：是从指标定义追到批次，还是归基础资源和值班支持。",
+        "roleB": "也存在数据库管理招聘同时写数据仓建模技能。即使一人兼项，报表可用和实例恢复仍要各列验收、复核与授权，便于出现错误时按证据交接。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模拟零售看板：数据库在线，但少了当日一批订单",
+    "summary": "经营团队看到门店明细可以查询，却对不上日销售总额。数仓拿到上游交付表，确认有一家门店批次未到。DBA 观察到数据库仍可查询，单次观测不能说明过去一整晚都正常。",
+    "triggerLabel": "有旧数字却收到作业成功状态：",
+    "triggerBody": "调度视图显示运行结束，查询返回了结果。还要对照应到分区、查询所在对象和报表更新时间，才能区分数据缺口与数据库性能问题。",
+    "triggerCaveat": "模拟安排由业务报表负责人确认可发布的数据范围，数据平台值班负责人批准补跑，获授权调度人员执行。DBA 主管按独立流程批准数据库变更。",
+    "rows": [
+      {
+        "stage": "交差异与批次",
+        "roleLabel": "数据仓库专家",
+        "tone": "roleA",
+        "verifiedFacts": "查看上游应到与实到，标明一份门店批次缺失，给出最后一次经确认的报表版本。",
+        "openGaps": "向来源负责方索实到证据和数据时间，最后一批到齐后再验证窗口能否补跑。",
+        "actionAndApproval": "数仓人员交差异给业务报表负责人，同时经数据平台流程提交补跑申请。"
+      },
+      {
+        "stage": "提供数据库观测",
+        "roleLabel": "数据库管理员",
+        "tone": "roleB",
+        "verifiedFacts": "记录出现查询结果的事实、数据库身份、观测时间和会话状态；一次查看覆盖范围有限。",
+        "openGaps": "再核作业运行时的资源等待和实例记录，确定是否存在不同时段异常。",
+        "actionAndApproval": "有异常先提交给 DBA 主管按流程处理；未获操作批准时只提供观察和关联线索。"
+      },
+      {
+        "stage": "复核两份证据",
+        "roleLabel": "业务报表负责人",
+        "tone": "roleA",
+        "verifiedFacts": "用同一数据日期回查每个来源及最新报表时间，分开标数仓补齐和数据库恢复验证。",
+        "openGaps": "若仍缺门店回执，保留在待核范围并更新报表说明。",
+        "actionAndApproval": "数据平台值班负责人批准由授权人补跑，报表负责人确认汇总和发布日期，运营人员按安排发布。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什么时候可以重新显示日销售",
+    "recoveryAcceptanceCriteria": "待缺批回执进来，重复行检查与门店核对通过，新鲜度和指标口径按同一日期复核。数据库侧先确认相关查询运行证据符合分工要求，业务负责人确认可发。若补跑仍缺源数据，旧报表需要明确标示截至日期。",
+    "defenseLayerNote": "这里的角色、数据和恢复门槛为编辑模拟。实际系统的恢复目标、访问权限、处理顺序和发布权限由项目流程确定。"
+  },
+  "payAndCerts": {
+    "title": "薪酬和证照怎样影响选岗",
+    "summary": "岗位价值分别关乎样本能否变成可用业务数据和运行保障能承担到哪层。先把固定项、项目项和待命补偿拆开比较。",
+    "salaryHeading": "先核统计口径，再拆计薪和 Offer",
+    "salaryBody": "国家统计局 2025 年公告按行业与城镇单位登记类型统计人民币年平均工资，规上岗位表也只有专业技术等宽类别。信息传输、软件和信息技术服务业可作同年同单位的行业参照，两岗若都在该门类就没有两套职名数，不能从一个均值算岗位工资差。金融机构内部团队也可能落在另一个门类，跨门类差额不能解释岗位高低。\n\n数仓研发可按固定薪资、项目验收奖或开发绩效计薪，范围可以到数据接入、指标交付或经营月结。DBA 的固定薪资之外可有值守、组织认可的加班或驻场补偿，也有按项目考核的建设任务。具体固浮比以书面 Offer 为准，团队是否计待命、夜间窗口及补休会影响实际负担。\n\n同城同级先比较税前固定年薪与兑现确定性，再把已约定的项目奖、值班和交通补偿分别填入。将夜间补跑、正式变更、告警召回与驻场的实际时间另外列出，不把未确认奖金和固定收入相加。并排看两个典型月和一个高峰月，有助于发现工资数字看不出的排班差别。",
+    "certs": [
+      {
+        "name": "大数据工程技术人员国家职业技术技能标准",
+        "officialScope": "该标准按技能层次及数据处理、分析、管理等方向描述任职能力。接入、加工、分析或平台管理能力可作学习和评价参照。",
+        "workplaceBoundary": "训练和评价范围不自动等于雇主的数仓职责。能用样本证明指标与血缘，跟证书和职务聘任分别核。",
+        "verificationTips": "对照单位要求方向，查所报培训或评价的举办方及对应标准，确认展示产出能被实际评审。",
+        "officialLinks": [
+          {
+            "label": "大数据工程技术人员国家职业技术技能标准",
+            "href": "https://zsgx.mohrss.gov.cn/uploads/2024-10-24/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%B7%A5%E7%A8%8B%E6%8A%80%E6%9C%AF%E4%BA%BA%E5%91%98%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E6%8A%80%E8%83%BD%E6%A0%87%E5%87%86.pdf",
+            "note": "2021 年版，职业方向和技能要求。"
+          }
+        ]
+      },
+      {
+        "name": "数据库系统工程师等软考资格",
+        "officialScope": "计算机技术与软件专业技术资格为水平考试，数据库系统工程师列中级目录。合格证可用于单位择优聘任相应技术职务。",
+        "workplaceBoundary": "报考、获得资格、单位聘任和实际生产授权各是不同节点。采购服务可以要求特定认证，适用范围看原公告。",
+        "verificationTips": "到报考地看当期科目和时间；遇岗位写中级认证，核采购或单位是否接受该证名。",
+        "officialLinks": [
+          {
+            "label": "工信部软考暂行规定和实施办法",
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+            "note": "人事部和信息产业部，2003 年，资格证和单位择优聘任。"
+          },
+          {
+            "label": "深圳市考试院 2026 年软考安排",
+            "href": "https://hrss.sz.gov.cn/szksy/zwgk/bmxx/content/post_12693780.html",
+            "note": "深人考发〔2026〕7号，上半年考试安排表列数据库系统工程师为中级；后续年度查当期考务。"
+          },
+          {
+            "label": "广西政府采购数据库维护需求",
+            "href": "https://obs.gcy.zfcg.gxzf.gov.cn/guangxi-gov-open-doc/1024FPA/450103/10007301656/202512/375feda7-ac1a-475b-8b9c-cb584933be07.pdf#page=111",
+            "note": "驻场与非驻场样本，项目学历经验和中级认证仅适用该项采购。"
+          }
+        ]
+      },
+      {
+        "name": "数据库运行管理员职业分类与单位授权",
+        "officialScope": "职业分类列数据库运行管理员。2025 年国家职业标准列高中毕业或同等学力为普通受教育程度，技能评价从四级中级工至一级高级技师，申报另有分级条件。",
+        "workplaceBoundary": "标准所列普通受教育程度用于描述职业基准，雇主可在招聘中另列学历与经历。访问实例、备份恢复及生产发布均由单位安排权限。",
+        "verificationTips": "如准备参加技能评价，查对应级别的申报条件；如准备就业，核当期岗位门槛、能接触的环境及复核人。",
+        "officialLinks": [
+          {
+            "label": "中国就业网《职业分类大典》数字职业目录",
+            "href": "https://chinajob.mohrss.gov.cn/c/2022-10-28/363398.shtml",
+            "note": "2022 年版大典数字职业目录第 69 项，数据库运行管理员 4-04-05-04。"
+          },
+          {
+            "label": "吉林国企数据库管理招聘样本",
+            "href": "https://gzw.jl.gov.cn/gqdt/qyzp/202103/t20210330_2310812.html",
+            "note": "数据库管理岗位列日常维护、迁移恢复，也有数仓技术，证明可有混合要求。"
+          },
+          {
+            "label": "数据库运行管理员国家职业标准（2025 年版）",
+            "href": "https://www.osta.org.cn/api/sys/downloadFile/decrypt?fileName=4eNsZIOv3WFNDfbnldJHeA%2F2025%2F3%2F2%2F289d19d1c4d34aa296dad4a3a3e5020e.pdf#page=5",
+            "note": "人社部、工信部，电子页 5–7，§1.4 职业技能等级、§1.7 普通受教育程度及 §1.9 分等级申报。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把岗位承诺落实到文件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "指标交付深度",
+        "question": "首份数仓任务会做指标定义、血缘和质量验证，还是只按别人写的逻辑跑作业？"
+      },
+      {
+        "label": "值班和恢复",
+        "question": "值班能否看到一份脱敏班表，恢复演练和真实变更各有什么授权、工时和补偿？"
+      },
+      {
+        "label": "定级依据",
+        "question": "职级评定怎样分别记模型、数据质量、运行职责、证书与实际验收？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先用交付筛方向，再比较值守和口径沟通",
+    "summary": "感兴趣的技能和愿意承担的条件可以不一致。各挑最靠近真实工作的项，并用实际团队任务核。",
+    "skillsHeading": "我愿意练习的工作技能",
+    "skillsOptions": [
+      {
+        "id": "lineage",
+        "track": "roleA",
+        "label": "顺着血缘追一个指标",
+        "summary": "从汇总字段回到原表和规则，划清日销售与退款所在日期。",
+        "interviewQuestions": [
+          "指标规则谁说了算？新人有没有权参与需求评审？"
+        ]
+      },
+      {
+        "id": "batch",
+        "track": "roleA",
+        "label": "解释迟到分区该怎样交接",
+        "summary": "按窗口列本次实到应到和待核时间，让下游识别哪个数字还不能用。",
+        "interviewQuestions": [
+          "遇到失败，能先核源系统到达还是只允许重试？"
+        ]
+      },
+      {
+        "id": "activity",
+        "track": "roleB",
+        "label": "用运行证据说明服务状态",
+        "summary": "对同一时点的对象、会话和等待写出观察结论，并标出未覆盖区间。",
+        "interviewQuestions": [
+          "告警看哪些指标？新人跟谁复核误报或漏报？"
+        ]
+      },
+      {
+        "id": "restore",
+        "track": "roleB",
+        "label": "写可重放的恢复验收",
+        "summary": "从一份备份标签追到恢复目标，明确要看应用回读或样本条数。",
+        "interviewQuestions": [
+          "演练谁批准，实际恢复后谁核业务结果？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的真实工作条件",
+    "conditionsOptions": [
+      {
+        "id": "business",
+        "track": "roleA",
+        "label": "接受口径意见来回修改",
+        "summary": "记录谁确认退款或补数规则，拒绝从页面颜色推断指标含义。",
+        "interviewQuestions": [
+          "两个部门口径不同的时候谁做最后取舍？"
+        ]
+      },
+      {
+        "id": "release",
+        "track": "roleA",
+        "label": "接受数据晚到与发布限时",
+        "summary": "核上游的可达时间和报表发布约定，时间冲突时通知哪一方。",
+        "interviewQuestions": [
+          "截止前少数据，允许带时间标记发布还是要等补齐？"
+        ]
+      },
+      {
+        "id": "offhours",
+        "track": "roleB",
+        "label": "接受实际夜间和周末窗口",
+        "summary": "分开记录正常班、待命和到场，核对应补偿与替班。",
+        "interviewQuestions": [
+          "下一班看什么信息决定延续故障处理？"
+        ]
+      },
+      {
+        "id": "control",
+        "track": "roleB",
+        "label": "接受按证据和流程推进",
+        "summary": "即便有排查判断，也要标明权限和恢复边界，提交给能批准的人。",
+        "interviewQuestions": [
+          "上一次演练发现备份不可用时，下一步由谁批准？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否看一份报表发晚的脱敏记录，说明由谁发现、谁核数据、谁批准补跑？"
+    ],
+    "crossTrackNote": "如果你想写 SQL 又不想承担实例夜间值守，先看模型、口径与批次验收明确的岗位；如果更在意服务恢复，重点核恢复环境、值班设计和接手范围。",
+    "offlinePrintHint": "打印时可以分别记录技能意愿、可接受条件与招聘方的实际答复。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "两条作品路线",
+    "title": "三十天做一套数仓交付或数据库运行作品",
+    "summary": "用公开软件手册和合成小数据集。作品可以只做纸面，给每次新读入一份固定的起始状态、验收条件和已知缺口。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "数据仓库专家",
+        "badge": "指标、作业和发版记录",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "造交易、退款和门店三张小表，写数据字典和两条日期例外。旁人能指出销售与退款的统计对应日。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "做两天合成装载记录和血缘图，标两条重复源。能追溯每条目标记录到原件，并给出保留和剔除原因。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "画工作流依赖，制造一个上游迟到与一个末端跳过情景。为每个情景交批次验收表，分别判断能否对下游发结果。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "写一份指标替换与发布说明，拿相同批次产出两份汇总解释，标版本兼容和业务负责人。另一人能够以日期复算。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "数据库管理员",
+        "badge": "监控、备份及恢复记录",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "参照统计视图字段造三份会话快照，按对象、时间和等待列观察报告。指出一个单次采样无法证明的问题。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "用官方备份类别整理一份恢复材料索引，给三个模拟文件加目标时点和证据，能定位哪些备份尚未演练。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "写演练验收单和两种不通过的情况。用纸面恢复结果验证核对事后行数、目标时间、业务回读三个维度。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交一份跨班故障交接包，附观察窗口、变更批准点、未决差异和恢复证据。下一班可据此继续核，无需猜上下文。"
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：报表结论与数据库观察分栏",
+    "summary": "任选一轨，仅阅读离线卡做纸面回答。链接保留软件原件定位，题面全给出，禁止连接实例或重跑作业。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Apache Airflow 工作流运行手册",
+        "href": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html",
+        "note": "回读版本 3.4.0，运行终态、末端节点、对应数据区间。"
+      },
+      {
+        "label": "PostgreSQL 18 统计与会话活动",
+        "href": "https://www.postgresql.org/docs/18/monitoring-stats.html",
+        "note": "第 27.2.3 节，每一服务器进程的当前活动。"
+      }
+    ],
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "官方调度手册说明，工作流成功终态依据末端任务状态，成功或跳过均可构成成功。数据库手册说明，统计活动视图每个服务端进程一行，呈现当前活动。"
+      },
+      {
+        "text": "\n\n模拟十一月二十日报表，批次 R2 应含三个门店分区。上游回执只到甲、乙两个，丙无回执。当天八点十分调度状态成功，最后汇总任务跳过，报表显示上一批 R1。八点十五分监控快照记录同一实例的查询返回，未提供八点十分的会话情况。"
+      },
+      {
+        "text": "\n\n业务报表负责人批准报表变更，数据平台值班负责人批准补跑，获授权调度人员执行。DBA 在这个场景只提交观察。"
+      }
+    ],
+    "taskA": {
+      "title": "数仓轨 · 给报表负责人写批次摘要",
+      "instruction": "按分区为单位计算已到和缺件，记录版本，再解释调度状态是否足够发布。写清补跑需由谁批准，由谁执行。"
+    },
+    "taskB": {
+      "title": "DBA 轨 · 给数据平台写观察摘要",
+      "instruction": "计算同一批次覆盖数并注明来自回执。用数据库观测窗口说明你能与不能确认的事实，写数据库岗位权限及如何移交缺批。"
+    },
+    "rubricTitle": "自检和双轨样答",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，完成两项共用检查和两项本轨检查即通过。",
+    "rubricItems": [
+      "共用：指出十一月二十日 R2 两个门店分区已到，总共应有三个，丙缺。",
+      "共用：调度虽为成功，汇总跳过且报表仍是 R1，不足以标为 R2。",
+      "A轨：写出须等丙回执，并由业务报表负责人确认报表变更。",
+      "A轨：数据平台值班负责人批补跑，获授权调度人员才能执行。",
+      "B轨：八点十五分同一实例查询返回；八点十分会话状态未知。",
+      "B轨：DBA 只交观察，缺批交数仓跟踪，不能据快照认证业务数字。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "十一月二十日 R2 应到三个门店分区，甲乙已到，丙缺。调度成功但汇总跳过，报表仍是 R1。先等丙的回执，报表变更交业务报表负责人确认；补跑要由数据平台值班负责人批准，获授权的调度人员执行，补齐之前保留旧报表标记。并留待办。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "十一月二十日 R2 应到三个门店分区，仅有甲乙回执，丙缺。调度成功时汇总跳过，报表仍是 R1。记录同一实例八点十五分查询返回，八点十分的会话状态未知。数据库管理员只交观察，缺批交数仓跟踪，单次快照不足以认证报表。附观察时点。"
+  },
+  "tools": {
+    "title": "眼下选一个工具继续",
+    "summary": "从你犹豫的决策出发，选一个要核清的工作主题。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "比较你对结构化数据、指标解释、运行排查和集中分析的兴趣。",
+        "purposeHint": "先判断哪些职业活动吸引你。",
+        "ctaLabel": "梳理职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "正在核工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "核业务口径沟通、数据关账工作量、夜间值守和应急交接的偏好。",
+        "purposeHint": "适合已有方向、想厘清工作方式与条件的人。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "还想换一对岗",
+        "meta": "两岗并排",
+        "tone": "neutral",
+        "title": "职业对比工具",
+        "description": "在对比中手选数据仓库、数据库管理，或换成数据治理、技术支持等另一岗。",
+        "purposeHint": "适合手中已有另一个候选岗位的人。",
+        "ctaLabel": "手动选择两岗",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备约面试",
+        "meta": "行动记录",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "把自己的报表试做、恢复证据和给用人方的授权问题分开记录。",
+        "purposeHint": "适合要把试做感受整理成面试证据的人。",
+        "ctaLabel": "记录下一步",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续读这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "数据仓库专家",
+        "href": "/zh/career/jobs/data-warehousing-specialists"
+      },
+      {
+        "label": "数据库管理员",
+        "href": "/zh/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "main",
+      "question": "都是 SQL，为什么不能把数仓和 DBA 当同一种工作？",
+      "answer": "两岗都可能写 SQL，目标不同。数据仓查询用于核一批数据由什么规则得到、能否给下游使用。数据库管理则关注数据库实例健康、恢复和维护。看交付上是数据与规则的验收，还是运行工具和服务记录的验收。"
+    },
+    {
+      "id": "freshness",
+      "question": "数据库查询返回，为什么报表还会显示昨天的数据？",
+      "answer": "先区分查询返回和当天数据通过检查。数据可能滞留在源系统、调度范围不对、汇总没有运行，或发布未指向新批次。按业务日期、上游回执、任务状态和下游报表版本逐层核。"
+    },
+    {
+      "id": "switch",
+      "question": "数据库管理员转数仓先练什么？",
+      "answer": "优先练业务口径和数据质量。用已有 SQL 基础做一张明细到汇总的对照，解释每行粒度、来源日期和坏数据处理。保留你会验证运行的能力，同时展示陌生业务规则时如何问到数据所有人。"
+    },
+    {
+      "id": "pay",
+      "question": "数仓项目奖和 DBA 值班补偿怎么比较？",
+      "answer": "先拆固定工资、数据项目验收奖和待命或驻场费用，具体固浮比以书面 Offer 为准。数仓定级问是否认可建立模型、规则和质量回溯；DBA 问独立恢复演练、服务范围和证照是否纳入考核。避开只按按钮重跑或只盯屏填监控单、接触不到变更复盘的岗位。对照同城同级时算发薪月数、各类工作窗口工时、驻场自付和夜间补偿兑现安排。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年调度与数据库监控可以辅助哪些操作？",
+      "answer": "调度器记录运行状态与时间窗口，数据库工具可展示当前进程和等待信息。由这些信息生成排查摘要时，仍要由人核时间、批次和发布状态；生成的 SQL 或建议不能自行证明业务规则、恢复成功或获准改生产。没有直接岗位数据可用来推替代比例。"
+    },
+    {
+      "id": "hybrid",
+      "question": "一人兼做数仓和数据库值班，怎样看岗位质量？",
+      "answer": "先要求分开列两类验收物与计划工时。好的任务说明能说清谁确认口径、谁批准变更、谁接连夜故障。若职位既跑报表又保数据库，核哪些工作要优先、交接给谁、同一时间冲突怎么处理。"
+    },
+    {
+      "id": "degree",
+      "question": "没做过大型平台，第一份简历该放证还是作品？",
+      "answer": "达到公告报名条件后，优先展示可重放的证明。数仓挑一条指标从定义到产出，DBA 放一份从观测到恢复验收的合成案例。软考及其他证书适合补对应岗位的要求，不能替代工作样本和授权。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "classification",
+      "title": "大数据与数据库职业材料",
+      "links": [
+        {
+          "label": "大数据工程技术人员国家职业技术技能标准",
+          "href": "https://zsgx.mohrss.gov.cn/uploads/2024-10-24/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%B7%A5%E7%A8%8B%E6%8A%80%E6%9C%AF%E4%BA%BA%E5%91%98%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E6%8A%80%E8%83%BD%E6%A0%87%E5%87%86.pdf",
+          "note": "2021 年版，职业方向和技能要求。"
+        },
+        {
+          "label": "中国就业网《职业分类大典》数字职业目录",
+          "href": "https://chinajob.mohrss.gov.cn/c/2022-10-28/363398.shtml",
+          "note": "2022 年版大典数字职业目录第 69 项，数据库运行管理员 4-04-05-04。"
+        },
+        {
+          "label": "数据库运行管理员国家职业标准（2025 年版）",
+          "href": "https://www.osta.org.cn/api/sys/downloadFile/decrypt?fileName=4eNsZIOv3WFNDfbnldJHeA%2F2025%2F3%2F2%2F289d19d1c4d34aa296dad4a3a3e5020e.pdf#page=5",
+          "note": "人社部、工信部，电子页 5–7，§1.4 职业技能等级、§1.7 普通受教育程度及 §1.9 分等级申报。"
+        }
+      ]
+    },
+    {
+      "id": "evaluation",
+      "title": "薪资统计、考试和项目要求",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026 年发布，表 2、5、7 的行业与宽岗位口径，不是两个职名均值。"
+        },
+        {
+          "label": "工信部软考暂行规定和实施办法",
+          "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+          "note": "人事部和信息产业部，2003 年，资格证和单位择优聘任。"
+        },
+        {
+          "label": "深圳市考试院 2026 年软考安排",
+          "href": "https://hrss.sz.gov.cn/szksy/zwgk/bmxx/content/post_12693780.html",
+          "note": "深人考发〔2026〕7号，上半年考试安排表列数据库系统工程师为中级；后续年度查当期考务。"
+        },
+        {
+          "label": "广西政府采购数据库维护需求",
+          "href": "https://obs.gcy.zfcg.gxzf.gov.cn/guangxi-gov-open-doc/1024FPA/450103/10007301656/202512/375feda7-ac1a-475b-8b9c-cb584933be07.pdf#page=111",
+          "note": "驻场与非驻场样本，项目学历经验和中级认证仅适用该项采购。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "本地岗位和交叉分工样本",
+      "links": [
+        {
+          "label": "华为云数据仓库工程师岗位",
+          "href": "https://www.huaweicloud.com/lab/data/talented.html",
+          "note": "杭州、西安样本，数仓建模、ETL、元数据与周边运维。"
+        },
+        {
+          "label": "吉林国企数据库管理招聘样本",
+          "href": "https://gzw.jl.gov.cn/gqdt/qyzp/202103/t20210330_2310812.html",
+          "note": "数据库管理岗位列日常维护、迁移恢复，也有数仓技术，证明可有混合要求。"
+        }
+      ]
+    },
+    {
+      "id": "runtime",
+      "title": "调度、数据库与恢复手册",
+      "links": [
+        {
+          "label": "Apache Airflow 工作流运行手册",
+          "href": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html",
+          "note": "回读版本 3.4.0，运行终态、末端节点、对应数据区间。"
+        },
+        {
+          "label": "PostgreSQL 18 统计与会话活动",
+          "href": "https://www.postgresql.org/docs/18/monitoring-stats.html",
+          "note": "第 27.2.3 节，每一服务器进程的当前活动。"
+        },
+        {
+          "label": "PostgreSQL 18 备份与恢复",
+          "href": "https://www.postgresql.org/docs/18/backup.html",
+          "note": "第 25 章，SQL 转储、文件级备份、连续归档。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "混合职责及软件实务",
+      "links": [
+        {
+          "label": "北京市公开信息化运维采购样本",
+          "href": "https://swj.beijing.gov.cn/zwgk/zfcg/cghtgg/202005/P020200507729497204872.pdf#page=141",
+          "note": "2020 年，应用、数据库管理员一岗同时覆盖运行、迁移、备份和架构。"
+        },
+        {
+          "label": "达梦数据库管理系统职业技能等级标准",
+          "href": "https://pvc-e7031f9b-6522-11e9-883f-fa163e9e2c22.obs.cn-north-1.myhuaweicloud.com/prod%2Fimage%2F2021-03-31%2F6a710592ef5044239daf57a9d8c44085.pdf#page=6",
+          "note": "企业制定 2021 年版，数据库运维、管理与开发岗位群。"
+        },
+        {
+          "label": "PostgreSQL 18 连续归档和恢复点",
+          "href": "https://www.postgresql.org/docs/18/continuous-archiving.html",
+          "note": "第 25.3 节，基准备份、归档与恢复。"
+        },
+        {
+          "label": "Apache Airflow 任务与依赖",
+          "href": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/tasks.html",
+          "note": "回读版本 3.4.0，任务为执行单元，上下游表达顺序。"
+        },
+        {
+          "label": "Apache Airflow 工作流最佳实践",
+          "href": "https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html",
+          "note": "回读版本 3.4.0，工作流编写与测试，适合纸面练习参照。"
+        },
+        {
+          "label": "O*NET 数据仓库专家",
+          "href": "https://www.onetonline.org/link/summary/15-1243.01#Tasks",
+          "note": "2026 年更新，美国职业任务参考：建模、实施与支持。不用于中国工资、资格或聘用推断。"
+        },
+        {
+          "label": "O*NET 数据库管理员",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00#Tasks",
+          "note": "2026 年更新，美国职业任务参考：管理、测试、变更协调及性能。不用于中国工资、资格或聘用推断。"
+        }
+      ]
+    }
+  ]
+}

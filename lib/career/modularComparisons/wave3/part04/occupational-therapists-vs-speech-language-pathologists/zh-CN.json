@@ -1,0 +1,518 @@
+{
+  "pairId": "occupational-therapists-vs-speech-language-pathologists",
+  "locale": "zh-CN",
+  "title": "作业治疗师 vs 言语语言病理师：能指到选择卡，为什么还要核对方听懂了没有",
+  "shortTitle": "作业治疗师 vs 言语语言病理师",
+  "description": "作业治疗师关注日常活动参与，言语语言病理师关注信息表达和理解。比较大陆言语康复岗位、合作记录、资格与薪酬。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "一张点餐记录写“能指到图”，另一张却说工作人员把选择复述成另一项。作业治疗师问参与活动的条件够不够，言语语言病理师问发出的选择有没有被准确接收。能接触材料与能让对方明白是两个结果。大陆招聘可见言语康复等名称，题名不代表全国统一执照。",
+    "roleA": {
+      "badgeTitle": "作业治疗师",
+      "riasecLabel": "霍兰德 SIR",
+      "aliases": "作业治疗、康复作业、围绕日常活动参与的方向",
+      "keywords": "日常生活活动、作业分析、活动条件、功能评定"
+    },
+    "roleB": {
+      "badgeTitle": "言语语言病理师",
+      "riasecLabel": "霍兰德 SIC",
+      "aliases": "大陆相邻名称包括言语语言治疗师、言语康复师，核岗位范围",
+      "keywords": "言语治疗、沟通表达、辅助沟通、接收确认与授权"
+    },
+    "interviewBoundaryTitle": "面试时，把权限问具体",
+    "interviewBoundaryQuestions": [
+      "作业岗在活动、功能评定和团队复评之间分工怎样？既有记录之外还需要谁审批现场合作？",
+      "言语方向偏受控沟通文书、院内康复还是其他服务？岗位要求的专业、资格和计划签认怎么分？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字码可帮助辨认工作兴趣，岗位胜任和授权还要看证据、经验与单位分工。"
+  },
+  "topology": {
+    "title": "同一个选择，条件和意思各有一张表",
+    "summary": "一份记录说明有没有在指定条件参与，另一份说明表达如何被接收。两条证据同在一个场合，也应写明各自分母、范围和审批。",
+    "ariaLabel": "作业治疗师和言语语言病理师两条工作链",
+    "leftZoneTitle": "作业治疗师",
+    "leftSteps": [
+      {
+        "title": "确定日常活动的边界",
+        "detail": "作业分析看任务类别、地点、时间、已有的环境记录和待核限制。先描述看到了什么。"
+      },
+      {
+        "title": "把参与和结果分开",
+        "detail": "接触到物品只说明活动的部分条件。记录可见行为和未知环节，不代替对沟通或临床能力的判断。"
+      },
+      {
+        "title": "交团队复核",
+        "detail": "由有权人员复核在相应工作范围可采用的材料，解释条件变化是否影响对照，不扩大到其他环境。"
+      }
+    ],
+    "centerZoneTitle": "共同对象：同一轮活动的两类观察摘要",
+    "upperBridge": {
+      "title": "参与线交活动条件",
+      "line1": "给时点、纸面条件和接触状态",
+      "line2": "补充未覆盖的情形"
+    },
+    "lowerBridge": {
+      "title": "沟通线交表达与理解",
+      "line1": "给双方记录是否一致和需要核的字段",
+      "line2": "按机构授权共享摘要"
+    },
+    "rightZoneTitle": "言语语言病理师",
+    "rightSteps": [
+      {
+        "title": "识别沟通的记录类型",
+        "detail": "核摘要给的是已经表达的信息、对方复述还是事后回忆。各自的证据强度不同。"
+      },
+      {
+        "title": "查意思是否对得上",
+        "detail": "把选择与接收结果分开记，不从一种形式推断全部沟通能力。必要的临床结论交合格团队。"
+      },
+      {
+        "title": "审权限再提交",
+        "detail": "看材料是否已获准纳入、哪个角色可以审阅，授权经办人保存待核问题和流程，不在场外作诊疗判断。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "日常活动参与和沟通表达的八项工作差别",
+    "summary": "前五行先看交件、材料、权限、代价和节奏。多展开三项，拿岗位公告回头核专业门槛与典型机构。",
+    "roleAColumn": "作业治疗师",
+    "roleBColumn": "言语语言病理师",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起延伸对照",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "defaultVisible": true,
+        "dimension": "交付物",
+        "roleA": "以日常生活活动为对象，形成任务条件、参与情况和功能观察的材料。报告先说明范围，再确定哪些可在复评时比较。",
+        "roleB": "围绕言语或语言沟通形成专业观察、表达与接收的摘要、沟通支持和跟进对象。与活动记录并行，不用一次失配诊断个体。"
+      },
+      {
+        "id": "comparison-2",
+        "defaultVisible": true,
+        "dimension": "一线工具与材料",
+        "roleA": "活动观察表、康复记录、团队转介和复评附件，若需外部场合要看环境情况及可用资料。",
+        "roleB": "沟通观察表、辅助沟通资料索引、交接权限表和团队记录。区分原件、他人口述、重复引用和缺少状态。"
+      },
+      {
+        "id": "comparison-3",
+        "defaultVisible": true,
+        "dimension": "批准与权限",
+        "roleA": "综合医院康复医师组织专业服务，治疗师按职能和机构授权形成材料。可观察不等于有权改变计划或把资料带走。",
+        "roleB": "可在相应职责内做专业观察并报告，是否能签审、决定方案或分享资料看机构权责。外文译名不是个人执业许可。"
+      },
+      {
+        "id": "comparison-4",
+        "defaultVisible": true,
+        "dimension": "真实环境与劝退代价",
+        "roleA": "必须反复对齐场景和真实活动，工作既可能在科室也可能涉及获准的环境协作。看你能否接受多次沟通仍留未知。",
+        "roleB": "对话口径、场景和协作人变化会让记录难以直接比较。跟进文书还需要等有关方回复，词语的准确比报告的整齐更重要。"
+      },
+      {
+        "id": "comparison-5",
+        "defaultVisible": true,
+        "dimension": "工作节奏",
+        "roleA": "临床团队可按场次、情境观察和阶段复评排；跨团队协作时还要核场地和时间。",
+        "roleB": "言语方向的初期资料、团队复核、授权与追问可能异步出现，工作需要反复区分交流记录与审核意见。"
+      },
+      {
+        "id": "comparison-6",
+        "defaultVisible": false,
+        "dimension": "雇主和分支",
+        "roleA": "医院康复医学科、专业康复机构和相应社区支持可承担不同分工。上海有医院在同一年度并列招聘作业与言语语言治疗方向。",
+        "roleB": "综合医院康复团队、专科机构和部分研究教育单位可设相关职责。深圳某专科医院的言语康复师与其他治疗技术岗位不同，不能推广单一招聘门槛。"
+      },
+      {
+        "id": "comparison-7",
+        "defaultVisible": false,
+        "dimension": "学历及训练",
+        "roleA": "核康复类专业、对应卫生专业技术资格和临床带教。备考和入岗权限之间要查单位流程。",
+        "roleB": "按实际岗位核相关专业、资格等级及督导。深圳样本的言语康复师提出硕士及相关经历要求，这只代表该单位该岗位。"
+      },
+      {
+        "id": "comparison-8",
+        "defaultVisible": false,
+        "dimension": "相互转岗",
+        "roleA": "与本人和团队对齐需求、记录任务范围的经验可迁移，转言语需补语言沟通及目标岗位的专业训练。",
+        "roleB": "熟悉沟通记录的人转作业方向还要补活动分析、环境与参与的专业训练以及被认可的临床经验。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "两张点餐记录对不上，先核哪种差异",
+    "summary": "模拟社区服务回顾会收了一组已经写好的活动与沟通记录。记录显示点餐卡接触与信息接收状态并不总能互相对应。",
+    "triggerLabel": "情境起点：",
+    "triggerBody": "活动记录有条件栏与已复核标记，沟通记录有两个角色的摘要。看起来出现不一致，但没有提供能关联两线的逐条关系。",
+    "triggerCaveat": "仅用纸面合成结果。无真人、无沟通功能评定、无诊断、吞咽或训练流程。",
+    "rows": [
+      {
+        "roleLabel": "作业治疗师",
+        "tone": "roleA",
+        "stage": "整理哪些活动有据",
+        "verifiedFacts": "有批准时段及记录字段，部分资料有同一情境的回执。",
+        "openGaps": "下一场和未见情境无法判断。",
+        "actionAndApproval": "作业治疗师提交可核参与范围，康复组有权人员复核，授权者登记。"
+      },
+      {
+        "roleLabel": "言语语言病理师",
+        "tone": "roleB",
+        "stage": "核表达和接收是否一致",
+        "verifiedFacts": "有两方同一时点的纸面汇总，可分一致、不同、未获记录。",
+        "openGaps": "资料完整程度不同，缺原件条目暂不判。",
+        "actionAndApproval": "言语岗位提出证据限制，指定负责人确认材料使用，授权记录人员登记。"
+      },
+      {
+        "roleLabel": "作业治疗师",
+        "tone": "roleA",
+        "stage": "两边并列出具不同限制",
+        "verifiedFacts": "已有汇总支持分别描述局部现象。",
+        "openGaps": "缺逐项对应，不能说参与条件造成某种接收结果。",
+        "actionAndApproval": "康复组审阅对外说明，执行由获授权人员处理。"
+      },
+      {
+        "roleLabel": "言语语言病理师",
+        "tone": "roleB",
+        "stage": "确认哪些还要补件",
+        "verifiedFacts": "用纸面编号标清待追差异和缺失。",
+        "openGaps": "不能从资料不足推当事人的沟通功能。",
+        "actionAndApproval": "言语团队将需后续复核的范围按现行权限提交，不根据这轮汇总改动任何方案。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "让下一位同事明白“成功”指的是什么",
+    "recoveryAcceptanceCriteria": "活动和沟通各留编号、时间、范围、分母、待核与审批。共同报告不给单一综合成功率。后续是否做专业评估或安排服务仍由相应机构判断，不从纸面例题推出。",
+    "defenseLayerNote": "一个状态在两张纸上同名也未必同义。把材料用途和确认人为两条证据同时留档，比事后猜是谁说了什么更易复盘。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与岗位准入",
+    "summary": "工作机构、专业资质、团队分工、排班和项目奖金是不同变量，选择先读两份岗位实际条件。",
+    "salaryHeading": "相同卫生行业也只有一套工资代理",
+    "salaryBody": "国家统计局 2025 年全国城镇单位的年平均工资按行业门类及单位类型发布，属于行业代理。两个技术方向若在同类型卫生与社会工作用人单位，同期同全国市场人民币年均只有一套数，没有两套职业数，既不能相减也不能说实际工资零差。教育或研究单位的不同代理同样不支持双岗差。\n\n作业岗可按固定薪、现场轮值或服务安排的补偿、岗位绩效拆开；言语方向可按固定薪、专业工作或项目绩效、驻点服务补偿拆开。单位是否把报告签审、团队协作或专业技能纳入计薪看岗位。按书面 Offer 合计固定与有触发条件的项目。\n\n同城同级折成年保证税前、保证月数与试用和续签条件，再单列晚班、跨处服务、岗位津贴和绩效验收。把自付交通时间与报销项目另列，按实际承担服务的角色和合同算，不用单价代替全年保障。",
+    "certs": [
+      {
+        "name": "康复医学治疗技术卫生专业资格",
+        "officialScope": "2026 年全国卫生专业技术资格考试目录列初级师 209 康复医学治疗技术，报考专业、考区及条件须另核。",
+        "workplaceBoundary": "没有从职业中文译名自动取得统一个人执照。专业技术资格、临床用岗和团队授权分别核查。",
+        "verificationTips": "找官网当期目录和目标单位岗位说明，确认是医疗康复、教育支持，还是其他就业场景。",
+        "officialLinks": [
+          {
+            "label": "2026卫生专业技术资格考试专业目录",
+            "href": "https://wjw.fujian.gov.cn/jggk/csxx/rsc/gzdt/202512/P020251212753866907793.pdf#page=14",
+            "note": "初级师209。"
+          },
+          {
+            "label": "卫生部公报综合医院康复医学科建设与管理指南",
+            "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+            "note": "综合医院康复医师组织和专业分工。"
+          }
+        ]
+      },
+      {
+        "name": "综合医院康复团队责任",
+        "officialScope": "综合医院指南分列作业、言语等康复专业服务并说明康复医师组织责任。",
+        "workplaceBoundary": "方向、职称和合同不同，不能以一个证书决定可独立写哪种功能结论或安排服务。",
+        "verificationTips": "核团队内部审批、资料用途、何种观察可由新人提交及谁复核。",
+        "officialLinks": [
+          {
+            "label": "卫生部公报综合医院康复医学科建设与管理指南",
+            "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+            "note": "综合医院康复医师组织和专业分工。"
+          }
+        ]
+      },
+      {
+        "name": "家庭病床专业分工",
+        "officialScope": "家庭病床现行行业标准 WS/T 893—2026 写相关团队的角色及分工。",
+        "workplaceBoundary": "适用范围是家庭病床康复服务，不能整体套到学校、普通门诊或所有语言支持机构。",
+        "verificationTips": "先问该项目是否归入该类，再核机构、相关人员资格与具体授权。",
+        "officialLinks": [
+          {
+            "label": "国家卫健委家庭病床康复服务标准",
+            "href": "https://www.nhc.gov.cn/fzs/c100048/202603/a7d6e2615e9e474fba624d2e0e5bfc83/files/WST%20893%E2%80%942026.pdf#page=3",
+            "note": "2026-09-01施行，限家庭病床团队角色。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用书面条件核对这份岗位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "协作工作怎样计",
+        "question": "跨点、家庭沟通、机构之间汇报各是否计工时？空窗和路程怎样补偿？"
+      },
+      {
+        "label": "技能是否影响定级",
+        "question": "作业复评材料、言语记录或负责带教的岗位责任是否纳入升档？"
+      },
+      {
+        "label": "奖金触发条件",
+        "question": "按服务计划、项目完成或考核发放，实际结果和报销由谁确认？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想练的技能，与你能接受的工作条件",
+    "summary": "先核技能作品，再核班次和场景。喜欢接触实际任务和喜欢理解沟通含义可能同时成立。",
+    "skillsHeading": "核对能否做出交付",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "描述可见活动",
+        "summary": "会区分活动条件、已观察内容与未观察。",
+        "interviewQuestions": [
+          "新人能拿到怎样的带教样例？",
+          "团队谁纠正措辞？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "label": "区分信息来源",
+        "summary": "沟通记录分别标自述、复述和未核，避免把一端的描述补写给另一端。",
+        "interviewQuestions": [
+          "材料能看到哪层？",
+          "复核由谁完成？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "label": "保持权限明确",
+        "summary": "能将最少字段交到正确角色，保存是否同意的回执。",
+        "interviewQuestions": [
+          "跨机构合作由谁批准？",
+          "等待时如何记录？"
+        ]
+      }
+    ],
+    "conditionsHeading": "核对工作方式与代价",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "交接和分歧",
+        "summary": "信息不一致时需要沟通，具体支持看团队。",
+        "interviewQuestions": [
+          "同一场合会有谁参加？",
+          "复盘占多长时间？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "label": "服务边界",
+        "summary": "目标机构涉及的工作差异大。",
+        "interviewQuestions": [
+          "偏专业服务、文书还是跨团队？",
+          "出勤轨迹如何安排？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "label": "资料保护",
+        "summary": "含个体的信息不能拿来做公开练习。",
+        "interviewQuestions": [
+          "日常查阅权限怎样管理？",
+          "用于带教的样本如何处理？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "想好第一张要交的文书及它的读者。",
+      "问明同一讨论里你什么时候需要等待有权角色。"
+    ],
+    "crossTrackNote": "用词严谨与接受跨团队节奏是两项选择，先勾符合的条件，再核能不能得到专业带教。",
+    "offlinePrintHint": "把已有作品与待核的工作条件分别记下，便于看下一份岗位时对照。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟把参加记录与收到的信息分开",
+    "summary": "任选一轨。只用合成汇总，不模拟评估或干预。原件只供对照职务范围与记录责任。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "模拟10月11日北京时间12:00–13:00，活动册15条，9条已核场景及参与状态，4条缺部分字段、2条未复核。已核记录一条写点餐卡在手边、参与者完成取卡；窗外未知。"
+      },
+      {
+        "text": "沟通册同窗20条，13条表达与接收一致、4条明确不同、3条无接收记录。其中一条表达端出示“米饭”卡，接收端复述“面条”。两册没有逐项配对，不能用来评定能力。"
+      },
+      {
+        "text": "模拟角色：康复组负责人确认活动摘要、授权作业治疗师登记；沟通团队负责人确认沟通摘要、授权记录岗登记。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "卫生部公报综合医院康复医学科建设与管理指南",
+        "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+        "note": "公报可对照综合医院的岗位分工。"
+      },
+      {
+        "label": "教育部康复治疗技术专业教学标准",
+        "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_zk/zk_yywsdl/yywsdl_kfzll/202502/P020250207539797507117.pdf#page=4",
+        "note": "参考实务文书涉及的作业活动与言语工作范围。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨：写参与范围短单",
+      "instruction": "写活动册覆盖率与缺项，保留取卡状态和物品可及字段，明确谁审谁登及沟通能力边界。"
+    },
+    "taskB": {
+      "title": "B轨：写信息接收短单",
+      "instruction": "写沟通册一致率，给点餐选择与复述差异一个分类，区分它与未记录，交待授权与两册关系。"
+    },
+    "rubricTitle": "做完后检查每轨四项",
+    "rubricPassRule": "任选一轨，通过两项共用检查及所选轨两项。",
+    "rubricItems": [
+      "共用：明确日期、北京时间、单位与覆盖范围。",
+      "共用：不混已确认和未知，注明审批及授权执行。",
+      "A轨：9/15=60%，四条仅部分字段、两条未复核。",
+      "A轨：卡在手边，取卡已记；不判沟通能力，康复负责人确认、授权作业治疗师登记。",
+      "B轨：13/20=65%，4 条明确不同、3 条无接收。",
+      "B轨：米饭与面条是明确不同，两册未配对；沟通负责人确认、授权记录岗登记。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "10月11日北京时间12:00–13:00，已核活动9/15＝60%，4条缺字段、2条未复核。点餐卡在手边且已取卡，只交活动记录，不判沟通能力，窗外未知。康复负责人确认，授权作业治疗师登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "10月11日北京时间12:00–13:00，沟通册13/20＝65%一致，4条不同、3条无接收。“米饭”被复述为“面条”属明确不同。两册无逐项配对，不能推个体能力。沟通负责人确认，授权记录岗登记。"
+  },
+  "tools": {
+    "title": "按眼下卡住的问题继续",
+    "summary": "先看你想分析活动或沟通，再查岗位环境、带教和任职。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "还在选方向",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "看看自己想做什么",
+        "ctaLabel": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "description": "把活动观察、表达与查证这些具体活动带进兴趣探索。",
+        "purposeHint": "方向不明时用。"
+      },
+      {
+        "id": "career94",
+        "badge": "已挑出方向",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "对照工作方式和条件",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "description": "对照场景、合作及隐私工作条件。",
+        "purposeHint": "有候选线路时用。"
+      },
+      {
+        "id": "c1",
+        "badge": "名单还有第三岗",
+        "meta": "职业对比",
+        "tone": "roleA",
+        "title": "换一对职业继续看",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare",
+        "description": "再跟一个团队协作岗位比真实交件。",
+        "purposeHint": "还要缩小选项时用。"
+      },
+      {
+        "id": "c2",
+        "badge": "准备聊具体岗位",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "留下可用的面试记录",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "description": "记实际任务、任职、复核与日常节奏。",
+        "purposeHint": "面试前使用。"
+      }
+    ],
+    "profileLinksLabel": "回看这两份职业档案",
+    "profileLinks": [
+      {
+        "label": "作业治疗师",
+        "href": "/zh/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "言语语言病理师",
+        "href": "/zh/career/jobs/speech-language-pathologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision-1",
+      "question": "作业治疗师也会做沟通记录，两个岗差别在哪？",
+      "answer": "活动参与和沟通本身可相互关联，作业岗关注参与条件与过程，言语岗位单独就沟通证据形成专业材料。岗位可合作，实际职业资格和活动范围按机构。"
+    },
+    {
+      "id": "decision-2",
+      "question": "怎么对比这两岗的现金与升档机会？",
+      "answer": "两岗都先拆底薪、岗位补助和绩效，区分真实派驻、专业责任和补偿，书面确认固浮。看单位是否让你进入复评、沟通协作或专业复核来定级。只做模板汇总又无法接到导师意见的岗要细看。同城同级折算年保证、班次、跨点费用和绩效触发。"
+    },
+    {
+      "id": "decision-3",
+      "question": "言语语言病理师是大陆统一执业许可的名称吗？",
+      "answer": "不要从名称推许可。大陆招聘可见言语语言治疗师、言语康复师，按岗位核对应专业、相关资格和机构职责。教学、医疗或社区支持不能一概套同一种任职口径。"
+    },
+    {
+      "id": "decision-4",
+      "question": "2026 年工具和 AI 能替到哪？",
+      "answer": "Excel COUNTIF 能对现成状态计数，文控可提示缺栏，批准的文字工具可帮助整理公开说明。谁确认表达内容、某场景如何影响参与、真实材料可否共享都得由人核。状态标记与专业判断不同。"
+    },
+    {
+      "id": "decision-5",
+      "question": "两份观察什么时候可以联合讨论？",
+      "answer": "先确认相同场合与时间，以及提交的资料是否获准共享。用两种报告并列说明：一份讲活动条件，另一份讲表达和接收，把各自未知列出来，再由团队决定后续如何复核。"
+    },
+    {
+      "id": "decision-6",
+      "question": "已有一个方向经验，转到对方岗位怎么准备？",
+      "answer": "把合作记录、证据限制和本人沟通的能力迁移，用合成纸面材料做经历示例。实际进入另一临床方向仍须查专业训练、资格和用人部门的授权，不能用独立练习代替。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "china-mainland",
+      "title": "中国大陆原始资料与适用范围",
+      "links": [
+        {
+          "label": "卫生部公报综合医院康复医学科建设与管理指南",
+          "href": "https://www.nhc.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc12214.pdf#page=22",
+          "note": "综合医院康复医师组织和专业分工。"
+        },
+        {
+          "label": "2026卫生专业技术资格考试专业目录",
+          "href": "https://wjw.fujian.gov.cn/jggk/csxx/rsc/gzdt/202512/P020251212753866907793.pdf#page=14",
+          "note": "初级师209。"
+        },
+        {
+          "label": "国家卫健委家庭病床康复服务标准",
+          "href": "https://www.nhc.gov.cn/fzs/c100048/202603/a7d6e2615e9e474fba624d2e0e5bfc83/files/WST%20893%E2%80%942026.pdf#page=3",
+          "note": "2026-09-01施行，限家庭病床团队角色。"
+        },
+        {
+          "label": "同济大学附属养志康复医院2026年招聘",
+          "href": "https://www.shygkf.org.cn/lxwm/index_35.aspx",
+          "note": "并列作业和言语语言治疗岗位示例。"
+        },
+        {
+          "label": "龙岗区耳鼻咽喉医院2026年公开招聘",
+          "href": "https://www.lg.gov.cn/xxgk/zwgk/tzgg/content/post_12815918.html",
+          "note": "第13行言语康复师，只是雇主样本。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "口径是行业代理。"
+        },
+        {
+          "label": "Microsoft Excel COUNTIF 官方帮助",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/use-the-countif-function-in-microsoft-excel",
+          "note": "按给定状态计数能力。"
+        }
+      ]
+    }
+  ]
+}
