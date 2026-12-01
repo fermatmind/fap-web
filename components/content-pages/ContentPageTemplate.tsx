@@ -426,7 +426,11 @@ function SupportContactCard({ page, locale }: { page: ContentPageReaderView; loc
   );
 }
 
-export function ContentPageTemplate({ page, locale }: { page: ContentPageReaderView; locale: DisplayLocale }) {
+export function ContentPageTemplate({ page, locale, children }: {
+  page: ContentPageReaderView;
+  locale: DisplayLocale;
+  children?: ReactNode;
+}) {
   const markdownBlocks = parseMarkdown(page.contentMd);
   if (page.slug === "about" && !page.contentHtml.trim()) {
     const nextSectionIndex = markdownBlocks.findIndex((block, index) => index > 0 && block.type === "heading" && block.level === 2);
@@ -501,6 +505,7 @@ export function ContentPageTemplate({ page, locale }: { page: ContentPageReaderV
           <article className="max-w-3xl">
             {brandIntro ? <p className="mb-8 text-base leading-8 text-[var(--fm-text)]">{brandIntro.introduction}</p> : null}
             <ContentPageBody page={page} blocks={markdownBlocks} locale={locale} />
+            {children}
           </article>
 
           <aside className="h-fit space-y-6 md:sticky md:top-24">

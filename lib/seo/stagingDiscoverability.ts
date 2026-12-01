@@ -9,7 +9,9 @@ const MACHINE_DISCOVERABILITY_PATHS = new Set([
   "/sitemap.xml",
   "/sitemap-en.xml",
   "/sitemap-zh.xml",
+  "/sitemaps/career.xml",
   "/sitemaps/learn.xml",
+  "/sitemaps/other.xml",
   "/llms.txt",
   "/llms-full.txt",
 ]);

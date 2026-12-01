@@ -91,6 +91,22 @@ describe("staging discoverability containment", () => {
     }
   });
 
+  it.each(["/sitemaps/career.xml", "/sitemaps/other.xml"])(
+    "returns an uncached 410 for %s only on the staging host",
+    async (pathname) => {
+      const staging = proxy(new NextRequest(STAGING_URL + pathname));
+      expect(staging.status).toBe(410);
+      expect(staging.headers.get("x-robots-tag")).toBe(NOINDEX);
+      expect(staging.headers.get("cache-control")).toBe("no-store, max-age=0");
+      expect(await staging.text()).toBe("sitemap is unavailable on staging.\n");
+
+      const production = proxy(new NextRequest("https://fermatmind.com" + pathname));
+      expect(production.status).toBe(200);
+      expect(production.headers.get("x-middleware-next")).toBe("1");
+      expect(production.headers.get("x-robots-tag")).toBeNull();
+    },
+  );
+
   it("staging llms route handlers fail closed without listing staging URLs", async () => {
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", STAGING_URL);
 

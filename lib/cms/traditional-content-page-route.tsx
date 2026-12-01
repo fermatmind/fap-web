@@ -7,6 +7,7 @@ import { ContentPageTemplate, stripContentPageReaderMetadata } from "@/component
 import { buildContentPagePath, getContentPageWithLastKnownGood, isBigFivePolicySlug } from "@/lib/cms/content-pages";
 import { buildCmsHelpFaqItems, buildVisibleHelpFaqJsonLd } from "@/lib/cms/visible-help-faq";
 import { SITE_URL } from "@/lib/site";
+import { getTrustHubDisclosure, TrustHubDisclosure, trustHubDisclosureSchema } from "@/components/content-pages/TrustHubDisclosure";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildBreadcrumbJsonLd, buildWebPageJsonLd } from "@/lib/seo/generateSchema";
 
@@ -36,6 +37,7 @@ export async function generateTraditionalContentPageMetadata(slug: string): Prom
 export async function renderTraditionalContentPage(slug: string) {
   const page = await contentPage(slug);
   const canonicalPath = buildContentPagePath(slug, "zh-TW");
+  const disclosure = getTrustHubDisclosure(slug, "zh-TW");
   const faqItems = buildCmsHelpFaqItems(page);
   const isBigFivePolicy = isBigFivePolicySlug(slug);
   const originalPages = isBigFivePolicy ? await Promise.allSettled([
@@ -47,9 +49,10 @@ export async function renderTraditionalContentPage(slug: string) {
     return originalPages === null || (result?.status === "fulfilled" && result.value.value !== null);
   };
   return <>
-    {(!isBigFivePolicy || page.schemaEnabled) && <JsonLd id={`content-page-webpage-${slug}`} data={buildWebPageJsonLd({
-      path: canonicalPath, title: page.title, description: page.summary, locale: "zh-TW",
-    })} />}
+    {(!isBigFivePolicy || page.schemaEnabled) && <JsonLd id={`content-page-webpage-${slug}`} data={{
+      ...buildWebPageJsonLd({ path: canonicalPath, title: page.title, description: page.summary, locale: "zh-TW" }),
+      ...trustHubDisclosureSchema(disclosure),
+    }} />}
     {!isBigFivePolicy && <JsonLd id={`content-page-breadcrumb-${slug}`} data={buildBreadcrumbJsonLd([
       { name: "首頁", path: "/zh-TW" }, { name: page.title, path: canonicalPath },
     ])} />}
@@ -59,6 +62,8 @@ export async function renderTraditionalContentPage(slug: string) {
       {hasOriginalPage(0) && <Link href={buildContentPagePath(slug, "zh")} lang="zh-CN" className="min-h-11 py-2 underline">简体中文</Link>}
       {hasOriginalPage(1) && <Link href={buildContentPagePath(slug, "en")} lang="en" className="min-h-11 py-2 underline">English</Link>}
     </Container>
-    <ContentPageTemplate page={stripContentPageReaderMetadata(page)} locale="zh-TW" />
+    <ContentPageTemplate page={stripContentPageReaderMetadata(page)} locale="zh-TW">
+      {disclosure && <TrustHubDisclosure disclosure={disclosure} />}
+    </ContentPageTemplate>
   </>;
 }

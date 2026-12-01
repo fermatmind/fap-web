@@ -305,6 +305,37 @@ describe("public sitemap route", () => {
     expect(familyEntries).toHaveLength(rootEntries.length);
   });
 
+  it("moves only Traditional Chinese career detail URLs into the career family", async () => {
+    const payload = backendSitemapPayload();
+    const detail = "https://fermatmind.com/zh-TW/career/jobs/software-developers";
+    const directory = "https://fermatmind.com/zh-TW/career/guides";
+    payload.items.push({ loc: detail, lastmod: "2026-07-04" }, { loc: directory });
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify(payload))));
+
+    const readFamily = async (family: string) => {
+      const response = await getFamilySitemap(new Request(`https://fermatmind.com/sitemaps/${family}.xml`), {
+        params: Promise.resolve({ family: `${family}.xml` }),
+      });
+      expect(response.status).toBe(200);
+      return response.text();
+    };
+    const [root, career, other] = await Promise.all([
+      getRootSitemap().then((response) => response.text()),
+      readFamily("career"),
+      readFamily("other"),
+    ]);
+
+    for (const xml of [root, career]) {
+      expect(xml.split(`<loc>${detail}</loc>`)).toHaveLength(2);
+      expect(xml).toContain(`<loc>${CAREER_URL}</loc>`);
+    }
+    for (const xml of [root, other]) {
+      expect(xml.split(`<loc>${directory}</loc>`)).toHaveLength(2);
+    }
+    expect(other).not.toContain(`<loc>${detail}</loc>`);
+    expect(career).not.toContain(`<loc>${directory}</loc>`);
+  });
+
   it("classifies Traditional Chinese personality URLs from backend authority", () => {
     const loc = "https://fermatmind.com/zh-TW/personality/intj";
     const baseline = backendSitemapPayload();

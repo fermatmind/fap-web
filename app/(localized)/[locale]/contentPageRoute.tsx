@@ -2,6 +2,7 @@ import { traditionalContentPageAlternates } from "@/lib/cms/traditional-index-al
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ContentPageTemplate, stripContentPageReaderMetadata } from "@/components/content-pages/ContentPageTemplate";
+import { getTrustHubDisclosure, TrustHubDisclosure, trustHubDisclosureSchema } from "@/components/content-pages/TrustHubDisclosure";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildContentPagePath, getContentPageWithLastKnownGood } from "@/lib/cms/content-pages";
 import { resolveLocale } from "@/lib/i18n/getDict";
@@ -60,6 +61,7 @@ export async function renderContentPage({
   }
 
   const canonicalPath = buildContentPagePath(page.slug, locale);
+  const disclosure = getTrustHubDisclosure(slug, locale);
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: locale === "zh" ? "首页" : "Home", path: localizedPath("/", locale) },
     {
@@ -77,9 +79,11 @@ export async function renderContentPage({
 
   return (
     <>
-      <JsonLd id={`content-page-webpage-${page.slug}`} data={webPageJsonLd} />
+      <JsonLd id={`content-page-webpage-${page.slug}`} data={{ ...webPageJsonLd, ...trustHubDisclosureSchema(disclosure) }} />
       <JsonLd id={`content-page-breadcrumb-${page.slug}`} data={breadcrumbJsonLd} />
-      <ContentPageTemplate page={stripContentPageReaderMetadata(page)} locale={locale} />
+      <ContentPageTemplate page={stripContentPageReaderMetadata(page)} locale={locale}>
+        {disclosure && <TrustHubDisclosure disclosure={disclosure} />}
+      </ContentPageTemplate>
     </>
   );
 }

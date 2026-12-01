@@ -71,6 +71,7 @@ const FAMILY_PATH_PATTERNS: ReadonlyArray<{
   { family: "tests", pattern: /^\/(?:en|zh|zh-TW)\/tests(?:\/|$)/i },
   { family: "articles", pattern: /^\/(?:en|zh|zh-TW)\/articles(?:\/|$)/i },
   { family: "career", pattern: /^\/(?:en|zh)\/career(?:\/|$)/i },
+  { family: "career", pattern: /^\/zh-TW\/career\/jobs\/[^/]+$/u },
   { family: "career", pattern: /^\/(?:en|zh|zh-TW)\/career-compare\//u },
   { family: "learn", pattern: /^\/(?:en|zh|zh-TW)\/learn(?:\/|$)/i },
   { family: "personality", pattern: /^\/(?:en|zh|zh-TW)\/personality(?:\/|$)/i },
