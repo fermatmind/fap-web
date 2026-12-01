@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { renderContentPage } from "@/app/(localized)/[locale]/contentPageRoute";
 import { renderTraditionalContentPage } from "@/lib/cms/traditional-content-page-route";
 import type { ContentPage } from "@/lib/cms/content-pages";
+import { SITE_URL } from "@/lib/site";
 
 const read = vi.hoisted(() => vi.fn());
 vi.mock("@/lib/cms/content-pages", async () => ({
@@ -54,7 +55,7 @@ describe("trust hub disclosure", () => {
     expect(links).toHaveLength(citations);
     expect(schema).toMatchObject({
       "@type": "WebPage",
-      url: `https://fermatmind.com/${locale}/${slug}`,
+      url: `${SITE_URL}/${locale}/${slug}`,
       description: "Published summary",
       abstract: section?.querySelector("p")?.textContent,
       citation: links,
