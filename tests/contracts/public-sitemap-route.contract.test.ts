@@ -1,4 +1,5 @@
 import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { listModularComparisonIndexEntries } from "@/lib/career/modularComparisons/discoverability";
 import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
 import manifest from "@/content/career-comparisons/manifest.json";
 import { buildPageMetadata } from "@/lib/seo/metadata";
@@ -68,6 +69,9 @@ describe("public sitemap route", () => {
   it("lists exactly the released comparison cohort with source dates in root and career XML", async () => {
     vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", "1");
     const specs = listModularComparisonSpecs();
+    const byPath = ({ locale, pairId, dateModified }: Pick<(typeof specs)[number], "locale" | "pairId" | "dateModified">) =>
+      [locale, pairId, dateModified].join("/");
+    expect(listModularComparisonIndexEntries().map(byPath).sort()).toEqual(specs.map(byPath).sort());
     expect(specs).toHaveLength(252 + 251);
     expect(new Set(specs.map(({ pairId }) => pairId)).size).toBe(84 + 251);
     const expected = specs.map(({ locale, pairId, dateModified }) => [

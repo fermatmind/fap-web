@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { describe, expect, it, vi } from "vitest";
+import { afterAll, describe, expect, it, vi } from "vitest";
+import * as entry from "@/app/(localized)/[locale]/tests/explore/[slug]/page";
+import * as guide from "@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page";
 import { renderToStaticMarkup } from "react-dom/server";
 import { QuestionnaireCbiReport, QuestionnaireCbiNextSteps } from "@/components/questionnaires/QuestionnaireCbiReport";
 import { isCbiConfigurationValid } from "@/lib/questionnaires/cbi";
@@ -10,7 +12,10 @@ import { appendFunSitemapEntries } from "@/lib/entertainment/sitemap";
 import { MoreTests } from "@/components/entertainment/MoreTests";
 import type { Questionnaire, QuestionnaireAnswers } from "@/lib/questionnaires/types";
 
+// Configure metadata before route imports. Cold module loading is test setup.
+vi.hoisted(() => { vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com"); });
 vi.mock("next/headers", () => ({ headers: async () => new Headers() }));
+afterAll(() => vi.unstubAllEnvs());
 const quiz = JSON.parse(readFileSync("lib/questionnaires/data/burnout-risk.json", "utf8")) as Questionnaire;
 const bytes = readFileSync("tests/fixtures/questionnaires/burnout-risk-reference.json");
 const reference = JSON.parse(bytes.toString()) as { questions: Questionnaire["questions"]; profiles: Questionnaire["profiles"]; sourceOrderItems: { id: string; domain: string; reverse: boolean }[]; workedExamples: Record<string, { sourceCodes: number[]; sum: number; mean: string }> };
@@ -115,14 +120,14 @@ describe("T184 CBI two complete source modules with working Chinese, source mini
   });
 
   it("publishes6completenativepageswithvisibleattribution,sourceformatmethod,canonicalpairsandpubliconlyguides", async () => {
-    vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com"); vi.resetModules(); const entry = await import("@/app/(localized)/[locale]/tests/explore/[slug]/page"), guide = await import("@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page"), maps = appendFunSitemapEntries([]);
-    try { for (const locale of ["en", "zh"] as const) {
+    const maps = appendFunSitemapEntries([]);
+    for (const locale of ["en", "zh"] as const) {
       const path = `/${locale}/tests/explore/burnout-risk`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
       checkAttribution(dom); expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]); expect(metadata.title).toBe(quiz.seoTitle[locale]); expect(metadata.description).toBe(quiz.description[locale]); expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(dom.textContent).toContain(quiz.instructions![locale]); expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
       const method = dom.querySelector('[aria-labelledby="questionnaire-method"]')!; expect(method.querySelectorAll("p")).toHaveLength(3); expect(method.closest("details")).toBeNull(); for (const section of quiz.guide) expect(method.textContent).toContain(section.paragraphs[0][locale]);
       for (const p of quiz.profiles) { const publicPath = `${path}/results/${p.id}`, props = { params: Promise.resolve({ locale, slug: quiz.slug, profile: p.id }) }, html = renderToStaticMarkup(await guide.default(props)), meta = await guide.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
         checkAttribution(dom); expect(dom.querySelector("h1")?.textContent).toBe(p.title[locale]); expect(dom.textContent).toContain(p.summary[locale]); expect(dom.textContent).toContain(p.scoreReading[locale]); for (const section of p.sections) for (const paragraph of section.paragraphs) expect(dom.textContent).toContain(paragraph[locale]); expect(meta.title).toBe(p.seo!.title[locale]); expect(meta.description).toBe(p.seo!.description[locale]); expect(meta.title).toBe(expectedProfileSeo[p.id as keyof typeof expectedProfileSeo].title[locale]); expect(meta.description).toBe(expectedProfileSeo[p.id as keyof typeof expectedProfileSeo].description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`); expect(meta.alternates?.languages).toBeUndefined(); expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(false); expect(dom.querySelector("[data-cbi-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
       }
-    } } finally { vi.unstubAllEnvs(); vi.resetModules(); }
+    }
   });
 });

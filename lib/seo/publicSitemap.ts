@@ -11,7 +11,7 @@ import { appendFunSitemapEntries, appendTraditionalEntertainmentSitemapEntries }
 import { buildApiUrl } from "@/lib/api-base";
 import { indexableCareerInterestPilots, isCareerPilotOnIndexHold } from "@/lib/career/explorationPilot";
 import { isFixedComparisonPreviewEnabled } from "@/lib/career/fixedComparisonPreview";
-import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { listModularComparisonIndexEntries } from "@/lib/career/modularComparisons/discoverability";
 import { shouldIncludeInSitemap } from "@/lib/seo/indexingPolicy";
 import { CANONICAL_SITE_URL } from "@/lib/site";
 
@@ -341,7 +341,7 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
   if (!isFixedComparisonPreviewEnabled()) return completed;
 
   // The modular registry owns comparison sitemap membership and lastmod.
-  const comparisons = listModularComparisonSpecs().map(({ locale, pairId, dateModified }) => ({
+  const comparisons = listModularComparisonIndexEntries().map(({ locale, pairId, dateModified }) => ({
     loc: buildCanonicalLoc(`/${locale}/career-compare/${pairId}`, CANONICAL_SITE_URL),
     lastmod: normalizeLastmod(dateModified),
   }));

@@ -9,7 +9,7 @@ import {
   resolveFixedComparisonPair,
   resolveReversedFixedComparisonPair,
 } from "@/lib/career/fixedComparisonPreview";
-import { getModularComparisonSpec } from "@/lib/career/modularComparisons";
+import { isModularComparisonIndexable } from "@/lib/career/modularComparisons/discoverability";
 import { CANONICAL_SITE_URL, isConfiguredStagingSiteUrl } from "@/lib/site";
 import { AD_PLACEMENT_HEADER, AD_PLACEMENT_SEGMENT, entertainmentAdPlacement } from "@/lib/entertainment/adPlacement";
 import { traditionalPath } from "@/lib/i18n/traditionalRoutes";
@@ -474,7 +474,7 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextR
       return response;
     }
     if (!resolveFixedComparisonPair(pairSlug)) return createPublicAbsenceResponse(404);
-    indexableComparison = Boolean(getModularComparisonSpec(locale, pairSlug));
+    indexableComparison = isModularComparisonIndexable(locale, pairSlug);
   }
   // The two verified INTJ aliases are handled by Next redirects before Proxy.
   if (/^\/(?:(?:en|zh|zh-TW)\/)?career\/recommendations\/mbti\/[^/]+\/?$/i.test(pathname)) {

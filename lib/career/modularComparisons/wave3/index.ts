@@ -1,5 +1,6 @@
 import type { ModularComparisonSpec } from "../../modularComparison";
 import { authoredWave3Specs } from "./authored.mjs";
+import type { AuthoredWave3Spec } from "./authored.d.mts";
 
 const toolMeta: Record<string, string | undefined> = {
   "/zh/tests/holland-career-interest-test-riasec": "60 题",
@@ -8,7 +9,7 @@ const toolMeta: Record<string, string | undefined> = {
   "/zh/career/interest-worksheet": "行动记录",
 };
 
-export const wave3ComparisonSpecs: readonly ModularComparisonSpec[] = authoredWave3Specs.map(({ h1, ...spec }) => {
+export const wave3ComparisonSpecs: readonly ModularComparisonSpec[] = authoredWave3Specs.map(({ h1, ...spec }: AuthoredWave3Spec) => {
   const { skillsOptions, conditionsOptions } = spec.checklist;
   const skillIds = new Set(skillsOptions.map(({ id }) => id));
   return {
