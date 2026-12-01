@@ -82,7 +82,7 @@ export const sevenSinsLandingCopy = {
     summaryTitle: "哪裡可以線上做七宗罪測試與七美德測驗？",
   },
   en: {
-    title: "Free Seven Deadly Sins Test & Seven Virtues",
+    title: "7 Deadly Sins Test & Seven Virtues",
     headline: "",
     description: "A free online 7 Deadly Sins test and Seven Heavenly Virtues check in 28 everyday statements from the past four weeks. See your strongest scores on both tracks—with ties shown and a free shareable radar card.",
     trust: "28 original items · About 4–5 min at a quick pace · 14 separate scores · Free PNG card · No sign-up",
@@ -126,7 +126,7 @@ export const sevenSinsLandingCopy = {
 export const sevenSinsLandingSeo = {
   "zh": { title: "七宗罪测试与七美德测试｜免费28题・14维雷达图｜费马测试", description: "免费在线做 28 道生活情境题，4–5 分钟免注册、无付费解锁。直接看七宗罪与七美德 14 项独立得分、双轨红金雷达图，并免费保存高清分享图卡。", ogDescription: "28 道生活情境题、4–5 分钟免注册。14 项光暗独立计分，同组可以同时偏高，测完直接领双轨红金雷达图与高清分享图卡。" },
   "zh-TW": { title: "七宗罪測試與七美德測驗｜免費28題・紅金雷達圖｜費馬測試", description: "免費線上做 28 道生活情境題，4–5 分鐘免登入、無付費牆。一次看清七宗罪與七美德 14 項獨立分數、紅金對比雷達圖，並免費下載可收藏分享圖卡。", ogDescription: "28 道生活情境題、4–5 分鐘免登入。14 項光暗獨立計分，同組可以同時偏高，測完直接領紅金雷達圖與可收藏高畫質分享圖卡。" },
-  "en": { title: "Free Seven Deadly Sins Test & Seven Virtues | FermatMind", description: "Take the free online 7 Deadly Sins & Seven Virtues test (28 questions, 4–5 min, no sign-up). Get 14 separate scores, a dual radar chart, and a PNG card.", ogDescription: "Free 28-question online test for both the 7 Deadly Sins and Seven Heavenly Virtues. No sign-up—get 14 independent 0–100 scores, ties shown, and a shareable radar card." },
+  "en": { title: "7 Deadly Sins Test & Seven Virtues | FermatMind", description: "Take the free 7 Deadly Sins Test and explore all seven virtues. Answer 28 questions with no sign-up. See 14 separate scores and save a shareable radar card.", ogDescription: "Free 28-question online test for both the 7 Deadly Sins and Seven Heavenly Virtues. No sign-up—get 14 independent 0–100 scores, ties shown, and a shareable radar card." },
 } as const;
 
 export const sevenSinsAxisComparison = {

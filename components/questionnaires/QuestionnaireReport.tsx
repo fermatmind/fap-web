@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { QuestionnairePaletteSwatches } from "./QuestionnairePaletteSwatches";
 import type { QuestionnaireProfile, QuestionnaireSection } from "@/lib/questionnaires/types";
 import type { Locale } from "@/lib/i18n/locales";
@@ -12,12 +13,13 @@ export type QuestionnaireReportPresentationProps = {
   mode?: "guide" | "result";
   /** Exact, reviewed section IDs in display order. No text truncation or title guessing. */
   previewSectionIds?: readonly string[];
+  sectionSupplement?: { sectionId: string; content: ReactNode };
 };
 
 const contextIds = ["editorial-scene", "context", "example", "examples", "concrete-example", "fictional-example", "scene", "everyday", "ordinary-context", "real-world-scenes", "editorial-character-scene", "dialogue", "editorial-comparison-scene", "editorial-comparison-example", "original-portrait", "meaning"];
 const actionIds = ["choice", "editorial-experiment", "experiment", "optional-experiment", "action", "next-step", "private-exercise", "try", "counterbalance-prompts", "observation", "optional-observation", "reflection", "balancing-actions", "next", "practice-review", "editorial-conversation", "share-conversation", "editorial-follow-up"];
 
-export function QuestionnaireReport({ profile, locale, traditional = false, headingLevel = 3, idPrefix = "report", showHeadline = true, showSummary = true, navigation = false, mode = "guide", previewSectionIds }: QuestionnaireReportPresentationProps) {
+export function QuestionnaireReport({ profile, locale, traditional = false, headingLevel = 3, idPrefix = "report", showHeadline = true, showSummary = true, navigation = false, mode = "guide", previewSectionIds, sectionSupplement }: QuestionnaireReportPresentationProps) {
   const headline = profile.headline[locale], summary = profile.summary[locale], scoreReading = profile.scoreReading[locale];
   // Some source editions deliberately include the summary in a named reading section.
   // Keep those section bytes and anchors intact, and avoid repeating it in the introduction.
@@ -33,6 +35,7 @@ export function QuestionnaireReport({ profile, locale, traditional = false, head
   const remaining = profile.sections.filter(section => !previews.includes(section));
   const renderSection = (section: QuestionnaireSection, preview = false) => <ResultSection id={`${idPrefix}-${section.id}`} key={section.id} title={section.title[locale]} headingLevel={headingLevel} tone={!preview && ["limits", "scope", "boundary", "source", "source-method", "edition"].includes(section.id) ? "muted" : "default"}>
     {section.paragraphs.map((line, index) => <p key={index}>{line[locale]}</p>)}
+    {mode === "guide" && sectionSupplement?.sectionId === section.id ? sectionSupplement.content : null}
   </ResultSection>;
   const score = scoreReadingVisible ? <p className={styles.scoreReading}>{scoreReading}</p> : null;
   const contents = navigation && profile.sections.length > 2 ? <ResultReadingNav label={traditional ? "結果解讀目錄" : locale === "zh" ? "结果解读目录" : "Result reading contents"} sections={(mode === "result" ? remaining : profile.sections).map(section => ({ id: `${idPrefix}-${section.id}`, title: section.title[locale] }))} /> : null;

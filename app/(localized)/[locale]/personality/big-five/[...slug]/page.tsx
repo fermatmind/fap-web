@@ -1,6 +1,7 @@
 import { withTraditionalPersonalityLanguageAlternates } from "@/lib/seo/personalityLanguageAlternates";
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
+import { SevenSinsContextLink } from "@/components/questionnaires/SevenSinsExploreLink";
 import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
 import { PublicContentAssetRenderer } from "@/components/personality/PublicContentAssetRenderer";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -20,6 +21,12 @@ import { buildBreadcrumbJsonLd, buildCollectionPageJsonLd, buildFAQPageJsonLd, b
 import { buildPageMetadata } from "@/lib/seo/metadata";
 
 export const dynamic = "force-dynamic";
+
+const sevenSinsFacetLinks: Record<string, { sectionId: string; label: string }> = {
+  modesty: { sectionId: "section-06-b59adce3ff", label: "explore pride and humility in the seven sins and virtues quiz" },
+  anger: { sectionId: "section-06-a0249b5461", label: "try the quiz on everyday reactions and virtues" },
+  "self-discipline": { sectionId: "section-06-84c31a726f", label: "explore starting and follow-through in the sins and virtues quiz" },
+};
 
 type DimensionPageParams = {
   locale: string;
@@ -112,6 +119,7 @@ export default async function BigFiveDimensionPage({
   }
 
   const pathname = buildBigFivePublicContentPath(locale, entry);
+  const contextLink = locale === "en" && entry.entityType === "facet_detail" ? sevenSinsFacetLinks[entry.code] : undefined;
   const personalityHref = `/${locale}/personality`;
   const hubHref = buildBigFivePublicContentPath(locale, { entityType: "hub", code: "big-five", routeSlug: "", pathSuffix: "" });
   const breadcrumbItems = [
@@ -159,7 +167,10 @@ export default async function BigFiveDimensionPage({
           />
         </div>
       </div>
-      <PublicContentAssetRenderer asset={asset} locale={locale} />
+      <PublicContentAssetRenderer asset={asset} locale={locale} sectionSupplement={contextLink && {
+        sectionId: contextLink.sectionId,
+        content: <p className="mt-4"><SevenSinsContextLink label={contextLink.label} />.</p>,
+      }} />
     </>
   );
 }

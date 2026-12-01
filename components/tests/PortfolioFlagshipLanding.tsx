@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SevenSinsContextLink } from "@/components/questionnaires/SevenSinsExploreLink";
 import temperament from "@/lib/entertainment/flagship/temperament.json";
 import { temperamentPresentation } from "@/lib/entertainment/flagship/temperament-config";
 import ponyRoles from "@/lib/entertainment/flagship/my-little-pony-character-quiz.json";
@@ -573,6 +574,9 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
       : config.slot === "B" || ["green", "orange", "confucius", "simone-de-beauvoir", "marcus-aurelius"].includes(profile.id) ? 1 : 0;
     return {
       id: profile.id, range: profile.title[localeKey], title, lead, scene, guideSummary: profile.sections[0]?.title[localeKey],
+      descriptionSupplement: locale === "en" && quiz.slug === "hexaco" && profile.id === "honesty-humility"
+        ? <p>For another look at everyday responses, <SevenSinsContextLink label="try a separate reflection quiz on sins and virtues" />.</p>
+        : undefined,
       image: config.slot === "C" ? {
         src: config.imagePath?.(profile.id) ?? `/images/quiz-portraits/${quiz.slug}/${profile.id}.${config.imageExtension}`,
         alt: profile.title[localeKey],
@@ -727,7 +731,11 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
         compare: [[title, ...text.current], ...related.map(([heading, brief, , count, result]) => [heading, brief, count, result])],
       }}
       start={`${entry}/take${locale === "zh-TW" ? "" : "?start=1"}`}
-      endStartLabel={text.endStart} guideHref={profiles[0].link.href} profilesId="questionnaire-results" profiles={profiles} exploreLinks={exploreLinks} compareLinks={[null, ...exploreLinks]}
+      endStartLabel={text.endStart} guideHref={profiles[0].link.href} profilesId="questionnaire-results" profiles={profiles}
+      profilesIntro={locale === "en" && quiz.slug === "character-strengths"
+        ? <p>For a second perspective on daily behavior, <SevenSinsContextLink label="compare everyday virtues and impulses in a separate quiz" />.</p>
+        : undefined}
+      exploreLinks={exploreLinks} compareLinks={[null, ...exploreLinks]}
       sample={englishDere ? <div id="dere-result-preview" className="min-w-0 scroll-mt-24">{sample}</div> : sample}
       insight={<><div><h2 id="questionnaire-insight-method">{text.method}</h2><p>{quiz.instructions?.[localeKey]}</p></div>
         {config.visibleGuideIds && <div className="mt-4 space-y-4" aria-labelledby="questionnaire-insight-method">
@@ -765,6 +773,7 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
         {edit.interpretations.map(([heading, body]) => <article key={heading} data-ent-interpretation><h3>{heading}</h3><p>{body}</p></article>)}
       </div>
         {WorkedExamples && <WorkedExamples quiz={quiz} locale={localeKey} displayLocale={locale} />}
+        {locale === "en" && quiz.slug === "moral-alignment" && <p>To reflect on real situations, <SevenSinsContextLink label="explore everyday choices in the sins and virtues quiz" />.</p>}
       </section>}
       heroLinks={<>{englishDere && <>
         <p className="mt-3 text-sm">Tsundere teases warmly, kuudere stays composed, dandere opens up in private, and deredere shows affection openly.</p>

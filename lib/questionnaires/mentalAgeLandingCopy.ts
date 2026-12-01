@@ -180,7 +180,7 @@ export const mentalAgeLandingCopy = {
     explore: [
       ["Look at broader personality traits", "The Big Five describes everyday tendencies across five dimensions.", "Explore the Big Five"],
       ["Clarify what matters to you at work", "Reflect on your interests and work preferences before looking into specific careers.", "Explore the Fermat Career Assessment"],
-      ["Explore another side of everyday behavior", "See how apparently opposite responses can coexist in seven everyday themes.", "Try the Seven Sins and Seven Virtues Test"],
+      ["Explore another side of everyday behavior", "See how apparently opposite responses can coexist in seven everyday themes.", "try the 7 Deadly Sins Test & Seven Virtues"],
     ],
     compareTitle: "Which test fits your question?",
     columns: ["Test", "What it explores", "Questions and time", "Useful when you want to…"],

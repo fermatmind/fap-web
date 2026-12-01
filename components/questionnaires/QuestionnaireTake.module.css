@@ -141,3 +141,14 @@
     padding-top: 8px;
   }
 }
+
+@media screen and (max-width: 480px) {
+  /* Keep roughly 28px clear above the undecided banner on the English take UI. */
+  :global(html[lang="en"]):has(:global([data-assessment-cookie-banner="true"])) .engine :global([data-stage="answer"]) > h2 {
+    margin-block: 4px;
+  }
+  :global(html[lang="en"]):has(:global([data-assessment-cookie-banner="true"])) .engine :global([data-stage="answer"]) .actions {
+    margin-top: 4px;
+    padding-top: 0;
+  }
+}

@@ -8,6 +8,7 @@ type ExploreLink = { href: string; label: string };
 type ExploreProfile = {
   id?: string;
   guideSummary?: string;
+  descriptionSupplement?: ReactNode;
   range: string;
   title: string;
   lead: string;
@@ -35,6 +36,7 @@ type ExploreTemplateProps = {
   sample: ReactNode;
   insight: ReactNode;
   afterProfiles?: ReactNode;
+  profilesIntro?: ReactNode;
   rules: ReactNode;
   characterSlot?: boolean;
   slot?: "A" | "B" | "C";
@@ -58,7 +60,7 @@ export function TestExploreMethod({ children, mark, supplement }: { children: Re
 }
 
 export function TestExploreTemplate({
-  copy, start, guideHref, sample, insight, afterProfiles, rules, profilesId, profiles, exploreLinks, compareLinks, rootAttributes, characterSlot, heading, endStartLabel, heroLinks, methodSupplement, relatedSupplement, slot,
+  copy, start, guideHref, sample, insight, afterProfiles, profilesIntro, rules, profilesId, profiles, exploreLinks, compareLinks, rootAttributes, characterSlot, heading, endStartLabel, heroLinks, methodSupplement, relatedSupplement, slot,
 }: ExploreTemplateProps) {
   const activeSlot = slot ?? (characterSlot ? "C" : undefined);
   const contractMarker = (name: string) => activeSlot ? name : undefined;
@@ -92,7 +94,8 @@ export function TestExploreTemplate({
 
     <section id={profilesId} className={styles.section} data-ent-module={contractMarker("profiles")}>
       <h2>{copy.stylesTitle}</h2>
-      <div className={styles.styleGrid}>{profiles.map(({ id, range, title, lead, scene, friction, image, link, followUp, badges, guideSummary }) =>
+      {profilesIntro}
+      <div className={styles.styleGrid}>{profiles.map(({ id, range, title, lead, scene, friction, image, link, followUp, badges, guideSummary, descriptionSupplement }) =>
         <article key={id ?? title} className={styles.styleCard} data-ent-result-id={id}>
           {image && !guideSummary && <Image className={styles.profileImage} src={image.src} alt={image.alt} width={540} height={540} unoptimized />}
           <p className={styles.range}>{range}</p>
@@ -102,6 +105,7 @@ export function TestExploreTemplate({
             {scene && <div data-ent-scene={contractMarker("")}><dt>{copy.scene}</dt><dd>{scene}</dd></div>}
             {friction && <div><dt>{copy.friction}</dt><dd>{friction}</dd></div>}
           </dl>}
+          {descriptionSupplement}
           {(link || followUp) && <div className={styles.profileLinks}>
             {link && <Link href={link.href} prefetch={false} data-ent-guide={contractMarker("")}>
               {guideSummary && image && <Image className={styles.profileImage} src={image.src} alt={image.alt} width={540} height={322} unoptimized />}

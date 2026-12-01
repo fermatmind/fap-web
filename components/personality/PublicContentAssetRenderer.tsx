@@ -79,11 +79,13 @@ export function PublicContentAssetRenderer({
   locale,
   embedded = false,
   localizeTypeLinks = false,
+  sectionSupplement,
 }: {
   asset: PersonalityPublicContentAsset;
   locale: AssetDisplayLocale;
   embedded?: boolean;
   localizeTypeLinks?: boolean;
+  sectionSupplement?: { sectionId: string; content: React.ReactNode };
 }) {
   const Root = embedded || locale === "zh-TW" ? "div" : "main";
   const Title = embedded ? "h2" : "h1";
@@ -163,6 +165,7 @@ export function PublicContentAssetRenderer({
               ) : null}
               <div className={section.title ? "mt-5" : undefined}>
                 <SectionBody section={section} locale={locale} />
+                {sectionSupplement?.sectionId === section.key ? sectionSupplement.content : null}
               </div>
             </section>
           ))}

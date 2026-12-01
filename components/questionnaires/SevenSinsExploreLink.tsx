@@ -8,10 +8,14 @@ const copy = {
   en: ["Curious how these two traits show up in your answers?", "Answer 28 everyday questions for 14 separate scores and a red-and-gold radar chart.", "Take the Seven Deadly Sins and Seven Virtues Test"],
 } as const;
 
-export function SevenSinsExploreLink({ locale, related = false }: { locale: DisplayLocale; related?: boolean }) {
+export function SevenSinsExploreLink({ locale, related = false, labelOverride }: { locale: DisplayLocale; related?: boolean; labelOverride?: string }) {
   const [heading, description, label] = copy[locale];
   return <aside className="my-6 space-y-2 rounded-xl border border-emerald-900/15 bg-emerald-50 p-4" data-seven-sins-explore-link>
     <p className="font-semibold">{related ? { zh: "试试另一种日常自我观察", "zh-TW": "試試另一種日常自我觀察", en: "Explore another side of everyday behavior" }[locale] : heading}</p><p>{description}</p>
-    <Link prefetch={false} className="inline-flex min-h-11 items-center font-semibold underline" href={questionnairePath(locale, "seven-sins-virtues-test")}>{label}</Link>
+    <Link prefetch={false} className="inline-flex min-h-11 items-center font-semibold underline" href={questionnairePath(locale, "seven-sins-virtues-test")}>{labelOverride ?? label}</Link>
   </aside>;
+}
+
+export function SevenSinsContextLink({ label }: { label: string }) {
+  return <Link prefetch={false} className="underline underline-offset-4" href={questionnairePath("en", "seven-sins-virtues-test")}>{label}</Link>;
 }

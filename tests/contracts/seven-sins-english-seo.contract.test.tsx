@@ -20,7 +20,12 @@ it("connects English test, virtue-only and score-reading intents to reachable se
   const props = { params: Promise.resolve({ locale: "en", slug: quiz.slug }) };
   const dom = parse(renderToStaticMarkup(await entry(props)));
   const metadata = await entryMetadata(props);
-  expect(metadata.title).toMatchObject({ absolute: expect.stringContaining("Free Seven Deadly Sins Test & Seven Virtues") });
+  const title = "7 Deadly Sins Test & Seven Virtues";
+  expect(metadata.title).toEqual({ absolute: `${title} | FermatMind` });
+  expect(metadata.openGraph?.title).toBe(`${title} | FermatMind`);
+  expect(metadata.description).toBe("Take the free 7 Deadly Sins Test and explore all seven virtues. Answer 28 questions with no sign-up. See 14 separate scores and save a shareable radar card.");
+  expect(dom.querySelector("h1")?.textContent).toBe(title);
+  expect(JSON.parse(dom.querySelector("#questionnaire-page")!.textContent!)).toMatchObject({ "@type": "WebPage", name: title });
   expect(dom.querySelectorAll("h1")).toHaveLength(1);
   expect(dom.querySelector("#seven-sins-result-patterns")).not.toBeNull();
   expect(dom.querySelector("#questionnaire-faq")?.closest("section")?.querySelectorAll("details")).toHaveLength(8);
