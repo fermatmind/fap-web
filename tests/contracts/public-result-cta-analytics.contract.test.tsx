@@ -100,3 +100,78 @@ describe("public post-result assessment CTA", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 });
+
+describe("Seven Sins Big Five CTA visibility", () => {
+  it.each(["en", "zh", "zh-TW"] as const)("emits the %s visibility only with consent and a canonical quiz identity", async locale => {
+    const path = `/${locale}/tests/explore/seven-sins-virtues-test`;
+    window.history.replaceState({}, "", `${path}/take?utm_source=example`);
+    const gtag = vi.fn();
+    vi.stubGlobal("gtag", gtag);
+    const { trackSevenSinsBigFiveView } = await import("@/lib/tracking/publicResultCta");
+    expect(trackSevenSinsBigFiveView(locale)).toBe(false);
+    grantAnalyticsConsent();
+    expect(trackSevenSinsBigFiveView(locale)).toBe(true);
+    window.history.replaceState({}, "", `${path}/take?token=private`);
+    expect(trackSevenSinsBigFiveView(locale)).toBe(false);
+    window.history.replaceState({}, "", `${path}/results/private-attempt`);
+    expect(trackSevenSinsBigFiveView(locale)).toBe(false);
+    expect(gtag).toHaveBeenCalledExactlyOnceWith("event", "seven_sins_big_five_cta_view", {
+      locale,
+      target_action: "questionnaire_result_bigfive",
+      page_location: `https://fermatmind.com${path}`,
+      page_referrer: "",
+    });
+  });
+  it("counts one visible view per result and keeps the existing click event", async () => {
+    window.history.replaceState({}, "", "/en/tests/explore/seven-sins-virtues-test/take");
+    const gtag = vi.fn();
+    const fetchMock = vi.fn().mockResolvedValue(new Response(null, { status: 202 }));
+    vi.stubGlobal("gtag", gtag);
+    vi.stubGlobal("fetch", fetchMock);
+    const callbacks = new Map<number, FrameRequestCallback>();
+    let frame = 0;
+    vi.stubGlobal("requestAnimationFrame", (callback: FrameRequestCallback) => {
+      callbacks.set(++frame, callback);
+      return frame;
+    });
+    vi.stubGlobal("cancelAnimationFrame", (id: number) => callbacks.delete(id));
+    const paint = () => {
+      for (const [id, callback] of [...callbacks]) {
+        callbacks.delete(id);
+        callback(0);
+      }
+    };
+    const { SevenSinsBigFiveCta } = await import("@/components/questionnaires/SevenSinsBigFiveCta");
+    render(<SevenSinsBigFiveCta locale="en" />);
+    const link = screen.getByRole("link");
+    vi.spyOn(link, "getBoundingClientRect").mockReturnValue(new DOMRect(20, 20, 100, 44));
+    const originalHitTest = Object.getOwnPropertyDescriptor(document, "elementFromPoint");
+    const hitTest = vi.fn().mockReturnValue(document.body);
+    Object.defineProperty(document, "elementFromPoint", { configurable: true, value: hitTest });
+    try {
+      paint();
+      expect(gtag).not.toHaveBeenCalled();
+      grantAnalyticsConsent();
+      window.dispatchEvent(new Event("fm:analytics-consent-updated"));
+      paint();
+      expect(gtag).not.toHaveBeenCalled();
+      hitTest.mockReturnValue(link);
+      window.dispatchEvent(new Event("scroll"));
+      paint();
+      window.dispatchEvent(new Event("scroll"));
+      paint();
+      expect(gtag.mock.calls.filter(([, event]) => event === "seven_sins_big_five_cta_view")).toHaveLength(1);
+
+      window.addEventListener("click", event => event.preventDefault(), { once: true });
+      fireEvent.click(link);
+      expect(fetchMock).toHaveBeenCalledTimes(1);
+      expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toMatchObject({
+        eventName: "article_to_test_click",
+        payload: { target_action: "questionnaire_result_bigfive", locale: "en" },
+      });
+    } finally {
+      if (originalHitTest) Object.defineProperty(document, "elementFromPoint", originalHitTest);
+      else Reflect.deleteProperty(document, "elementFromPoint");
+    }
+  });
+});

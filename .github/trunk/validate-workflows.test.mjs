@@ -49,15 +49,15 @@ test("browser modes retain selected scenarios in isolated jobs after fast failur
   assert.match(browser, /needs: \[classify, build, contracts\]/);
   const condition = browser.match(/if: \$\{\{ (.+) \}\}/)[1];
   assert.match(condition, /!cancelled\(\)/, "skipped contract shards must not implicitly skip selected browser tests");
-  const evaluate = new Function("needs", "cancelled", "contains", `return ${condition};`);
+  const evaluate = new Function("needs", "cancelled", `return ${condition};`);
   const needs = {
-    classify: { result: "success", outputs: { classification: 'tests/e2e/account.spec.ts' } },
+    classify: { result: "success", outputs: { browser_tests_required: 'true' } },
     build: { result: "success" }, contracts: { result: "success" },
   };
-  const selected = (jobs = needs, cancelled = false) => evaluate(jobs, () => cancelled, (value, part) => value.includes(part));
+  const selected = (jobs = needs, cancelled = false) => evaluate(jobs, () => cancelled);
   assert.equal(selected(), true);
   assert.equal(selected(needs, true), false);
-  assert.equal(selected({ ...needs, classify: { ...needs.classify, outputs: { classification: 'docs/guide.md' } } }), false);
+  assert.equal(selected({ ...needs, classify: { ...needs.classify, outputs: { browser_tests_required: 'false' } } }), false);
   for (const job of ["classify", "build", "contracts"]) {
     for (const result of ["failure", "cancelled", "skipped"]) {
       assert.equal(selected({ ...needs, [job]: { ...needs[job], result } }), false);
@@ -76,7 +76,7 @@ test("exact-SHA receipt rejects failed, cancelled or missing selected browser mo
   const ci = readFileSync(new URL("../workflows/ci.yml", import.meta.url), "utf8");
   const receipt = ci.split("  validation-receipt:\n")[1];
   assert.match(receipt, /needs: \[classify, build, contracts, browser-tests\]/);
-  assert.match(receipt, /BROWSER_TESTS_REQUIRED: \$\{\{ contains\(needs\.classify\.outputs\.classification, 'tests\/e2e\/'\) \}\}/);
+  assert.match(receipt, /BROWSER_TESTS_REQUIRED: \$\{\{ needs\.classify\.outputs\.browser_tests_required \}\}/);
   const filter = receipt.match(/jq -e --argjson browsers "\$BROWSER_TESTS_REQUIRED" '([^']+)'/)[1];
   const evaluate = (required, browser, overrides = {}) => spawnSync("jq", [
     "-e", "--argjson", "browsers", JSON.stringify(required), filter,

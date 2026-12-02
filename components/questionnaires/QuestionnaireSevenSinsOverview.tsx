@@ -5,7 +5,7 @@ import { sevenSinsShareCopy, sevenSinsTrackLabel } from "@/lib/questionnaires/se
 import { sevenSinsDisplay } from "@/lib/i18n/zh-TW/sevenSinsUi";
 import type { DisplayLocale as Locale } from "@/lib/i18n/locales";
 import { miniVirtuesDefinitions, scoreMiniVirtuesQuestionnaire, type MiniVirtuesDualResult } from "@/lib/questionnaires/miniVirtues";
-import { trackPublicResultCta } from "@/lib/tracking/publicResultCta";
+export { SevenSinsBigFiveCta } from "./SevenSinsBigFiveCta";
 import styles from "./SevenSinsOverview.module.css";
 
 type Track = "sin" | "virtue";
@@ -173,16 +173,6 @@ export function SevenSinsScoreDetails({ result, locale }: { result: MiniVirtuesD
       </tr>)}</tbody>
     </table>
   </section>;
-}
-
-export function SevenSinsBigFiveCta({ locale }: { locale: Locale }) {
-  const href = `/${locale}/tests/big-five-personality-test-ocean-model`;
-  return <div className={styles.bigFiveBridge} data-seven-sins-big-five>
-    <Link prefetch={false} referrerPolicy="no-referrer" href={href}
-      onClick={() => trackPublicResultCta(locale, href, "questionnaire_result_bigfive", "BIG5_OCEAN")}>
-      {sevenSinsShareCopy[locale].options[0]} →
-    </Link>
-  </div>;
 }
 
 export function SevenSinsNextAssessments({ locale }: { locale: Locale }) {
