@@ -1,3 +1,4 @@
+import { CAREER_INTEREST_PILOTS } from "./interestDirectoryRoutes";
 import { releasedCareerInterestEntries } from "./interestRelease";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 
@@ -90,7 +91,7 @@ export const CAREER_EXPLORATION_PILOT = {
 export type CareerExplorationPilot = keyof typeof CAREER_EXPLORATION_PILOT;
 export type CareerInterestPilot = Exclude<CareerExplorationPilot, "intj">;
 
-export const CAREER_INTEREST_PILOTS = ["ari", "ac"] as const;
+export { CAREER_INTEREST_PILOTS };
 
 export function careerExplorationPilotPath(locale: DisplayLocale, pilot: CareerExplorationPilot): string {
   return pilot === "intj"

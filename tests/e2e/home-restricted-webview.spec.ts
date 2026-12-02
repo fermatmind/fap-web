@@ -4,7 +4,7 @@ import { startPublicContentApiFixture } from "./helpers/public-content-api-fixtu
 const hostQuery = "use_xbridge3=true&loader_name=forest&need_sec_link=1&sec_link_scene=im&theme=light";
 
 test.use({
-  userAgent: "Mozilla/5.0 (Linux; Android 12; wv) AppleWebKit/537.36 Chrome/109.0.0.0 Mobile Safari/537.36 BytedanceWebview",
+  userAgent: "Mozilla/5.0 (Linux; Android 12; wv) AppleWebKit/537.36 Chrome/114.0.5735.196 Mobile Safari/537.36 BytedanceWebview",
   locale: "zh-CN",
   viewport: { width: 390, height: 844 },
 });
@@ -13,7 +13,7 @@ let stopFixture: () => Promise<void>;
 test.beforeAll(async () => { stopFixture = await startPublicContentApiFixture(); });
 test.afterAll(async () => { await stopFixture?.(); });
 
-test("hydrates the Chinese homepage with restricted WebView storage @release", async ({ page, baseURL }) => {
+test("hydrates the Chinese homepage without Map.groupBy and with restricted WebView storage @release", async ({ page, baseURL }) => {
   const pageErrors: Error[] = [];
   page.on("pageerror", (error) => pageErrors.push(error));
   const origin = new URL(baseURL!).origin;
@@ -25,6 +25,7 @@ test("hydrates the Chinese homepage with restricted WebView storage @release", a
     return route.continue();
   });
   await page.addInitScript(() => {
+    Object.defineProperty(Map, "groupBy", { value: undefined, configurable: true });
     const deny = (surface: string) => () => {
       throw new DOMException(`${surface} is unavailable`, "SecurityError");
     };

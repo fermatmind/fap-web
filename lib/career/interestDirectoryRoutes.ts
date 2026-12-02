@@ -1,3 +1,5 @@
+export const CAREER_INTEREST_PILOTS = ["ari", "ac"] as const;
+
 export const RIC_INTEREST_PATH = "/career/interests/ric";
 export const RIC_INTEREST_ARTICLE = "ric-holland-code-career-exploration";
 

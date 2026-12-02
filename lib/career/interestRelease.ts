@@ -1,3 +1,4 @@
+import { groupInterestValues } from "./groupInterestValues";
 import { hasReleasedCareerInterestCode } from "./interestReleaseCodes";
 import data from "./interestRelease.json";
 import directory from "./interestDirectory.json";
@@ -26,7 +27,7 @@ export function getReleasedCareerInterestEvidence(slug: string) {
 }
 
 const permutationKey = (code: string) => [...code.toUpperCase()].sort().join("");
-const directoryGroups = Map.groupBy(Object.keys(directory.careers), (slug) => permutationKey(careers[slug].interest));
+const directoryGroups = groupInterestValues(Object.keys(directory.careers), (slug) => permutationKey(careers[slug].interest));
 const directoryTopics = Object.fromEntries(traditionalCombinationCodes.map((code) => {
   const slugs = directoryGroups.get(permutationKey(code)) ?? [];
   const exact = slugs.filter((slug) => careers[slug].interest === code.toUpperCase());

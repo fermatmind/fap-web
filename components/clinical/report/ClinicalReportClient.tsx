@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { readBrowserStorage } from "@/lib/browser/storage";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { OfferCard } from "@/components/big5/paywall/OfferCard";
@@ -854,7 +855,7 @@ export default function ClinicalReportClient({
     if (!reportData || !scaleCode || !locked) return;
     if (typeof window === "undefined") return;
 
-    const pendingOrderNo = window.localStorage.getItem(pendingUnlockStorageKey) ?? "";
+    const pendingOrderNo = readBrowserStorage("localStorage", pendingUnlockStorageKey) ?? "";
     if (!pendingOrderNo) return;
 
     let active = true;

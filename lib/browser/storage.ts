@@ -17,6 +17,14 @@ export function writeBrowserStorage(storage: WebStorage, key: string, value: str
   }
 }
 
+export function removeBrowserStorage(storage: WebStorage, key: string): void {
+  try {
+    window[storage].removeItem(key);
+  } catch {
+    // The browser may deny access to the storage itself or to the operation.
+  }
+}
+
 export function readBrowserCookies(): string {
   try {
     return document.cookie;

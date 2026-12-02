@@ -139,4 +139,22 @@ describe("payment wait flow contract", () => {
     getItemSpy.mockRestore();
     removeItemSpy.mockRestore();
   });
+  it("retains a legacy recovery record when the sessionStorage getter throws", () => {
+    const key = "fm_pending_order_v1";
+    window.localStorage.setItem(key, JSON.stringify({
+      orderNo: "ord_legacy_restricted",
+      updatedAt: new Date().toISOString(),
+    }));
+    const denied = vi.spyOn(window, "sessionStorage", "get").mockImplementation(() => {
+      throw new DOMException("Storage unavailable", "SecurityError");
+    });
+    try {
+      expect(readPendingOrder()?.orderNo).toBe("ord_legacy_restricted");
+      expect(readPendingOrder()?.orderNo).toBe("ord_legacy_restricted");
+      expect(window.localStorage.getItem(key)).not.toBeNull();
+    } finally {
+      denied.mockRestore();
+    }
+  });
+
 });

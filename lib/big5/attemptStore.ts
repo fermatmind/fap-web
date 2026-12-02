@@ -1,5 +1,6 @@
 "use client";
 
+import { readBrowserStorage, removeBrowserStorage, writeBrowserStorage } from "@/lib/browser/storage";
 import { create } from "zustand";
 import { createJSONStorage, persist, type StateStorage } from "zustand/middleware";
 import { resolveCanonicalSlug, SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
@@ -173,7 +174,7 @@ function readStorageValueForContext(context: Big5StorageContext): string | null 
   if (typeof window === "undefined") return null;
 
   const directKey = buildStorageKey(context);
-  const direct = window.localStorage.getItem(directKey);
+  const direct = readBrowserStorage("localStorage", directKey);
   if (direct) {
     return direct;
   }
@@ -183,11 +184,11 @@ function readStorageValueForContext(context: Big5StorageContext): string | null 
     return null;
   }
 
-  const legacy = window.localStorage.getItem(BIG5_LEGACY_STORAGE_KEY);
+  const legacy = readBrowserStorage("localStorage", BIG5_LEGACY_STORAGE_KEY);
   if (!legacy) return null;
 
   const upgraded = upgradeLegacyEnvelope(legacy, context);
-  window.localStorage.setItem(directKey, upgraded);
+  writeBrowserStorage("localStorage", directKey, upgraded);
   return upgraded;
 }
 
@@ -204,12 +205,12 @@ function createBig5Storage(): StateStorage {
     setItem: (_, value) => {
       if (typeof window === "undefined") return;
       const context = resolveContextFromPersistedValue(value);
-      window.localStorage.setItem(buildStorageKey(context), value);
+      writeBrowserStorage("localStorage", buildStorageKey(context), value);
     },
     removeItem: () => {
       if (typeof window === "undefined") return;
       const context = resolveRuntimeContext();
-      window.localStorage.removeItem(buildStorageKey(context));
+      removeBrowserStorage("localStorage", buildStorageKey(context));
     },
   };
 }

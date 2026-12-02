@@ -1,3 +1,4 @@
+import { groupInterestValues } from "./groupInterestValues";
 import type { Locale } from "@/lib/i18n/locales";
 import data from "./interestDirectory.json";
 import type { getReleasedCareerInterest } from "./interestRelease";
@@ -42,7 +43,7 @@ export function getInterestDirectory(code: string, locale: Locale, topic: NonNul
 
   const exact = readCards(topic.exact);
   const related = readCards(topic.related);
-  const groups = Map.groupBy(related, (job) => job.interest);
+  const groups = groupInterestValues(related, (job) => job.interest);
   const intro = code === "ric" || code === "icr" ? overview[code][locale] : locale === "zh"
     ? `${topic.code} 依次是${topic.label}。先按准备度筛选，再看各岗位处理的工作对象、完成的任务和交付的成果。`
     : `${topic.code} stands for ${topic.label}, in that order. Filter by preparation and compare what people work on and what they produce.`;

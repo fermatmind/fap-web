@@ -1,5 +1,6 @@
 "use client";
 
+import { readBrowserStorage, removeBrowserStorage, writeBrowserStorage } from "@/lib/browser/storage";
 import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import type { ClinicalScaleCode } from "@/lib/clinical/api";
@@ -150,7 +151,11 @@ export const useClinicalAttemptStore = create<ClinicalAttemptStore>()(
     }),
     {
       name: "fm_clinical_attempt_v1",
-      storage: createJSONStorage(() => localStorage),
+      storage: createJSONStorage(() => ({
+        getItem: (key) => readBrowserStorage("localStorage", key),
+        setItem: (key, value) => { writeBrowserStorage("localStorage", key, value); },
+        removeItem: (key) => removeBrowserStorage("localStorage", key),
+      })),
       partialize: (state) => ({
         slug: state.slug,
         scaleCode: state.scaleCode,

@@ -1,5 +1,7 @@
 "use client";
 
+import { readBrowserStorage, removeBrowserStorage, writeBrowserStorage } from "@/lib/browser/storage";
+
 export type PendingOrderContext = {
   displayLocale?: "zh" | "zh-TW" | "en";
   orderNo: string;
@@ -35,37 +37,6 @@ function parseTimestamp(value: unknown): number | null {
 
   const parsed = Date.parse(normalized);
   return Number.isFinite(parsed) ? parsed : null;
-}
-
-function removeStoredPendingOrder(): void {
-  try {
-    window.sessionStorage.removeItem(PENDING_ORDER_STORAGE_KEY);
-  } catch {
-    // Storage may be unavailable in private or restricted browser contexts.
-  }
-
-  try {
-    window.localStorage.removeItem(PENDING_ORDER_STORAGE_KEY);
-  } catch {
-    // Storage may be unavailable in private or restricted browser contexts.
-  }
-}
-
-function readStorageValue(storage: Storage): string | null {
-  try {
-    return storage.getItem(PENDING_ORDER_STORAGE_KEY);
-  } catch {
-    return null;
-  }
-}
-
-function writeStorageValue(storage: Storage, payload: PendingOrderContext): boolean {
-  try {
-    storage.setItem(PENDING_ORDER_STORAGE_KEY, JSON.stringify(payload));
-    return true;
-  } catch {
-    return false;
-  }
 }
 
 function parsePendingOrder(raw: string | null): PendingOrderContext | null {
@@ -155,33 +126,26 @@ export function writePendingOrder(
     expiresAt: new Date(now + PENDING_ORDER_TTL_MS).toISOString(),
   };
 
-  writeStorageValue(window.sessionStorage, payload);
-  try {
-    window.localStorage.removeItem(PENDING_ORDER_STORAGE_KEY);
-  } catch {
-    // Storage may be unavailable in private or restricted browser contexts.
-  }
+  writeBrowserStorage("sessionStorage", PENDING_ORDER_STORAGE_KEY, JSON.stringify(payload));
+  removeBrowserStorage("localStorage", PENDING_ORDER_STORAGE_KEY);
 }
 
 export function readPendingOrder(): PendingOrderContext | null {
   if (!isBrowser()) return null;
 
-  const sessionPendingOrder = parsePendingOrder(readStorageValue(window.sessionStorage));
-  if (sessionPendingOrder) {
-    return sessionPendingOrder;
-  }
+  const sessionPendingOrder = parsePendingOrder(readBrowserStorage("sessionStorage", PENDING_ORDER_STORAGE_KEY));
+  if (sessionPendingOrder) return sessionPendingOrder;
 
-  const legacyPendingOrder = parsePendingOrder(readStorageValue(window.localStorage));
-  removeStoredPendingOrder();
-  if (!legacyPendingOrder) {
-    return null;
+  const legacyPendingOrder = parsePendingOrder(readBrowserStorage("localStorage", PENDING_ORDER_STORAGE_KEY));
+  removeBrowserStorage("sessionStorage", PENDING_ORDER_STORAGE_KEY);
+  if (!legacyPendingOrder || writeBrowserStorage("sessionStorage", PENDING_ORDER_STORAGE_KEY, JSON.stringify(legacyPendingOrder))) {
+    removeBrowserStorage("localStorage", PENDING_ORDER_STORAGE_KEY);
   }
-
-  writeStorageValue(window.sessionStorage, legacyPendingOrder);
   return legacyPendingOrder;
 }
 
 export function clearPendingOrder(): void {
   if (!isBrowser()) return;
-  removeStoredPendingOrder();
+  removeBrowserStorage("sessionStorage", PENDING_ORDER_STORAGE_KEY);
+  removeBrowserStorage("localStorage", PENDING_ORDER_STORAGE_KEY);
 }

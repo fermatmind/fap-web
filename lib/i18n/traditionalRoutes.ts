@@ -3,7 +3,7 @@ import { supportDetailPath } from "@/lib/support/publicPaths";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { JUNG_TEST_PATH, jungAssessmentForSlug } from "@/lib/tests/freeAssessmentLanding";
-import { isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
+import { CAREER_INTEREST_PILOTS, isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
 import { resolveCanonicalSlug } from "@/lib/assessmentSlugMap";
 import { HISTORY_DISPLAY_PATHS } from "./historyDisplayRoutes";
 import { isCoreSharePath } from "./coreShareDisplay";
@@ -12,7 +12,6 @@ import { traditionalCulturalSymbolRoute } from "./traditionalCulturalSymbolPaths
 import { traditionalObservationRoute } from "./traditionalObservationPaths";
 import { traditionalDirectionalRoute } from "./traditionalDirectionalPaths";
 import { isFriendshipDisplayPath } from "@/lib/friendship/routes";
-import { CAREER_INTEREST_PILOTS } from "@/lib/career/explorationPilot";
 import { CAREER_DATASET_FAMILY_SLUGS } from "@/lib/career/datasetDirectory";
 import { localizedPath, normalizeDisplayLocale, type DisplayLocale } from "./locales";
 import { ACCOUNT_DISPLAY_PATHS } from "./accountDisplayRoutes";

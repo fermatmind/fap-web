@@ -38,7 +38,7 @@ export class GuestTokenRequestError extends Error {
 }
 
 function canUseStorage(): boolean {
-  return typeof window !== "undefined" && typeof window.localStorage !== "undefined";
+  return typeof window !== "undefined";
 }
 
 export function getFmToken(): string | null {
