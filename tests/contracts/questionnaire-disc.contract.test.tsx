@@ -117,7 +117,9 @@ describe("T001 DISC complete source questionnaire", () => {
       const sourceSavingFaq = quiz.faq.find(faq => faq.question.en === "Where are answers calculated, and can I save progress?")!;
       expect(html).not.toContain(sourceSavingFaq.answer[locale]);
       expect(String(meta.alternates?.canonical)).toBe(`https://fermatmind.com/${locale}/tests/disc-behavioral-style-test`);
-      expect(meta.description).toBe(locale === "zh" ? quiz.description.zh : getLocalizedLanding("en", "disc").seoDescription);
+      expect(meta.description).toBe(locale === "zh"
+        ? "约 5 分钟做完 24 道工作情境二选一，无需注册或填写邮箱。免费查看四方向计数和最高并列。"
+        : getLocalizedLanding("en", "disc").seoDescription);
       expect(renderToStaticMarkup(<MoreTests locale={locale} />)).not.toContain(`href="/${locale}/tests/disc-behavioral-style-test"`);
       for (const profile of quiz.profiles) {
         const path = questionnaireGuidePath(locale, "disc", profile.id);
