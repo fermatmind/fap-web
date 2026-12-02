@@ -1,4 +1,5 @@
 "use client";
+import { last } from "@/lib/browser/compat";
 import { useQuestionnaireDisplayCopy } from "./TraditionalQuestionnaireCopy";
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
@@ -80,7 +81,7 @@ function QuestionModule({ quiz, id, mode, locale, onComplete, onCancel }: {
   function next() {
     if (active.current?.phase !== "answer") return;
     const elapsed = checkClock(); if (elapsed === null) return;
-    if (!Object.hasOwn(answerRef.current, qs[position].id)) { setMessage(zh ? "请选择一个选项或明确留空。" : "Choose an option or explicitly leave this item unanswered."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answerRef.current, qs[position].id)) { setMessage(zh ? "请选择一个选项或明确留空。" : "Choose an option or explicitly leave this item unanswered."); return; }
     setMessage(""); if (position < 5) setPosition(position + 1); else finish("finished", elapsed);
   }
   const q = qs[position], sourceVisible = id === "memory" && stage === "study";
@@ -143,7 +144,7 @@ function ValidWrittenCoordinationClient({ quiz, locale }: { quiz: WrittenCoordin
   const archiveStage = selected ? "answer" : entryRecord || Object.keys(records).length ? "result" : undefined;
   const moduleIds = Object.keys(records) as QuestionPart[];
   const visibleModule = lastModule && (lastModule === "entry" ? entryRecord : records[lastModule])
-    ? lastModule : moduleIds.at(-1) ?? (entryRecord ? "entry" : null);
+    ? lastModule : last(moduleIds) ?? (entryRecord ? "entry" : null);
   const practice = visibleModule === "entry" && entryRecord
     ? { correct: entryRecord.exactFields, total: entryRecord.consideredFields }
     : visibleModule && visibleModule !== "entry" ? records[visibleModule] : undefined;

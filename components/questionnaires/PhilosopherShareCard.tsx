@@ -23,7 +23,7 @@ function drawText(ctx: CanvasRenderingContext2D, text: string, x: number, y: num
 
 /** Only names and reading themes leave the browser; no answers or counts enter a URL or image request. */
 export function PhilosopherShareCard({ ids, locale, publicGuide = false }: { ids: string[]; locale: Locale; publicGuide?: boolean }) {
-  const zh = locale === "zh", selected = ids.filter(id => Object.hasOwn(philosopherPresentations, id));
+  const zh = locale === "zh", selected = ids.filter(id => Object.prototype.hasOwnProperty.call(philosopherPresentations, id));
   const { displayText, traditional } = useQuestionnaireDisplayCopy();
   const displayLocale = traditional ? "zh-TW" : locale;
   const copy = traditionalPortraitCopy(traditional ? displayText : undefined);

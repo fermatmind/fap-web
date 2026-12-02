@@ -1,3 +1,4 @@
+import { randomUuid } from "@/lib/browser/compat";
 import { hasAnalyticsConsent } from "@/lib/consent/store";
 import { firstContentRouteSegment, shouldLoadBrowserAnalyticsScripts } from "@/lib/tracking/browserAnalyticsSuppression";
 import { getAnalyticsDeploymentEnvironment } from "@/lib/tracking/internalTraffic";
@@ -48,7 +49,7 @@ export function trackVibeCafePageView(): void {
         // Storage may be unavailable; keep an ephemeral identifier for this document.
       }
       if (!visitorId) {
-        visitorId = window.crypto.randomUUID();
+        visitorId = randomUuid();
         try {
           window.localStorage.setItem(VISITOR_STORAGE_KEY, visitorId);
         } catch {

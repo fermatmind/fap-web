@@ -10,7 +10,7 @@ const profiles: Readonly<Record<string, readonly string[]>> = {
 };
 
 export function hasTraditionalDirectional(slug: string) {
-  return Object.hasOwn(profiles, slug);
+  return Object.prototype.hasOwnProperty.call(profiles, slug);
 }
 
 export function traditionalDirectionalRoute(path: string) {

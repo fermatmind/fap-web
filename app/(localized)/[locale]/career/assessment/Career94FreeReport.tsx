@@ -1,5 +1,6 @@
 "use client";
 
+import { abortAfter } from "@/lib/browser/compat";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import Link from "next/link";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
@@ -43,7 +44,7 @@ export function Career94FreeReport({ locale, sample = false, overview = false, d
   const t = (zh: string, en: string) => locale === "zh" ? zh : en;
   useEffect(() => {
     const abort = new AbortController();
-    const signal = AbortSignal.any([abort.signal, AbortSignal.timeout(15000)]);
+    const signal = abortAfter(15000, abort.signal);
     if (!sample) return () => abort.abort();
     async function loadSample() {
       const response = await fetch(`${careerAssessmentEndpoint}/questions`, { signal, credentials: "omit", cache: "no-store" });

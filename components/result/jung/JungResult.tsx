@@ -23,7 +23,7 @@ type Projection = {
   stability?: string;
 };
 
-const own = (object: object, key: string) => Object.hasOwn(object, key);
+const own = (object: object, key: string) => Object.prototype.hasOwnProperty.call(object, key);
 
 export function JungResult({ scale, locale, displayLocale = locale, payload }: { scale: string; locale: "zh" | "en"; displayLocale?: DisplayLocale; payload: unknown }) {
   const [converter, setConverter] = useState<((text: string) => string) | null>(null);

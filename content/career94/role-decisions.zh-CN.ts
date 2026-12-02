@@ -16,7 +16,7 @@ export function getRoleReadingEvidence(job: Direction) {
 }
 
 export function getRoleProfileAngles(id: string): Readonly<Partial<Record<string, string>>> {
-  if (!Object.hasOwn(copy.profileAngles, id)) throw new Error(`Missing Career94 role map for ${id}`);
+  if (!Object.prototype.hasOwnProperty.call(copy.profileAngles, id)) throw new Error(`Missing Career94 role map for ${id}`);
   return copy.profileAngles[id as keyof typeof copy.profileAngles];
 }
 

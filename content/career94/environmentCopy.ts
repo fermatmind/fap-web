@@ -107,7 +107,7 @@ const profiles: Readonly<Record<Exclude<Career94ReportLocale, "zh">, Readonly<Pa
 };
 
 export function hasEnvironmentProfile(locale: Career94ReportLocale, id: string) {
-  return id !== "protected" && (locale === "zh" || Object.hasOwn(profiles[locale], id));
+  return id !== "protected" && (locale === "zh" || Object.prototype.hasOwnProperty.call(profiles[locale], id));
 }
 
 export function getLocalizedEnvironmentProfile(locale: Career94ReportLocale, id: string) {

@@ -1,5 +1,6 @@
 'use client';
 
+import { randomUuid } from "@/lib/browser/compat";
 import { useRef, useState } from 'react';
 import Link from 'next/link';
 import { hasAnalyticsConsent } from '@/lib/consent/store';
@@ -41,7 +42,7 @@ export function CareerCompareWorksheet({ traditional = false, locale = 'zh', emb
 
   function track(eventName: CareerToolEvent, outputFormat?: 'print') {
     if (!hasAnalyticsConsent()) return;
-    toolRunId.current ??= crypto.randomUUID();
+    toolRunId.current ??= randomUuid();
     trackCareerToolEvent(eventName, { locale, toolRunId: toolRunId.current, outputFormat });
   }
 

@@ -55,7 +55,7 @@ function displayMedia(value: unknown, translate: Translate): unknown {
 function displayItem(value: unknown, translate: Translate): unknown {
   if (!record(value)) return value;
   const translated = textFields(value, ["text", "text_zh", "title", "title_zh", "label", "label_zh", "prompt", "prompt_zh", "round_label", "alt", "alt_zh", "accessibility_label", "accessibility_label_zh"], translate);
-  if (Object.hasOwn(value, "image")) translated.image = displayMedia(value.image, translate);
+  if (Object.prototype.hasOwnProperty.call(value, "image")) translated.image = displayMedia(value.image, translate);
   if (record(value.stem)) translated.stem = displayItem(value.stem, translate);
   if (Array.isArray(value.options)) translated.options = value.options.map((option) => displayItem(option, translate));
   return translated;
@@ -215,7 +215,7 @@ export async function projectTraditionalShareDisplay<T>(payload: T, displayLocal
   };
   const result: TextRecord = { ...payload };
   for (const key of shareDisplayRoots) {
-    if (Object.hasOwn(payload, key)) result[key] = project(payload[key], key);
+    if (Object.prototype.hasOwnProperty.call(payload, key)) result[key] = project(payload[key], key);
   }
   return result as T;
 }
@@ -225,7 +225,7 @@ export function projectValidatedEqDisplay<T>(payload: T, translate: Translate): 
   if (!record(payload)) return payload;
   const result: TextRecord = { ...payload };
   for (const key of ["assets", "dimension_summary", "interpretation", "quality", "report_tags"] as const) {
-    if (Object.hasOwn(payload, key)) result[key] = reportDisplayValue(payload[key], key, translate, false, false, true);
+    if (Object.prototype.hasOwnProperty.call(payload, key)) result[key] = reportDisplayValue(payload[key], key, translate, false, false, true);
   }
   return result as T;
 }
@@ -234,14 +234,14 @@ export async function projectTraditionalResultDisplay<T>(payload: T, displayLoca
   if (displayLocale !== "zh-TW" || !record(payload)) return payload;
   // EQ and Big Five validate canonical reports with their source-bound reading copies.
   // Translate selected display fields only after the pair has been validated.
-  if (Object.hasOwn(payload, "eq60_reading_copy_v1") || Object.hasOwn(payload, "big5_reading_copy_v1")
+  if (Object.prototype.hasOwnProperty.call(payload, "eq60_reading_copy_v1") || Object.prototype.hasOwnProperty.call(payload, "big5_reading_copy_v1")
     || [payload, payload.report].some(candidate => record(candidate)
       && candidate.eq_report_mode === "self_report"
       && candidate.measurement_type === "self_report_trait_mixed_ei")) return payload;
   const translate = await loadTraditionalAssessmentText();
   const result: TextRecord = { ...payload };
   for (const key of coreReportDisplayRoots) {
-    if (Object.hasOwn(payload, key)) result[key] = reportDisplayValue(payload[key], key, translate, false, key === "mbti_pdf_content");
+    if (Object.prototype.hasOwnProperty.call(payload, key)) result[key] = reportDisplayValue(payload[key], key, translate, false, key === "mbti_pdf_content");
   }
   return result as T;
 }

@@ -1,4 +1,5 @@
 "use client";
+import { randomUuid } from "@/lib/browser/compat";
 import { useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { saveDiscAssessment } from "@/lib/api/v0_3";
@@ -16,7 +17,7 @@ export default function DiscAttemptClient({ locale, resume, onReady, projectedQu
   const display = useQuestionnaireDisplayCopy();
   useEffect(() => onReady(), [onReady]);
   return <BasicQuestionnaireClient onComplete={async answers => {
-    ref.current ??= crypto.randomUUID();
+    ref.current ??= randomUuid();
     const saved = await saveDiscAssessment(answers, (display.traditional ? "zh-TW" : locale), ref.current);
     router.push(`/${(display.traditional ? "zh-TW" : locale)}/result/${saved.attempt_id}`);
   }} quiz={projectedQuiz ? { ...projectedQuiz, profiles: quiz.profiles } : quiz} locale={locale} startOnEntry resumeOnEntry={resume} emitStartOnEntry={false} />;

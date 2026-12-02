@@ -6,9 +6,12 @@ import { LocaleProvider } from "@/components/i18n/LocaleContext";
 import { PublicContentError } from "@/components/states/PublicContentError";
 import { PublicContentLoading } from "@/components/states/PublicContentLoading";
 
-const captureError = vi.hoisted(() => vi.fn());
+const reportBrowserError = vi.hoisted(() => vi.fn());
 
-vi.mock("@/lib/observability/sentry", () => ({ captureError }));
+vi.mock("@/lib/observability/browserErrorReport", async (original) => ({
+  ...await original<typeof import("@/lib/observability/browserErrorReport")>(),
+  reportBrowserError,
+}));
 
 const read = (relativePath: string) =>
   fs.readFileSync(path.join(process.cwd(), relativePath), "utf8");
@@ -17,7 +20,8 @@ const families = ["articles", "topics", "career", "tests", "support", "research"
 
 describe("public content route boundaries", () => {
   beforeEach(() => {
-    captureError.mockReset();
+    reportBrowserError.mockReset();
+    window.history.replaceState(null, "", "/");
   });
 
   it("renders a localized accessible loading shell without editorial fallback", () => {
@@ -42,12 +46,8 @@ describe("public content route boundaries", () => {
     );
 
     expect(screen.getByRole("alert")).toHaveAttribute("data-public-content-error", "topics");
-    expect(captureError).toHaveBeenCalledWith(error, expect.objectContaining({
-      route: "public-content-boundary",
-      surface: "topics",
-      digest: "digest-1",
-    }));
-    const retryButton = screen.getByRole("button", { name: "Retry" });
+    expect(reportBrowserError).toHaveBeenCalledWith(error, "topics");
+    const retryButton = screen.getByRole("button", { name: "Reload" });
     fireEvent.click(retryButton);
     fireEvent.click(retryButton);
     expect(reset).toHaveBeenCalledTimes(2);
@@ -70,14 +70,24 @@ describe("public content route boundaries", () => {
       </LocaleProvider>
     );
 
-    const retryButton = screen.getByRole("button", { name: "Retry" });
+    const retryButton = screen.getByRole("button", { name: "Reload" });
     fireEvent.click(retryButton);
     fireEvent.click(retryButton);
 
     expect(retryAction).toHaveBeenCalledOnce();
     expect(reset).not.toHaveBeenCalled();
-    expect(screen.getByRole("button", { name: "Retrying…" })).toBeDisabled();
-    expect(screen.getByRole("button", { name: "Retrying…" })).toHaveAttribute("aria-busy", "true");
+    expect(screen.getByRole("button", { name: "Reloading…" })).toBeDisabled();
+    expect(screen.getByRole("button", { name: "Reloading…" })).toHaveAttribute("aria-busy", "true");
+  });
+
+  it("uses the route locale and reveals the exact URL locally if Clipboard is unavailable", async () => {
+    window.history.replaceState(null, "", "/zh-TW/tests?source=webview#start");
+    const error = new TypeError("Map.groupBy is not a function");
+    render(<PublicContentError error={error} reset={vi.fn()} surface="tests" />);
+    expect(screen.getByRole("heading", { name: "暫時無法載入此頁面" })).toBeVisible();
+    expect(screen.getByText("err: TypeError / groupBy")).toBeVisible();
+    fireEvent.click(screen.getByRole("button", { name: "複製目前連結" }));
+    expect(await screen.findByText(window.location.href)).toBeVisible();
   });
 
   it("makes Career errors start a new route request without frontend content fallback", () => {

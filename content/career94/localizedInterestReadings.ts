@@ -15,7 +15,7 @@ const profileContexts: Record<Exclude<Career94ReportLocale, "zh">, Contexts> = {
 const bandReadings = { zh: interestReadings, "zh-TW": traditionalBands, en: englishBands } as const;
 
 export function hasLocalizedInterestReadings(locale: Career94ReportLocale, id: string) {
-  return id !== "protected" && (locale === "zh" || Object.hasOwn(profileContexts[locale], id));
+  return id !== "protected" && (locale === "zh" || Object.prototype.hasOwnProperty.call(profileContexts[locale], id));
 }
 
 export function getLocalizedInterestReadings(locale: Career94ReportLocale, id: string) {

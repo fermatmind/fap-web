@@ -37,7 +37,7 @@ function ValidOrientationClient({ quiz, locale, readingProfiles }: { quiz: MiniO
   function next() {
     const checked = recordMiniOrientationQuestionnaire(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? (traditional ? "當前回答無法讀取，請清除後重新開始。" : "当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? (traditional ? "請選擇一個數字，或明確選擇不想回答。" : "请选择一个数字，或明确选择不想回答。") : "Choose a number, or explicitly prefer not to answer."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? (traditional ? "請選擇一個數字，或明確選擇不想回答。" : "请选择一个数字，或明确选择不想回答。") : "Choose a number, or explicitly prefer not to answer."); return; }
     setMessage("");
     if (position < 19) setPosition(position + 1);
     else if (checked.status === "complete") { setResult(checked); setStage("result"); }

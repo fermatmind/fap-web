@@ -149,7 +149,7 @@ describe("public api cache contract", () => {
     expect(source).not.toContain('cache: "no-store"');
     expect(fetchSource).not.toContain('toApiLocale(locale) === "zh-CN"');
     expect(fetchSource).toContain('cache: "no-store" as const');
-    expect(fetchSource).toContain('Object.hasOwn(raw, "career_page")');
+    expect(fetchSource).toContain('Object.prototype.hasOwnProperty.call(raw, "career_page")');
     expect(fetchSource).toContain("detailCacheOptions");
   });
 

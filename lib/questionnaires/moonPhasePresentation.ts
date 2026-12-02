@@ -12,7 +12,7 @@ export const moonPhasePresentations = {
   "waning-crescent": { name: { zh: "渐亏月牙", en: "Waning Crescent" }, conclusion: { zh: "留一个安静间隔，不急着接下一件事。", en: "Leave a quiet interval before the next activity." } },
 } as const;
 export type MoonPhaseId = keyof typeof moonPhasePresentations;
-export function moonPhasePresentation(id: string) { return Object.hasOwn(moonPhasePresentations, id) ? moonPhasePresentations[id as MoonPhaseId] : undefined; }
+export function moonPhasePresentation(id: string) { return Object.prototype.hasOwnProperty.call(moonPhasePresentations, id) ? moonPhasePresentations[id as MoonPhaseId] : undefined; }
 export function moonPhaseImage(id: string) { return `/images/moon-phases/${id}.svg`; }
 export const moonPhaseDiagramNote = {
   zh: "月相图采用北半球常见示意方向：渐盈右侧亮、渐亏左侧亮；实际天空中的朝向会随观察位置和时间变化。这里只作趣味意象，不表示出生或当日月相。",

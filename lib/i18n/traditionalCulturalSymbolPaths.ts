@@ -7,7 +7,7 @@ const profiles = {
 } as const;
 
 export function hasTraditionalCulturalSymbol(slug: string): boolean {
-  return Object.hasOwn(profiles, slug);
+  return Object.prototype.hasOwnProperty.call(profiles, slug);
 }
 
 export function traditionalCulturalSymbolRoute(path: string) {

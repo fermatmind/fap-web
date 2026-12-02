@@ -1,3 +1,4 @@
+import { last } from "@/lib/browser/compat";
 import type { Career94Candidate, Career94Occupation, Career94Recommendation, RiasecCode } from "@/content/career94/schema";
 import registry from "@/content/career94/archetypes-registry.json";
 import { RIASEC_DIMENSIONS, band, conditions, contextLabel, displayScore, hardLimits, interests, rankInterests, styles,
@@ -16,7 +17,7 @@ export function bindCareer94Catalog(
     const slug = row.canonical_slug;
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || seen.has(slug)) throw new Error(`Invalid or duplicate Career94 slug: ${slug}`);
     seen.add(slug);
-    const recommendation = Object.hasOwn(profiles, slug) ? profiles[slug] : undefined;
+    const recommendation = Object.prototype.hasOwnProperty.call(profiles, slug) ? profiles[slug] : undefined;
     if (recommendation && (
       !recommendation.basis.trim() || recommendation.activities.length < 1 || recommendation.activities.length > 3 ||
       new Set(recommendation.activities).size !== recommendation.activities.length ||
@@ -131,7 +132,7 @@ export function freeSelection(interest: ScoreMap<RiasecCode>, assets: CareerAsse
   return [first, second].filter((job): job is Career94Candidate => Boolean(job));
 }
 
-export const taskText = (text: string) => text.split("｜").at(-1)?.trim() ?? text;
+export const taskText = (text: string) => last(text.split("｜"))?.trim() ?? text;
 export const certifiedTasks = (job: Career94Candidate) => job.comparison_facets.tasks.filter(item => item.status === "已证实").map(item => taskText(item.text));
 export function jobTrial(job: Career94Candidate): Trial {
   if (job.card_depth === "deep") return { title: job.micro_trial.title, instruction: job.micro_trial.instruction, reflection: job.micro_trial.reflection_prompt };

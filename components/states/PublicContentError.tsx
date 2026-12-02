@@ -1,73 +1,52 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
+import Link from "next/link";
 import { useLocale } from "@/components/i18n/LocaleContext";
 import { Container } from "@/components/layout/Container";
-import { Button } from "@/components/ui/button";
-import { captureError } from "@/lib/observability/sentry";
+import { ErrorRecovery, recoveryCopy, useBoundaryReport, useErrorLocale, type BoundaryError } from "./ErrorRecovery";
+import type { DisplayLocale } from "@/lib/i18n/locales";
 
 export type PublicContentErrorProps = {
-  error: Error & { digest?: string };
+  error: BoundaryError;
   reset: () => void;
   surface: string;
   retryAction?: () => void;
+  fallbackLocale?: DisplayLocale;
+  backToTests?: boolean;
+  testId?: string;
 };
 
-export function PublicContentError({ error, reset, retryAction, surface }: PublicContentErrorProps) {
-  const locale = useLocale();
-  const retryStartedRef = useRef(false);
-  const [isRetrying, setIsRetrying] = useState(false);
-
-  useEffect(() => {
-    captureError(error, {
-      route: "public-content-boundary",
-      surface,
-      digest: error.digest,
-      stage: "public_content_render",
-    });
-  }, [error, surface]);
-
-  const copy = locale === "zh"
-    ? {
-        title: "暂时无法加载此页面",
-        body: "内容服务暂时没有完成响应。你可以重试当前页面。",
-        retry: "重试",
-        retrying: "正在重试…",
-      }
-    : {
-        title: "This page is temporarily unavailable",
-        body: "The content service did not complete this request. You can retry this page.",
-        retry: "Retry",
-        retrying: "Retrying…",
-      };
+export function PublicContentError({ error, reset, retryAction, surface, fallbackLocale, backToTests, testId }: PublicContentErrorProps) {
+  const providerLocale = useLocale();
+  const locale = useErrorLocale(fallbackLocale ?? providerLocale);
+  const copy = recoveryCopy[locale];
+  const retryStarted = useRef(false);
+  const [retrying, setRetrying] = useState(false);
+  useBoundaryReport(error, surface);
 
   const retry = () => {
     if (!retryAction) {
       reset();
       return;
     }
-
-    if (retryStartedRef.current) return;
-
-    retryStartedRef.current = true;
-    setIsRetrying(true);
+    if (retryStarted.current) return;
+    retryStarted.current = true;
+    setRetrying(true);
     retryAction();
   };
 
   return (
-    <Container as="main" className="min-h-[52vh] py-[var(--fm-section-y)]">
+    <Container as="main" className="min-h-[52vh] py-[var(--fm-section-y)]" data-testid={testId}>
       <div
         role="alert"
         data-public-content-error={surface}
         className="mx-auto max-w-2xl rounded-[var(--fm-radius-xl)] border border-[var(--fm-border)] bg-[var(--fm-surface)] p-[var(--fm-pad-card-x)] shadow-[var(--fm-shadow-sm)]"
       >
         <h1 className="m-0 text-2xl font-semibold text-[var(--fm-text)]">{copy.title}</h1>
-        <p className="mb-[var(--fm-gap-lg)] mt-[var(--fm-gap-sm)] text-sm leading-6 text-[var(--fm-text-muted)]">
-          {copy.body}
-        </p>
-        <Button type="button" onClick={retry} disabled={isRetrying} aria-busy={isRetrying}>
-          {isRetrying ? copy.retrying : copy.retry}
-        </Button>
+        <p className="my-4 text-sm leading-6 text-[var(--fm-text-muted)]">{copy.body}</p>
+        <ErrorRecovery error={error} locale={locale} retry={retry} retrying={retrying} />
+        {backToTests && <Link href={`/${locale}/tests`} className="mt-4 inline-block min-h-11 py-3 underline">{copy.back}</Link>}
       </div>
     </Container>
   );

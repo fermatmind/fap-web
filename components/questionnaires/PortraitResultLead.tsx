@@ -101,7 +101,7 @@ const editions: Record<string, Edition> = {
 };
 
 export function portraitResultLeadKind(slug: string): Treatment | undefined {
-  return Object.hasOwn(editions, slug) ? editions[slug].kind : undefined;
+  return Object.prototype.hasOwnProperty.call(editions, slug) ? editions[slug].kind : undefined;
 }
 
 function PetalMark() {

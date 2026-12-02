@@ -1,3 +1,4 @@
+import { abortAfter } from "@/lib/browser/compat";
 import { buildApiUrl } from "@/lib/api-base";
 
 const browserBase = "/friendship-browser";
@@ -9,7 +10,7 @@ async function request<T>(url: string, method: string, data?: unknown, preview =
   const response = await fetch(url, {
     method,
     cache: "no-store",
-    signal: AbortSignal.timeout(20_000),
+    signal: abortAfter(20_000),
     headers: {
       Accept: "application/json",
       ...(data !== undefined ? { "Content-Type": "application/json" } : {}),

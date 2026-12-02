@@ -1,3 +1,4 @@
+import { cloneJsonPayload, last } from "@/lib/browser/compat";
 import type { ReportResponse } from "@/lib/api/v0_3";
 import type { Locale } from "@/lib/i18n/locales";
 import type { EqV5ReportPayload } from "@/components/result/eq/types";
@@ -15,11 +16,11 @@ const stable = (value: unknown): string => JSON.stringify(value, (_key, child) =
 
 function remove(target: Row, path: Path) {
   const parent = at(target, path.slice(0, -1));
-  if (parent && typeof parent === "object") delete (parent as Row)[path.at(-1)!];
+  if (parent && typeof parent === "object") delete (parent as Row)[last(path)!];
 }
 
 function protectedPayload(payload: EqV5ReportPayload, locale: string): Row {
-  const result = structuredClone(payload) as Row;
+  const result = cloneJsonPayload(payload) as Row;
   result.scale_code = toScaleCodeV1(String(result.scale_code));
   for (const key of ["scale_code_legacy", "scale_code_v2", "scale_uid"]) delete result[key];
   for (const slot of EQ_READING_COPY_FIELDS) {
@@ -48,7 +49,7 @@ const MECHANISM_REFS: Path[] = [["interpretation", "primary_mechanism_ids"], ["i
 
 export function resolveEqReadingCopy(input: ReportResponse, original: EqV5ReportPayload, locale: Locale): EqV5ReportPayload | null {
   const envelope = record(input);
-  if (!envelope || !Object.hasOwn(envelope, "eq60_reading_copy_v1")) return original;
+  if (!envelope || !Object.prototype.hasOwnProperty.call(envelope, "eq60_reading_copy_v1")) return original;
   const view = record(envelope.eq60_reading_copy_v1), reading = record(view?.report);
   const expectedLocale = locale === "zh" ? "zh-CN" : "en";
   const originalAuthority = original._meta?.eq60_private_result_authority;

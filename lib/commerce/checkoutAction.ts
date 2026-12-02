@@ -1,3 +1,4 @@
+import { querySuffix } from "@/lib/browser/compat";
 import type { CheckoutRegion, CheckoutResponse, OrderLookupResponse, OrderStatusResponse } from "@/lib/api/v0_3";
 import {
   normalizeCommercePayValue,
@@ -154,7 +155,7 @@ export function buildOrderWaitPath(action: Extract<CheckoutAction, { kind: "orde
     params.set("payment_recovery_token", action.paymentRecoveryToken);
   }
 
-  return `${parsed.pathname}${params.size > 0 ? `?${params.toString()}` : ""}${parsed.hash}`;
+  return `${parsed.pathname}${querySuffix(params)}${parsed.hash}`;
 }
 
 export function regionFromLocale(locale: Locale): CheckoutRegion {

@@ -119,7 +119,7 @@ function normalizeDimensions(payload: EqV5ReportPayload): EqV5DimensionScore[] {
         // The composer summary omits raw_score; read it only from the same
         // canonical payload's matching score node, never another response.
         const score = item.code ? payload.scores?.dimensions?.[item.code] : undefined;
-        return normalizeDimensionScore({ ...item, raw_score: Object.hasOwn(item, "raw_score") ? item.raw_score : score?.raw_score }, item.code);
+        return normalizeDimensionScore({ ...item, raw_score: Object.prototype.hasOwnProperty.call(item, "raw_score") ? item.raw_score : score?.raw_score }, item.code);
       })
       .filter((item): item is EqV5DimensionScore => item !== null);
     if (summary.length > 0) return summary;
@@ -228,7 +228,7 @@ function requiredText(record: Record<string, unknown> | null, key: string): bool
  */
 function normalizeQualityConfidence(value: unknown): EqQualityConfidenceAsset {
   const asset = normalizeAssetObject<EqQualityConfidenceAsset>(value);
-  return Object.hasOwn(asset, "do_not_overread")
+  return Object.prototype.hasOwnProperty.call(asset, "do_not_overread")
     ? asset
     : { ...asset, do_not_overread: asset.what_to_hold_lightly };
 }

@@ -14,7 +14,7 @@ export function friendshipSourceLocale(locale: FriendshipDisplayLocale): Locale 
 
 export function friendshipCopy(locale: FriendshipDisplayLocale) {
   function translate(text: string): string {
-    return locale === "zh-TW" && Object.hasOwn(traditionalCopy, text) ? traditionalCopy[text] : text;
+    return locale === "zh-TW" && Object.prototype.hasOwnProperty.call(traditionalCopy, text) ? traditionalCopy[text] : text;
   }
 
   // A tagged template localizes its authored fragments while leaving participant
@@ -27,7 +27,7 @@ export function friendshipCopy(locale: FriendshipDisplayLocale) {
 
 export function friendshipQuestionText(question: { id: string } & Record<Locale, VisibleQuestion>, locale: FriendshipDisplayLocale): VisibleQuestion {
   if (locale !== "zh-TW") return question[locale];
-  const candidate = Object.hasOwn(traditionalQuestions, question.id) ? traditionalQuestions[question.id] : undefined;
+  const candidate = Object.prototype.hasOwnProperty.call(traditionalQuestions, question.id) ? traditionalQuestions[question.id] : undefined;
   const original = question.zh;
 
   // Existing challenges freeze their actual source. Match both option positions

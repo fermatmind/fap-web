@@ -11,7 +11,7 @@ type Target = "MBTI" | "BIG5_OCEAN" | "EQ_60" | "RIASEC";
 export const wave3aStoryScope = registration as Readonly<Record<string, { theme: Theme; target: Target; mechanism: StoryHonorMode }>>;
 
 export function wave3aStoryVariant(slug: string) {
-  return Object.hasOwn(wave3aStoryScope, slug) ? wave3aStoryScope[slug] : undefined;
+  return Object.prototype.hasOwnProperty.call(wave3aStoryScope, slug) ? wave3aStoryScope[slug] : undefined;
 }
 
 export function storyHonorRunnerUp(quiz: FunQuiz, result: ReturnType<typeof resolveFunQuiz>) {

@@ -36,7 +36,7 @@ export function scoreStressReflection4Questionnaire(input: unknown, answers: unk
   if (!isStressReflection4ConfigurationValid(input)) return { status: "unavailable", answered: 0 };
   if (!plain(answers) || Reflect.ownKeys(answers).some(k => typeof k !== "string")) return { status: "invalid", answered: 0 };
   const descriptors = Object.getOwnPropertyDescriptors(answers);
-  if (Object.values(descriptors).some(d => !Object.hasOwn(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
+  if (Object.values(descriptors).some(d => !Object.prototype.hasOwnProperty.call(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
   const questions = new Map(input.questions.map(q => [q.id, q]));
   let answered = 0;
   for (const [id, descriptor] of Object.entries(descriptors)) {

@@ -1,5 +1,6 @@
 "use client";
 
+import { abortAfter } from "@/lib/browser/compat";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -827,7 +828,7 @@ export default function OrdersClient({
         const response = await fetch(buildApiUrl(launchPath), {
           credentials: "omit", cache: "no-store", redirect: "error", referrerPolicy: "no-referrer",
           headers: { Accept: "application/json", "X-Payment-Recovery-Token": resumeToken },
-          signal: AbortSignal.timeout(15000),
+          signal: abortAfter(15000),
         });
         const redirect = response.ok ? normalizeCommercePaymentRedirectUrl((await response.json()).redirect_url, "alipay") : null;
         if (!redirect || !redirect.startsWith("https://")) throw new Error("Checkout unavailable");

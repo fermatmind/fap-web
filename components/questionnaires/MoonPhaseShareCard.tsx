@@ -28,7 +28,7 @@ export function MoonPhaseShareCard({ ids, locale, publicGuide = false }: { ids: 
   const { traditional, displayText } = useQuestionnaireDisplayCopy();
   const displayLocale = traditional ? "zh-TW" : locale;
   const copy = moonPhaseDisplayCopy(traditional ? displayText : undefined);
-  const zh = locale === "zh", selected = ids.filter((id): id is MoonPhaseId => Object.hasOwn(moonPhasePresentations, id));
+  const zh = locale === "zh", selected = ids.filter((id): id is MoonPhaseId => Object.prototype.hasOwnProperty.call(moonPhasePresentations, id));
   const [format, setFormat] = useState<Format>("landscape"), [preview, setPreview] = useState("");
   const [busy, setBusy] = useState(false), [message, setMessage] = useState(""), [manualLink, setManualLink] = useState("");
   const objectUrl = useRef("");

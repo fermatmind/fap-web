@@ -1,5 +1,6 @@
 "use client";
 
+import { abortAfter } from "@/lib/browser/compat";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { SavePaidReport } from "@/components/account/SavePaidReport";
@@ -53,7 +54,7 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
 
   useEffect(() => {
     const abort = new AbortController();
-    const signal = AbortSignal.any([abort.signal, AbortSignal.timeout(15000)]);
+    const signal = abortAfter(15000, abort.signal);
     void requestCareer94Result(`/${attemptId}`, undefined, signal)
       .then(async result => {
         if (result.attempt_id.toLowerCase() !== attemptId.toLowerCase()) throw new Error("RESULT_UNAVAILABLE");

@@ -130,6 +130,9 @@ jobs:
       - name: Audit locked runtime dependencies
         if: needs.classify.outputs.deploy == 'true' && (contains(needs.classify.outputs.classification, 'package.json') || contains(needs.classify.outputs.classification, 'pnpm-lock.yaml') || needs.classify.outputs.infrastructure == 'true')
         run: pnpm audit --prod --audit-level high
+      - name: Check client WebView API compatibility
+        if: needs.classify.outputs.application == 'true' || needs.classify.outputs.content == 'true' || needs.classify.outputs.infrastructure == 'true'
+        run: pnpm check:browser-apis
       - name: Lint changed application boundary
         if: needs.classify.outputs.application == 'true' || needs.classify.outputs.content == 'true'
         run: |

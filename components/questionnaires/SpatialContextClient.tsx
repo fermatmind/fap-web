@@ -30,7 +30,7 @@ export function SpatialContextClient({ quiz, locale, readingProfiles, scoringQui
     target?.focus({ preventScroll: true }); (stage === "answer" ? context.current : target)?.scrollIntoView({ block: "start" });
   }, [stage, position]);
   function next() {
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? copy("请选择一个类别或明确未计分。") : "Choose a category or explicitly leave this observation unscored."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? copy("请选择一个类别或明确未计分。") : "Choose a category or explicitly leave this observation unscored."); return; }
     setMessage(""); if (position < 3) { setPosition(position + 1); return; }
     const result = recordSpatialContext4(scoringQuiz, answers);
     if (result.status !== "complete") { clear(zh ? copy("记录无法核对，已清除。") : "The record could not be checked and was cleared."); return; }

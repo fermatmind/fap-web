@@ -54,7 +54,7 @@ const wave3bVariants: Readonly<Record<string, { theme: Theme; target: Target }>>
 };
 
 export function wave3bArchetypeVariant(slug: string) {
-  return Object.hasOwn(wave3bVariants, slug) ? wave3bVariants[slug] : undefined;
+  return Object.prototype.hasOwnProperty.call(wave3bVariants, slug) ? wave3bVariants[slug] : undefined;
 }
 
 export const archetypePosterSize = { width: 1080, height: 1440 } as const;

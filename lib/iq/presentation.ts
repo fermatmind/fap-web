@@ -80,7 +80,7 @@ export function buildIqResultPresentation({
   const blocked = sources.some((source) => source.status === "blocked_unscored"
     || source.technical_failure === true
     || source.bank_id === IQ_BETA_50_BANK_ID || source.form_code === IQ_BETA_50_BANK_ID);
-  const metric = (field: string) => sources.find((source) => Object.hasOwn(source, field))?.[field];
+  const metric = (field: string) => sources.find((source) => Object.prototype.hasOwnProperty.call(source, field))?.[field];
 
   const dimensionSources = [report?.dimensions, nestedReport?.dimensions,
     normed?.dimension_scores, scoreResult?.dimension_scores,
@@ -115,7 +115,7 @@ export function buildIqResultPresentation({
 
   // One atomic norm snapshot. Do not reinterpret legacy IQ/random-baseline fields,
   // mix report/result versions, or use a lower-priority snapshot after explicit null.
-  const normativeSource = sources.find((source) => Object.hasOwn(source, "normative_reasoning"));
+  const normativeSource = sources.find((source) => Object.prototype.hasOwnProperty.call(source, "normative_reasoning"));
   const normative = record(normativeSource?.normative_reasoning);
   const population = record(normative?.reference_population);
   const referencePopulation = text(population?.[locale === "zh" ? "label_zh" : "label_en"]);
@@ -128,7 +128,7 @@ export function buildIqResultPresentation({
 
   // The designed Beta is a separate atomic backend interpretation. Never
   // recreate it from legacy Beta/IQ fields or label its CDF as a population rank.
-  const betaSource = sources.find((source) => Object.hasOwn(source, "beta_reference"));
+  const betaSource = sources.find((source) => Object.prototype.hasOwnProperty.call(source, "beta_reference"));
   const beta = record(betaSource?.beta_reference);
   const betaScore = number(beta?.standard_score);
   const betaDisplay = count(beta?.display_score);

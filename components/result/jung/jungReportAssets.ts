@@ -46,7 +46,7 @@ export function readJungArchetypeScores(
       near_leaders: result.nearLeaders,
     };
     for (const [key, expected] of Object.entries(fields)) {
-      if (!Object.hasOwn(value, key)) continue;
+      if (!Object.prototype.hasOwnProperty.call(value, key)) continue;
       const actual = value[key];
       if (
         !Array.isArray(actual) ||
@@ -57,7 +57,7 @@ export function readJungArchetypeScores(
         return null;
     }
     if (
-      Object.hasOwn(value, "pattern") &&
+      Object.prototype.hasOwnProperty.call(value, "pattern") &&
       value.pattern !== (result.state === "flat" ? "flat" : "differentiated")
     )
       return null;

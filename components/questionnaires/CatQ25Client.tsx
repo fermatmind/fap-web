@@ -44,7 +44,7 @@ function ValidCatQ25Client({ quiz, locale, readingProfiles }: { quiz: CatQ25Ques
     if (submitted.current) return;
     const checked = scoreCatQ25(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? displayText("当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? displayText("请选择一个数字，或明确选择跳过此项。") : "Choose a number, or explicitly skip this statement."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? displayText("请选择一个数字，或明确选择跳过此项。") : "Choose a number, or explicitly skip this statement."); return; }
     setMessage("");
     if (position < 24) setPosition(position + 1);
     else if (checked.status === "complete") { submitted.current = true; revision.current++; setResult(checked.result); setStage("result"); recordComplete(); }

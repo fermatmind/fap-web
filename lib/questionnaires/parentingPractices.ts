@@ -43,7 +43,7 @@ export function scoreParentingPracticesQuestionnaire(quiz: Questionnaire, answer
   if (!isParentingPracticesConfigurationValid(quiz)) return { status: "unavailable", answered: 0 };
   if (!plain(answers) || Object.getOwnPropertySymbols(answers).length) return { status: "invalid", answered: 0 };
   const entries = Object.getOwnPropertyDescriptors(answers);
-  if (Object.values(entries).some(d => !Object.hasOwn(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
+  if (Object.values(entries).some(d => !Object.prototype.hasOwnProperty.call(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
   const parts: Record<string, FacetScore> = {
     "warm-response": { sum: 0, rated: 0, total: 6, mean: null },
     "clear-boundaries": { sum: 0, rated: 0, total: 6, mean: null },

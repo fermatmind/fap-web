@@ -25,7 +25,7 @@ const mappings: Record<string, { zh: string; en: string }> = {
   "kenpachi-zaraki": { zh: "自选一个有边界的小点，保留停止空间", en: "choosing one bounded point to work on, with room to stop" },
 };
 export function bleachDirectionNote(id: string, locale: "zh" | "en"): string | undefined {
-  return Object.hasOwn(mappings, id) ? mappings[id][locale] : undefined;
+  return Object.prototype.hasOwnProperty.call(mappings, id) ? mappings[id][locale] : undefined;
 }
 
 export const bleachExperienceFaq = [{

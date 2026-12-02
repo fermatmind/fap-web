@@ -20,11 +20,11 @@ for (const slug of wave2bMultidimensional) {
 for (const slug of Object.keys(scalars)) table.set(slug, { missing, ...rows[slug] });
 
 export function getWave2bHonorCopy(slug: string, id: string, locale: DisplayLocale): ArchetypeHonorCopy {
-  if (Object.hasOwn(practiceCopy, slug) && wave2bPracticeBands.some(band => band === id)) {
+  if (Object.prototype.hasOwnProperty.call(practiceCopy, slug) && wave2bPracticeBands.some(band => band === id)) {
     return getWave2bPracticeCopy(slug as keyof typeof practiceCopy, id as (typeof wave2bPracticeBands)[number], locale);
   }
   const entries = table.get(slug);
-  if (!entries || !Object.hasOwn(entries, id)) throw new Error(`Missing wave 2B honor copy: ${slug}/${id}/${locale}`);
+  if (!entries || !Object.prototype.hasOwnProperty.call(entries, id)) throw new Error(`Missing wave 2B honor copy: ${slug}/${id}/${locale}`);
   const [tags, soulVerdict] = entries[id][locale === "en" ? 2 : locale === "zh-TW" ? 1 : 0].split("|");
   const [first, second, third, extra] = tags.split("/");
   if (!first || !second || !third || extra !== undefined || !soulVerdict) {

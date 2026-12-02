@@ -2,6 +2,7 @@ import { buildApiUrl } from "@/lib/api-base";
 
 const FM_TOKEN_KEY = "fm_auth_token";
 const GUEST_TOKEN_TIMEOUT_MS = 10000;
+let inMemoryGuestToken: string | null = null;
 
 export type GuestTokenErrorReason =
   | "config"
@@ -53,10 +54,11 @@ export function getFmToken(): string | null {
     // Ignore storage errors.
   }
 
-  return null;
+  return inMemoryGuestToken;
 }
 
 export function setFmToken(token: string | null | undefined): void {
+  inMemoryGuestToken = null;
   if (!canUseStorage()) return;
 
   try {
@@ -73,6 +75,7 @@ export function setFmToken(token: string | null | undefined): void {
 }
 
 export function clearFmToken(): void {
+  inMemoryGuestToken = null;
   if (!canUseStorage()) return;
   try {
     window.localStorage.removeItem(FM_TOKEN_KEY);
@@ -222,5 +225,6 @@ export async function requestGuestToken({
   const currentToken = getFmToken();
   if (currentToken && currentToken !== previousToken) return currentToken;
   setFmToken(token);
+  if (typeof window !== "undefined" && !getFmToken()) inMemoryGuestToken = token;
   return token;
 }

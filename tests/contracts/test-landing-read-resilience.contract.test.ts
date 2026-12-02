@@ -341,9 +341,11 @@ describe("test landing error shell", () => {
     const errorShell = read("app/(localized)/[locale]/tests/[slug]/error.tsx");
     const normalPage = read("app/(localized)/[locale]/tests/[slug]/page.tsx");
 
-    expect(errorShell).toContain('data-testid="test-landing-error-shell"');
-    expect(errorShell).toContain("reset()");
-    expect(errorShell).toContain('href={`/${locale}/tests`}');
+    expect(errorShell).toContain('testId="test-landing-error-shell"');
+    expect(errorShell).toContain('surface="test-landing" backToTests');
+    const sharedError = read("components/states/PublicContentError.tsx");
+    expect(sharedError).toContain("reset()");
+    expect(sharedError).toContain('href={`/${locale}/tests`}');
     expect(errorShell).not.toMatch(/FAQ|questions_count|time_minutes|landing_surface_v1/);
     expect(normalPage).not.toContain('data-testid="test-landing-error-shell"');
   });

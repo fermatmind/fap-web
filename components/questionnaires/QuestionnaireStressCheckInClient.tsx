@@ -42,7 +42,7 @@ function ValidStressCheckInClient({ quiz, locale, resultProfile }: { quiz: Stres
   function next() {
     const checked = quiz.kind === "pss4" ? scorePss4Questionnaire(quiz, answers) : scoreStressReflection4Questionnaire(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? displayText("当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? displayText("请选择这段时间的常见程度；也可以退出，直接读指南。") : "Choose how often this occurred, or exit and read the guides."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? displayText("请选择这段时间的常见程度；也可以退出，直接读指南。") : "Choose how often this occurred, or exit and read the guides."); return; }
     setMessage("");
     if (position < 3) setPosition(position + 1);
     else if (checked.status === "complete") { revision.current += 1; setResult(checked); setStage("result"); recordComplete(); }

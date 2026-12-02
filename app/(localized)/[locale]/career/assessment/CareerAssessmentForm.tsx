@@ -1,5 +1,6 @@
 "use client";
 
+import { abortAfter, randomUuid } from "@/lib/browser/compat";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AdaptiveOptionGroup } from "@/components/quiz/immersive/AdaptiveOptionGroup";
@@ -170,7 +171,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
 
   async function submit() {
     if (submitInFlight.current || !form) return;
-    const firstMissing = form.items.findIndex(question => !Object.hasOwn(answers, question.id));
+    const firstMissing = form.items.findIndex(question => !Object.prototype.hasOwnProperty.call(answers, question.id));
     if (firstMissing !== -1) {
       moveTo(firstMissing, true);
       return;
@@ -184,7 +185,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
         method: "POST", credentials: "omit",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ form_version: form.form_version, answers, include_report: true, locale }),
-        signal: AbortSignal.timeout(15000),
+        signal: abortAfter(15000),
       });
       if (response.status === 429) {
         setSubmitError("rate");
@@ -206,7 +207,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
   if (viewModel) {
     return <div ref={reportRegion} tabIndex={-1}>
       <CareerAssessmentResult purchase={offers.length > 0 && <Career94SaveResult locale={locale} offers={offers} onSave={async market => {
-        submissionIds.current[market] ??= crypto.randomUUID();
+        submissionIds.current[market] ??= randomUuid();
         const saved = await requestCareer94Result("", {
           submission_id: submissionIds.current[market], market, form_version: form.form_version, answers, locale,
         });
@@ -245,7 +246,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
         current={index + 1} total={form.items.length} answered={completed} />}
       footerSlot={last ? <Button disabled={busy} onClick={() => void submit()}>
         {busy ? t("正在计分…", "Scoring…") : t("提交并查看报告", "Submit and view report")}
-      </Button> : Object.hasOwn(answers, item.id) ? <Button variant="outline" onClick={() => moveTo(index + 1)}>
+      </Button> : Object.prototype.hasOwnProperty.call(answers, item.id) ? <Button variant="outline" onClick={() => moveTo(index + 1)}>
         {t("下一题", "Next question")}
       </Button> : null}
     >

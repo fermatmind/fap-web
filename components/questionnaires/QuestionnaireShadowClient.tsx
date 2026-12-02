@@ -41,7 +41,7 @@ function ValidShadowClient({ quiz, locale, readingProfiles }: { quiz: MiniShadow
   function next() {
     const checked = scoreMiniShadowQuestionnaire(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? (traditional ? "當前回答無法讀取，請清除後重新開始。" : "当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? (traditional ? "請選擇這句話的符合程度；也可以退出，直接讀指南。" : "请选择这句话的符合程度；也可以退出，直接读指南。") : "Choose how well the statement fits, or exit and read the guides."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? (traditional ? "請選擇這句話的符合程度；也可以退出，直接讀指南。" : "请选择这句话的符合程度；也可以退出，直接读指南。") : "Choose how well the statement fits, or exit and read the guides."); return; }
     setMessage("");
     if (position < 19) setPosition(position + 1);
     else if (checked.status === "complete") { revision.current += 1; setResult(checked); setStage("result"); recordComplete(); }

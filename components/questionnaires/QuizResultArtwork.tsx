@@ -57,7 +57,7 @@ const animalContours: Record<string, string> = {
 
 export function hasQuizResultArtwork(slug: string) {
   return slug === "aura-color" || slug === "which-tarot-card-are-you" ||
-    slug === "spirit-animal" || Object.hasOwn(fieldGuides, slug);
+    slug === "spirit-animal" || Object.prototype.hasOwnProperty.call(fieldGuides, slug);
 }
 
 export function QuizResultArtwork({ slug, id }: { slug: string; id: string }) {

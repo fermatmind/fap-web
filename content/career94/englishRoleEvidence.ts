@@ -14,7 +14,7 @@ const questions: Readonly<Partial<Record<string, string>>> = referenceQuestions;
 const backstop: Readonly<Partial<Record<string, readonly string[]>>> = referenceBackstop;
 
 export function getEnglishRolePrimary(slug: string) {
-  if (!Object.hasOwn(byPrimary, slug)) return undefined;
+  if (!Object.prototype.hasOwnProperty.call(byPrimary, slug)) return undefined;
   const evidence = byPrimary[slug];
   const authored = getReportAuthoredRoleTrial("en", slug);
   const trial = authored?.trial ?? evidence?.trial;
@@ -35,7 +35,7 @@ export function getEnglishFallbackRequirement(job: Direction) {
 }
 
 function referenceReady(job: Direction) {
-  if (Object.hasOwn(roleMap.references, job.slug) && !questions[job.slug]) return false;
+  if (Object.prototype.hasOwnProperty.call(roleMap.references, job.slug) && !questions[job.slug]) return false;
   if (job.questions.some(question => question.trim()) && !questions[job.slug] &&
       job.questions.some((question, index) => question.trim() && !backstop[job.slug]?.[index])) return false;
   const entry = job.recommendation?.entry;
@@ -45,7 +45,7 @@ function referenceReady(job: Direction) {
 
 export function hasEnglishRoleChapter(report: DeepReportData) {
   const { primary, secondary } = readingRoles(report.directions);
-  return Object.hasOwn(byProfile, report.archetype.id) &&
+  return Object.prototype.hasOwnProperty.call(byProfile, report.archetype.id) &&
     primary.every(job => getEnglishRolePrimary(job.slug) !== undefined) &&
     secondary.every(referenceReady);
 }
@@ -67,7 +67,7 @@ const fieldsOfStudy: Readonly<Record<string, string>> = {
 
 export function getEnglishRoleCategory(category: string) {
   const [level, field] = category.split("·");
-  const name = Object.hasOwn(fieldsOfStudy, field) ? fieldsOfStudy[field] : undefined;
+  const name = Object.prototype.hasOwnProperty.call(fieldsOfStudy, field) ? fieldsOfStudy[field] : undefined;
   if (!name || (level !== "本科" && level !== "高职")) throw new Error(`Missing English Career94 category: ${category}`);
   return `${level === "本科" ? "Undergraduate" : "Higher vocational"}: ${name}`;
 }

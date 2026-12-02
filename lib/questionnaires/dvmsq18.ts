@@ -258,7 +258,7 @@ export function scoreDvmsq18(q: unknown, answers: unknown): { status: "unavailab
   if (!record(answers) || Reflect.ownKeys(answers).length !== Object.keys(answers).length) return { status: "invalid", answered: 0 };
   const entries = Object.entries(answers), gates = ["yes", "no", "unsure", "na"], choices = ["0", "1", "2", "3", "4", "na"];
   if (entries.some(([id, v]) => !q.questions.some(s => s.id === id) || typeof v !== "string" || !(id === "DV_S1" ? gates : choices).includes(v))) return { status: "invalid", answered: 0 };
-  if (!Object.hasOwn(answers, "DV_S1")) return entries.length ? { status: "invalid", answered: 0 } : { status: "incomplete", answered: 0 };
+  if (!Object.prototype.hasOwnProperty.call(answers, "DV_S1")) return entries.length ? { status: "invalid", answered: 0 } : { status: "incomplete", answered: 0 };
   const gate = answers.DV_S1 as Dvmsq18Gate;
   if (gate !== "yes") {
     if (entries.length !== 1) return { status: "invalid", answered: 0 };

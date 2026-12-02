@@ -62,9 +62,9 @@ function normalizeUtcTimestamp(value: unknown): string | null | undefined {
 export function normalizePublicReview(value: unknown): PublicReview {
   if (
     !isRecord(value) ||
-    !Object.hasOwn(value, "review_state") ||
-    !Object.hasOwn(value, "last_reviewed_at") ||
-    !Object.hasOwn(value, "reviewer") ||
+    !Object.prototype.hasOwnProperty.call(value, "review_state") ||
+    !Object.prototype.hasOwnProperty.call(value, "last_reviewed_at") ||
+    !Object.prototype.hasOwnProperty.call(value, "reviewer") ||
     value.reviewer !== null ||
     typeof value.review_state !== "string" ||
     !PUBLIC_REVIEW_STATE_SET.has(value.review_state)

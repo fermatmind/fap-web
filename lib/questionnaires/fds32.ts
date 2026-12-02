@@ -37,7 +37,7 @@ export function scoreFds32Questionnaire(quiz: unknown, answers: unknown): FacetR
   if (!isFds32ConfigurationValid(quiz)) return { status: "unavailable", answered: 0 };
   if (!plain(answers) || Object.getOwnPropertySymbols(answers).length) return { status: "invalid", answered: 0 };
   const descriptors = Object.getOwnPropertyDescriptors(answers);
-  if (Object.values(descriptors).some(d => !Object.hasOwn(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
+  if (Object.values(descriptors).some(d => !Object.prototype.hasOwnProperty.call(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
   const facets: Record<string, FacetScore> = Object.fromEntries(parts.map(([, id, total]) => [id, { sum: 0, rated: 0, total, mean: null }]));
   const questions = new Map(quiz.questions.map(q => [q.id, q]));
   let answered = 0;

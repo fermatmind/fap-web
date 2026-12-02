@@ -22,7 +22,7 @@ export function scoreSbti31(answers: unknown): Sbti31Result {
   const descriptors = Object.getOwnPropertyDescriptors(answers), choices: Record<string, string> = {};
   for (const [id, descriptor] of Object.entries(descriptors)) {
     const q = engine.SBTI_QUESTIONS.find(q => q.id === id);
-    if (!Object.hasOwn(descriptor, "value") || !descriptor.enumerable || !q || typeof descriptor.value !== "string"
+    if (!Object.prototype.hasOwnProperty.call(descriptor, "value") || !descriptor.enumerable || !q || typeof descriptor.value !== "string"
       || !q.options.some(o => o.id === descriptor.value)) return { status: "invalid", answered: Object.keys(choices).length };
     choices[id] = descriptor.value;
   }

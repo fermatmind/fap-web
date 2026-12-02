@@ -25,7 +25,7 @@ export function isCareer94ProfilePayload(value: unknown): value is CareerProfile
     matchesScoreAxis(axes.value, conditions.map(({ id }) => id)) &&
     contextKeys.every(key => {
       const answer = context[key];
-      return answer === null || (typeof answer === "string" && Object.hasOwn(contextOptions[key], answer));
+      return answer === null || (typeof answer === "string" && Object.prototype.hasOwnProperty.call(contextOptions[key], answer));
     }),
   );
 }

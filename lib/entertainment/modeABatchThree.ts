@@ -29,7 +29,7 @@ export const modeABatchThreeTargets = {
 } as const;
 
 export function isModeABatchThree(slug: string): slug is keyof typeof modeABatchThreeTargets {
-  return Object.hasOwn(modeABatchThreeTargets, slug);
+  return Object.prototype.hasOwnProperty.call(modeABatchThreeTargets, slug);
 }
 
 export const modeABatchThreeAssessments = {

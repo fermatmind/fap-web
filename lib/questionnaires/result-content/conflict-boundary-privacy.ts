@@ -17,7 +17,7 @@ const changes = {
 
 /** Current UI privacy facts; the frozen Mini manuscript and scoring input stay untouched. */
 export function correctConflictReadingPrivacy(profile: QuestionnaireProfile): QuestionnaireProfile {
-  if (!Object.hasOwn(changes, profile.id)) return profile;
+  if (!Object.prototype.hasOwnProperty.call(changes, profile.id)) return profile;
   const change = changes[profile.id as keyof typeof changes];
   let changed = false;
   const sections = profile.sections.map(section => section.id !== `${profile.id}-limits` ? section : {

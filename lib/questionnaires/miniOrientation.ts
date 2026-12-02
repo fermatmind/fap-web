@@ -32,7 +32,7 @@ export function recordMiniOrientationQuestionnaire(quiz: unknown, answers: unkno
   if (!isMiniOrientationConfigurationValid(quiz)) return { status: "unavailable", answered: 0 };
   if (!plain(answers) || Object.getOwnPropertySymbols(answers).length) return { status: "invalid", answered: 0 };
   const descriptors = Object.getOwnPropertyDescriptors(answers);
-  if (Object.values(descriptors).some(d => !Object.hasOwn(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
+  if (Object.values(descriptors).some(d => !Object.prototype.hasOwnProperty.call(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
   const records: Record<string, OrientationDistribution> = Object.fromEntries(domains.map(id => [id, { numeric: 0, uncertain: 0, skipped: 0, choices: { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, na: 0 } }]));
   const questions = new Map(quiz.questions.map((q, i) => [q.id, domains[Math.floor(i / 4)]]));
   let answered = 0, skipped = 0;

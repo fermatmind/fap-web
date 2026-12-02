@@ -1,3 +1,4 @@
+import { abortAfter } from "@/lib/browser/compat";
 import { readResultAccessTokenForAttempt } from "@/lib/result/resultAccessTokenHandoff";
 import { careerGuestHeaders } from "@/lib/commerce/guestOwnership";
 import { resolveApiBaseUrl } from "@/lib/api-base";
@@ -44,7 +45,7 @@ export async function requestCareer94Result(path: string, body?: object, signal?
       method: body ? "POST" : "GET",
       headers: { ...careerGuestHeaders(Boolean(body)), Authorization: `Bearer ${token}`, ...(resultToken ? { "X-Result-Access-Token": resultToken } : {}), ...(body ? { "Content-Type": "application/json" } : {}) },
       body: body ? JSON.stringify(body) : undefined,
-      signal: signal ?? AbortSignal.timeout(15000),
+      signal: signal ?? abortAfter(15000),
     });
     if (response.status === 401) throw new ApiError({ status: 401, errorCode: "UNAUTHORIZED", message: "ACCOUNT_REQUIRED" });
     if (response.status === 403) throw new Error("ACCOUNT_REQUIRED");

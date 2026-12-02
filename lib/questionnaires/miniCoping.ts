@@ -59,7 +59,7 @@ export function scoreMiniCopingQuestionnaire(quiz: unknown, answers: unknown): M
   if (!isMiniCopingConfigurationValid(quiz)) return { status: "unavailable", answered: 0 };
   if (!plain(answers) || Object.getOwnPropertySymbols(answers).length) return { status: "invalid", answered: 0 };
   const entries = Object.getOwnPropertyDescriptors(answers);
-  if (Object.values(entries).some(d => !Object.hasOwn(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
+  if (Object.values(entries).some(d => !Object.prototype.hasOwnProperty.call(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
   const questions = new Map(quiz.questions.map(q => [q.id, q]));
   const counts: Record<string, number> = Object.fromEntries(quiz.directions.map(d => [d.id, 0]));
   let answered = 0;

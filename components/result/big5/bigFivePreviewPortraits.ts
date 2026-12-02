@@ -59,5 +59,5 @@ export type BigFivePreviewFocus = keyof typeof bigFivePreviewPortraits;
 
 export function resolveBigFivePreviewFocus(value: unknown): BigFivePreviewFocus {
   const key = typeof value === "string" ? value.toUpperCase() : "";
-  return Object.hasOwn(bigFivePreviewPortraits, key) ? key as BigFivePreviewFocus : "overview";
+  return Object.prototype.hasOwnProperty.call(bigFivePreviewPortraits, key) ? key as BigFivePreviewFocus : "overview";
 }

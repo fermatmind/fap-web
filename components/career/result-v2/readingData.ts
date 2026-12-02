@@ -11,7 +11,7 @@ const microProfiles: Readonly<Partial<Record<string, Career94MicroProfile>>> = p
 const figuresById = new Map((people.entries as Career94Figure[]).map(person => [person.id, person]));
 
 export function readingHistory(archetypeId: string): HistoryCase {
-  if (!Object.hasOwn(historyProfiles, archetypeId)) {
+  if (!Object.prototype.hasOwnProperty.call(historyProfiles, archetypeId)) {
     throw new Error(`Missing Career94 history profile: ${archetypeId}`);
   }
   const { person, trial } = historyProfiles[archetypeId as keyof typeof historyProfiles];

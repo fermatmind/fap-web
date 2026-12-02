@@ -8,7 +8,7 @@ const traitsSocialProfiles = {
 } as const;
 
 export function hasTraditionalTraitsSocial(slug: string): boolean {
-  return Object.hasOwn(traitsSocialProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(traitsSocialProfiles, slug);
 }
 
 const valuesOrientationsProfiles = {
@@ -21,7 +21,7 @@ const valuesOrientationsProfiles = {
 } as const;
 
 export function hasTraditionalValuesOrientations(slug: string): boolean {
-  return Object.hasOwn(valuesOrientationsProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(valuesOrientationsProfiles, slug);
 }
 
 const stressCopingProfiles = {
@@ -34,7 +34,7 @@ const stressCopingProfiles = {
 } as const;
 
 export function hasTraditionalStressCoping(slug: string): boolean {
-  return Object.hasOwn(stressCopingProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(stressCopingProfiles, slug);
 }
 
 const sensoryExecutiveProfiles = {
@@ -47,7 +47,7 @@ const sensoryExecutiveProfiles = {
 } as const;
 
 export function hasTraditionalSensoryExecutive(slug: string): boolean {
-  return Object.hasOwn(sensoryExecutiveProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(sensoryExecutiveProfiles, slug);
 }
 
 const selfEvaluationProfiles = {
@@ -59,7 +59,7 @@ const selfEvaluationProfiles = {
 } as const;
 
 export function hasTraditionalSelfEvaluation(slug: string): boolean {
-  return Object.hasOwn(selfEvaluationProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(selfEvaluationProfiles, slug);
 }
 
 const officeToolProfiles = {
@@ -71,7 +71,7 @@ const officeToolProfiles = {
 } as const;
 
 export function hasTraditionalOfficeTool(slug: string): boolean {
-  return Object.hasOwn(officeToolProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(officeToolProfiles, slug);
 }
 
 const relationshipSixProfiles = {
@@ -84,7 +84,7 @@ const relationshipSixProfiles = {
 } as const;
 
 export function hasTraditionalRelationshipSix(slug: string): boolean {
-  return Object.hasOwn(relationshipSixProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(relationshipSixProfiles, slug);
 }
 
 const workReasoningProfiles = {
@@ -99,7 +99,7 @@ const workReasoningProfiles = {
 } as const;
 
 export function hasTraditionalWorkReasoning(slug: string): boolean {
-  return Object.hasOwn(workReasoningProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(workReasoningProfiles, slug);
 }
 
 const privateReflectionProfiles = {
@@ -114,7 +114,7 @@ const privateReflectionProfiles = {
 } as const;
 
 export function hasTraditionalPrivateReflection(slug: string): boolean {
-  return Object.hasOwn(privateReflectionProfiles, slug);
+  return Object.prototype.hasOwnProperty.call(privateReflectionProfiles, slug);
 }
 
 const profiles = {
@@ -200,7 +200,7 @@ export function traditionalLikertRoute(path: string) {
   const match = /^\/tests\/explore\/([a-z0-9-]+)(?:\/(take)|\/results\/([a-z0-9-]+))?$/u.exec(path);
   if (!match) return null;
   const [, slug, take, profile] = match;
-  if (!Object.hasOwn(profiles, slug)) return null;
+  if (!Object.prototype.hasOwnProperty.call(profiles, slug)) return null;
   const supported: readonly string[] = profiles[slug as keyof typeof profiles];
   if (profile && !supported.includes(profile)) return null;
   return { slug, take: Boolean(take), profile };

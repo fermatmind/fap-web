@@ -1,5 +1,6 @@
 "use client";
 
+import { randomUuid } from "@/lib/browser/compat";
 import { isMbtiCanonicalLandingPath } from "@/lib/mbti/entryTracking";
 
 import { hasAnalyticsConsent } from "@/lib/consent/store";
@@ -410,7 +411,7 @@ export async function trackClientEvent({
 
   try {
     const envelope = {
-      requestId: crypto.randomUUID(),
+      requestId: randomUuid(),
       eventName: ingestEventName,
       payload: isMbtiLandingClick ? filterTrackingPayload(ingestEventName, rawPayload) : filteredPayload,
       anonymousId,

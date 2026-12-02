@@ -12,7 +12,7 @@ type Reading = {
 const archiveLandingCopy: Readonly<Record<string, Record<DisplayLocale, Reading>>> = entries;
 
 export function getArchiveLandingCopy(slug: string, locale: DisplayLocale) {
-  return Object.hasOwn(archiveLandingCopy, slug) ? archiveLandingCopy[slug][locale] : undefined;
+  return Object.prototype.hasOwnProperty.call(archiveLandingCopy, slug) ? archiveLandingCopy[slug][locale] : undefined;
 }
 
 export function ArchiveLandingLead({ slug, locale, original, className }: { slug: string; locale: DisplayLocale; original: string; className: string }) {

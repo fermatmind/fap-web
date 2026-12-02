@@ -45,7 +45,7 @@ function ValidSynes15Client({ quiz, locale, readingProfiles, displayQuiz }: { qu
     if (submitted.current) return;
     const checked = scoreSynes15(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? displayText("当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, shown.questions[position].id)) { setMessage(zh ? displayText("请选择一种回答，包括不确定或无机会／不愿回答。") : "Choose a response, including unsure or no opportunity / prefer not to answer."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, shown.questions[position].id)) { setMessage(zh ? displayText("请选择一种回答，包括不确定或无机会／不愿回答。") : "Choose a response, including unsure or no opportunity / prefer not to answer."); return; }
     setMessage("");
     if (position < 14) setPosition(position + 1);
     else if (checked.status === "complete") { submitted.current = true; revision.current++; setResult(checked.result); setStage("result"); recordComplete(); }

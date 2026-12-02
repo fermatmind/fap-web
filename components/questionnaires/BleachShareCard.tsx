@@ -24,7 +24,7 @@ function drawText(ctx: CanvasRenderingContext2D, text: string, x: number, y: num
 
 /** Only names and reading themes leave the browser; no answers or counts enter a URL or image request. */
 export function BleachShareCard({ ids, locale, publicGuide = false }: { ids: string[]; locale: Locale; publicGuide?: boolean }) {
-  const zh = locale === "zh", selected = ids.filter((id): id is BleachId => Object.hasOwn(bleachPresentations, id));
+  const zh = locale === "zh", selected = ids.filter((id): id is BleachId => Object.prototype.hasOwnProperty.call(bleachPresentations, id));
   const { displayText, traditional } = useQuestionnaireDisplayCopy();
   const displayLocale = traditional ? "zh-TW" : locale;
   const copy = traditionalPortraitCopy(traditional ? displayText : undefined);

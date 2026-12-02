@@ -41,7 +41,7 @@ function ValidMattering10Client({ quiz, locale, readingProfiles }: { quiz: Matte
   function next() {
     const checked = scoreMattering10(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? displayText("当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? displayText("请选择符合你的程度；也可以退出，直接读指南。") : "Choose how much this applies, or exit and read the guides."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? displayText("请选择符合你的程度；也可以退出，直接读指南。") : "Choose how much this applies, or exit and read the guides."); return; }
     setMessage("");
     if (position < 9) setPosition(position + 1);
     else if (checked.status === "complete") { revision.current += 1; setResult(checked); setStage("result"); recordComplete(); }

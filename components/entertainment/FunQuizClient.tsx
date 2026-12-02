@@ -107,7 +107,7 @@ export function FunQuizClient({ quiz, locale, compactLanding = false, landingIns
     const choice = question.options.find(option => option.id === answers[id])!;
     return { number: index + 1, prompt: question.prompt[locale], label: choice.label[locale], points: choice.points };
   }) : [];
-  const resultTheme = Object.hasOwn(storyResultThemes, quiz.slug) ? storyResultThemes[quiz.slug][zh ? 0 : 1] : quiz.title[locale];
+  const resultTheme = Object.prototype.hasOwnProperty.call(storyResultThemes, quiz.slug) ? storyResultThemes[quiz.slug][zh ? 0 : 1] : quiz.title[locale];
   const sceneLabel = storyResultSceneLabels[quiz.slug]?.[locale] ?? (zh ? displayText("比如这样的时刻") : "What this could look like");
   const emit = (event: string) => { if (event === "start_test" || event === "complete_test") recordEntertainmentActivity(quiz.slug, quiz.version, locale, event === "start_test" ? "start" : "complete"); trackEvent(event, { slug: quiz.slug, locale, entry_surface: "entertainment", scale_code: "ENTERTAINMENT", test_type: "entertainment", page_type: "entertainment", form_code: `fun_${quiz.slug}_v1` }); };
 

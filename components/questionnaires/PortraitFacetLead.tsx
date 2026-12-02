@@ -35,7 +35,7 @@ export function PortraitFacetLead({ quiz, result, locale, anchorPrefix }: {
   anchorPrefix: string;
 }) {
   const { displayText } = useQuestionnaireDisplayCopy();
-  const lead = Object.hasOwn(leads, quiz.slug) ? leads[quiz.slug] : undefined;
+  const lead = Object.prototype.hasOwnProperty.call(leads, quiz.slug) ? leads[quiz.slug] : undefined;
   if (!lead) return null;
   const zh = locale === "zh";
   const entries = quiz.profiles.flatMap(profile => {

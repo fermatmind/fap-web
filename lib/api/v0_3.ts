@@ -1,3 +1,4 @@
+import { abortAfter, querySuffix } from "@/lib/browser/compat";
 import { careerGuestHeaders } from "@/lib/commerce/guestOwnership";
 import { readOwnershipProofs, saveOwnershipProof } from "@/lib/account/storage";
 import { getFmToken } from "@/lib/auth/fmToken";
@@ -3167,7 +3168,7 @@ export async function startAttempt({
         ...(meta ? { meta } : {}),
         ...(attribution ?? {}),
       },
-      anonHeader(resolvedAnonId, careerGuestHeaders(["RIASEC", "MBTI", "BIG5_OCEAN", "ENNEAGRAM", "EQ_60", "IQ_RAVEN", "IQ_INTELLIGENCE_QUOTIENT", "JUNG_ARCHETYPES", "JUNG_COGNITIVE_FUNCTIONS"].includes(toScaleCodeV1(resolvedScaleCode))))
+      anonHeader(resolvedAnonId, careerGuestHeaders(["RIASEC", "MBTI", "BIG5_OCEAN", "ENNEAGRAM", "EQ_60", "IQ_RAVEN", "IQ_INTELLIGENCE_QUOTIENT", "JUNG_ARCHETYPES", "JUNG_COGNITIVE_FUNCTIONS"].includes(toScaleCodeV1(resolvedScaleCode)), true))
     )
   );
 
@@ -3243,7 +3244,7 @@ export async function fetchAttemptQuestions({
 
   const response = await apiClient.get<AttemptQuestionDeliveryResponse>(
     `/v0.3/attempts/${encodeURIComponent(attemptId)}/questions?${query.toString()}`,
-    anonHeader(resolvedAnonId)
+    anonHeader(resolvedAnonId, careerGuestHeaders(false, true))
   );
 
   assertApiOk(response, "Failed to load attempt question.");
@@ -3321,7 +3322,7 @@ export async function submitAttempt({
         : {}),
       ...(attribution ?? {}),
     },
-    anonHeader(resolvedAnonId)
+    anonHeader(resolvedAnonId, careerGuestHeaders(false, true))
   );
 
   return assertApiOk(response, "Submit failed.");
@@ -3347,9 +3348,9 @@ export async function fetchAttemptResult({
   if (locale) params.set("locale", locale);
   const normalizedAccessToken = normalizeResultAccessToken(accessToken);
   const response = await apiClient.get<ResultResponse>(
-    `/v0.3/attempts/${attemptId}/result${params.size > 0 ? `?${params.toString()}` : ""}`,
+    `/v0.3/attempts/${attemptId}/result${querySuffix(params)}`,
     {
-      ...explicitAnonHeader(resolvedAnonId, resultAccessTokenHeader(normalizedAccessToken)),
+      ...explicitAnonHeader(resolvedAnonId, { ...careerGuestHeaders(false, true), ...resultAccessTokenHeader(normalizedAccessToken) }),
       ...(skipAuth ? { skipAuth: true } : {}),
     }
   );
@@ -3383,7 +3384,7 @@ export async function fetchAttemptSubmission({
   const resolvedAnonId = resolveAnonId(anonId);
   const response = await apiClient.get<AttemptSubmissionResponse>(
     `/v0.3/attempts/${attemptId}/submission`,
-    anonHeader(resolvedAnonId)
+    anonHeader(resolvedAnonId, careerGuestHeaders(false, true))
   );
 
   return assertApiOk(response, "Failed to load submission.");
@@ -3411,11 +3412,11 @@ export async function getAttemptReport({
   if (refresh) params.set("refresh", "1");
   if (locale) params.set("locale", locale);
   const normalizedAccessToken = normalizeResultAccessToken(accessToken);
-  const suffix = params.size > 0 ? `?${params.toString()}` : "";
+  const suffix = querySuffix(params);
   const response = await apiClient.get<ReportResponse>(
     `/v0.3/attempts/${attemptId}/report${suffix}`,
     {
-      ...explicitAnonHeader(resolvedAnonId, resultAccessTokenHeader(normalizedAccessToken)),
+      ...explicitAnonHeader(resolvedAnonId, { ...careerGuestHeaders(false, true), ...resultAccessTokenHeader(normalizedAccessToken) }),
       ...(skipAuth ? { skipAuth: true } : {}),
     }
   );
@@ -3552,7 +3553,7 @@ export async function fetchAttemptReportAccess({
   if (locale) params.set("locale", locale);
   const normalizedAccessToken = normalizeResultAccessToken(accessToken);
   const response = await apiClient.get<AttemptReportAccessResponse>(
-    `/v0.3/attempts/${attemptId}/report-access${params.size > 0 ? `?${params.toString()}` : ""}`,
+    `/v0.3/attempts/${attemptId}/report-access${querySuffix(params)}`,
     {
       ...explicitAnonHeader(resolvedAnonId, resultAccessTokenHeader(normalizedAccessToken)),
       ...(skipAuth ? { skipAuth: true } : {}),
@@ -3585,7 +3586,7 @@ export async function fetchEqAgentContext({
   if (intent) params.set("intent", intent);
   const normalizedAccessToken = normalizeResultAccessToken(accessToken);
   const response = await apiClient.get<EqAgentContextPayload>(
-    `/v0.3/attempts/${attemptId}/eq/agent-context${params.size > 0 ? `?${params.toString()}` : ""}`,
+    `/v0.3/attempts/${attemptId}/eq/agent-context${querySuffix(params)}`,
     {
       ...explicitAnonHeader(resolvedAnonId, resultAccessTokenHeader(normalizedAccessToken)),
       ...(skipAuth ? { skipAuth: true } : {}),
@@ -3650,7 +3651,7 @@ export async function fetchAttemptInviteUnlockProgress({
   const params = new URLSearchParams();
   if (locale) params.set("locale", locale);
   const response = await apiClient.get<AttemptInviteUnlockProgressResponse>(
-    `/v0.3/attempts/${attemptId}/invite-unlocks${params.size > 0 ? `?${params.toString()}` : ""}`,
+    `/v0.3/attempts/${attemptId}/invite-unlocks${querySuffix(params)}`,
     {
       ...anonHeader(resolvedAnonId),
       ...(skipAuth ? { skipAuth: true } : {}),
@@ -3677,7 +3678,7 @@ export async function createAttemptInviteUnlock({
   const params = new URLSearchParams();
   if (locale) params.set("locale", locale);
   const response = await apiClient.post<AttemptInviteUnlockProgressResponse>(
-    `/v0.3/attempts/${attemptId}/invite-unlocks${params.size > 0 ? `?${params.toString()}` : ""}`,
+    `/v0.3/attempts/${attemptId}/invite-unlocks${querySuffix(params)}`,
     {},
     {
       ...anonHeader(resolvedAnonId),
@@ -3700,7 +3701,7 @@ export function getAttemptReportPdfUrl({
   const query = new URLSearchParams();
   if (inline) query.set("inline", "1");
   if (displayLocale) query.set("display_locale", displayLocale);
-  return buildApiUrl(`/v0.3/attempts/${attemptId}/report.pdf${query.size ? `?${query}` : ""}`);
+  return buildApiUrl(`/v0.3/attempts/${attemptId}/report.pdf${querySuffix(query)}`);
 }
 
 export function getAttemptResultPagePdfUrl({
@@ -3715,7 +3716,7 @@ export function getAttemptResultPagePdfUrl({
   const query = new URLSearchParams();
   if (inline) query.set("inline", "1");
   if (displayLocale) query.set("display_locale", displayLocale);
-  return buildApiUrl(`/v0.3/attempts/${attemptId}/result-page.pdf${query.size ? `?${query}` : ""}`);
+  return buildApiUrl(`/v0.3/attempts/${attemptId}/result-page.pdf${querySuffix(query)}`);
 }
 
 export async function fetchAttemptReportPdf({
@@ -3789,7 +3790,7 @@ export async function fetchAttemptReportPdfWithMeta({
     method: "GET",
     headers,
     cache: "no-store",
-    signal: AbortSignal.timeout(90_000),
+    signal: abortAfter(90_000),
   });
 
   if (!response.ok || response.headers.get("content-type")?.toLowerCase().split(";")[0].trim() !== "application/pdf") {
@@ -3836,7 +3837,7 @@ export async function fetchAttemptResultPagePdfWithMeta({
     method: "GET",
     headers,
     cache: "no-store",
-    signal: AbortSignal.timeout(90_000),
+    signal: abortAfter(90_000),
   });
 
   if (!response.ok || response.headers.get("content-type")?.toLowerCase().split(";")[0].trim() !== "application/pdf") {
@@ -3965,7 +3966,7 @@ export async function getOrderStatus({
   if (locale) {
     params.set("locale", locale);
   }
-  const path = `/v0.3/orders/${orderNo}${params.size > 0 ? `?${params.toString()}` : ""}`;
+  const path = `/v0.3/orders/${orderNo}${querySuffix(params)}`;
   const response = await apiClient.get<OrderStatusResponse>(
     path,
     anonHeader(
@@ -4006,7 +4007,7 @@ export async function recoverAlipayReturnContext({
     params.set(key, normalized);
   }
 
-  const path = `/v0.3/orders/${orderNo}/recover/alipay-return${params.size > 0 ? `?${params.toString()}` : ""}`;
+  const path = `/v0.3/orders/${orderNo}/recover/alipay-return${querySuffix(params)}`;
   const response = await apiClient.get<OrderReturnRecoveryResponse>(path, anonHeader(resolvedAnonId));
 
   return assertApiOk(response, "Failed to recover the payment return context.");
@@ -4038,7 +4039,7 @@ export async function getMyAttempts({
 
   const resolvedAnonId = resolveAnonId(anonId);
   const response = await apiClient.get<MeAttemptsResponse>(
-    `/v0.3/me/attempts${query.size > 0 ? `?${query.toString()}` : ""}`,
+    `/v0.3/me/attempts${querySuffix(query)}`,
     { ...anonHeader(resolvedAnonId), ...(cache ? { cache } : {}) }
   );
 
@@ -4553,5 +4554,5 @@ export async function saveDiscAssessment(answers: Record<string, string>, locale
   await ensureFmTokenReady({ anonId, locale });
   return runWithGuestTokenRetry({ anonId, locale, runner: () => apiClient.post<ResultResponse & { attempt_id: string }>("/v0.3/disc-assessment/results", {
     answers, client_ref: clientRef, locale: locale === "zh" ? "zh-CN" : locale,
-  }, anonHeader(anonId, careerGuestHeaders(true))) });
+  }, anonHeader(anonId, careerGuestHeaders(true, true))) });
 }

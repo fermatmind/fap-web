@@ -86,7 +86,7 @@ function ValidCritical30Client({ quiz, locale, readingProfiles, explanationCopy 
   }
   function next() {
     const elapsed = checkClock(); if (elapsed === null) return;
-    if (!Object.hasOwn(answerRef.current, quiz.questions[index].id)) { setMessage(zh ? "请选择给定选项，或明确选择留空。" : "Choose an offered option, or explicitly leave this question unanswered."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answerRef.current, quiz.questions[index].id)) { setMessage(zh ? "请选择给定选项，或明确选择留空。" : "Choose an offered option, or explicitly leave this question unanswered."); return; }
     setMessage(""); if (index < 29) setIndex(index + 1); else finish("finished", elapsed);
   }
   const partIndex = Math.floor(index / 6), current = quiz.critical30.sections[partIndex], question = quiz.questions[index];

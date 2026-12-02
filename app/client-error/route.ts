@@ -58,7 +58,7 @@ export async function POST(request: Request) {
       sameOrigin ? origin : `${local ? "http" : "https"}://${host}`,
     );
     if (!report) return respond(400);
-    logError("[client-error] global_boundary", report);
+    logError(`[client-error] ${JSON.stringify(report)}`);
     return respond(204);
   } catch {
     return respond(400);

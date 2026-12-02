@@ -1,3 +1,4 @@
+import { nativeRandomUuid } from "@/lib/browser/compat";
 import { readBrowserCookies, readBrowserStorage, writeBrowserCookie, writeBrowserStorage } from "@/lib/browser/storage";
 
 const ANON_ID_KEY = "fap_anonymous_id_v1";
@@ -29,11 +30,7 @@ const generateAnonymousId = () => {
     return "";
   }
 
-  if (typeof cryptoSource.randomUUID === "function") {
-    return cryptoSource.randomUUID();
-  }
-
-  return buildFallbackId(cryptoSource);
+  return nativeRandomUuid(cryptoSource) ?? buildFallbackId(cryptoSource);
 };
 
 function readLocalStorage(): string | null {

@@ -40,7 +40,7 @@ function ValidCopingClient({ quiz, locale, readingProfiles }: { quiz: MiniCoping
   function next() {
     const checked = scoreMiniCopingQuestionnaire(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? (traditional ? "當前回答無法讀取，請清除後重新開始。" : "当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? (traditional ? "請選擇更接近當前的一項；也可以退出，直接讀指南。" : "请选择更接近当前的一项；也可以退出，直接读指南。") : "Choose the closer approach, or exit and read the guides."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? (traditional ? "請選擇更接近當前的一項；也可以退出，直接讀指南。" : "请选择更接近当前的一项；也可以退出，直接读指南。") : "Choose the closer approach, or exit and read the guides."); return; }
     setMessage("");
     if (position < 23) setPosition(position + 1);
     else if (checked.status === "complete") { revision.current += 1; setResult(checked); setStage("result"); recordComplete(); }

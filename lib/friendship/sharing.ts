@@ -1,3 +1,4 @@
+import { last } from "@/lib/browser/compat";
 import { friendshipCopy, type FriendshipDisplayLocale } from "@/lib/friendship/traditional";
 import { FRIENDSHIP_ID } from "./routes";
 import type { Result } from "./core";
@@ -9,7 +10,7 @@ export function publicInvitation(raw: string): string | null {
     const localPreview = process.env.NODE_ENV === "development" && typeof window !== "undefined" && url.origin === window.location.origin && ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname);
     const owned = ["https://fermatmind.com", "https://staging.fermatmind.com"].includes(url.origin);
     if ((!owned && !localPreview) || url.username || url.password || url.search || url.hash || !/^\/(en|zh|zh-TW)\/share\/friendship\/[a-z0-9-]+$/.test(url.pathname)) return null;
-    if (url.pathname.startsWith("/zh-TW/") && !FRIENDSHIP_ID.test(url.pathname.split("/").at(-1) ?? "")) return null;
+    if (url.pathname.startsWith("/zh-TW/") && !FRIENDSHIP_ID.test(last(url.pathname.split("/")) ?? "")) return null;
     return url.href;
   } catch { return null; }
 }

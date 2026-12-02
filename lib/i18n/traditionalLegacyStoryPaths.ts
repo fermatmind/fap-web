@@ -10,11 +10,11 @@ const results: Readonly<Record<string, readonly string[]>> = members;
 const bespokeResults: Readonly<Record<string, readonly string[]>> = bespokeMembers;
 
 export function hasTraditionalLegacyStory(slug: string): boolean {
-  return Object.hasOwn(results, slug);
+  return Object.prototype.hasOwnProperty.call(results, slug);
 }
 
 export function hasTraditionalBespokeStory(slug: string): boolean {
-  return Object.hasOwn(bespokeResults, slug);
+  return Object.prototype.hasOwnProperty.call(bespokeResults, slug);
 }
 
 export function traditionalLegacyStoryPath(path: string): boolean {

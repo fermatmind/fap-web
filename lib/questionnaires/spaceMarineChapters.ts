@@ -13,7 +13,7 @@ export const chapterHobbyLenses = {
 
 export type ChapterId = keyof typeof chapterHobbyLenses;
 export function chapterHobbyLens(id: string) {
-  return Object.hasOwn(chapterHobbyLenses, id) ? chapterHobbyLenses[id as ChapterId] : undefined;
+  return Object.prototype.hasOwnProperty.call(chapterHobbyLenses, id) ? chapterHobbyLenses[id as ChapterId] : undefined;
 }
 export function chapterShareCardPath(locale: DisplayLocale, id: string, version: string) {
   return `/og/fun/space-marine-chapter?locale=${locale}&portrait=${encodeURIComponent(id)}&v=${encodeURIComponent(version)}-studio`;

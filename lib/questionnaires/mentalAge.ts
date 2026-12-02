@@ -25,7 +25,7 @@ export function scoreMentalAgeQuestionnaire(q: unknown, answers: unknown): Menta
   if (!isMentalAgeConfigurationValid(q)) return {status:"unavailable",answered:0};
   if (!plain(answers) || Object.getOwnPropertySymbols(answers).length) return {status:"invalid",answered:0};
   const ds=Object.getOwnPropertyDescriptors(answers);
-  if(Object.values(ds).some(d=>!Object.hasOwn(d,"value")||!d.enumerable)) return {status:"invalid",answered:0};
+  if(Object.values(ds).some(d=>!Object.prototype.hasOwnProperty.call(d,"value")||!d.enumerable)) return {status:"invalid",answered:0};
   const points:Record<string,number>={}; let sum=0,answered=0;
   for(const [id,d] of Object.entries(ds)) {
     const o=typeof d.value === "string" ? q.questions.find(q=>q.id===id)?.options.find(o=>o.id===d.value) : undefined;

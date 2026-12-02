@@ -5,6 +5,6 @@ type PortraitCopy = { portrait: string; tension_note: string; core_objects?: str
 
 export function getArchetypeCopy(id: string): LegacyCopy & PortraitCopy {
   const entry = copy.entries[id as keyof typeof copy.entries];
-  if (!Object.hasOwn(copy.entries, id)) throw new Error(`Missing Career94 portrait copy: ${id}`);
+  if (!Object.prototype.hasOwnProperty.call(copy.entries, id)) throw new Error(`Missing Career94 portrait copy: ${id}`);
   return entry;
 }

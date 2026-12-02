@@ -317,6 +317,6 @@ export const missingInterest = {
 } as const;
 
 export function getInterestProfileContexts(id: string): Readonly<Record<RiasecCode, string>> {
-  if (!Object.hasOwn(profileContexts, id)) throw new Error(`Missing Career94 interest profile contexts: ${id}`);
+  if (!Object.prototype.hasOwnProperty.call(profileContexts, id)) throw new Error(`Missing Career94 interest profile contexts: ${id}`);
   return profileContexts[id as keyof typeof profileContexts];
 }

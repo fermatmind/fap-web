@@ -1,3 +1,4 @@
+import { querySuffix } from "@/lib/browser/compat";
 type CommercePayType = "qr" | "html" | "redirect" | null | undefined;
 
 const FIRST_PARTY_HOSTS = new Set([
@@ -226,7 +227,7 @@ export function normalizeCommerceWaitPath(value: unknown): string | null {
     params.set("payment_recovery_token", paymentRecoveryToken);
   }
 
-  return `/pay/wait${params.size > 0 ? `?${params.toString()}` : ""}`;
+  return `/pay/wait${querySuffix(params)}`;
 }
 
 export function normalizeCommerceReportPath(value: unknown): string | null {

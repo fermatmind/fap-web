@@ -6,9 +6,11 @@
   "engines": {
     "node": ">=24 <25"
   },
+  "browserslist": ["chrome >= 100", "edge >= 100", "firefox >= 102", "safari >= 15.4", "ios_saf >= 15.4"],
   "scripts": {
     "preinstall": "node ./scripts/check-runtime.mjs",
     "predev": "node ./scripts/check-cms-api-health.mjs",
+    "check:browser-apis": "node scripts/testing/check-browser-apis.mjs",
     "check:runtime": "node ./scripts/check-runtime.mjs",
     "check:cms-api": "node ./scripts/check-cms-api-health.mjs",
     "verify:riasec-launch": "node ./scripts/verify-riasec-frontend-launch.mjs",

@@ -65,14 +65,14 @@ export const englishChoiceQuestions = {
 
 export function hasChoiceProfile(locale: ChoiceLocale, id: string) {
   if (id === "protected") return false;
-  if (locale === "en") return Object.hasOwn(english, id) && getConversationFocus(locale, id) !== undefined;
-  return locale === "zh" || Object.hasOwn(traditional, id);
+  if (locale === "en") return Object.prototype.hasOwnProperty.call(english, id) && getConversationFocus(locale, id) !== undefined;
+  return locale === "zh" || Object.prototype.hasOwnProperty.call(traditional, id);
 }
 
 export function getLocalizedChoiceProfile(locale: ChoiceLocale, id: string): ReturnType<typeof getChoiceProfile> {
   if (locale === "zh") return getChoiceProfile(id);
-  if (locale === "zh-TW" && Object.hasOwn(traditional, id)) return traditional[id as keyof typeof traditional];
-  if (locale === "en" && Object.hasOwn(english, id)) {
+  if (locale === "zh-TW" && Object.prototype.hasOwnProperty.call(traditional, id)) return traditional[id as keyof typeof traditional];
+  if (locale === "en" && Object.prototype.hasOwnProperty.call(english, id)) {
     const focus = getConversationFocus(locale, id);
     if (focus) return { question: focus.compareQuestion, ...english[id as keyof typeof english] };
   }

@@ -1,5 +1,6 @@
 'use client';
 
+import { randomUuid } from "@/lib/browser/compat";
 import { personalityCareerHref } from "@/lib/mbti/personalityCareerHref";
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
@@ -97,7 +98,7 @@ export function CareerCompare({ locale, displayLocale = locale, initialSlots, em
   }, []);
 
   useEffect(() => {
-    if (!tracking.current) tracking.current = { id: crypto.randomUUID(), entered: false, succeeded: false };
+    if (!tracking.current) tracking.current = { id: randomUuid(), entered: false, succeeded: false };
     const emit = () => {
       const run = tracking.current;
       if (!run || !hasAnalyticsConsent()) return;

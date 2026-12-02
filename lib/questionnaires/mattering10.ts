@@ -33,9 +33,9 @@ export function scoreMattering10(q: unknown, answers: unknown): Mattering10Resul
   if (!isMattering10ConfigurationValid(q)) return { status: "unavailable", answered: 0 };
   if (!record(answers) || Reflect.ownKeys(answers).some(k => typeof k !== "string")) return { status: "invalid", answered: 0 };
   const entries = Object.getOwnPropertyDescriptors(answers), ids = new Set(q.questions.map(p => p.id));
-  if (Object.entries(entries).some(([id, d]) => !ids.has(id) || !Object.hasOwn(d, "value") || !d.enumerable || typeof d.value !== "string" || !/^[1-4]$/.test(d.value))) return { status: "invalid", answered: 0 };
+  if (Object.entries(entries).some(([id, d]) => !ids.has(id) || !Object.prototype.hasOwnProperty.call(d, "value") || !d.enumerable || typeof d.value !== "string" || !/^[1-4]$/.test(d.value))) return { status: "invalid", answered: 0 };
   const scales = (["GMS", "AMS"] as const).map((id, i) => {
-    const contributions = q.questions.slice(i * 5, i * 5 + 5).filter(p => Object.hasOwn(entries, p.id)).map(p => ({ id: p.id, value: Number(entries[p.id].value) }));
+    const contributions = q.questions.slice(i * 5, i * 5 + 5).filter(p => Object.prototype.hasOwnProperty.call(entries, p.id)).map(p => ({ id: p.id, value: Number(entries[p.id].value) }));
     return { id, answered: contributions.length, total: contributions.length === 5 ? contributions.reduce((sum, p) => sum + p.value, 0) : null, contributions };
   });
   const answered = Object.keys(entries).length;

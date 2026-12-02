@@ -265,6 +265,6 @@ export const career94Insights: readonly Career94Insight[] = [
 
 
 export function getProfileInsights(id: string) {
-  if (!Object.hasOwn(profileCards, id)) throw new Error(`Missing Career94 insight profile: ${id}`);
+  if (!Object.prototype.hasOwnProperty.call(profileCards, id)) throw new Error(`Missing Career94 insight profile: ${id}`);
   return profileCards[id as keyof typeof profileCards];
 }

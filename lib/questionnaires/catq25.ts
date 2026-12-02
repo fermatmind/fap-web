@@ -210,7 +210,7 @@ export function scoreCatQ25(q: unknown, answers: unknown): { status: "unavailabl
   if (!isCatQ25ConfigurationValid(q)) return { status: "unavailable", answered: 0 };
   if (!record(answers) || Reflect.ownKeys(answers).length !== Object.keys(answers).length) return { status: "invalid", answered: 0 };
   const entries = Object.entries(answers);
-  if (entries.some(([id, v]) => !Object.hasOwn(answers, id) || !sourceItems.some(s => s.id === id) || typeof v !== "string" || !["1", "2", "3", "4", "5", "6", "7", "na"].includes(v))) return { status: "invalid", answered: 0 };
+  if (entries.some(([id, v]) => !Object.prototype.hasOwnProperty.call(answers, id) || !sourceItems.some(s => s.id === id) || typeof v !== "string" || !["1", "2", "3", "4", "5", "6", "7", "na"].includes(v))) return { status: "invalid", answered: 0 };
   if (entries.length !== 25) return { status: "incomplete", answered: entries.length };
   const read = (numbers: readonly number[]): CatQ25Readout => {
     let numericCount = 0, sum = 0;

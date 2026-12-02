@@ -63,5 +63,5 @@ export const wave3cScope = {
 } satisfies Record<string, Wave3cVariant>;
 
 export function wave3cVariant(slug: string): Wave3cVariant | undefined {
-  return Object.hasOwn(wave3cScope, slug) ? wave3cScope[slug as keyof typeof wave3cScope] : undefined;
+  return Object.prototype.hasOwnProperty.call(wave3cScope, slug) ? wave3cScope[slug as keyof typeof wave3cScope] : undefined;
 }

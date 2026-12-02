@@ -1,5 +1,6 @@
 "use client";
 
+import { last } from "@/lib/browser/compat";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { CuratedCareer } from "@/lib/career/curatedPoolSchema";
@@ -63,7 +64,7 @@ function RankedCareers({ top, more, mode }: {
     const checked = selected.includes(career.slug);
     const task = career.card_depth === "deep"
       ? career.free_task_card.typical_daily_task
-      : (career.comparison_facets.tasks.find(item => item.status === "已证实")?.text.split("｜").at(-1));
+      : (last(career.comparison_facets.tasks.find(item => item.status === "已证实")?.text.split("｜")));
     return <li className={styles.card} key={career.slug} data-scene={career.scene_cluster} data-tier={career.exposure_tier}>
       <div className={styles.cardHeading}>
         <h4><CareerLink career={career}>{career.display_name_zh}</CareerLink></h4>
@@ -97,7 +98,7 @@ function RankedCareers({ top, more, mode }: {
       {trialCareer && <RiasecTrialRecord key={trialCareer.slug} locale="zh"
         activities={trialCareer.card_depth === "deep"
           ? [trialCareer.micro_trial.instruction]
-          : trialCareer.comparison_facets.tasks.filter(item => item.status === "已证实").map(item => item.text.split("｜").at(-1) ?? item.text)}
+          : trialCareer.comparison_facets.tasks.filter(item => item.status === "已证实").map(item => last(item.text.split("｜")) ?? item.text)}
         careerName={trialCareer.display_name_zh} />}
     </>}
   </>;

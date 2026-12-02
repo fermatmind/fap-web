@@ -51,7 +51,7 @@ function ValidClient({ quiz, locale, displayQuiz }: { quiz: Sbti31Questionnaire;
   const deep = resolveMbtiFormMeta("mbti_144"), quick = resolveMbtiFormMeta("mbti_93");
   function next() {
     if (stage !== "answer" || submitted.current) return;
-    if (!Object.hasOwn(answers, question.id)) { setMessage(zh ? displayText("请先选择一项。") : "Choose one option first."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, question.id)) { setMessage(zh ? displayText("请先选择一项。") : "Choose one option first."); return; }
     const checked = scoreSbti31(answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? displayText("回答无法读取，请清除后重做。") : "These answers cannot be read. Clear and start again."); return; }
     setMessage("");

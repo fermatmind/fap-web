@@ -1,5 +1,6 @@
 "use client";
 
+import { last } from "@/lib/browser/compat";
 import Link from "next/link";
 import { useState, useSyncExternalStore, type ReactNode } from "react";
 import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
@@ -27,7 +28,7 @@ export function GlobalHistoryReveal({ id, locale, axisNames, profile, canonical,
   const [sharing, setSharing] = useState<"idle" | "copied" | "manual">("idle");
   const differences = vector?.map((score, index) => ({ index, gap: Math.abs(score - profile[index]) }))
     .sort((a, b) => a.gap - b.gap || a.index - b.index);
-  const furthest = differences?.at(-1);
+  const furthest = last(differences);
   const distance = differences ? Math.sqrt(differences.reduce((sum, row) => sum + row.gap ** 2, 0)) : 0;
   const similarity = Math.round(100 * (1 - distance / (6 * Math.sqrt(profile.length))));
   const shareTitle = `${poster.name} · ${poster.title}`;

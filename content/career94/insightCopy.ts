@@ -15,7 +15,7 @@ export const insightChapterTitle = {
 } as const;
 
 export function hasLocalizedInsightProfile(locale: Career94ReportLocale, id: string) {
-  return locale === "zh" || Object.hasOwn(localizedProfiles[locale], id);
+  return locale === "zh" || Object.prototype.hasOwnProperty.call(localizedProfiles[locale], id);
 }
 
 export function getLocalizedProfileInsights(locale: Career94ReportLocale, id: string): readonly InsightCopy[] {

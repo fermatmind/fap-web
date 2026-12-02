@@ -1,3 +1,4 @@
+import { cloneJsonPayload } from "@/lib/browser/compat";
 import type { ReportResponse } from "@/lib/api/v0_3";
 import type { Locale } from "@/lib/i18n/locales";
 import { parseEnneagramPrivateResultAuthority, resolveEnneagramPrivateResultAuthority } from "./privateResultAuthority";
@@ -11,7 +12,7 @@ const hash = (value: unknown) => typeof value === "string" && /^[a-f0-9]{64}$/.t
 
 /** Remove only copy surfaces; all measurement, provenance, access and structural facts remain comparable. */
 function protectedReport(input: Row): Row {
-  const value = structuredClone(input);
+  const value = cloneJsonPayload(input);
   const protectActions = (actions: unknown) => {
     for (const item of Array.isArray(actions) ? actions : []) {
       const action = record(item);
@@ -63,7 +64,7 @@ export function resolveEnneagramReadingReport(input: ReportResponse, locale: Loc
   const envelope = record(input);
   const meta = record(input.report?._meta);
   const original = record(input.enneagram_report_v2) ?? record(meta?.enneagram_report_v2);
-  if (!envelope || !Object.hasOwn(envelope, "enneagram_reading_copy_v1")) return original;
+  if (!envelope || !Object.prototype.hasOwnProperty.call(envelope, "enneagram_reading_copy_v1")) return original;
   const view = record(envelope.enneagram_reading_copy_v1), reading = record(view?.report_v2);
   const authority = resolveEnneagramPrivateResultAuthority(input, locale);
   const originalAuthority = parseEnneagramPrivateResultAuthority(view?.original_authority, locale);

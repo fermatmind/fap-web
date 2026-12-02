@@ -50,7 +50,7 @@ export function scoreMiniHabitQuestionnaire(quiz: unknown, answers: unknown): Fa
   if (!isMiniHabitConfigurationValid(quiz)) return { status: "unavailable", answered: 0 };
   if (!plain(answers) || Object.getOwnPropertySymbols(answers).length) return { status: "invalid", answered: 0 };
   const entries = Object.getOwnPropertyDescriptors(answers);
-  if (Object.values(entries).some(d => !Object.hasOwn(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
+  if (Object.values(entries).some(d => !Object.prototype.hasOwnProperty.call(d, "value") || !d.enumerable)) return { status: "invalid", answered: 0 };
   const facets: Record<string, FacetScore> = Object.fromEntries(directions.map(id => [id, { sum: 0, rated: 0, total: 4, mean: null }]));
   const questions = new Map(quiz.questions.map((q, i) => [q.id, directions[Math.floor(i / 4)]]));
   let answered = 0;

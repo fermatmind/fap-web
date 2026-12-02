@@ -42,7 +42,7 @@ function ValidFourAxesClient({ quiz, locale, readingProfiles }: { quiz: FourAxes
   function next() {
     const checked = scoreFourAxesQuestionnaire(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? displayText("当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? displayText("请选择这句话的符合程度；也可以退出，直接读指南。") : "Choose how well the statement fits, or exit and read the guides."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? displayText("请选择这句话的符合程度；也可以退出，直接读指南。") : "Choose how well the statement fits, or exit and read the guides."); return; }
     setMessage("");
     if (position < 59) setPosition(position + 1);
     else if (checked.status === "complete") { revision.current += 1; setResult(checked); setStage("result"); recordComplete(); }

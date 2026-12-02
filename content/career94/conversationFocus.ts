@@ -9,10 +9,10 @@ import type { Career94ReportLocale } from "./report-copy";
 export function getConversationFocus(locale: Career94ReportLocale, id: string): ConversationFocus | undefined {
   if (id === "protected") return undefined;
   if (locale === "en") {
-    return Object.hasOwn(english, id) ? english[id as keyof typeof english] : undefined;
+    return Object.prototype.hasOwnProperty.call(english, id) ? english[id as keyof typeof english] : undefined;
   }
   if (locale === "zh-TW") {
-    if (!Object.hasOwn(traditionalPlan.entries, id) || !Object.hasOwn(traditionalChoices, id)) return undefined;
+    if (!Object.prototype.hasOwnProperty.call(traditionalPlan.entries, id) || !Object.prototype.hasOwnProperty.call(traditionalChoices, id)) return undefined;
     const { action, artifact } = traditionalPlan.entries[id as keyof typeof traditionalPlan.entries];
     return { action, artifact, compareQuestion: traditionalChoices[id as keyof typeof traditionalChoices].question };
   }

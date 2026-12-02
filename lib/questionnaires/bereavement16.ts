@@ -76,7 +76,7 @@ export function isBereavement16ConfigurationValid(quiz: Questionnaire): boolean 
   const timing = quiz.bereavementTimeContext;
   if (!object(timing) || timing.id !== "BRV_CONTEXT_TIME" || timing.optional !== true || timing.default !== "withheld"
     || !text(timing.question) || !text(timing.boundary) || !Array.isArray(timing.options) || timing.options.length !== 5
-    || !Array.from(timing.options).every((o, i) => object(o) && o.id === bereavementTimeChoices[i].id && !Object.hasOwn(o, "score")
+    || !Array.from(timing.options).every((o, i) => object(o) && o.id === bereavementTimeChoices[i].id && !Object.prototype.hasOwnProperty.call(o, "score")
       && text(o.label) && o.label.en === bereavementTimeChoices[i].label.en && o.label.zh === bereavementTimeChoices[i].label.zh)) return false;
   if (!Array.from(quiz.directions).every((d, i) => object(d) && d.id === bereavementThemes[i]
     && d.itemCount === bereavementItemCounts[i] && d.comparisons === undefined && text(d.title))) return false;

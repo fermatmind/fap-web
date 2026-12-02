@@ -7,12 +7,12 @@ const profiles = {
 } as const;
 
 export function hasTraditionalMixedQuestionnaire(slug: string): boolean {
-  return slug === "food-disgust" || Object.hasOwn(profiles, slug);
+  return slug === "food-disgust" || Object.prototype.hasOwnProperty.call(profiles, slug);
 }
 
 export function traditionalMixedQuestionnaireRoute(path: string) {
   const match = /^\/tests\/explore\/([a-z0-9-]+)(?:\/(take)|\/results\/([a-z0-9-]+))?$/.exec(path);
-  if (!match || !Object.hasOwn(profiles, match[1])) return null;
+  if (!match || !Object.prototype.hasOwnProperty.call(profiles, match[1])) return null;
   const [, slug, take, profile] = match;
   const allowed: readonly string[] = profiles[slug as keyof typeof profiles];
   if (profile && !allowed.includes(profile)) return null;

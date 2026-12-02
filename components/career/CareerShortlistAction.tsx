@@ -1,5 +1,7 @@
 "use client";
 
+import { randomUuid } from "@/lib/browser/compat";
+import { readBrowserStorage, writeBrowserStorage } from "@/lib/browser/storage";
 import { useEffect, useMemo, useState } from "react";
 import { fetchCareerShortlistState } from "@/lib/career/api/fetchCareerShortlistState";
 import { submitCareerShortlistAdd } from "@/lib/career/api/submitCareerShortlistAdd";
@@ -25,17 +27,13 @@ function resolveVisitorKey(): string {
     return "";
   }
 
-  const existing = window.localStorage.getItem(VISITOR_KEY_STORAGE);
-  if (existing && existing.trim()) {
-    return existing;
-  }
+  const existing = readBrowserStorage("localStorage", VISITOR_KEY_STORAGE);
+  if (existing?.trim()) return existing;
 
-  const generated =
-    typeof window.crypto !== "undefined" && typeof window.crypto.randomUUID === "function"
-      ? window.crypto.randomUUID()
-      : `visitor-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
-
-  window.localStorage.setItem(VISITOR_KEY_STORAGE, generated);
+  const generated = typeof window.crypto?.getRandomValues === "function"
+    ? randomUuid()
+    : `visitor-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
+  writeBrowserStorage("localStorage", VISITOR_KEY_STORAGE, generated);
   return generated;
 }
 

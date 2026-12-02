@@ -11,6 +11,6 @@ export const bleachPresentations = {
   "kenpachi-zaraki": { accent: "#786021", name: { zh: "更木剑八", en: "Kenpachi Zaraki" }, conclusion: { zh: "给自己一个能随时停的小挑战", en: "Choose a challenge you can pause" }, reason: { zh: "你更常选择自定一个低风险小挑战，并保留调整难度与停止的余地。", en: "You more often chose a small low-stakes challenge, with room to adjust the difficulty or stop." } },
 } as const;
 export type BleachId = keyof typeof bleachPresentations;
-export function bleachPresentation(id: string) { return Object.hasOwn(bleachPresentations, id) ? bleachPresentations[id as BleachId] : undefined; }
+export function bleachPresentation(id: string) { return Object.prototype.hasOwnProperty.call(bleachPresentations, id) ? bleachPresentations[id as BleachId] : undefined; }
 export function bleachPortraitPath(id: string) { return `/images/quiz-portraits/bleach/${id}.svg`; }
 export function bleachSharePath(locale: Locale, id?: string) { return `/og/fun/bleach?locale=${locale}${id ? `&portrait=${encodeURIComponent(id)}` : ""}&v=1.0.0-portraits`; }

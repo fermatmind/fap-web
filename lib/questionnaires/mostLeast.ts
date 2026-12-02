@@ -38,7 +38,7 @@ export function scoreMostLeast(quiz: Questionnaire, answers: unknown):
   const counts: Record<string, MostLeastCount> = Object.fromEntries(MOST_LEAST_TOPICS.map(id => [id, { most: 0, least: 0, difference: 0 }]));
   let answered = 0;
   for (const q of quiz.questions) {
-    if (!Object.hasOwn(answers, q.id)) continue;
+    if (!Object.prototype.hasOwnProperty.call(answers, q.id)) continue;
     const pair = answers[q.id];
     if (!record(pair) || Object.keys(pair).some(k => k !== "most" && k !== "least") || Object.entries(pair).some(([, v]) => !q.options.some(o => o.id === v)) || (pair.most !== undefined && pair.most === pair.least)) return { status: "invalid", answered: 0 };
     if (pair.most === undefined || pair.least === undefined) continue;

@@ -231,7 +231,7 @@ function validateRoutes(input: unknown, entries: readonly CuratedCareer[]): Flat
   check(Object.keys(input.by_top_two).length >= 5 && allSelectors.every((key) =>
     fixedPairKeys.includes(key) || RIASEC_DIMENSIONS.some((code) => code === key)), "invalid flat route selector");
   check(Object.keys(input.by_top_two).every((key) => fixedPairKeys.includes(key)) &&
-    Object.keys(input.by_leading).length === 6 && RIASEC_DIMENSIONS.every((code) => Object.hasOwn(input.by_leading as object, code)),
+    Object.keys(input.by_leading).length === 6 && RIASEC_DIMENSIONS.every((code) => Object.prototype.hasOwnProperty.call(input.by_leading as object, code)),
   "flat routes must cover six leading dimensions");
   for (const [key, pair] of [["default_pair", input.default_pair], ...Object.entries(input.by_top_two),
     ...Object.entries(input.by_leading)] as [string, unknown][]) {

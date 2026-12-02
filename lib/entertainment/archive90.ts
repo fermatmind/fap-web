@@ -208,13 +208,13 @@ const cohort: Readonly<Partial<Record<string, keyof typeof topics>>> = {
 };
 
 export function archive90Topic(slug: string): Topic | undefined {
-  const key = Object.hasOwn(cohort, slug) ? cohort[slug] : undefined;
+  const key = Object.prototype.hasOwnProperty.call(cohort, slug) ? cohort[slug] : undefined;
   return key ? topics[key] : undefined;
 }
 
 export function archiveTopic(slug: string): Topic | undefined {
-  const second = Object.hasOwn(archiveSecondBatch, slug) ? archiveSecondBatch[slug] : undefined;
-  const third = Object.hasOwn(archiveThirdBatch, slug) ? archiveThirdBatch[slug] : undefined;
+  const second = Object.prototype.hasOwnProperty.call(archiveSecondBatch, slug) ? archiveSecondBatch[slug] : undefined;
+  const third = Object.prototype.hasOwnProperty.call(archiveThirdBatch, slug) ? archiveThirdBatch[slug] : undefined;
   const key = second ?? third;
   return key ? topics[key] : archive90Topic(slug);
 }

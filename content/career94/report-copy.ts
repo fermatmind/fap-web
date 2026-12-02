@@ -75,12 +75,12 @@ export function getReportPortrait(locale: Career94ReportLocale, id: string, sour
 
   const entries: Record<string, { portrait: string; tension_note: string }> =
     locale === "en" ? englishPortraits : traditionalPortraits.entries;
-  if (!Object.hasOwn(entries, id)) throw new Error(`Missing Career94 portrait copy: ${locale}/${id}`);
+  if (!Object.prototype.hasOwnProperty.call(entries, id)) throw new Error(`Missing Career94 portrait copy: ${locale}/${id}`);
 
   const flatTitles = flatPortraitTitles[locale];
   const activities = portraitActivity[locale];
   const [core] = id.split("_", 1);
-  const title = Object.hasOwn(flatTitles, id)
+  const title = Object.prototype.hasOwnProperty.call(flatTitles, id)
     ? flatTitles[id as keyof typeof flatTitles]
     : [...core].map(code => activities[code as keyof typeof activities]).join(locale === "en" ? " and " : "與");
   return { ...entries[id], title };

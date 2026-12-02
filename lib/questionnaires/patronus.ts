@@ -33,7 +33,7 @@ export function isPatronusConfigurationValid(quiz: Questionnaire): boolean {
   let rank = 0, multiple = 0, single = 0;
   for (const q of quiz.questions) {
     if (!q.prompt.en.trim() || !q.prompt.zh.trim() || new Set(q.options.map(o => o.id)).size !== q.options.length
-      || q.options.some(o => !o.label.en.trim() || !o.label.zh.trim() || !Object.hasOwn(exposure, o.directionId))) return false;
+      || q.options.some(o => !o.label.en.trim() || !o.label.zh.trim() || !Object.prototype.hasOwnProperty.call(exposure, o.directionId))) return false;
     if (q.interaction) {
       if (q.interaction !== "rank" && q.interaction !== "multiple") return false;
       if (q.options.length !== 6 || new Set(q.options.map(o => o.directionId)).size !== 6) return false;
@@ -57,7 +57,7 @@ export function scorePatronus(quiz: Questionnaire, answers: unknown): PatronusRe
   const raw = Object.fromEntries(PATRONUS_DIMENSIONS.map(id => [id, 0]));
   let answered = 0;
   for (const q of quiz.questions) {
-    if (!Object.hasOwn(answers, q.id)) continue;
+    if (!Object.prototype.hasOwnProperty.call(answers, q.id)) continue;
     const value = answers[q.id];
     if (typeof value !== "string") return { status: "invalid", answered };
     const selected = selectedChoiceIds(q, value);

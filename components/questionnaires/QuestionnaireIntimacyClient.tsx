@@ -41,7 +41,7 @@ function ValidIntimacyClient({ quiz, locale, readingProfiles }: { quiz: MiniInti
   function next() {
     const checked = scoreMiniIntimacyQuestionnaire(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? (traditional ? "當前回答無法讀取，請清除後重新開始。" : "当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, quiz.questions[position].id)) { setMessage(zh ? (traditional ? "請選擇一個數字，或明確選擇不計分。" : "请选择一个数字，或明确选择不计分。") : "Choose a number, or explicitly choose unscored."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, quiz.questions[position].id)) { setMessage(zh ? (traditional ? "請選擇一個數字，或明確選擇不計分。" : "请选择一个数字，或明确选择不计分。") : "Choose a number, or explicitly choose unscored."); return; }
     setMessage("");
     if (position < 23) setPosition(position + 1);
     else if (checked.status === "complete") { revision.current += 1; setResult(checked); setStage("result"); recordComplete(); }

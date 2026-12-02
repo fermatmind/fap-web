@@ -45,7 +45,7 @@ function ValidDvmsq18Client({ quiz, locale, readingProfiles, displayQuiz }: { qu
     if (submitted.current) return;
     const checked = scoreDvmsq18(quiz, answers);
     if (checked.status === "invalid" || checked.status === "unavailable") { setMessage(zh ? displayText("当前回答无法读取，请清除后重新开始。") : "These responses cannot be read. Clear and start again."); return; }
-    if (!Object.hasOwn(answers, shown.questions[position].id)) { setMessage(zh ? displayText("请选择一种可用回答，也可明确选择不计分。") : "Choose an available response, including an explicit unscored choice."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answers, shown.questions[position].id)) { setMessage(zh ? displayText("请选择一种可用回答，也可明确选择不计分。") : "Choose an available response, including an explicit unscored choice."); return; }
     setMessage("");
     if (position === 0 && answers.DV_S1 === "yes") setPosition(1);
     else if (position > 0 && position < 18) setPosition(position + 1);

@@ -1,11 +1,13 @@
 "use client";
 
 import { Component, Suspense, lazy, useEffect, useState, type ReactNode } from "react";
+import { reportBrowserError } from "@/lib/observability/browserErrorReport";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 
 class ModuleBoundary extends Component<{ children: ReactNode; locale: DisplayLocale; retry: () => void }, { failed: boolean }> {
   state = { failed: false };
   static getDerivedStateFromError() { return { failed: true }; }
+  componentDidCatch(error: Error) { reportBrowserError(error, "content-module"); }
   render() {
     if (!this.state.failed) return this.props.children;
     const zh = this.props.locale === "zh";

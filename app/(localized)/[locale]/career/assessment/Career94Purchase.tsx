@@ -1,5 +1,6 @@
 "use client";
 
+import { abortAfter } from "@/lib/browser/compat";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
@@ -62,7 +63,7 @@ async function launchCheckout(offer: Career94Offer, attemptId: string, locale: D
     const response = await fetch(buildApiUrl(launchPath), {
       cache: "no-store", credentials: "omit", redirect: "error",
       headers: { ...careerGuestHeaders(), Accept: "application/json", Authorization: `Bearer ${getFmToken() ?? ""}` },
-      signal: AbortSignal.timeout(15000),
+      signal: abortAfter(15000),
     });
     if (!response.ok) throw new Error("CHECKOUT_UNAVAILABLE");
     const redirect = normalizeCommercePaymentRedirectUrl((await response.json()).redirect_url, "alipay");

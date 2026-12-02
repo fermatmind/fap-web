@@ -247,7 +247,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
   const responseColor = quiz.slug === "response-color";
   const adultAgePreferences = quiz.slug === "adult-age-preferences";
   const preserveResultOnGuideOpen = adultAgePreferences || disc || responseColor || quiz.slug === "likable-person-test";
-  const directionReading = Object.hasOwn(directionPresentation, quiz.slug) ? directionPresentation[quiz.slug as keyof typeof directionPresentation] : undefined;
+  const directionReading = Object.prototype.hasOwnProperty.call(directionPresentation, quiz.slug) ? directionPresentation[quiz.slug as keyof typeof directionPresentation] : undefined;
   const showDirectionCounts = Boolean(directionReading);
   const directionEyebrow = directionReading ? displayText(directionReading.eyebrow[locale]) : (zh ? displayText("本题组内的选择结果") : "Choices in this question set");
   const directionCounts = directional && <ResultSection className={showDirectionCounts ? resultStyles.choiceCounts : undefined} title={adultAgePreferences ? (zh ? displayText("三项选择次数") : "Your three choice counts") : (zh ? displayText("各方向的本次选择次数") : "Your counts across the directions")} aria-label={zh ? displayText("本次原始选择次数") : "Raw choice counts for this attempt"}>

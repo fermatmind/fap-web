@@ -9,7 +9,7 @@ export type EnvironmentProfile = {
 };
 
 export function getEnvironmentProfile(id: string): EnvironmentProfile {
-  if (!Object.hasOwn(profiles, id)) throw new Error(`Missing Career94 environment profile: ${id}`);
+  if (!Object.prototype.hasOwnProperty.call(profiles, id)) throw new Error(`Missing Career94 environment profile: ${id}`);
   return profiles[id as keyof typeof profiles];
 }
 

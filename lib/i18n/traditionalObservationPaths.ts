@@ -34,7 +34,7 @@ const profiles: Readonly<Record<string, readonly string[]>> = {
 };
 
 export function hasTraditionalObservation(slug: string) {
-  return Object.hasOwn(profiles, slug);
+  return Object.prototype.hasOwnProperty.call(profiles, slug);
 }
 
 export function traditionalObservationRoute(path: string) {

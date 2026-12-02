@@ -16,7 +16,7 @@ type Evidence = {
 const entries: Readonly<Record<string, Evidence>> = evidence;
 
 export function getTraditionalRoleEvidence(slug: string) {
-  if (!Object.hasOwn(entries, slug)) throw new Error(`Missing Traditional Career94 role evidence: ${slug}`);
+  if (!Object.prototype.hasOwnProperty.call(entries, slug)) throw new Error(`Missing Traditional Career94 role evidence: ${slug}`);
   const entry = entries[slug];
   const authored = getReportAuthoredRoleTrial("zh-TW", slug);
   const trial = authored?.trial ?? entry.trial;
@@ -70,7 +70,7 @@ const traditionalCategories: Readonly<Record<string, string>> = {
 };
 
 export function getTraditionalRoleCategory(category: string) {
-  if (!Object.hasOwn(traditionalCategories, category)) throw new Error(`Missing Traditional Career94 category: ${category}`);
+  if (!Object.prototype.hasOwnProperty.call(traditionalCategories, category)) throw new Error(`Missing Traditional Career94 category: ${category}`);
   return traditionalCategories[category];
 }
 

@@ -143,7 +143,7 @@ const HERO_ARTWORK: Partial<Record<string, AssessmentArtwork>> = {
 };
 
 export function getAssessmentLandingUi(slug: string, locale: "zh" | "en", displayLocale: "zh" | "en" | "zh-TW" = locale) {
-  const names = Object.hasOwn(ASSESSMENT_LANDING_UI, slug) ? ASSESSMENT_LANDING_UI[slug] : undefined;
+  const names = Object.prototype.hasOwnProperty.call(ASSESSMENT_LANDING_UI, slug) ? ASSESSMENT_LANDING_UI[slug] : undefined;
   return names ? {
     title: locale === "zh" && slug === SCALE_CANONICAL_SLUG_MAP.MBTI
       ? "MBTI 16 型人格免费测试"

@@ -11,7 +11,7 @@ const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 export function withBig5ReadingCopy(input: ReportResponse, locale?: "en" | "zh-CN"): ReportResponse | null {
   const root = record(input);
   if (!root) return null;
-  if (!Object.hasOwn(root, "big5_reading_copy_v1")) return input;
+  if (!Object.prototype.hasOwnProperty.call(root, "big5_reading_copy_v1")) return input;
   const view = record(root.big5_reading_copy_v1);
   const original = record(input.report), projected = record(view?.report);
   const originalMeta = record(original?._meta), projectedMeta = record(projected?._meta);

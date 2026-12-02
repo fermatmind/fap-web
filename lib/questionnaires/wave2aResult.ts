@@ -30,7 +30,7 @@ const resultVariants = {
 } as const satisfies Record<Wave2aSlug, unknown>;
 
 export function wave2aVariant(slug: string, locale: DisplayLocale) {
-  if (!Object.hasOwn(resultVariants, slug) || (slug === "chiikawa" && locale !== "zh-TW")) return;
+  if (!Object.prototype.hasOwnProperty.call(resultVariants, slug) || (slug === "chiikawa" && locale !== "zh-TW")) return;
   return resultVariants[slug as Wave2aSlug];
 }
 

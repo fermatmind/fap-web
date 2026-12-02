@@ -1,5 +1,6 @@
 "use client";
 
+import { randomUuid } from "@/lib/browser/compat";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
 import { trackCareerToolEvent, type CareerToolEvent } from "@/lib/career/toolTracking";
@@ -50,7 +51,7 @@ export function RiasecWorksheet({ locale: initialLocale }: { locale: DisplayLoca
 
   function track(eventName: CareerToolEvent, outputFormat?: WorksheetFormat | "print") {
     if (example) return;
-    toolRunId.current ??= crypto.randomUUID();
+    toolRunId.current ??= randomUuid();
     trackCareerToolEvent(eventName, { locale: initialLocale === "zh-TW" ? "zh" : initialLocale, toolRunId: toolRunId.current, outputFormat });
   }
   function enter() {

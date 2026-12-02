@@ -14,13 +14,13 @@ const roleTrials: Readonly<Record<Career94ReportLocale, Readonly<Partial<Record<
 
 export function getReportRoleTitle(locale: Career94ReportLocale, job: { slug: string; name: string }) {
   if (locale === "zh") return job.name;
-  if (!Object.hasOwn(roleTitles, job.slug)) throw new Error(`Missing Career94 role title: ${locale}/${job.slug}`);
+  if (!Object.prototype.hasOwnProperty.call(roleTitles, job.slug)) throw new Error(`Missing Career94 role title: ${locale}/${job.slug}`);
   return roleTitles[job.slug][locale];
 }
 
 export function getReportAuthoredRoleTrial(locale: Career94ReportLocale, slug: string) {
   const trials = roleTrials[locale];
-  return Object.hasOwn(trials, slug) ? trials[slug] : undefined;
+  return Object.prototype.hasOwnProperty.call(trials, slug) ? trials[slug] : undefined;
 }
 
 export const reportRoleLink = {

@@ -1,5 +1,6 @@
 "use client";
 
+import { randomUuid } from "@/lib/browser/compat";
 import { entertainmentActivityDefinitions as catalog } from "./activityDefinitions";
 import { GLOBAL_HISTORY_SLUG } from "./global-history/config";
 import type { DisplayLocale } from "@/lib/i18n/locales";
@@ -26,7 +27,7 @@ export function recordEntertainmentActivity(slug: string, version: string, local
   const gatePath = definition.privacy === "explicit_opt_in" ? `/${activityLocale}/tests` : path;
   if (!shouldAllowFirstPartyAnalyticsRuntime({ analyticsEnabled: process.env.NEXT_PUBLIC_ANALYTICS_ENABLED === "true", deploymentEnvironment: getAnalyticsDeploymentEnvironment(), hostname: window.location.hostname, pathname: gatePath, search: window.location.search, referrer: "", allowedHosts: process.env.NEXT_PUBLIC_ANALYTICS_ALLOWED_HOSTS }).allowed) return;
   const envelope = {
-    requestId: crypto.randomUUID(), eventName: `fun_${action}`, anonymousId: "", path: gatePath,
+    requestId: randomUuid(), eventName: `fun_${action}`, anonymousId: "", path: gatePath,
     payload: { slug, form_code: version, locale: activityLocale, entry_surface: role, target_action: method ?? "none",
       consent_state: definition.privacy === "explicit_opt_in" ? "activity_opt_in" : "analytics_granted" },
   };

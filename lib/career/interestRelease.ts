@@ -23,7 +23,7 @@ const dimensions = {
 const careers: Record<string, InterestCareer> = data.careers;
 
 export function getReleasedCareerInterestEvidence(slug: string) {
-  return Object.hasOwn(careers, slug) ? careers[slug] : null;
+  return Object.prototype.hasOwnProperty.call(careers, slug) ? careers[slug] : null;
 }
 
 const permutationKey = (code: string) => [...code.toUpperCase()].sort().join("");
@@ -45,7 +45,7 @@ export function releasedInterestReaderParams(locale?: string) {
 }
 
 export function getReleasedCareerInterest(code: string, locale: Locale) {
-  if (!Object.hasOwn(topics, code)) return null;
+  if (!Object.prototype.hasOwnProperty.call(topics, code)) return null;
   const topic = topics[code as keyof typeof topics];
   const upper = code.toUpperCase();
   const labels = [...upper].map((letter) => dimensions[letter as keyof typeof dimensions][locale]);

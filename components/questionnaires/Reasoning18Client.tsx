@@ -90,7 +90,7 @@ function ValidReasoning18Client({ quiz, locale, readingProfiles, explanationCopy
   }
   function next() {
     const elapsed = checkClock(); if (elapsed === null) return;
-    if (!Object.hasOwn(answerRef.current, quiz.questions[section * 6 + position].id)) { setMessage(zh ? "请选择给定选项，或明确选择留空。" : "Choose an offered option, or explicitly leave this question unanswered."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answerRef.current, quiz.questions[section * 6 + position].id)) { setMessage(zh ? "请选择给定选项，或明确选择留空。" : "Choose an offered option, or explicitly leave this question unanswered."); return; }
     setMessage(""); if (position < 5) setPosition(position + 1); else closeSection("finished", elapsed);
   }
   const current = quiz.reasoning18.sections[section], question = quiz.questions[section * 6 + position];

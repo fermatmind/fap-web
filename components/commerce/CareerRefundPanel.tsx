@@ -1,5 +1,6 @@
 "use client";
 
+import { abortAfter } from "@/lib/browser/compat";
 import { useCallback, useEffect, useState } from "react";
 import { buildApiUrl } from "@/lib/api-base";
 import { accountText } from "@/lib/account/displayLocale";
@@ -26,7 +27,7 @@ export function CareerRefundPanel({ orderNo, locale, onRefunded }: { orderNo: st
   const read = useCallback(async (signal?: AbortSignal) => {
     const token = getFmToken();
     if (!token) return;
-    const response = await fetch(endpoint, { cache: "no-store", credentials: "omit", headers: { ...careerGuestHeaders(), Authorization: `Bearer ${token}` }, signal: signal ?? AbortSignal.timeout(15000) });
+    const response = await fetch(endpoint, { cache: "no-store", credentials: "omit", headers: { ...careerGuestHeaders(), Authorization: `Bearer ${token}` }, signal: signal ?? abortAfter(15000) });
     if (response.status === 404) return; // This workspace currently supports Career94 purchases.
     if (!response.ok) throw new Error("REFUND_UNAVAILABLE");
     const next = await response.json() as RefundView;
@@ -36,7 +37,7 @@ export function CareerRefundPanel({ orderNo, locale, onRefunded }: { orderNo: st
 
   useEffect(() => {
     const abort = new AbortController();
-    void read(AbortSignal.any([abort.signal, AbortSignal.timeout(15000)])).catch(() => { if (!abort.signal.aborted) setError(true); });
+    void read(abortAfter(15000, abort.signal)).catch(() => { if (!abort.signal.aborted) setError(true); });
     return () => abort.abort();
   }, [read]);
 
@@ -56,7 +57,7 @@ export function CareerRefundPanel({ orderNo, locale, onRefunded }: { orderNo: st
       const token = getFmToken();
       if (!token) throw new Error("ACCOUNT_REQUIRED");
       const response = await fetch(endpoint, {
-        method, cache: "no-store", credentials: "omit", signal: AbortSignal.timeout(15000),
+        method, cache: "no-store", credentials: "omit", signal: abortAfter(15000),
         headers: { ...careerGuestHeaders(), Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
         ...(method === "POST" ? { body: JSON.stringify({ reason_code: reason, detail, acknowledged }) } : {}),
       });

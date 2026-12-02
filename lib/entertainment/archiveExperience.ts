@@ -242,10 +242,10 @@ const archiveExperience: Readonly<Partial<Record<string, {
 };
 
 export function getArchiveExperience(slug: string) {
-  return Object.hasOwn(archiveExperience, slug) ? archiveExperience[slug] : undefined;
+  return Object.prototype.hasOwnProperty.call(archiveExperience, slug) ? archiveExperience[slug] : undefined;
 }
 
 export function getArchiveSnapshot(slug: string, id: string, locale: DisplayLocale) {
   const profiles = getArchiveExperience(slug)?.profiles;
-  return profiles && Object.hasOwn(profiles, id) ? profiles[id]?.[locale] : undefined;
+  return profiles && Object.prototype.hasOwnProperty.call(profiles, id) ? profiles[id]?.[locale] : undefined;
 }

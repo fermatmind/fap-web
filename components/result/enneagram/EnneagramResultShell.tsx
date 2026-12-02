@@ -1,5 +1,6 @@
 "use client";
 
+import { last } from "@/lib/browser/compat";
 import Link from "next/link";
 import { createContext, useContext, useEffect, useMemo, useState, type CSSProperties } from "react";
 import { CalendarDays, UserRound } from "lucide-react";
@@ -556,11 +557,10 @@ function EnneagramResultContent({
   useEffect(() => {
     const update = () => {
       const line = Math.max(96, window.innerHeight * 0.12);
-      const current = chapters
+      const current = last(chapters
         .map((chapter) => document.getElementById(chapter.id))
         .filter((node): node is HTMLElement => Boolean(node))
-        .filter((node) => node.getBoundingClientRect().top <= line)
-        .at(-1);
+        .filter((node) => node.getBoundingClientRect().top <= line));
       if (current) setActiveChapter(current.id);
     };
     update();

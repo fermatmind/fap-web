@@ -25,7 +25,7 @@ export function mergeResultReadingParagraphs(
   profile: QuestionnaireProfile,
   source: Record<string, QuestionnaireSection[]>,
 ): QuestionnaireProfile {
-  if (!Object.hasOwn(source, profile.id)) return profile;
+  if (!Object.prototype.hasOwnProperty.call(source, profile.id)) return profile;
   const additions = source[profile.id];
   const sections = profile.sections.map(section => {
     const addition = additions.find(item => item.id === section.id);

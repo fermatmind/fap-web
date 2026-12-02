@@ -90,7 +90,7 @@ function ValidAfqt32Client({ quiz, locale, readingProfiles }: { quiz: Afqt32Ques
   }
   function next() {
     const elapsed = checkClock(); if (elapsed === null) return;
-    if (!Object.hasOwn(answerRef.current, quiz.questions[section * 8 + position].id)) { setMessage(zh ? "请选择A—D，或明确选择留空。" : "Choose A–D, or explicitly leave this question unanswered."); return; }
+    if (!Object.prototype.hasOwnProperty.call(answerRef.current, quiz.questions[section * 8 + position].id)) { setMessage(zh ? "请选择A—D，或明确选择留空。" : "Choose A–D, or explicitly leave this question unanswered."); return; }
     setMessage(""); if (position < 7) setPosition(position + 1); else closeSection("finished", elapsed);
   }
   const current = quiz.afqt32.sections[section], question = quiz.questions[section * 8 + position];

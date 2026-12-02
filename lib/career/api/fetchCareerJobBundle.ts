@@ -132,7 +132,7 @@ export async function fetchCareerJobBundle(
     // Current metadata belongs to the same immutable page response in both locales.
     // Do not start an independent SEO read that can replay a different decision.
     if (input.includeSeoAuthority !== true ||
-        (Object.hasOwn(raw, "career_page") || raw.bundle_version === CAREER_DETAIL_PROJECTION_CACHE_VERSION)) {
+        (Object.prototype.hasOwnProperty.call(raw, "career_page") || raw.bundle_version === CAREER_DETAIL_PROJECTION_CACHE_VERSION)) {
       return bundle;
     }
     return attachSeoAuthorityToBundle(bundle, await fetchCareerJobSeoAuthority({ ...input, normalizedSlug }));

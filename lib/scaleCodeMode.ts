@@ -73,7 +73,7 @@ export function toScaleCodeV1(scaleCode: string): string {
   const normalized = normalizeScaleCode(scaleCode);
   if (!normalized) return "";
 
-  if (Object.hasOwn(SCALE_CODE_V1_TO_V2_MAP, normalized)) {
+  if (Object.prototype.hasOwnProperty.call(SCALE_CODE_V1_TO_V2_MAP, normalized)) {
     return normalized;
   }
   return SCALE_CODE_V2_TO_V1_MAP[normalized as ScaleCodeV2] ?? normalized;
@@ -83,7 +83,7 @@ export function toScaleCodeV2(scaleCode: string): string {
   const normalized = normalizeScaleCode(scaleCode);
   if (!normalized) return "";
 
-  if (Object.hasOwn(SCALE_CODE_V2_TO_V1_MAP, normalized)) {
+  if (Object.prototype.hasOwnProperty.call(SCALE_CODE_V2_TO_V1_MAP, normalized)) {
     return normalized;
   }
 

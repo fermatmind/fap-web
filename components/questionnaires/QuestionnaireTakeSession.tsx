@@ -1,4 +1,5 @@
 "use client";
+import { last } from "@/lib/browser/compat";
 import { wave3cVariant } from "@/lib/questionnaires/wave3cScope";
 import { wave3bArchetypeVariant } from "@/lib/questionnaires/archetypeResultCard";
 import { archiveTopic } from "@/lib/entertainment/archive90";
@@ -18,7 +19,7 @@ export function QuestionnaireTakeSession({ children, title, minutes, locale, lan
   useQuestionnaireAutoAdvance(region);
   const [preparing, setPreparing] = useState(autoStart), [slow, setSlow] = useState(false);
   const { displayText } = useQuestionnaireDisplayCopy();
-  const slug = landing.split("/").at(-1) ?? "";
+  const slug = last(landing.split("/")) ?? "";
   const archive = archiveTopic(slug);
   const archiveLocale = landing.startsWith("/zh-TW/") ? "zh-TW" : locale;
   const [archiveStage, setArchiveStage] = useState<"answer" | "result">();
