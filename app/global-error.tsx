@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
+import { reportBrowserError } from "@/lib/observability/browserErrorReport";
 import { captureError } from "@/lib/observability/sentry";
 
 export default function GlobalError({
@@ -11,12 +12,22 @@ export default function GlobalError({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  const lastReportedError = useRef<Error>(null);
+
   useEffect(() => {
-    captureError(error, {
-      route: "global-error",
-      digest: error.digest,
-      stage: "global_boundary",
-    });
+    if (lastReportedError.current === error) return;
+    lastReportedError.current = error;
+    reportBrowserError(error);
+
+    try {
+      captureError(error, {
+        route: "global-error",
+        digest: error.digest,
+        stage: "global_boundary",
+      });
+    } catch {
+      // An unavailable error tracker must not replace the retry screen.
+    }
   }, [error]);
 
   return (

@@ -1,3 +1,5 @@
+import { readBrowserStorage, writeBrowserStorage } from "@/lib/browser/storage";
+
 export type AnalyticsConsent = "unknown" | "granted" | "denied";
 
 type ConsentRecord = {
@@ -22,7 +24,7 @@ export function getConsent(): ConsentRecord {
   if (!isBrowser()) return defaultConsent();
 
   try {
-    const raw = window.localStorage.getItem(CONSENT_KEY);
+    const raw = readBrowserStorage("localStorage", CONSENT_KEY);
     if (!raw) return defaultConsent();
 
     const parsed = JSON.parse(raw) as Partial<ConsentRecord>;
@@ -50,11 +52,7 @@ export function setAnalyticsConsent(analytics: AnalyticsConsent): ConsentRecord 
   };
 
   if (isBrowser()) {
-    try {
-      window.localStorage.setItem(CONSENT_KEY, JSON.stringify(record));
-    } catch {
-      // Ignore storage write errors.
-    }
+    writeBrowserStorage("localStorage", CONSENT_KEY, JSON.stringify(record));
   }
 
   return record;

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useLocale } from "@/components/i18n/LocaleContext";
 import { COOKIE_BANNER_ENABLED } from "@/components/layout/siteChromeRules";
 import { getConsent, setAnalyticsConsent, type AnalyticsConsent } from "@/lib/consent/store";
+import { readBrowserCookies, writeBrowserCookie } from "@/lib/browser/storage";
 import { getDictSync } from "@/lib/i18n/getDict";
 
 type BannerConsent = AnalyticsConsent;
@@ -45,11 +46,11 @@ export function CookieBanner({ traditional = false }: { traditional?: boolean } 
 
   useEffect(() => {
     if (!COOKIE_BANNER_ENABLED || consent === "pending") return;
-    const hasVisitConsent = document.cookie.split("; ").includes("fm_uv_consent=1");
+    const hasVisitConsent = readBrowserCookies().split(/;\s*/).includes("fm_uv_consent=1");
     if (consent === "granted" && !hasVisitConsent) {
-      document.cookie = "fm_uv_consent=1; Path=/; Max-Age=31536000; SameSite=Lax; Secure";
+      writeBrowserCookie("fm_uv_consent=1; Path=/; Max-Age=31536000; SameSite=Lax; Secure");
     } else if (consent !== "granted" && hasVisitConsent) {
-      document.cookie = "fm_uv_consent=; Path=/; Max-Age=0; SameSite=Lax; Secure";
+      writeBrowserCookie("fm_uv_consent=; Path=/; Max-Age=0; SameSite=Lax; Secure");
     }
   }, [consent]);
 

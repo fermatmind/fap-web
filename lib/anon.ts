@@ -1,3 +1,5 @@
+import { readBrowserCookies, readBrowserStorage, writeBrowserCookie, writeBrowserStorage } from "@/lib/browser/storage";
+
 const ANON_ID_KEY = "fap_anonymous_id_v1";
 const ANON_ATTEMPT_LINK_QUEUE_KEY = "fap_anon_link_attempt_queue_v1";
 const COOKIE_MAX_AGE_SECONDS = 31536000;
@@ -36,44 +38,24 @@ const generateAnonymousId = () => {
 
 function readLocalStorage(): string | null {
   if (!isBrowser()) return null;
-  try {
-    const value = window.localStorage.getItem(ANON_ID_STORAGE_KEY);
-    return value && value.trim().length > 0 ? value.trim() : null;
-  } catch {
-    return null;
-  }
+  return readBrowserStorage("localStorage", ANON_ID_STORAGE_KEY)?.trim() || null;
 }
 
 function writeLocalStorage(value: string): void {
   if (!isBrowser() || !value) return;
-  try {
-    window.localStorage.setItem(ANON_ID_STORAGE_KEY, value);
-  } catch {
-    // Ignore storage failures.
-  }
+  writeBrowserStorage("localStorage", ANON_ID_STORAGE_KEY, value);
 }
 
 function readCookie(): string | null {
-  if (!isBrowser()) return null;
-  const encodedPrefix = `${encodeURIComponent(ANON_ID_COOKIE_NAME)}=`;
-  const plainPrefix = `${ANON_ID_COOKIE_NAME}=`;
-  const segments = document.cookie ? document.cookie.split("; ") : [];
+  const prefix = `${ANON_ID_COOKIE_NAME}=`;
+  const entry = readBrowserCookies().split(/;\s*/).find((segment) => segment.startsWith(prefix));
+  if (!entry) return null;
 
-  for (const segment of segments) {
-    if (segment.startsWith(encodedPrefix)) {
-      const rawValue = segment.slice(encodedPrefix.length);
-      const value = decodeURIComponent(rawValue);
-      return value && value.trim().length > 0 ? value.trim() : null;
-    }
-
-    if (segment.startsWith(plainPrefix)) {
-      const rawValue = segment.slice(plainPrefix.length);
-      const value = decodeURIComponent(rawValue);
-      return value && value.trim().length > 0 ? value.trim() : null;
-    }
+  try {
+    return decodeURIComponent(entry.slice(prefix.length)).trim() || null;
+  } catch {
+    return null;
   }
-
-  return null;
 }
 
 function shouldUseSecureCookie(): boolean {
@@ -95,7 +77,7 @@ function writeCookie(value: string): void {
     parts.push("Secure");
   }
 
-  document.cookie = parts.join("; ");
+  writeBrowserCookie(parts.join("; "));
 }
 
 export function getOrCreateAnonId(): string {

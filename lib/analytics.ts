@@ -1,3 +1,4 @@
+import { readBrowserStorage, writeBrowserStorage } from "@/lib/browser/storage";
 import { entertainmentReaderPath } from "@/lib/entertainment/playRoutes.mjs";
 import { captureGlobalHistoryAiReferrer } from "@/lib/entertainment/global-history/ai-referrer";
 import { GLOBAL_HISTORY_SLUG } from "@/lib/entertainment/global-history/config";
@@ -242,12 +243,8 @@ export function trackLandingPageView(properties: AnalyticsProperties = {}): void
   });
 
   const dedupeKey = `${LANDING_PV_STORAGE_PREFIX}${currentPath}`;
-  try {
-    if (window.sessionStorage.getItem(dedupeKey) === "1") return;
-    window.sessionStorage.setItem(dedupeKey, "1");
-  } catch {
-    // Landing tracking must never block rendering.
-  }
+  if (readBrowserStorage("sessionStorage", dedupeKey) === "1") return;
+  writeBrowserStorage("sessionStorage", dedupeKey, "1");
 
   trackEvent(TRACKING_EVENTS.LANDING_PV, {
     ...landingProperties,

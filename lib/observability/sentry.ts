@@ -15,19 +15,18 @@ let hasInit = false;
 export function initSentry() {
   if (hasInit || typeof window === "undefined") return;
 
-  const dsn = process.env.NEXT_PUBLIC_SENTRY_DSN;
-  if (!dsn || !window.Sentry?.init) {
-    hasInit = true;
-    return;
-  }
-
-  window.Sentry.init({
-    dsn,
-    environment: process.env.NODE_ENV,
-    release: process.env.NEXT_PUBLIC_RELEASE,
-  });
-
   hasInit = true;
+  try {
+    const dsn = process.env.NEXT_PUBLIC_SENTRY_DSN;
+    if (!dsn) return;
+    window.Sentry?.init?.({
+      dsn,
+      environment: process.env.NODE_ENV,
+      release: process.env.NEXT_PUBLIC_RELEASE,
+    });
+  } catch {
+    // The optional SDK must never interrupt the app's first client render.
+  }
 }
 
 export function captureError(error: unknown, context: Record<string, unknown> = {}) {
