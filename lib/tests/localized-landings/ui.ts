@@ -37,5 +37,5 @@ export const sectionHeadings: Record<LocalizedLandingKind, readonly [string, str
   enneagram: ["What’s in your Enneagram report?", "Explore recurring patterns in real life", "九型人格測驗報告包含什麼？", "用生活經驗核對九型人格結果"],
   jung: ["What does your 12 archetypes report show?", "Notice the roles you reach for", "榮格十二原型測驗會得到什麼？", "從日常選擇認識常用的角色"],
   disc: ["What does the DISC report show?", "Put DISC communication styles into practice", "DISC 行為風格測驗結果怎麼看？", "把 DISC 用在溝通與合作"],
-  eq: ["What does your emotional intelligence report show?", "Try a small change in a real conversation", "情商測驗結果包含哪些能力？", "從生活情境練習情緒覺察與溝通"],
+  eq: ["What does your emotional intelligence report show?", "Try a small change in a real conversation", "情商測驗結果包括哪些分數？", "從生活情境練習情緒覺察與溝通"],
 };

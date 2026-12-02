@@ -16,7 +16,7 @@ type Landing = "career" | "jung";
 
 export function freeAssessmentMetadata(assessment: Landing, locale: DisplayLocale, indexable = true) {
   const copy = assessment === "jung" ? jungLandingCopy(locale) : freeAssessmentCopy("career", locale);
-  const profile = locale === "zh" ? null : getLocalizedLanding(locale, assessment);
+  const profile = locale === "zh" ? (assessment === "jung" ? trioProfiles.jung : null) : getLocalizedLanding(locale, assessment);
   const primary = locale === "zh-TW" ? "zh" : locale;
   const pathname = `/${locale}${copy.path}`;
   const careerZh = assessment === "career" && locale === "zh";
@@ -77,7 +77,7 @@ export function FreeAssessmentLanding({ assessment, locale }: {
   return <main>
     <JsonLd id="free-assessment-page" data={{
       "@context":"https://schema.org", "@type":"WebPage", url:canonicalUrl(`/zh${copy.path}`),
-      name:copy.title, description:copy.intro, inLanguage:"zh-CN", isAccessibleForFree:true,
+      name:trioProfiles.jung.h1 ?? copy.title, description:trioProfiles.jung.seoDescription ?? copy.intro, inLanguage:"zh-CN", isAccessibleForFree:true,
     }} />
     <JsonLd id="free-assessment-breadcrumb" data={buildBreadcrumbJsonLd(breadcrumb)} />
     <JsonLd id="free-assessment-faq" data={buildFAQPageJsonLd(jungFaq.map(({q,a})=>({question:q,answer:a})))} />
