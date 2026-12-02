@@ -26,6 +26,15 @@ const extendedRows = [
   ["disc","DISC 行为风格","回顾推进与协作方式","24 题 · 约 5 分钟","想观察沟通和协作时的先手"],
   ["eq","情商测试","反思情绪与关系","60 题 · 约 10 分钟","想练习觉察、调节和沟通"],
 ] as const;
+const comparisonAudience: Record<TrioKind, readonly [string, string]> = {
+  big5: ["People exploring everyday personality traits", "想了解日常性格傾向的人"],
+  enneagram: ["People reflecting on their recurring motives", "想了解自己常見動機的人"],
+  iq: ["People practicing visual or mixed reasoning", "想練習圖形或綜合推理的人"],
+  jung: ["People exploring the roles they take on", "想了解自己在不同情境中常扮演哪些角色的人"],
+  disc: ["People reflecting on how they communicate and collaborate", "想了解自己溝通與合作習慣的人"],
+  eq: ["People practicing emotional awareness and communication", "想練習情緒覺察與人際溝通的人"],
+};
+
 const sampleLinks = {...newSampleLinks,big5:"/zh/reports/samples/big5", iq:"/zh/reports/samples/iq30", enneagram:"/zh/reports/samples/enneagram"};
 
 type LegacyProps = {kind: TrioKind; title: string; locale?: undefined};
@@ -40,8 +49,29 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
   const local = locale ? (props.localizedProfile ?? getLocalizedLanding(locale, kind)) : null;
   const ui = locale ? landingUi[locale] : null;
   const sampleSet = report ? [] : locale && local ? await loadLocalizedSamples(kind, locale, local) : await loadTrioSamples(kind as TrioKind);
-  const active = entries.filter(entry=>entry.href);
-  const primary = active[0];
+  const active = entries.filter(entry => entry.href);
+  const optimized = Boolean(profile.startLabel);
+  const title = profile.h1 ?? props.title;
+  const titleParts = optimized && locale !== "en"
+    ? title?.match(/^(.*?)(（\d+ [题題]）|(?:原创|原創) \d+ [题題]|\d+ [题題](?:四维自评|四項自評))$/u)
+    : undefined;
+  const primaryEntry = kind === "iq"
+    ? active.find(entry => !entry.href?.includes("form=IQ_MERGED_40"))
+    : active[0];
+  const primary = primaryEntry && profile.startLabel
+    ? {...primaryEntry, label: profile.startLabel}
+    : primaryEntry;
+  const stickyLabel = !optimized ? undefined
+    : locale === "en" ? "Start free test"
+    : locale === "zh-TW" && kind === "disc" ? "免費做 24 題"
+    : locale === "zh-TW" && kind === "jung" ? "免費做 48 題"
+    : undefined;
+  const iqAlternative = locale === "en" ? "Try the mixed 40-question test"
+    : locale === "zh-TW" ? "改做綜合 40 題" : "改做综合 40 题";
+  const iqSamples = kind === "iq" ? [
+    {href: `/${locale ?? "zh"}/reports/samples/iq30`, label: local?.sampleLabels[1] ?? "查看原创 30 题公开报告"},
+    {href: `/${locale ?? "zh"}/reports/samples/iq40`, label: local?.sampleLabels[2] ?? "查看综合 40 题公开报告"},
+  ] : undefined;
   const comparison = extendedRows.some(row=>row[0]===kind) ? extendedRows : selectorRows;
   const hrefFor = (path: string) => {
     if (!locale || !path.startsWith("/")) return path;
@@ -53,30 +83,39 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     : comparison.map(([id]) => id);
   const localizedComparison = locale ? relatedKinds.map(id => {
     const option = getLocalizedLanding(locale, id);
-    return [id, option.name, option.subheading, option.facts.slice(0, 2).map(([, value]) => value).join(" · "), option.scenarios[0][1]] as const;
+    const time = option.facts.slice(0, 2).map(([, value]) => value).join(" · ");
+    const audience = id in comparisonAudience ? comparisonAudience[id as TrioKind][locale === "en" ? 0 : 1] : option.scenarios[0][1];
+    const otherForm = id === "iq" ? (locale === "en" ? "; 40-question option" : "；另有 40 題") : "";
+    return [id, option.name, option.subheading, time + otherForm, audience] as const;
   }) : null;
   const headings = sectionHeadings[kind];
   const resultHeading = locale ? headings[locale === "en" ? 0 : 2] : "做完之后，可以看到什么？";
   const scenarioHeading = locale ? headings[locale === "en" ? 1 : 3] : kind === "iq" ? "把结果变成下一次练习" : "把结果用在真实生活里";
 
-  return <div className={styles.page} data-trio-landing={kind} data-landing-locale={locale}>
+  return <div className={styles.page} data-trio-landing={kind} data-landing-locale={locale} data-core-trio={optimized || undefined}>
     <header className={styles.hero} id="what-it-is">
       <div className={styles.wrap}>
-        <nav aria-label={ui?.breadcrumbs ?? "面包屑"} className={styles.breadcrumb}><Link href={`/${locale ?? "zh"}`}>{ui?.home ?? "首页"}</Link><span aria-hidden>/</span><Link href={`/${locale ?? "zh"}/${kind === "career" ? "career" : "tests"}`}>
+        <nav aria-label={ui?.breadcrumbs ?? "面包屑"} className={styles.breadcrumb}><Link href={optimized && !locale ? "/" : `/${locale ?? "zh"}`}>{ui?.home ?? "首页"}</Link><span aria-hidden>/</span><Link href={`/${locale ?? "zh"}/${kind === "career" ? "career" : "tests"}`}>
           {kind === "career" ? locale === "en" ? "Careers" : "職涯" : (ui?.tests ?? "测试")}</Link><span aria-hidden>/</span><span aria-current="page">{profile.name}</span></nav>
         <div className={styles.heroGrid}>
           <div className={styles.heroCopy} id="choose-version">
-            <h1>{local?.h1 ?? props.title}{local ? (local.headline && <span>{local.headline}</span>) : <span>{profile.subheading}</span>}</h1>
+            <h1>{titleParts ? <>
+              <span className={styles.titlePart}>{titleParts[1]}</span><wbr />
+              <span className={styles.titlePart}>{titleParts[2]}</span>
+            </> : title}{!optimized && (local ? local.headline && <span>{local.headline}</span> : <span>{profile.subheading}</span>)}</h1>
             <p className={styles.heroLead}>{profile.hero}</p>
             <dl className={styles.facts}>{profile.facts.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
             <div className={styles.heroActions} id={kind === "disc" ? "take-test" : undefined}>
-              {active.map((entry,index) => <TrioStart key={entry.testId} identify className={index === 0 ? styles.cta : styles.secondary} entry={entry}/>) }
+              {active.map(entry => <TrioStart key={entry.testId} identify
+                className={entry === primaryEntry ? styles.cta : styles.secondary}
+                entry={entry === primaryEntry && primary ? primary : kind === "iq" ? {...entry, label: iqAlternative} : entry}/>) }
               {active.length === 0 ? <p>{ui?.unavailable ?? "作答入口暂不可用。"}</p> : null}
-              {kind !== "iq" ? <a className={styles.secondary} href="#trio-exploration">{ui?.explore ?? `先了解${profile.name}`} <ArrowDown size={16} aria-hidden /></a> : null}
+              {kind !== "iq" ? <a className={styles.secondary} href="#trio-exploration">{optimized ? profile.matrix[0] : (ui?.explore ?? `先了解${profile.name}`)} <ArrowDown size={16} aria-hidden /></a> : null}
             </div>
+            {profile.entryNote && <p className={styles.entryNote}>{profile.entryNote}</p>}
             {entryNote && <p className={styles.entryNote}>{entryNote}</p>}
           </div>
-          {report ?? <TrioSample kind={kind} locale={locale} sampleSet={sampleSet} sampleLink={locale ? localizedSamplePath(kind, locale) : sampleLinks[kind as TrioKind]}/>}
+          {report ?? <TrioSample kind={kind} locale={locale} sampleSet={sampleSet} reportLinks={iqSamples} sampleLink={locale ? localizedSamplePath(kind, locale) : sampleLinks[kind as TrioKind]}/>}
         </div>
       </div>
     </header>
@@ -84,9 +123,9 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     <section className={`${styles.wrap} ${styles.section}`} id="how-it-works" aria-labelledby="trio-results">
       <h2 id="trio-results">{resultHeading}</h2>
       <p className={styles.lead}>{profile.intro}</p>
-      <div className={styles.valueGrid}>{profile.benefits.map(([heading, body, href],index) => {
+      <div className={styles.valueGrid}>{profile.benefits.map(([heading, body, href, anchor],index) => {
         const Icon = valueIcons[index];
-        return <article key={heading}><Icon size={24} aria-hidden/><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{ui?.related ?? "打开相关内容"} <ArrowRight size={15} aria-hidden /></Link>}</article>;
+        return <article key={heading}><Icon size={24} aria-hidden/><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{anchor ?? ui?.related ?? "打开相关内容"} <ArrowRight size={15} aria-hidden /></Link>}</article>;
       })}</div>
       {kind === "career" && locale && <Link className={`${styles.detailLink} ${styles.sampleFollowup}`} href={localizedSamplePath(kind, locale)} prefetch={false}>
         {locale === "en" ? "Read the full sample interest report" : "閱讀完整興趣報告範例（簡體中文）"} <ArrowUpRight size={15} aria-hidden />
@@ -108,17 +147,21 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
       </div>
       <div className={styles.matrix}>{profile.cards.map(([code,heading,body,href])=>{
         const target = href ?? (kind === "enneagram" ? `/personality/enneagram/type-${code}` : null);
+        const cardAnchor = optimized
+          ? locale === "en" ? `Read about ${heading.split(" · ")[0]}`
+            : locale === "zh-TW" ? `認識${heading.split(" · ")[0]}` : `了解${heading.split(" · ")[0]}`
+          : ui?.read ?? `了解${heading.split(" · ")[0]}`;
         const portrait = local && kind === "mbti" ? getMbtiResultPortrait(code) : null;
         const stack = local && kind === "mbti" ? mbtiFunctionStacks[code as keyof typeof mbtiFunctionStacks] : null;
-        return <article key={code} data-card-code={code}>{portrait && <Image className={styles.typePortrait} src={portrait} alt="" loading="lazy" width={72} height={104}/>}<span className={styles.badge} aria-hidden>{code}</span><h3>{heading}</h3><p>{body}</p>{stack && <p className={styles.functionStack}>{stack.join(" · ")}</p>}{target && <Link className={styles.detailLink} href={locale ? hrefFor(target) : (href ?? `/zh${target}`)} prefetch={false} aria-label={ui ? `${ui.read} · ${heading}` : undefined}>{ui?.read ?? `了解${heading.split(" · ")[0]}`} <ArrowUpRight size={15} aria-hidden/></Link>}</article>;
+        return <article key={code} data-card-code={code}>{portrait && <Image className={styles.typePortrait} src={portrait} alt="" loading="lazy" width={72} height={104}/>}<span className={styles.badge} aria-hidden>{code}</span><h3>{heading}</h3><p>{body}</p>{stack && <p className={styles.functionStack}>{stack.join(" · ")}</p>}{target && <Link className={styles.detailLink} href={locale ? hrefFor(target) : (href ?? `/zh${target}`)} prefetch={false} aria-label={ui && !optimized ? `${ui.read} · ${heading}` : undefined}>{cardAnchor} <ArrowUpRight size={15} aria-hidden/></Link>}</article>;
       })}</div>
     </section>
 
     <section className={styles.scenario} aria-labelledby="trio-scenario-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
         <h2 id="trio-scenario-heading">{scenarioHeading}</h2>
-        <div className={styles.valueGrid}>{profile.scenarios.map(([number,heading,body,href]) => <article key={heading}>
-          <span className={styles.scenarioNumber} aria-hidden>{number}</span><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{ui?.next ?? "继续探索"} <ArrowRight size={15} aria-hidden/></Link>}
+        <div className={styles.valueGrid}>{profile.scenarios.map(([number,heading,body,href,anchor]) => <article key={heading}>
+          <span className={styles.scenarioNumber} aria-hidden>{number}</span><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{anchor ?? ui?.next ?? "继续探索"} <ArrowRight size={15} aria-hidden/></Link>}
         </article>)}</div>
       </div>
     </section>
@@ -142,12 +185,13 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     <section className={styles.science} id="trio-method" aria-labelledby="trio-method-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
         <h2 id="trio-method-heading">{ui?.method ?? "计分方法与结果边界"}</h2>
-        <div className={styles.valueGrid}>{profile.science.map(([heading,body,href])=><article key={heading}><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{ui?.related ?? "查看相关说明"} <ArrowRight size={15} aria-hidden/></Link>}</article>)}</div>
+        <div className={styles.valueGrid}>{profile.science.map(([heading,body,href,anchor])=><article key={heading}><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{anchor ?? ui?.related ?? "查看相关说明"} <ArrowRight size={15} aria-hidden/></Link>}</article>)}</div>
         {!locale && kind === "enneagram" ? <Link className={styles.detailLink} href={trioRoutes.enneagram+"/technical-note"} prefetch={false}>查看九型人格技术说明 <ArrowRight size={15} aria-hidden/></Link> : null}
         {additional}
         {primary?.href && <div className={styles.closing}><TrioStart entry={primary} className={styles.cta}/></div>}
       </div>
     </section>
-    {primary && <TrioSticky entry={primary} name={profile.name}/>}
+    {primary && <TrioSticky entry={stickyLabel ? {...primary, label: stickyLabel} : primary}
+      name={kind === "eq" && locale === "en" ? "EQ Test" : profile.name} alignToHeader={optimized}/>}
   </div>;
 }

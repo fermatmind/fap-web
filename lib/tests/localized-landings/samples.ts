@@ -30,23 +30,22 @@ export async function loadLocalizedSamples(kind: LocalizedLandingKind, locale: L
   if (kind === "career" || kind === "mbti") return [];
   const samples = await loadTrioSamples(kind, locale);
   return samples.map((sample, i) => {
-    const iqIndex = kind === "iq" ? sample.url?.endsWith("iq40") ? 2 : sample.url ? 1 : 0 : i;
     const url = sample.url
       ? kind === "jung" ? localizedSamplePath(kind, locale) : sample.url.replace(/^\/zh(?=\/)/u, `/${locale}`)
       : undefined;
     const eqFallback = kind === "eq" && i === 0 && !url;
-    const label = eqFallback ? (en ? "Awareness example" : "覺察練習示意") : profile.sampleLabels[iqIndex] ?? profile.name;
+    const label = eqFallback ? (en ? "Awareness example" : "覺察練習示意") : profile.sampleLabels[i] ?? profile.name;
     const note = eqFallback
       ? (en ? "Illustration. These scores are on a 0–100 scale. The public sample is temporarily unavailable." : "示意資料，採 0–100 量尺。公開報告範例目前無法載入。")
-      : profile.sampleNotes[iqIndex] ?? "";
+      : profile.sampleNotes[i] ?? "";
     return {
       ...sample, url, label, caption: label, note,
-      rows: sample.rows.map(row => {
+      rows: sample.rows.map((row, rowIndex) => {
         const key = row.key;
         const name = kind === "jung" ? (profile.cards[archetypeKeys.indexOf(key)]?.[1] ?? key)
           : kind === "enneagram" ? (en ? `Type ${key}` : `${key} 型`)
           : facetLabels[key]?.[en ? 0 : 1] ?? profile.cards.find(card => card[0].toUpperCase() === key)?.[1] ?? key;
-        return {...row, name};
+        return {...row, key: kind === "jung" ? String(rowIndex + 1) : key, name};
       }),
     };
   });

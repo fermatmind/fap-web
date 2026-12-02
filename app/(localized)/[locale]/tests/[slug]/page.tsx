@@ -8,13 +8,14 @@ import { HollandLanding } from "@/components/tests/HollandLanding";
 import { hollandFaq } from "@/lib/tests/hollandLanding";
 import { CoreAssessmentSchema } from "@/components/tests/CoreAssessmentHub";
 import { TrioLanding } from "@/components/tests/trio/TrioLanding";
+import { reviseTrioPublishedDetails, spaceTrioChineseCopy } from "@/lib/tests/trioPublishedDetails";
 import { findTrioKind, trioProfiles } from "@/lib/tests/trioLanding";
 import { isRetiredJungAssessment } from "@/lib/tests/publicTestEntryVisibility";
 import { FreeAssessmentLanding, freeAssessmentMetadata } from "@/components/tests/FreeAssessmentLanding";
 import { JUNG_TEST_PATH, JUNG_TEST_SLUG, jungAssessmentForSlug } from "@/lib/tests/freeAssessmentLanding";
 import { RIASEC_RESULT_EXAMPLES } from "@/components/tests/RiasecResultExamples";
 import { MbtiPricingNotice } from "@/components/commerce/MbtiPricing";
-import { getAssessmentEditorialLayout, getAssessmentLandingUi, resolveAssessmentLandingSocialImage } from "@/lib/tests/assessmentLandingUi";
+import { getAssessmentEditorialLayout, getAssessmentLandingUi, getZhTrioDetailCopy, resolveAssessmentLandingSocialImage } from "@/lib/tests/assessmentLandingUi";
 import { parseLandingFaq as parseFaq, parseMbtiEditorial, type LandingFaq } from "@/lib/tests/mbtiLandingEditorial";
 import { MbtiWhyChoose, MbtiFaqAnswers } from "@/components/tests/MbtiEditorialSections";
 import { AssessmentLandingIntro } from "@/components/tests/AssessmentLandingIntro";
@@ -98,7 +99,7 @@ import {
   listMbtiFormMetas,
 } from "@/lib/mbti/forms";
 import { getIqBankLandingChoices, type IqBankLandingChoice } from "@/lib/iq/bankDisplay";
-import { isIqScaleCode } from "@/lib/iq/constants";
+import { IQ_OWNER_ORIGINAL_30_FORM_CODE, isIqScaleCode } from "@/lib/iq/constants";
 import { MBTI_ENTRY_TEST_SLUG, buildMbtiEntryHref, buildMbtiEntryTrackingPayload } from "@/lib/mbti/entryTracking";
 import {
   appendAttributionParamsToHref,
@@ -693,6 +694,7 @@ export async function generateMetadata({
   const assessmentLandingUi = getAssessmentLandingUi(test.slug, locale);
   const localizedKind = assessmentLandingKind(test.slug);
   const localProfile = localizedKind && locale === "en" ? getLocalizedLanding(locale, localizedKind) : null;
+  const trioDetailCopy = locale === "zh" ? getZhTrioDetailCopy(test.slug) : undefined;
   const seoTitle = toStringValue(lookup?.seo_title);
   const seoDescription = toStringValue(lookup?.seo_description);
   const ogImageAuthority = toStringValue(lookup?.og_image_url);
@@ -712,6 +714,7 @@ export async function generateMetadata({
 
   const title =
     localProfile?.seoTitle
+    || trioDetailCopy?.seoTitle
     || assessmentLandingUi?.seoTitle
     || assessmentLandingUi?.title
     || cmsLandingSurfaceContent.seoTitle
@@ -720,6 +723,7 @@ export async function generateMetadata({
     || (metadataAuthority.metadata.allowed ? localizedTestTitle : test.slug);
   const description =
     localProfile?.seoDescription
+    || trioDetailCopy?.seoDescription
     || assessmentLandingUi?.seoDescription
     || cmsLandingSurfaceContent.seoDescription
     || seoDescription
@@ -1304,15 +1308,18 @@ export default async function TestLandingPage({
   const landingRating =
     typeof test.highlight_rating === "number" ? Math.max(0, Math.min(5, Math.round(test.highlight_rating))) : null;
   const detailLensCopy = getDetailPageLensCopy(test.scale_code, locale);
+  const trioDetailCopy = displayLocale === "zh" ? getZhTrioDetailCopy(test.slug) : undefined;
   const resolvedSeoTitle =
-    assessmentLandingUi?.seoTitle
+    trioDetailCopy?.seoTitle
+    || assessmentLandingUi?.seoTitle
     || assessmentLandingUi?.title
     || cmsLandingSurfaceContent.seoTitle
     || toStringValue(lookup?.seo_title)
     || flagshipFreeTestCopy?.seoTitle
     || (testDetailAuthority.metadata.allowed ? localizedTestTitle : test.slug);
   const resolvedSeoDescription =
-    assessmentLandingUi?.seoDescription
+    trioDetailCopy?.seoDescription
+    || assessmentLandingUi?.seoDescription
     || cmsLandingSurfaceContent.seoDescription
     || toStringValue(lookup?.seo_description)
     || (testDetailAuthority.metadata.allowed ? test.description : "");
@@ -1394,7 +1401,7 @@ export default async function TestLandingPage({
     test.is_active !== false && lookup?.is_indexable !== false &&
     !testDetailAuthority.shouldNoindexMissingMetadataAuthority;
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(traditional ? illustratedBreadcrumb : [
-    { name: locale === "zh" ? "首页" : "Home", path: locale === "zh" ? "/zh" : "/en" },
+    { name: locale === "zh" ? "首页" : "Home", path: trioDetailCopy ? "/" : locale === "zh" ? "/zh" : "/en" },
     { name: locale === "zh" ? "测评" : "Tests", path: locale === "zh" ? "/zh/tests" : "/en/tests" },
     { name: localizedTestTitle, path: canonicalPath },
   ]);
@@ -1488,14 +1495,25 @@ export default async function TestLandingPage({
     : test.slug === SCALE_CANONICAL_SLUG_MAP.RIASEC ? "holland" : null;
   const coreSchemaAllowed = !!coreHub && test.is_public !== false && test.is_active !== false &&
     lookup?.is_indexable !== false && !testDetailAuthority.shouldNoindexMissingMetadataAuthority;
-  const publishedDetails = landingCopy || displayEditorial ? (
+  const focusedKind = findTrioKind(test.slug);
+  // The Taiwan Trio profiles already supply native method copy. Using the
+  // registry supplement here would translate Mainland text a second time.
+  const useRegistrySupplement = !(traditional && focusedKind);
+  const supplementalEditorial = displayEditorial && focusedKind && !traditional
+    ? reviseTrioPublishedDetails(displayEditorial, focusedKind, locale)
+    : displayEditorial;
+  const supplementalCopy = displayLocale === "zh" && focusedKind ? spaceTrioChineseCopy(landingCopy) : displayText(landingCopy);
+  const supplementalHref = (href: string) => focusedKind === "iq" && !traditional && href === `/${locale}/tests/${test.slug}/take`
+    ? appendQuery(href, {form: IQ_OWNER_ORIGINAL_30_FORM_CODE})
+    : displayHref(href);
+  const publishedDetails = useRegistrySupplement && (landingCopy || supplementalEditorial) ? (
     <details className="mx-auto my-6 w-full max-w-4xl rounded-xl border border-slate-200 px-4" data-testid="assessment-published-details">
       <summary className="min-h-11 cursor-pointer content-center font-semibold">
         {displayLocale === "en" ? "Additional assessment details" : traditional ? "補充測驗說明" : "补充测评说明"}
       </summary>
-      {landingCopy ? <p className="mb-4 leading-relaxed">{displayText(landingCopy)}</p> : null}
-      {displayEditorial ? <MbtiWhyChoose content={displayEditorial} locale={displayLocale}
-        richBody={showsIqActions} destination={displayHref} /> : null}
+      {supplementalCopy ? <p className="mb-4 leading-relaxed">{supplementalCopy}</p> : null}
+      {supplementalEditorial ? <MbtiWhyChoose content={supplementalEditorial} locale={displayLocale}
+        richBody={showsIqActions} destination={supplementalHref} /> : null}
     </details>
   ) : null;
   const localizedKind = assessmentLandingKind(test.slug);
@@ -1589,7 +1607,7 @@ export default async function TestLandingPage({
         {trioFaqJsonLd && <JsonLd id={`test-faq-${test.slug}`} data={trioFaqJsonLd} />}
         <TrioLanding
           kind={trioKind}
-          title={heroHeadingTitle}
+          title={trioDetailCopy?.h1 ?? heroHeadingTitle}
           entries={testDisabled || !canRenderStartCta ? [] : displayChoices([...(trioKind === "iq" ? iqBankChoices : trioKind === "eq" ? eqVariantChoices : flagshipVariantChoices)])}
           faq={trioFaq ?? []}
           additional={publishedDetails}

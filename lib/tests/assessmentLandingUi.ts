@@ -161,3 +161,32 @@ export function getAssessmentLandingUi(slug: string, locale: "zh" | "en", displa
 export function getAssessmentEditorialLayout(slug: string): AssessmentEditorialLayout | null {
   return EDITORIAL_LAYOUTS[slug] ?? null;
 }
+
+// Applies only to the public Trio detail page. The take flow and social
+// image route continue to use their existing compact product labels.
+const ZH_TRIO_DETAIL_COPY: Partial<Record<string, {h1: string; seoTitle: string; seoDescription: string}>> = {
+  [SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN]: {
+    h1: "大五人格免费测试（90 题）",
+    seoTitle: "大五人格免费测试（90 题）｜OCEAN 五维分数",
+    seoDescription: "约 11 分钟完成 90 题大五人格自评，免费查看开放性、尽责性、外向性、宜人性和神经质五项分数。",
+  },
+  [SCALE_CANONICAL_SLUG_MAP.EQ_60]: {
+    h1: "免费情商测试（EQ）60 题四维自评",
+    seoTitle: "免费情商测试（EQ）｜60 题四维自评",
+    seoDescription: "约 10 分钟完成 60 题情商自评，免费查看自我觉察、情绪调节、共情理解和关系管理分数。",
+  },
+  [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: {
+    h1: "免费智商测试（IQ）原创 30 题",
+    seoTitle: "免费智商测试（IQ）｜原创 30 题图形矩阵推理",
+    seoDescription: "约 20 分钟完成 30 道原创图形矩阵题，免费查看答对题数和正确率。",
+  },
+  [SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM]: {
+    h1: "九型人格免费测试（105 题）",
+    seoTitle: "九型人格免费测试（105 题）｜九型动机与候选分数",
+    seoDescription: "约 12 分钟完成 105 题九型人格自评。免费查看九种动机的分数和领先候选。",
+  },
+};
+
+export function getZhTrioDetailCopy(slug: string) {
+  return ZH_TRIO_DETAIL_COPY[slug];
+}

@@ -31,7 +31,13 @@ export function TrioStart({entry, className, identify = false}: {entry: Entry; c
 
 const colors = ["#287867", "#456db3", "#7961aa", "#ad5d40", "#6e7185"];
 
-export function TrioSample({sampleSet, kind, sampleLink, locale}: {sampleSet: Sample[]; kind: LocalizedLandingKind; sampleLink: string; locale?: LocalizedLandingLocale}) {
+export function TrioSample({sampleSet, kind, sampleLink, locale, reportLinks}: {
+  sampleSet: Sample[];
+  kind: LocalizedLandingKind;
+  sampleLink: string;
+  locale?: LocalizedLandingLocale;
+  reportLinks?: {href: string; label: string}[];
+}) {
   const [index, setIndex] = useState(0);
   const sample = sampleSet[index];
   const ui = locale ? landingUi[locale] : null;
@@ -41,16 +47,16 @@ export function TrioSample({sampleSet, kind, sampleLink, locale}: {sampleSet: Sa
       <h2>{ui?.report ?? "结果报告预览"}</h2>
       <span className={styles.reportMark} aria-hidden>{kind === "big5" ? "OCEAN" : kind === "iq" ? "IQ" : kind === "enneagram" ? "01–09" : kind === "eq" ? "EQ" : kind === "disc" ? "DISC" : kind === "holland" ? "RIASEC" : (ui?.types ?? "12 原型")}</span>
     </div>
-    <div className={styles.sampleTabs} role="group" aria-label={ui?.switchReport ?? "选择预览"}>
+    {sampleSet.length > 1 && <div className={styles.sampleTabs} role="group" aria-label={ui?.switchReport ?? "选择预览"}>
       {sampleSet.map((view, i) => <button type="button" key={view.label} aria-controls="trio-report-view" aria-pressed={i === index} onClick={()=>setIndex(i)}>{view.label}</button>)}
-    </div>
+    </div>}
     <div id="trio-report-view" className={styles.sampleBody} aria-live="polite">
       {sample ? <>
         <p className={styles.sampleCaption}>{sample.caption}</p>
         {kind === "enneagram" && sample.rows.length === 9 ? <NineBars rows={sample.rows} locale={locale}/> :
           sample.count && correctRate !== null ? <div className={styles.iqScore}>
             <div><strong>{sample.count[0]}<small> / {sample.count[1]}</small></strong><span>{ui?.correct ?? "答对题数"}</span></div>
-            <div><strong>{correctRate.toFixed(1)}<small>%</small></strong><span>{ui?.accuracy ?? "答题正确率"}</span></div>
+            <div><strong>{Number(correctRate.toFixed(1))}<small>%</small></strong><span>{ui?.accuracy ?? "答题正确率"}</span></div>
             <span className={styles.scoreTrack} aria-hidden><span style={{width:`${correctRate}%`}} /></span>
           </div> : <div className={sample.artwork || kind === "holland" ? styles.sampleWithArt : undefined}><ul className={styles.sampleRows}>
             {sample.rows.map(row => <li key={row.key} style={{"--bar":kind === "big5" ? colors["OCEAN".indexOf(row.key[0]) % colors.length] : undefined} as React.CSSProperties}>
@@ -60,7 +66,9 @@ export function TrioSample({sampleSet, kind, sampleLink, locale}: {sampleSet: Sa
         <p className={styles.sampleNote}>{sample.note}</p>
       </> : <p>{ui?.noSample ?? "可直接打开公开样张查看版式。"}</p>}
     </div>
-    <Link className={styles.reportLink} href={sample?.url ?? sampleLink} prefetch={false}>{sample?.url ? (ui?.reportLink ?? "查看完整公开样张") : (ui?.referenceReport ?? "另看固定公开样张")} <ArrowUpRight size={16} aria-hidden /></Link>
+    {reportLinks ? <ul className={styles.sampleLinks}>{reportLinks.map(({href,label}) => (
+      <li key={href}><Link className={styles.reportLink} href={href} prefetch={false}>{label} <ArrowUpRight size={16} aria-hidden /></Link></li>
+    ))}</ul> : <Link className={styles.reportLink} href={sample?.url ?? sampleLink} prefetch={false}>{sample?.url ? (ui?.reportLink ?? "查看完整公开样张") : (ui?.referenceReport ?? "另看固定公开样张")} <ArrowUpRight size={16} aria-hidden /></Link>}
   </aside>;
 }
 
@@ -157,16 +165,38 @@ export function MatrixExercise({locale}: {locale?: LocalizedLandingLocale}) {
   </div>;
 }
 
-export function TrioSticky({name, entry}: {name: string; entry: Entry}) {
-  const [visible,setVisible] = useState(false);
+export function TrioSticky({name, entry, alignToHeader = false}: {
+  name: string; entry: Entry; alignToHeader?: boolean;
+}) {
+  const [visible, setVisible] = useState(false);
+  const [top, setTop] = useState<number>();
   useEffect(() => {
-    const scroll = () => setVisible(window.scrollY >= 650);
-    scroll();
-    window.addEventListener("scroll",scroll,{passive:true});
-    return () => window.removeEventListener("scroll",scroll);
-  },[]);
+    let header: Element | null = null;
+    const observer = alignToHeader && typeof ResizeObserver !== "undefined"
+      ? new ResizeObserver(update)
+      : undefined;
+    function update() {
+      setVisible(window.scrollY >= 650);
+      if (!alignToHeader) return;
+      const current = document.querySelector("[data-site-header], [data-site-header-fallback]");
+      if (current !== header) {
+        observer?.disconnect();
+        if (current) observer?.observe(current);
+        header = current;
+      }
+      setTop(Math.max(0, current?.getBoundingClientRect().bottom ?? 0));
+    }
+    update();
+    window.addEventListener("scroll", update, {passive: true});
+    if (alignToHeader) window.addEventListener("resize", update);
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener("scroll", update);
+      if (alignToHeader) window.removeEventListener("resize", update);
+    };
+  }, [alignToHeader]);
   if (!visible || !entry.href) return null;
-  return <div className={styles.sticky} data-trio-sticky>
+  return <div className={styles.sticky} style={top === undefined ? undefined : {top}} data-trio-sticky>
     <div className={styles.wrap}><strong>{name}</strong><TrioStart entry={entry} className={styles.cta}/></div>
   </div>;
 }

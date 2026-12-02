@@ -44,7 +44,7 @@ describe("localized assessment landing data", () => {
       expect(profile.faq.every(([question, answer]) => question.trim() && answer.trim())).toBe(true);
       expect(profile.science.length).toBeGreaterThanOrEqual(3);
       expect(profile.sampleLabels).toHaveLength(3);
-      expect(profile.sampleNotes).toHaveLength(3);
+      expect(profile.sampleNotes).toHaveLength(kind === "iq" ? 1 : 3);
       expect(profile.sampleLabels.every(label => label.trim())).toBe(true);
       expect(profile.sampleNotes.every(note => note.trim())).toBe(true);
     });
@@ -112,4 +112,33 @@ it.each(locales)("keeps MBTI sample controls and percentage direction correct in
   expect(jp).toHaveAttribute("data-direction", "right");
   expect(jp).toHaveTextContent("52% P");
   expect(jp?.querySelector("[data-preference-fill]")).toHaveStyle({width: "2%"});
+});
+
+
+it.each(locales)("keeps the original IQ form primary and the fixed samples as links in %s", async (locale) => {
+  const take = `/${locale}${assessmentLandingPaths.iq}/take`;
+  const profile = getLocalizedLanding(locale, "iq");
+  const original = `${take}?form=IQ_OWNER_ORIGINAL_30`;
+  const mixed = `${take}?form=IQ_MERGED_40`;
+  const tree = await TrioLanding({
+    kind: "iq", locale, localizedProfile: profile, faq: [],
+    entries: [
+      {href: original, label: "Original", testId: "iq-original"},
+      {href: mixed, label: "Mixed", testId: "iq-mixed"},
+    ],
+  });
+  const {container} = render(tree);
+  const hero = container.querySelector("header")!;
+  expect(hero.querySelector('[data-testid="iq-original"]')).toHaveAttribute("href", original);
+  expect(hero.querySelector('[data-testid="iq-original"]')).toHaveTextContent(profile.startLabel!);
+  expect(hero.querySelector('[data-testid="iq-mixed"]')).toHaveAttribute("href", mixed);
+  const sample = container.querySelector("#scored-report-example")!;
+  expect(sample).toHaveTextContent("18 / 30");
+  expect(sample).toHaveTextContent("18 ÷ 30 × 100% = 60%");
+  expect(sample.querySelector('[style="width: 60%;"]')).toBeTruthy();
+  expect(sample.querySelectorAll("button")).toHaveLength(0);
+  expect([...sample.querySelectorAll("a")].map(a => a.getAttribute("href"))).toEqual([
+    `/${locale}/reports/samples/iq30`,
+    `/${locale}/reports/samples/iq40`,
+  ]);
 });

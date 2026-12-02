@@ -28,7 +28,7 @@ async function entry(params: Props["params"]) {
 }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, quiz } = await entry(params);
-  const profile = locale === "zh" ? null : getLocalizedLanding(locale, "disc");
+  const profile = locale === "zh" ? trioProfiles.disc : getLocalizedLanding(locale, "disc");
   const path = `/${locale}${DISC_LANDING_PATH}`;
   const metadata = buildPageMetadata({
     locale: locale === "zh-TW" ? "zh" : locale, pathname: path,
@@ -51,9 +51,9 @@ export default async function Page({ params }: Props) {
     const faq = trioProfiles.disc.faq.map(([q,a])=>({q,a}));
     return <main>
       <JsonLd id="questionnaire-breadcrumb" data={buildBreadcrumbJsonLd([
-        {name:"费马测试",path:"/zh"}, {name:"测试",path:"/zh/tests"}, {name:title,path},
+        {name:"费马测试",path:"/"}, {name:"测试",path:"/zh/tests"}, {name:title,path},
       ])} />
-      <JsonLd id="questionnaire-page" data={buildWebPageJsonLd({path,title,description:quiz.description[locale],locale})} />
+      <JsonLd id="questionnaire-page" data={buildWebPageJsonLd({path,title:trioProfiles.disc.h1 ?? title,description:trioProfiles.disc.seoDescription ?? quiz.description[locale],locale})} />
       <JsonLd id="questionnaire-faq" data={buildFAQPageJsonLd(faq.map(({q,a})=>({question:q,answer:a})))} />
       <TrioLanding kind="disc" title={title} faq={faq}
         entries={[{href:take,label:"开始 DISC 测试",testId:"disc-entry",nativeGet:true}]}
