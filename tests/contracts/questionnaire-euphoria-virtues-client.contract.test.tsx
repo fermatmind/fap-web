@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { beforeEach, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, act, waitFor } from "@testing-library/react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { QuestionnaireClient } from "@/components/questionnaires/QuestionnaireClient";
@@ -9,7 +9,20 @@ const read=(path:string)=>JSON.parse(readFileSync(path,"utf8"));
 const virtues=read("lib/questionnaires/data/seven-sins-virtues-test.json") as Questionnaire;
 const euphoria=read("lib/questionnaires/data/euphoria-character-quiz.json") as Questionnaire;
 const outcomes=read("tests/fixtures/questionnaires/euphoria-outcomes-reference.json") as {witnesses:{winnerIds:string[];answers:QuestionnaireAnswers}[]};
-beforeEach(()=>{events.mockClear();Object.defineProperty(HTMLElement.prototype,"scrollIntoView",{configurable:true,value:vi.fn()});});
+const originalElementFromPoint = Object.getOwnPropertyDescriptor(document, "elementFromPoint");
+beforeEach(() => {
+  events.mockClear();
+  Object.defineProperty(HTMLElement.prototype, "scrollIntoView", { configurable: true, value: vi.fn() });
+  // jsdom has no layout or hit testing, so this fixture models an unconfirmed impression.
+  Object.defineProperty(document, "elementFromPoint", { configurable: true, value: vi.fn(() => null) });
+});
+afterEach(() => {
+  if (originalElementFromPoint) {
+    Object.defineProperty(document, "elementFromPoint", originalElementFromPoint);
+  } else {
+    Reflect.deleteProperty(document, "elementFromPoint");
+  }
+});
 function finish(quiz:Questionnaire,answers:QuestionnaireAnswers,locale:"en"|"zh"){
  for(let i=0;i<quiz.questions.length;i++){
   const q=quiz.questions[i],option=q.options.find(o=>o.id===answers[q.id])!;
