@@ -90,7 +90,7 @@ export async function monthlyResearchMetadata(report: ResearchReport): Promise<M
   const image = { ...cover, alt: cover.caption };
   const staging = isConfiguredStagingSiteUrl();
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: {
       canonical,
