@@ -341,12 +341,35 @@ fi
 [[ -f "${PDF_PRINT_RUNTIME_HELPER:-}" && -f "${PDF_PRINT_RUNTIME_SOURCE:-}" ]] || fail "PDF print runtime configuration unavailable"
 node "$PDF_PRINT_RUNTIME_HELPER" install "$PDF_PRINT_RUNTIME_SOURCE" "$release_dir/.env.production.local"
 rm -f -- "$PDF_PRINT_RUNTIME_SOURCE"
+# Extend only runtime static lookup after verifying the pristine archive. The
+# release manifest and its protected files are independent of these expiring links.
+chunk_overlap_helper="$(dirname "${BASH_SOURCE[0]}")/prepare-standalone-chunks.mjs"
+retained_chunk_sources=()
+active_chunk_source=""
+if [[ -d "$release_dir/.next/static/chunks" ]]; then
+  if [[ -L "$active_link" && -d "$active_link/.next/static/chunks" ]]; then
+    active_chunk_source="$(realpath "$active_link")"
+    retained_chunk_sources+=("$active_chunk_source")
+  fi
+  if (( RELEASES_TO_KEEP >= 3 )) && [[ -L "$releases_dir/previous" && -d "$releases_dir/previous/.next/static/chunks" ]]; then
+    retained_chunk_sources+=("$(realpath "$releases_dir/previous")")
+  fi
+  if (( ${#retained_chunk_sources[@]} > 0 )); then
+    node "$chunk_overlap_helper" "$releases_dir" "$release_dir" "${retained_chunk_sources[@]}"
+  fi
+fi
+
 phase="preflight"
 write_outcome running 0
 PREFLIGHT_ONLY=1 CANDIDATE_RELEASE_DIR="$release_dir" REQUIRE_TRACKING_RUNTIME_READBACK=1 \
   timeout --kill-after=15s 600 "$DEPLOY_SCRIPT"
 phase="activate"
 write_outcome running 0
+
+if [[ -n "$active_chunk_source" && "$active_chunk_source" != "$release_dir" ]]; then
+  # Prepare the rollback target before the candidate can serve public HTML.
+  node "$chunk_overlap_helper" "$releases_dir" "$active_chunk_source" "$release_dir"
+fi
 
 if [[ -L "$active_link" ]]; then
   previous_target="$(readlink "$active_link")"

@@ -56,9 +56,11 @@ export async function POST(request: Request) {
     const report = sanitizeBrowserErrorReport(
       JSON.parse(json + decoder.decode()),
       sameOrigin ? origin : `${local ? "http" : "https"}://${host}`,
+      request.headers.get("user-agent"),
     );
     if (!report) return respond(400);
-    logError(`[client-error] ${JSON.stringify(report)}`);
+    // The pinned log summarizer reads name. Keep its value within the same fixed enum.
+    logError(`[client-error] ${JSON.stringify({ ...report, name: report.error_code })}`);
     return respond(204);
   } catch {
     return respond(400);
