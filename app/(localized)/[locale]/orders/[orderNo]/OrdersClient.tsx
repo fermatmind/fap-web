@@ -462,10 +462,24 @@ export default function OrdersClient({
       const includePaymentAction = !effectiveQueryPayType && (!payTypeRef.current || !payValueRef.current);
 
       try {
-        const browserOrder = waitRoute && resume?.wechat === false && !effectivePaymentRecoveryToken
+        const checkBrowserReturn = waitRoute && resume?.wechat === false && !effectivePaymentRecoveryToken;
+        const browserOrder = checkBrowserReturn
           ? await getWaffoBrowserOrder(orderNo, isTraditional ? "zh-TW" : locale).catch(() => null)
           : null;
-        const response = browserOrder ?? await getOrderStatus({
+        // A payment return can lose the checkout cookie while the original tab still has its signed proof.
+        const savedResumeToken = checkBrowserReturn && !browserOrder ? storedCheckoutResume(orderNo) : null;
+        const resumedOrder = savedResumeToken ? await getOrderStatus({
+          orderNo,
+          includePaymentAction: false,
+          paymentRecoveryToken: savedResumeToken,
+          recoveryHeaderOnly: true,
+          locale,
+        }).catch((cause: unknown) => {
+          if (cause instanceof ApiError && (cause.status === 403 || cause.status === 404)) return null;
+          throw cause;
+        }) : null;
+        const verifiedResumeToken = resumedOrder ? savedResumeToken : resumeToken;
+        const response = browserOrder ?? resumedOrder ?? await getOrderStatus({
           orderNo,
           includePaymentAction,
           paymentRecoveryToken: effectivePaymentRecoveryToken ?? undefined,
@@ -518,7 +532,7 @@ export default function OrdersClient({
           ?? response.exact_result_entry?.mbti_form_v1
           ?? null;
         let nextAccessView = normalizeAttemptReportAccess(response.exact_result_entry ?? null, locale);
-        if (!browserOrder && !resumeToken && !nextAccessView && responseAttemptId && !responseIsCareer94) {
+        if (!browserOrder && !verifiedResumeToken && !nextAccessView && responseAttemptId && !responseIsCareer94) {
           try {
             const accessResponse = await fetchAttemptReportAccess({ attemptId: responseAttemptId, locale });
             nextAccessView = normalizeAttemptReportAccess(accessResponse, locale);
@@ -607,7 +621,7 @@ export default function OrdersClient({
                 window.location.replace(withLocale("/pay/wait") + "?" + new URLSearchParams({ order_no: orderNo }));
                 return;
               }
-              const resultToken = browserOrder ? response.exact_result_entry?.result_access_token : resumeToken;
+              const resultToken = browserOrder ? response.exact_result_entry?.result_access_token : verifiedResumeToken;
               if (resultToken && responseOrderBoundAttemptId && responseExactResultEntryReady) {
                 stashResultAccessTokenForAttempt(responseOrderBoundAttemptId, resultToken);
               }
@@ -1098,13 +1112,18 @@ export default function OrdersClient({
               <p className="m-0 text-sm text-slate-600">
                 {recoveryMode === "identity_mismatch" ? identityMismatchHint : waitRoute
                   ? isTraditional
-                    ? "若在微信發起付款，請回到原結果頁重新開啟付款連結。也可使用已驗證並儲存這份報告的電郵找回。無需再次付款。"
+                    ? "請切回開始付款的瀏覽器分頁查看結果。若已驗證電子郵件並儲存這份報告，也可用該信箱找回。無需再次付款。"
                     : locale === "zh"
-                      ? "如果在微信发起付款，请回到原结果页重新打开付款链接。也可以用已验证并保存这份报告的邮箱找回。无需再次付款。"
-                      : "If you started in WeChat, reopen the payment link from your original result. You can also recover the report with the verified email used to save it. You do not need to pay again."
+                      ? "请切回开始付款的浏览器标签页查看结果。如果已验证邮箱并保存这份报告，也可以用该邮箱找回。无需再次付款。"
+                      : "Switch back to the browser tab where you started payment. If you saved the report with a verified email, you can also use that address to recover it. You do not need to pay again."
                   : dict.orders.recoveryHint}
               </p>
               <div className="flex flex-wrap gap-2">
+                {waitRoute && recoveryMode === "not_found" && (
+                  <Button type="button" variant="outline" onClick={handleManualRefresh} disabled={isRefreshing} data-testid="order-recovery-refresh-button">
+                    {dict.orders.refresh}
+                  </Button>
+                )}
                 <Link href={orderLookupHref} data-testid="order-recovery-lookup-link">
                   <Button type="button">{dict.orders.openOrderLookup}</Button>
                 </Link>

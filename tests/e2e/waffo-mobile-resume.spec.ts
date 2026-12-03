@@ -1,4 +1,5 @@
 import { expect, test, type BrowserContext, type Page } from "@playwright/test";
+import { canonicalReport } from "../contracts/fixtures/riasec/canonicalReport";
 
 const origin = process.env.WAFFO_E2E_ORIGIN || "http://127.0.0.1:3000";
 const attempt = "11111111-2222-4333-8444-555555555555";
@@ -26,7 +27,7 @@ const device = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, is
 type Provider = keyof typeof cashier;
 type State = {
   provider: Provider; created: number; hosted: number; paid: boolean; observations: string[];
-  usedHeader: boolean; resultHeader: boolean; launchAttempts: number; delayGrant?: boolean; failFirstLaunch?: boolean; ingressProtected?: boolean; scale?: "BIG5_OCEAN" | "MBTI";
+  usedHeader: boolean; resultHeader: boolean; launchAttempts: number; delayGrant?: boolean; failFirstLaunch?: boolean; ingressProtected?: boolean; scale?: "BIG5_OCEAN" | "MBTI" | "RIASEC";
 };
 
 function fixture(provider: Provider, failFirstLaunch = false): State {
@@ -97,12 +98,23 @@ async function routePayment(context: BrowserContext, state: State, originalBrows
         attempt_id: attempt, unlocked, offers: state.created ? [] : reportOffers,
         order_no: state.created ? order : null, payment_state: unlocked ? "paid" : state.created ? "pending" : null,
       };
-      const projection = { ok: true, attempt_id: attempt, scale_code: state.scale, report_purchase: purchase };
+      const projection = {
+        ok: true, attempt_id: attempt, scale_code: state.scale,
+        ...(state.scale === "RIASEC" ? { riasec_purchase: purchase } : { report_purchase: purchase }),
+      };
       if (url.pathname.endsWith("/report-access")) {
         return route.fulfill({ json: {
           ...projection, access_state: unlocked ? "ready" : "locked", report_state: "ready", pdf_state: "missing",
           reason_code: unlocked ? "payment_verified" : "payment_required",
           actions: { page_href: "/result/" + attempt }, payload: { locked: !unlocked },
+        } });
+      }
+      if (state.scale === "RIASEC") {
+        const riasec = canonicalReport().riasec_public_projection_v2;
+        return route.fulfill({ json: {
+          ...projection, meta: { scale_code: "RIASEC" },
+          result: { scale_code: "RIASEC", type_code: "RIA" },
+          riasec_public_projection_v2: { ...riasec, private_result_authority: undefined },
         } });
       }
       return route.fulfill({ json: {
@@ -352,6 +364,30 @@ test("390 × 844 a paid continuation goes directly to its private result", async
   await expect.poll(() => state.resultHeader, { timeout: 15000 }).toBe(true);
   expect(state.launchAttempts).toBe(0);
   expect(state.hosted).toBe(0);
+});
+
+test("390 × 844 Holland report opens after a payment return without the checkout cookie", async ({ browser }) => {
+  const state = { ...fixture("waffo"), created: 1, paid: true, scale: "RIASEC" as const };
+  const context = await browser.newContext({ ...device, userAgent: userAgents.safari });
+  await routePayment(context, state);
+  const page = await context.newPage();
+  await page.addInitScript(({ orderNo, proof }) => {
+    sessionStorage.setItem("fm.checkout_access." + orderNo, proof);
+  }, { orderNo: order, proof: token });
+
+  const browserMiss = page.waitForResponse(response =>
+    new URL(response.url()).pathname === browserPath && response.status() === 404
+  );
+  await page.goto(origin + returnPath);
+  await browserMiss;
+
+  await expect(page).toHaveURL(origin + "/zh/result/" + attempt, { timeout: 30000 });
+  await expect(page.getByTestId("riasec-reading-report")).toBeVisible({ timeout: 15000 });
+  expect(state.usedHeader).toBe(true);
+  expect(state.resultHeader).toBe(true);
+  expect(state.created).toBe(1);
+  expect(state.hosted).toBe(0);
+  await context.close();
 });
 
 test("390 × 844 an unprotected ingress keeps the credential in the fragment", async ({ browser }) => {

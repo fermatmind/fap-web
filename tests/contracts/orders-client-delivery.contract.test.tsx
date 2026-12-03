@@ -3,6 +3,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import OrdersClient from "@/app/(localized)/[locale]/orders/[orderNo]/OrdersClient";
 import { ApiError } from "@/lib/api-client";
 import { readPendingOrder, writePendingOrder } from "@/lib/commerce/pendingOrder";
+import { storeCheckoutResume } from "@/lib/commerce/waffoResume";
+import { readResultAccessTokenForAttempt } from "@/lib/result/resultAccessTokenHandoff";
 import type { MbtiAccessHubV1Raw } from "@/lib/mbti/accessHub";
 
 function deferred<T>() {
@@ -100,6 +102,7 @@ describe("OrdersClient delivery contract", () => {
     hoisted.searchParams = "";
     window.localStorage.clear();
     window.sessionStorage.clear();
+    hoisted.getOrderStatus.mockReset();
     hoisted.getWaffoBrowserOrder.mockResolvedValue(null);
     hoisted.fetchAttemptReportAccess.mockResolvedValue(createAccessProjection());
     hoisted.recoverAlipayReturnContext.mockResolvedValue({
@@ -165,6 +168,63 @@ describe("OrdersClient delivery contract", () => {
     await waitFor(() => expect(hoisted.routerReplace).toHaveBeenCalledWith(`/zh-TW/result/${id}`));
     expect(hoisted.getWaffoBrowserOrder).toHaveBeenCalledWith("ord_holland_tw", "zh-TW");
     expect(hoisted.routerReplace).not.toHaveBeenCalledWith(`/zh/result/${id}`);
+  });
+
+  it("recovers a paid Holland report when the payment return omits the browser cookie", async () => {
+    const orderNo = "ord_holland_return";
+    const id = "674254eb-6f6c-40d6-beea-2306f6abc9e3";
+    const href = `/zh/result/${id}`;
+    const proof = "checkout_resume." + "x".repeat(43);
+    hoisted.pathname = "/zh/pay/wait";
+    storeCheckoutResume(orderNo, proof);
+    hoisted.getOrderStatus.mockImplementation(async ({ paymentRecoveryToken }) => {
+      if (paymentRecoveryToken !== proof) throw new ApiError({ message: "Order not found", status: 404, errorCode: "NOT_FOUND" });
+      return {
+        ok: true, order_no: orderNo, status: "paid", provider: "waffo",
+        exact_result_entry: { attempt_id: id, access_state: "ready", report_state: "ready", actions: { page_href: href } },
+      };
+    });
+
+    render(<OrdersClient orderNo={orderNo} />);
+
+    await waitFor(() => expect(hoisted.routerReplace).toHaveBeenCalledWith(href));
+    expect(hoisted.getOrderStatus).toHaveBeenCalledWith({
+      orderNo, includePaymentAction: false, paymentRecoveryToken: proof, recoveryHeaderOnly: true, locale: "zh",
+    });
+    expect(readResultAccessTokenForAttempt(id)).toBe(proof);
+    expect(hoisted.fetchAttemptReportAccess).not.toHaveBeenCalled();
+  });
+
+  it("offers safe recovery after a return with neither the cookie nor the order's proof", async () => {
+    const orderNo = "ord_holland_other_context";
+    hoisted.pathname = "/zh/pay/wait";
+    storeCheckoutResume("ord_unrelated", "unrelated." + "x".repeat(43));
+    hoisted.getOrderStatus.mockRejectedValue(new ApiError({ message: "Order not found", status: 404, errorCode: "NOT_FOUND" }));
+
+    render(<OrdersClient orderNo={orderNo} />);
+
+    expect(await screen.findByTestId("order-recovery-refresh-button")).toBeVisible();
+    expect(hoisted.getOrderStatus).toHaveBeenCalledWith(expect.objectContaining({ orderNo, paymentRecoveryToken: undefined }));
+    expect(hoisted.routerReplace).not.toHaveBeenCalled();
+  });
+
+  it("keeps the ordinary order lookup when the saved checkout proof has expired", async () => {
+    const orderNo = "ord_expired_proof";
+    hoisted.pathname = "/en/pay/wait";
+    const proof = "expired." + "x".repeat(43);
+    storeCheckoutResume(orderNo, proof);
+    hoisted.getOrderStatus.mockRejectedValueOnce(new ApiError({ message: "Expired", status: 403, errorCode: "PAYMENT_RECOVERY_TOKEN_EXPIRED" }))
+      .mockResolvedValue({ ok: true, order_no: orderNo, status: "refunded" });
+
+    render(<OrdersClient orderNo={orderNo} />);
+
+    await waitFor(() => expect(hoisted.getOrderStatus).toHaveBeenLastCalledWith(expect.objectContaining({
+      orderNo, paymentRecoveryToken: undefined,
+    })));
+    expect(hoisted.getOrderStatus).toHaveBeenNthCalledWith(1, expect.objectContaining({
+      orderNo, paymentRecoveryToken: proof, recoveryHeaderOnly: true,
+    }));
+    expect(hoisted.routerReplace).not.toHaveBeenCalled();
   });
 
   it("renders a neutral loading state before the first order status response arrives", async () => {
