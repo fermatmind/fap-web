@@ -21,3 +21,5 @@ https://fermatmind.com/en/articles/career-interests-and-depth-november-2026
 ![01-assessment-mix](charts/en/01-assessment-mix.png)
 
 ![02-cognitive-time-spectrum](charts/en/02-cognitive-time-spectrum.png)
+
+[Download the complete media kit](https://fermatmind.com/reports/2026-11/FermatMind-November-2026-Media-Kit-ZH-EN.zip)
