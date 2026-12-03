@@ -1,7 +1,7 @@
 "use client";
 
 import { Component, Suspense, lazy, useEffect, useState, type ReactNode } from "react";
-import { reportBrowserError } from "@/lib/observability/browserErrorReport";
+import { moduleImportFailure, reportBrowserError } from "@/lib/observability/browserErrorReport";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 
 class ModuleBoundary extends Component<{ children: ReactNode; locale: DisplayLocale; retry: () => void }, { failed: boolean }> {
@@ -33,9 +33,16 @@ function Loading({ locale, retry }: { locale: DisplayLocale; retry: () => void }
 /** A retry creates a fresh lazy instance; rejected promises must not trap the UI.
  * The boundary surrounds only the module, leaving the caller's answers intact. */
 export function contentModule<Props extends { locale: DisplayLocale }>(load: () => Promise<{ default: (props: Props) => ReactNode }>) {
+  const loadModule = async () => {
+    try {
+      return await load();
+    } catch (error) {
+      throw moduleImportFailure(error);
+    }
+  };
   return function QuestionnaireModule(props: Props) {
-    const [{ Loaded, attempt }, setModule] = useState(() => ({ Loaded: lazy(load), attempt: 0 }));
-    const retry = () => setModule(previous => ({ Loaded: lazy(load), attempt: previous.attempt + 1 }));
+    const [{ Loaded, attempt }, setModule] = useState(() => ({ Loaded: lazy(loadModule), attempt: 0 }));
+    const retry = () => setModule(previous => ({ Loaded: lazy(loadModule), attempt: previous.attempt + 1 }));
     return <ModuleBoundary key={attempt} locale={props.locale} retry={retry}>
       <Suspense fallback={<Loading locale={props.locale} retry={retry} />}><Loaded {...props} /></Suspense>
     </ModuleBoundary>;

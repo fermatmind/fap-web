@@ -129,7 +129,7 @@ if [[ "$PUBLIC_BASE_URL" == https://fermatmind.com || "$PUBLIC_BASE_URL" == http
 fi
 
 ssh "${ssh_args[@]}" "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p '$control' && chmod 700 '$control'"
-control_files=(scripts/install_standalone_release.sh scripts/deploy_web_pm2.sh \
+control_files=(scripts/install_standalone_release.sh scripts/prepare-standalone-chunks.mjs scripts/deploy_web_pm2.sh \
   scripts/rolling_reload_pm2.sh scripts/ops/verify-career-renderer.mjs lib/site.ts scripts/ops/verify-llms-full-artifact.mjs scripts/ops/career-current-inventory.mjs ecosystem.config.cjs .github/trunk/content-release-runtime.mjs \
   .github/trunk/fetch-oss-release.sh .github/trunk/install-ossutil.sh .github/trunk/tracking-runtime.cjs .github/trunk/pdf-print-runtime.mjs)
 if [[ -n "$traditional_release_mode" ]]; then

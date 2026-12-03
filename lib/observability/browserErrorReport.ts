@@ -1,21 +1,6 @@
-import { captureError } from "./sentry";
-import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
-
 const errorNames = new Set([
   "Error", "TypeError", "ReferenceError", "RangeError", "SyntaxError", "SecurityError",
   "QuotaExceededError", "NotSupportedError", "NetworkError", "AbortError",
-]);
-const homePaths = new Set(["/", "/zh", "/en", "/zh-TW"]);
-const publicLandingSlugs = new Set<string>([
-  SCALE_CANONICAL_SLUG_MAP.MBTI, SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN, SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM,
-  SCALE_CANONICAL_SLUG_MAP.RIASEC, SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN, SCALE_CANONICAL_SLUG_MAP.EQ_60,
-]);
-const hostQuery = new Map([
-  ["use_xbridge3", /^(?:true|false)$/],
-  ["loader_name", /^forest$/],
-  ["need_sec_link", /^(?:0|1)$/],
-  ["sec_link_scene", /^im$/],
-  ["theme", /^(?:light|dark)$/],
 ]);
 const browserCapabilities = /\b(cookie|localStorage|sessionStorage|indexedDB|randomUUID|structuredClone|hasOwn|matchMedia|canParse|groupBy|toSorted|toReversed|toSpliced|findLast|findLastIndex|withResolvers|removeChild|insertBefore)\b/;
 const surfaces = new Set(["global", "articles", "career", "personality", "research", "support", "test-landing", "tests", "topics", "traditional", "content-module"]);
@@ -26,92 +11,100 @@ export function browserErrorKind(name: unknown, message: unknown) {
   const capability = browserCapabilities.exec(text)?.[1];
   return { name: safeName, capability, reactCode: text.match(/^Minified React error #\d{1,5}\b/)?.[0] };
 }
-const stackFrame = /(?:^|\s|\()(\/_next\/static\/chunks\/[\w.-]+\.js:\d+:\d+)\)?$/;
+const errorCodes = [
+  "NEXT_CHUNK_LOAD_FAILED",
+  "MODULE_IMPORT_FAILED",
+  "REACT_MINIFIED",
+  "BROWSER_CAPABILITY",
+  "UNKNOWN",
+] as const;
+type BrowserErrorCode = typeof errorCodes[number];
+const allowedErrorCodes: ReadonlySet<unknown> = new Set(errorCodes);
+const releaseSha = /^[a-f0-9]{40}$/;
+const qaMarker = /FermatMind-(?:Compat-)?QA/i;
 
 export const MAX_BROWSER_ERROR_BYTES = 4_096;
 
-export function sanitizeBrowserErrorReport(input: unknown, origin: string) {
-  if (!input || typeof input !== "object") return null;
-  const { name, message, stack, digest, url, userAgent, surface } = input as Record<string, unknown>;
-  if (typeof name !== "string" || typeof url !== "string") return null;
-
-  let pageUrl: URL;
-  try {
-    pageUrl = new URL(url);
-  } catch {
-    return null;
+class ModuleImportFailure extends Error {
+  constructor(readonly failure: unknown) {
+    super("Module import failed");
   }
-  if (pageUrl.origin !== origin) return null;
+}
 
-  const safeUrl = new URL(origin);
-  const landingMatch = pageUrl.pathname.match(/^\/(?:en|zh|zh-TW)\/tests\/([a-z0-9-]+)\/?$/);
-  safeUrl.pathname = homePaths.has(pageUrl.pathname) || (landingMatch && publicLandingSlugs.has(landingMatch[1]))
-    ? pageUrl.pathname
-    : "/[redacted]";
-  for (const [key, value] of pageUrl.searchParams) {
-    if (safeUrl.pathname !== "/[redacted]" && hostQuery.get(key)?.test(value)) {
-      safeUrl.searchParams.set(key, value);
+export function moduleImportFailure(failure: unknown): Error {
+  return new ModuleImportFailure(failure);
+}
+
+function classifyBrowserError(name: unknown, message: unknown): BrowserErrorCode {
+  const text = typeof message === "string" ? message.slice(0, 512) : "";
+  if (name === "ChunkLoadError" || /^(?:Failed to load chunk|Loading (?:CSS )?chunk .{1,200} failed|Failed to fetch dynamically imported module)(?=[: .(]|$)/i.test(text)) {
+    return "NEXT_CHUNK_LOAD_FAILED";
+  }
+  const kind = browserErrorKind(name, text);
+  if (kind.reactCode) return "REACT_MINIFIED";
+  if (kind.capability) return "BROWSER_CAPABILITY";
+  return "UNKNOWN";
+}
+
+function codeForError(error: Error): BrowserErrorCode {
+  if (error instanceof ModuleImportFailure) {
+    const cause = error.failure;
+    const code = cause instanceof Error
+      ? classifyBrowserError(cause.name, cause.message)
+      : classifyBrowserError(undefined, cause);
+    return code === "NEXT_CHUNK_LOAD_FAILED" ? code : "MODULE_IMPORT_FAILED";
+  }
+  return classifyBrowserError(error.name, error.message);
+}
+
+function safeSurface(value: unknown): string {
+  return typeof value === "string" && surfaces.has(value) ? value : "global";
+}
+
+function safeBuildSha(value: unknown): string | null {
+  return typeof value === "string" && value.length === 40 && releaseSha.test(value) ? value : null;
+}
+
+export function sanitizeBrowserErrorReport(input: unknown, origin: string, requestUserAgent: string | null) {
+  if (!input || typeof input !== "object" || Array.isArray(input)) return null;
+  const report = input as Record<string, unknown>;
+  if (!allowedErrorCodes.has(report.error_code)) {
+    // Older clients bind their report URL to this origin. Discard it after validation.
+    if (typeof report.name !== "string" || typeof report.url !== "string") return null;
+    try {
+      if (new URL(report.url).origin !== origin) return null;
+    } catch {
+      return null;
     }
   }
-
-  // Error text can contain arbitrary application data. Keep stable diagnostics and app chunk sites.
-  const kind = browserErrorKind(name, message);
-  const safeMessage = kind.capability ? `${kind.name}: ${kind.capability}` : kind.reactCode ?? "[redacted]";
-  const frames = typeof stack === "string"
-    ? stack.slice(0, 8_192).split("\n").flatMap((line) => {
-        const frame = stackFrame.exec(line.replace(origin, ""))?.[1];
-        return frame ? [frame] : [];
-      }).slice(0, 12)
-    : [];
-
   return {
-    name: kind.name,
-    surface: typeof surface === "string" && surfaces.has(surface) ? surface : "global",
-    message: safeMessage,
-    stack: frames.join("\n"),
-    digest: typeof digest === "string" && /^[A-Za-z0-9_-]{1,64}$/.test(digest) ? digest : undefined,
-    url: safeUrl.href,
-    userAgent: typeof userAgent === "string" ? userAgent.replace(/[^\x20-\x7e]/g, "").slice(0, 512) : "",
+    error_code: allowedErrorCodes.has(report.error_code)
+      ? report.error_code as BrowserErrorCode
+      : classifyBrowserError(report.name, report.message),
+    build_sha: safeBuildSha(report.build_sha),
+    surface: safeSurface(report.surface),
+    synthetic: report.synthetic === true
+      || qaMarker.test(requestUserAgent ?? "")
+      || (typeof report.userAgent === "string" && qaMarker.test(report.userAgent)),
   };
 }
 
-export function reportBrowserError(error: Error & { digest?: string }, surface: string): void {
+export function reportBrowserError(error: Error, surface: string): void {
   try {
-    const report = sanitizeBrowserErrorReport({
-      name: error.name,
-      message: error.message,
-      stack: error.stack,
-      digest: error.digest,
-      url: window.location.href,
-      userAgent: navigator.userAgent,
-      surface,
-    }, window.location.origin);
-    if (!report) return;
-
-    const body = JSON.stringify(report);
-    let queued = false;
-    try {
-      // Beacon has no per-request referrer policy. Keep private URLs on the no-referrer transport.
-      queued = window.location.href === report.url && typeof navigator.sendBeacon === "function"
-        && navigator.sendBeacon("/client-error", new Blob([body], { type: "application/json" }));
-    } catch {
-      // Use fetch when a restricted WebView rejects Beacon.
-    }
-    if (!queued) {
-      void fetch("/client-error", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body,
-        credentials: "omit",
-        keepalive: true,
-        referrerPolicy: "no-referrer",
-      }).catch(() => {});
-    }
-
-    if (window.Sentry?.captureException) {
-      const diagnostic = Object.assign(new Error(report.message), { name: report.name, stack: report.stack });
-      captureError(diagnostic, { route: "error-boundary", surface: report.surface, digest: report.digest });
-    }
+    const body = JSON.stringify({
+      error_code: codeForError(error),
+      build_sha: safeBuildSha(process.env.NEXT_PUBLIC_RELEASE),
+      surface: safeSurface(surface),
+      synthetic: qaMarker.test(navigator.userAgent),
+    });
+    void fetch("/client-error", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body,
+      credentials: "omit",
+      keepalive: true,
+      referrerPolicy: "no-referrer",
+    }).catch(() => {});
   } catch {
     // Error reporting must leave the fallback usable.
   }
