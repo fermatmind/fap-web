@@ -51,6 +51,31 @@ afterEach(() => {
 });
 
 describe("Research runtime MVP contract", () => {
+  it("queries the Taiwan research API and rejects cross-locale fallback", async () => {
+    const { buildResearchReportPath } = await import("@/lib/research/reports");
+    const slug = "career-interests-and-depth-november-2026";
+    const payload = {
+      page_entity_type: "research_report",
+      slug,
+      locale: "zh-TW",
+      title: "費馬測試研究報告",
+      executive_summary: "摘要",
+      methodology: "研究方法",
+      sample_disclaimer: "樣本說明",
+      claim_boundary: "統計邊界",
+      published_at: "2026-12-03T00:00:00Z",
+    };
+    vi.stubGlobal("fetch", vi.fn(async (input: RequestInfo | URL) => {
+      expect(new URL(String(input)).searchParams.get("locale")).toBe("zh-TW");
+      return jsonResponse({ ok: true, report: payload });
+    }));
+    await expect(getResearchReport(slug, "zh-TW")).resolves.toMatchObject({ slug, locale: "zh-TW" });
+    expect(buildResearchReportPath(slug, "zh-TW")).toBe(`/zh-TW/research/${slug}`);
+
+    payload.locale = "zh-CN";
+    await expect(getResearchReport(slug, "zh-TW")).resolves.toBeNull();
+  });
+
   it("normalizes only the public backend Research payload and does not repair draft exposure", async () => {
     const fetchMock = vi.fn(async (input: RequestInfo | URL) => {
       const url = String(input);

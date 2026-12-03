@@ -49,6 +49,7 @@ export function SiteFooter({ locale = "en", allowWebViewImageStyles }: { locale?
           { href: "/career/guides", label: "Career Guides" },
           { href: "/articles", label: dict.header.articles },
         ];
+  articleLinks.push({ href: "/research", label: label("月度报告", "Monthly Reports", "月度報告") });
   const methodLinks: FooterLinkItem[] =
     locale !== "en"
       ? [

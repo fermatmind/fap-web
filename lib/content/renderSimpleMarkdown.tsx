@@ -21,6 +21,7 @@ type MarkdownRenderOptions = {
   compactMatrixHeaders?: readonly [string, string, string, string];
   minimumHeadingLevel?: HeadingLevel;
   headingIdPrefix?: string;
+  eagerImageSrc?: string;
   internalLinkLabels?: InternalLinkLabelMap;
   locale?: Locale;
   linkDestination?: (href: string) => string;
@@ -554,7 +555,11 @@ export function renderSimpleMarkdown(markdown: string, options: MarkdownRenderOp
         return (
           <figure key={key} className="m-0 overflow-hidden rounded-lg border border-[var(--fm-border)] bg-[var(--fm-surface-muted)]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={src} alt={block.alt} title={block.title} loading="lazy" className="block aspect-[16/9] w-full object-cover" />
+            <img src={src} alt={block.alt} title={block.title}
+              loading={src === options.eagerImageSrc ? "eager" : "lazy"}
+              fetchPriority={src === options.eagerImageSrc ? "high" : undefined}
+              decoding={options.eagerImageSrc && src !== options.eagerImageSrc ? "async" : undefined}
+              className="block aspect-[16/9] w-full object-cover" />
             {block.title ? (
               <figcaption className="border-t border-[var(--fm-border)] px-4 py-2 text-sm text-[var(--fm-text-muted)]">
                 {block.title}

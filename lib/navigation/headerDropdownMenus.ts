@@ -149,6 +149,8 @@ export function getHeaderDropdownMenus(locale: DisplayLocale): HeaderDropdownMen
                 .map((item) => [`${item.href}:${item.label}`, item])
             ).values()
           )
-        : source[key],
+        : key === "articles"
+          ? [...source[key], { href: "/research", label: locale === "en" ? "Monthly Reports" : locale === "zh" ? "月度报告" : "月度報告" }]
+          : source[key],
   }));
 }

@@ -1,5 +1,5 @@
 import { apiClient } from "@/lib/api-client";
-import { localizedPath, normalizeLocale, toApiLocale, type Locale } from "@/lib/i18n/locales";
+import { localizedPath, normalizeDisplayLocale, normalizeLocale, toApiLocale, type DisplayLocale } from "@/lib/i18n/locales";
 import { isAuthoritativePublicAbsence } from "@/lib/public-content/readError";
 import { normalizePublicReview, type PublicReview } from "@/lib/public-content/publicReview";
 
@@ -46,7 +46,7 @@ type ResearchReportApiResponse = {
 export type ResearchReport = {
   id: number | null;
   slug: string;
-  locale: Locale;
+  locale: DisplayLocale;
   pageEntityType: typeof RESEARCH_REPORT_PAGE_ENTITY_TYPE;
   title: string;
   executiveSummary: string;
@@ -105,8 +105,9 @@ export function normalizeResearchReportSlug(value: string): string {
   return slug;
 }
 
-export function buildResearchReportPath(slug: string, locale: Locale | string): string {
-  return localizedPath(`/research/${normalizeResearchReportSlug(slug)}`, normalizeLocale(locale));
+export function buildResearchReportPath(slug: string, locale: string): string {
+  const path = `/research/${normalizeResearchReportSlug(slug)}`;
+  return locale === "zh-TW" ? `/zh-TW${path}` : localizedPath(path, normalizeLocale(locale));
 }
 
 function hasPublishedRevisionPointer(record: ResearchReportApiRecord): boolean {
@@ -133,7 +134,8 @@ function isPublishedResearchReportRecord(record: ResearchReportApiRecord): boole
 
 function normalizeResearchReport(
   record: ResearchReportApiRecord | null | undefined,
-  expectedSlug: string
+  expectedSlug: string,
+  expectedLocale: DisplayLocale
 ): ResearchReport | null {
   if (!record || record.page_entity_type !== RESEARCH_REPORT_PAGE_ENTITY_TYPE) {
     return null;
@@ -146,7 +148,7 @@ function normalizeResearchReport(
     return null;
   }
 
-  if (slug !== expectedSlug || !isPublishedResearchReportRecord(record)) {
+  if (slug !== expectedSlug || normalizeDisplayLocale(asString(record.locale)) !== expectedLocale || !isPublishedResearchReportRecord(record)) {
     return null;
   }
 
@@ -163,7 +165,7 @@ function normalizeResearchReport(
   return {
     id: asNullableNumber(record.id),
     slug,
-    locale: normalizeLocale(asString(record.locale)),
+    locale: expectedLocale,
     pageEntityType: RESEARCH_REPORT_PAGE_ENTITY_TYPE,
     title,
     executiveSummary,
@@ -183,7 +185,7 @@ function normalizeResearchReport(
   };
 }
 
-export async function getResearchReport(slug: string, locale: Locale | string): Promise<ResearchReport | null> {
+export async function getResearchReport(slug: string, locale: string): Promise<ResearchReport | null> {
   let normalizedSlug: string;
   try {
     normalizedSlug = normalizeResearchReportSlug(slug);
@@ -191,9 +193,9 @@ export async function getResearchReport(slug: string, locale: Locale | string): 
     return null;
   }
 
-  const normalizedLocale = normalizeLocale(locale);
+  const normalizedLocale = normalizeDisplayLocale(locale) ?? normalizeLocale(locale);
   const query = new URLSearchParams({
-    locale: toApiLocale(normalizedLocale),
+    locale: normalizedLocale === "zh-TW" ? normalizedLocale : toApiLocale(normalizedLocale),
     org_id: "0",
   });
 
@@ -207,7 +209,7 @@ export async function getResearchReport(slug: string, locale: Locale | string): 
       }
     );
 
-    return normalizeResearchReport(response.report, normalizedSlug);
+    return normalizeResearchReport(response.report, normalizedSlug, normalizedLocale);
   } catch (error) {
     if (isAuthoritativePublicAbsence(error)) {
       return null;

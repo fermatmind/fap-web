@@ -59,6 +59,7 @@ export function traditionalPath(pathname: string): string | null {
   if (prefix === "zh-TW" && (["/personality", "/personality/big-five", "/personality/enneagram", "/tests/play"].includes(path))) return `/zh-TW${path}`;
   if (path === "/datasets") return "/zh-TW/datasets";
   if (path === "/articles" || path === "/topics") return `/zh-TW${path}`;
+  if (path === "/research" || (prefix === "zh-TW" && /^\/research\/[A-Za-z0-9][A-Za-z0-9_-]{0,127}$/u.test(path))) return `/zh-TW${path}`;
   if (path === "/support" || path === "/business") return `/zh-TW${path}`;
   if (path === "/career/interest-worksheet") return "/zh-TW/career/interest-worksheet";
   if (path === "/pricing") return "/zh-TW/pricing";

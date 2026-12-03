@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { MonthlyResearchArticle } from "@/components/research/MonthlyResearchArticle";
 import { ResearchReportPage } from "@/components/research/ResearchReportPage";
 import { DEFAULT_SHARE_IMAGE_URL } from "@/lib/cms/media";
 import { resolveLocale } from "@/lib/i18n/getDict";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { buildResearchReportPath, getResearchReport } from "@/lib/research/reports";
+
+import { isMonthlyResearchReport, monthlyResearchMetadata } from "@/lib/research/monthlyReport";
 
 export const dynamic = "force-dynamic";
 
@@ -40,6 +43,8 @@ export async function generateMetadata({
     };
   }
 
+  if (isMonthlyResearchReport(slug) && report.bodyMd) return monthlyResearchMetadata(report);
+
   const canonicalPath = buildResearchReportPath(report.slug, locale);
   const title = report.seoTitle || report.title;
   const description = report.seoDescription || metadataDescription(report.executiveSummary);
@@ -73,6 +78,8 @@ export default async function ResearchReportDetailPage({
   if (!report) {
     notFound();
   }
+
+  if (isMonthlyResearchReport(slug) && report.bodyMd) return <MonthlyResearchArticle report={report} />;
 
   return <ResearchReportPage report={report} locale={locale} />;
 }
