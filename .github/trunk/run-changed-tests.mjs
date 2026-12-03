@@ -1,6 +1,22 @@
 import {execFileSync, spawnSync} from 'node:child_process';
 import {existsSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
+
+const cookieBannerScenario = 'tests/e2e/cookie-banner-mobile.spec.ts';
+const cookieBannerInputs = new Set([
+ 'app/(localized)/[locale]/layout.tsx',
+ 'app/globals.css',
+ 'components/layout/siteChromeRules.ts',
+ 'components/legal/CookieBanner.tsx',
+ 'components/legal/DeferredCookieBanner.tsx',
+ 'components/questionnaires/QuestionnaireRunner.tsx',
+ 'components/questionnaires/QuestionnaireTakeDocument.tsx',
+ 'components/questionnaires/QuestionnaireTakeEntry.tsx',
+ 'components/questionnaires/QuestionnaireTake.module.css',
+ 'components/questionnaires/SevenSinsBigFiveCta.tsx',
+ 'components/questionnaires/SevenSinsOverview.module.css',
+ 'components/questionnaires/SevenSinsPersonalCard.tsx',
+]);
 export function selectE2eTests(inputs,root=process.cwd()) {
  const directory=path.join(root,'tests/e2e');
  const files=existsSync(directory)?readdirSync(directory,{recursive:true}).filter(file=>/\.[jt]s$/.test(file)).map(file=>'tests/e2e/'+file):[];
@@ -54,6 +70,10 @@ export function changedTestPlan(changes, {vitest=false,root=process.cwd()}={}) {
   else plan.unsupported.push(path);
  }
  if(e2eInputs.length)plan.e2e=selectE2eTests(e2eInputs,root);
+ if(vitest && changes.some(({path})=>cookieBannerInputs.has(path))){
+  if(!existsSync(path.join(root,cookieBannerScenario)))throw new Error('COOKIE_BANNER_E2E_SCENARIO_MISSING');
+  plan.e2e.push(cookieBannerScenario);
+ }
  for(const key of Object.keys(plan))plan[key]=[...new Set(plan[key])].sort();
  if(plan.unsupported.length)throw new Error(`Unsupported changed tests: ${plan.unsupported.join(',')}`);
  return plan;

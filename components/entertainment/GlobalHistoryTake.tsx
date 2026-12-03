@@ -28,18 +28,20 @@ export function GlobalHistoryTake({ locale }: { locale: Locale }) {
   const zh = locale === "zh";
   const step = choices.length;
   const scene = historyScenes[step];
-  const track = (action: "start" | "complete" | "result_view") =>
-    recordEntertainmentActivity(GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, locale, action);
+  const activityLocale = traditional ? "zh-TW" : locale;
+  const funnelIdentity = {
+    slug: GLOBAL_HISTORY_SLUG,
+    form_code: GLOBAL_HISTORY_VERSION,
+    locale: activityLocale,
+    entry_surface: "entertainment",
+    test_type: "entertainment",
+  } as const;
 
   function startQuiz() {
-    track("start");
+    recordEntertainmentActivity(GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, activityLocale, "start");
     const referrer = readGlobalHistoryAiReferrer(document.referrer, window.location.origin);
     trackEvent("start_test", {
-      slug: GLOBAL_HISTORY_SLUG,
-      form_code: GLOBAL_HISTORY_VERSION,
-      locale: traditional ? "zh-TW" : locale,
-      entry_surface: "entertainment",
-      test_type: "entertainment",
+      ...funnelIdentity,
       ...(referrer ? { referrer_host: referrer } : {}),
     });
     setStarted(true);
@@ -61,8 +63,9 @@ export function GlobalHistoryTake({ locale }: { locale: Locale }) {
       const result = await matchGlobalHistory(next);
       if (!result) throw new Error("No historical profile matched");
       rememberGlobalHistoryResult(result.id, result.vector);
-      track("complete");
-      track("result_view");
+      recordEntertainmentActivity(GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, activityLocale, "complete");
+      trackEvent("complete_test", funnelIdentity);
+      recordEntertainmentActivity(GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, locale, "result_view");
       router.push(globalHistoryResultPath(traditional ? "zh-TW" : locale, result.id));
     } catch {
       setError(true);

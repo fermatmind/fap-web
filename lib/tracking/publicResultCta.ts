@@ -42,3 +42,27 @@ export function trackPublicResultCta(locale: DisplayLocale, href: string, target
     },
   });
 }
+
+/** GA4 visibility signal. The first-party SEO endpoint accepts the click only. */
+export function trackSevenSinsBigFiveView(locale: DisplayLocale): boolean {
+  if (typeof window === "undefined" || !hasAnalyticsConsent() ||
+      !shouldAllowBrowserAnalyticsRuntime({ analyticsEnabled: ANALYTICS_ENABLED }).allowed) return false;
+
+  const path = `/${locale}/tests/explore/seven-sins-virtues-test`;
+  const takePath = new RegExp(`^/${locale}/tests/(?:explore|play)/seven-sins-virtues-test/take/?$`);
+  if (!takePath.test(window.location.pathname) || shouldHardStopPublicAnalyticsForUrl(path)) return false;
+
+  const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+  if (typeof gtag !== "function") return false;
+  try {
+    gtag("event", "seven_sins_big_five_cta_view", {
+      locale,
+      target_action: "questionnaire_result_bigfive",
+      page_location: `${window.location.origin}${path}`,
+      page_referrer: "",
+    });
+    return true;
+  } catch {
+    return false;
+  }
+}

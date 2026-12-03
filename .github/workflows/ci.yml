@@ -29,6 +29,7 @@ jobs:
       classification: ${{ steps.classify.outputs.classification }}
       contracts_required: ${{ steps.classify.outputs.contracts_required }}
       shards: ${{ steps.classify.outputs.shards }}
+      browser_tests_required: ${{ steps.classify.outputs.browser_tests_required }}
       browser_shards: ${{ steps.classify.outputs.browser_shards }}
       browser_shard_count: ${{ steps.classify.outputs.browser_shard_count }}
     steps:
@@ -56,12 +57,12 @@ jobs:
           base_sha="$(jq -r .scope.validation_base_sha trunk-path-classification.json)"
           # Keep the full path evidence in the artifact, below the job-output limit.
           compact="$(jq -c '{paths: [.paths[] | select(. == "package.json" or . == "pnpm-lock.yaml" or startswith("tests/e2e/"))], flags, categories}' trunk-path-classification.json)"
-          browser_shards="$(node --input-type=module -e '
+          browser_plan="$(node --input-type=module -e '
             import {readFileSync,existsSync} from "node:fs";
             import {changedTestPlan,browserShardNumbers} from "./.github/trunk/run-changed-tests.mjs";
             const classification=JSON.parse(readFileSync("trunk-path-classification.json","utf8"));
             const plan=changedTestPlan(classification.paths.map(path=>({status:existsSync(path)?"M":"D",path})),{vitest:true});
-            process.stdout.write(JSON.stringify(browserShardNumbers(plan.e2e)));
+            process.stdout.write(JSON.stringify({required: plan.e2e.length > 0, shards: browserShardNumbers(plan.e2e)}));
           ')"
           {
             echo "base_sha=$base_sha"
@@ -73,8 +74,9 @@ jobs:
             echo "tests_changed=$(jq -r .tests_changed trunk-path-classification.json)"
             echo "contracts_required=$(jq -r .test_selection.contracts_required trunk-path-classification.json)"
             echo "shards=$(jq -c .test_selection.shards trunk-path-classification.json)"
-            echo "browser_shards=$browser_shards"
-            echo "browser_shard_count=$(jq length <<< "$browser_shards")"
+            echo "browser_tests_required=$(jq -r .required <<< "$browser_plan")"
+            echo "browser_shards=$(jq -c .shards <<< "$browser_plan")"
+            echo "browser_shard_count=$(jq '.shards | length' <<< "$browser_plan")"
             echo "classification=$compact"
           } >> "$GITHUB_OUTPUT"
       - run: node --test .github/trunk/*.test.mjs
@@ -288,7 +290,7 @@ jobs:
   browser-tests:
     name: browser-${{ matrix.server_mode }}-${{ matrix.shard }}
     needs: [classify, build, contracts]
-    if: ${{ !cancelled() && needs.classify.result == 'success' && needs.build.result == 'success' && needs.contracts.result == 'success' && contains(needs.classify.outputs.classification, 'tests/e2e/') }}
+    if: ${{ !cancelled() && needs.classify.result == 'success' && needs.build.result == 'success' && needs.contracts.result == 'success' && needs.classify.outputs.browser_tests_required == 'true' }}
     runs-on: ubuntu-24.04
     # Full-scope browser shards can exceed 25 minutes with one Playwright worker.
     timeout-minutes: 35
@@ -370,7 +372,7 @@ jobs:
       - env:
           RESULTS: >-
             {"classify":{"result":"${{ needs.classify.result }}"},"build":{"result":"${{ needs.build.result }}"},"contracts":{"result":"${{ needs.contracts.result }}"},"browser-tests":{"result":"${{ needs.browser-tests.result }}"}}
-          BROWSER_TESTS_REQUIRED: ${{ contains(needs.classify.outputs.classification, 'tests/e2e/') }}
+          BROWSER_TESTS_REQUIRED: ${{ needs.classify.outputs.browser_tests_required }}
         run: |
           set -euo pipefail
           jq -e --argjson browsers "$BROWSER_TESTS_REQUIRED" '. as $jobs | ($jobs["browser-tests"].result == (if $browsers then "success" else "skipped" end)) and (del(.["browser-tests"]) | to_entries | all(.value.result == "success"))' <<< "$RESULTS" >/dev/null

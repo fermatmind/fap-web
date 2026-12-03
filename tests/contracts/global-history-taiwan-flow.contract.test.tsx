@@ -6,9 +6,10 @@ import { generateMetadata as portraitMetadata } from "@/app/(traditional)/zh-TW/
 import { GlobalHistoryLanding } from "@/components/entertainment/GlobalHistoryLanding";
 import HistoryTake from "@/app/(localized)/[locale]/tests/play/global-history-quiz/take/page";
 import { trackEvent } from "@/lib/analytics";
+import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
 import { captureGlobalHistoryAiReferrer } from "@/lib/entertainment/global-history/ai-referrer";
 import { matchGlobalHistory } from "@/lib/entertainment/global-history/actions";
-import { globalHistoryPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
+import { GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, globalHistoryPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
 import { globalHistoryResultKey } from "@/lib/entertainment/global-history/local-result";
 import { historyPeople } from "@/lib/entertainment/global-history/people";
 import { historyLandingCopy } from "@/lib/entertainment/global-history/landing-copy";
@@ -46,6 +47,15 @@ it("keeps the Taiwan take flow out of indexing and uses the original 12-scene ma
     fireEvent.click(screen.getByRole("button", { name: copy(scene.options[0][1]) }));
   }
   await waitFor(() => expect(push).toHaveBeenCalledWith(globalHistoryResultPath("zh-TW", expected!.id)));
+  const identity = { slug: GLOBAL_HISTORY_SLUG, form_code: GLOBAL_HISTORY_VERSION, locale: "zh-TW" };
+  expect(vi.mocked(trackEvent).mock.calls.filter(([event]) => event === "complete_test")).toEqual([
+    ["complete_test", expect.objectContaining(identity)],
+  ]);
+  expect(vi.mocked(recordEntertainmentActivity).mock.calls).toEqual([
+    [GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, "zh-TW", "start"],
+    [GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, "zh-TW", "complete"],
+    [GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, "zh", "result_view"],
+  ]);
   expect(JSON.parse(sessionStorage.getItem(globalHistoryResultKey)!)).toMatchObject({ id: expected!.id, vector: expected!.vector });
   sessionStorage.removeItem(globalHistoryResultKey);
 });

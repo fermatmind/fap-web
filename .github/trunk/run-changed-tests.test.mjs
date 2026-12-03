@@ -167,3 +167,12 @@ test('large browser selections preserve all files in bounded native case shards 
  const small={...plan,e2e:files.slice(0,1)};
  assert.deepEqual(runChangedTests(small,{mode:'e2e',browserShard:'1/1',run:()=>({status:0})})[0].args,['exec','playwright','test',files[0],'--shard=1/1']);
 });
+
+test('CookieBanner product changes select the mobile browser gate without selecting unrelated specs',()=>{
+ const scenario='tests/e2e/cookie-banner-mobile.spec.ts';
+ const productPath='components/legal/CookieBanner.tsx';
+ const plan=changedTestPlan([{status:'M',path:productPath},{status:'M',path:scenario}],{vitest:true});
+ assert.deepEqual(plan.e2e,[scenario]);
+ assert.deepEqual(changedTestPlan([{status:'M',path:productPath}],{vitest:true}).e2e,[scenario]);
+ assert.deepEqual(changedTestPlan([{status:'M',path:'README.md'}],{vitest:true}).e2e,[]);
+});
