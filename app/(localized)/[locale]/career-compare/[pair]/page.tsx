@@ -16,7 +16,7 @@ import {
   resolveEffectiveModularPluginFlags,
   resolveModularPluginFlags,
 } from "@/lib/career/modularComparison";
-import { getModularComparisonSpec } from "@/lib/career/modularComparisons";
+import { getModularComparisonSpec } from "@/lib/career/modularComparisons/registry";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import { CANONICAL_SITE_URL } from "@/lib/site";
 import { readFixedComparisonDraft, comparisonPreviewMarkdown } from "@/lib/career/fixedComparisonDraft";

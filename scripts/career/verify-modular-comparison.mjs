@@ -26,7 +26,7 @@ const [
   { listModularComparisonSpecs },
   { buildModularComparisonView, pruneModularComparisonSpec, resolveEffectiveModularPluginFlags, resolveModularPluginFlags },
 ] = await Promise.all([
-  import(new URL("index.ts", registryUrl)),
+  import(new URL("registry.ts", registryUrl)),
   import(comparisonUrl),
 ]).finally(() => hooks.deregister());
 

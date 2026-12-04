@@ -9,10 +9,10 @@ const indexEntries = [
   ...wave3Wave4ComparisonDates.map(([locale, pairId, dateModified]) => ({ locale, pairId, dateModified })),
 ];
 
-const indexablePaths = new Set(indexEntries.map(({ locale, pairId }) => `${locale}/${pairId}`));
+const indexEntriesByPath = new Map(indexEntries.map((entry) => [`${entry.locale}/${entry.pairId}`, entry]));
 
-export function isModularComparisonIndexable(locale: FixedComparisonLocale, pairId: string): boolean {
-  return indexablePaths.has(`${locale}/${pairId}`);
+export function getModularComparisonIndexEntry(locale: FixedComparisonLocale, pairId: string) {
+  return indexEntriesByPath.get(`${locale}/${pairId}`) ?? null;
 }
 
 export function listModularComparisonIndexEntries(): readonly (typeof indexEntries)[number][] {

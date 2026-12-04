@@ -1,5 +1,5 @@
 import { fixedComparisonPairs, fixedComparisonPath } from "@/lib/career/fixedComparisonPreview";
-import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { listModularComparisonIndexEntries } from "@/lib/career/modularComparisons/discoverability";
 import people from "@/content/career94/historical-figures-map.json";
 import historyProfiles from "@/content/career94/history-profile-cases.zh-CN.json";
 import profiles from "@/content/career94/career-micro-profiles.zh-CN.json";
@@ -53,7 +53,7 @@ const taskSkills = [
   ["统计解释", /显著差异|中位数/], ["技术调研", /研究|调查/],
 ] as const;
 
-const modularZh = new Set(listModularComparisonSpecs().filter(spec => spec.locale === "zh").map(spec => spec.pairId));
+const modularZh = new Set(listModularComparisonIndexEntries().filter(spec => spec.locale === "zh").map(spec => spec.pairId));
 
 export function readingJob(job: Pick<Direction, "slug" | "tasks">): NonNullable<Direction["reading"]> {
   const asset = microProfiles[job.slug];

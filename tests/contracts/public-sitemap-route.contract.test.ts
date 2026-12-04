@@ -1,4 +1,4 @@
-import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { listModularComparisonSpecs } from "@/lib/career/modularComparisons/registry";
 import { listModularComparisonIndexEntries } from "@/lib/career/modularComparisons/discoverability";
 import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
 import manifest from "@/content/career-comparisons/manifest.json";

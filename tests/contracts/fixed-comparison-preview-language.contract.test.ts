@@ -2,7 +2,7 @@ import { execFileSync } from "node:child_process";
 import { NextRequest } from "next/server";
 import { proxy } from "@/proxy";
 import { generateMetadata } from "@/app/(localized)/[locale]/career-compare/[pair]/page";
-import { getModularComparisonSpec, listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { getModularComparisonSpec, listModularComparisonSpecs } from "@/lib/career/modularComparisons/registry";
 import { legacyModularComparisonSpecs } from "@/lib/career/modularComparisons/legacy";
 import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
 import manifest from "@/content/career-comparisons/manifest.json";
