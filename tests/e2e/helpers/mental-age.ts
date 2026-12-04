@@ -13,15 +13,17 @@ export async function finishMentalAge(page:Page,locale:MentalLocale,point=1,back
   const chosen=q.options.find(o=>o.score===point)!;
   await expect(page.getByRole("heading",{name:q.prompt[locale],exact:true})).toBeVisible();
   await expect(page.locator('[data-mental-age-progress]')).toHaveText(words(locale,`Question ${i+1} of 30`,`第 ${i+1} / 33 屏`));
-  await page.getByRole('radio',{name:chosen.label[locale],exact:true}).check();
+  // Selection advances the screen, so check the resulting question rather than the unmounted radio.
+  const selected = page.locator(`input[name="${q.id}"][value="${chosen.id}"]`);
+  await selected.click();
   if(i<29)await expect(page.getByRole('heading',{name:quiz.questions[i+1].prompt[locale],exact:true})).toBeVisible();
   if(i===0&&back){
    await page.getByRole('button',{name:words(locale,'Back','上一题'),exact:true}).click();
    await expect(page.getByRole('radio',{name:chosen.label[locale],exact:true})).toBeChecked();
-   await page.getByRole('radio',{name:q.options.find(o=>o.score!==point)!.label[locale],exact:true}).check();
+   await page.locator(`input[name="${q.id}"][value="${q.options.find(o=>o.score!==point)!.id}"]`).click();
    await expect(page.getByRole('heading',{name:quiz.questions[1].prompt[locale],exact:true})).toBeVisible();
    await page.getByRole('button',{name:words(locale,'Back','上一题'),exact:true}).click();
-   await page.getByRole('radio',{name:chosen.label[locale],exact:true}).check();
+   await selected.click();
    await expect(page.getByRole('heading',{name:quiz.questions[1].prompt[locale],exact:true})).toBeVisible();
   }
  }
