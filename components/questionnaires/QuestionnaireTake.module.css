@@ -119,6 +119,12 @@
 }
 
 @media screen and (max-width: 480px) {
+  :global(html):has(:global([data-assessment-cookie-banner="true"])) .main:has(:global([data-seven-sins-board])) {
+    padding-block-start: 0;
+  }
+  :global(html):has(:global([data-assessment-cookie-banner="true"])) .engine :global([data-result-kind="mini-virtues"]) :global([data-mini-virtues-actions]) {
+    margin-block-start: 4px;
+  }
   :global(html):has(:global([data-assessment-cookie-banner="true"])) .traditionalSevenSinsAnswer {
     padding-block-start: 16px;
   }
