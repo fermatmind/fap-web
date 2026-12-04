@@ -23,6 +23,8 @@ export function SevenSinsPersonalCard({ result, locale, formCode, onRetake }: Se
   const opener = useRef<HTMLButtonElement>(null);
   const objectUrl = useRef("");
   const alive = useRef(false);
+  const preparing = useRef(false);
+  const nextDownload = useRef(0);
   useEffect(() => {
     alive.current = true;
     return () => { alive.current = false; if (objectUrl.current) URL.revokeObjectURL(objectUrl.current); };
@@ -39,8 +41,16 @@ export function SevenSinsPersonalCard({ result, locale, formCode, onRetake }: Se
     recordEntertainmentActivity("seven-sins-virtues-test", formCode, locale, "share", "single", channel);
   }
 
+  function allowDownload() {
+    const now = performance.now();
+    if (now < nextDownload.current) return false;
+    nextDownload.current = now + 750;
+    return true;
+  }
+
   async function prepareImage(open: boolean) {
-    if (busy || !rows) return;
+    if (preparing.current || !rows || (!open && performance.now() < nextDownload.current)) return;
+    preparing.current = true;
     setBusy(true);
     setMessage("");
     try {
@@ -51,7 +61,7 @@ export function SevenSinsPersonalCard({ result, locale, formCode, onRetake }: Se
         objectUrl.current = URL.createObjectURL(blob);
       }
       if (open) setPreview(objectUrl.current);
-      else {
+      else if (allowDownload()) {
         const anchor = document.createElement("a");
         anchor.href = objectUrl.current;
         anchor.download = filename;
@@ -61,6 +71,7 @@ export function SevenSinsPersonalCard({ result, locale, formCode, onRetake }: Se
     } catch {
       setMessage(copy.error);
     } finally {
+      preparing.current = false;
       if (alive.current) setBusy(false);
     }
   }
@@ -106,7 +117,10 @@ export function SevenSinsPersonalCard({ result, locale, formCode, onRetake }: Se
         <Image unoptimized src={preview} width={sevenSinsPosterSize.width} height={sevenSinsPosterSize.height} alt={copy.imageAlt} />
         <p>{copy.hold}</p>
         <small>{copy.fallback}</small>
-        <a href={preview} download={filename} onClick={() => record("image")}>{copy.download}</a>
+        <a href={preview} download={filename} onClick={event => {
+          if (preparing.current || !allowDownload()) { event.preventDefault(); return; }
+          record("image");
+        }}>{copy.download}</a>
       </div>}
     </dialog>
   </section>;

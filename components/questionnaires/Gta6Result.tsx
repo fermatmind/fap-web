@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import type { DisplayLocale } from "@/lib/i18n/locales";
+import { DISPLAY_LOCALES, LANGUAGE_MENU_LABELS, type DisplayLocale } from "@/lib/i18n/locales";
 import {
   gta6LandingPath, gta6Name, gta6Portrait, gta6Profiles, gta6ResultPath, gta6TakePath, type Gta6Profile,
 } from "@/lib/questionnaires/gta6CharacterQuiz";
@@ -11,6 +11,12 @@ import { Wave2aHonorCard } from "./Wave2aHonorCard";
 import { ResultCoreBridge } from "./ResultCoreBridge";
 import { Gta6ResultReading } from "./Gta6ResultReading";
 import styles from "./Gta6Quiz.module.css";
+
+const shareCopy = {
+  zh: { copied: "已复制结果与邀请链接。", manual: "请选择下方文字并复制。", action: "复制结果，邀请好友", label: "分享文案与链接" },
+  "zh-TW": { copied: "已複製角色和邀請連結。", manual: "可以直接選取下方文字來複製。", action: "複製結果，揪朋友", label: "分享文字與連結" },
+  en: { copied: "Result and invite link copied.", manual: "Select the text below to copy it.", action: "Copy result and invite a friend", label: "Share message and link" },
+} satisfies Record<DisplayLocale, Record<"copied" | "manual" | "action" | "label", string>>;
 
 type Props = {
   locale: DisplayLocale;
@@ -27,6 +33,7 @@ export function Gta6Result({ locale, profile, secondary, invite, reasons, onRest
   const [fallback, setFallback] = useState("");
   const [message, setMessage] = useState("");
   const resultPath = gta6ResultPath(locale, profile.id);
+  const copyText = shareCopy[locale];
 
   useEffect(() => {
     if (onRestart) heading.current?.focus({ preventScroll: true });
@@ -38,10 +45,10 @@ export function Gta6Result({ locale, profile, secondary, invite, reasons, onRest
     try {
       await navigator.clipboard.writeText(shareText);
       setFallback("");
-      setMessage(zh ? (locale === "zh-TW" ? "已複製角色和邀請連結。" : "已复制结果与邀请链接。") : "Result and invite link copied.");
+      setMessage(copyText.copied);
     } catch {
       setFallback(shareText);
-      setMessage(zh ? (locale === "zh-TW" ? "可以直接選取下方文字來複製。" : "请选择下方文字并复制。") : "Select the text below to copy it.");
+      setMessage(copyText.manual);
     }
   }
 
@@ -51,7 +58,7 @@ export function Gta6Result({ locale, profile, secondary, invite, reasons, onRest
         {onRestart ? <div className={styles.personalHonor}>
           <h1 ref={heading} tabIndex={-1} className="sr-only">{profile.name}</h1>
           <Wave2aHonorCard slug="gta-6-character-quiz" locale={locale} matches={[{ id: profile.id, name: profile.name }]}
-            portraitPath={gta6Portrait(profile.id)} runnerUp={secondary?.name} onRetake={onRestart}
+            portraitPath={gta6Portrait(profile.id)} qrUrl={`https://fermatmind.com${gta6TakePath(locale, profile.id)}`} runnerUp={secondary?.name} onRetake={onRestart}
             credit={locale === "zh-TW" ? "人物圖｜Rockstar Games" : zh ? "人物图｜Rockstar Games" : "Artwork · Rockstar Games"} />
         </div> : <header className={styles.resultHero}>
           <Image unoptimized priority className={styles.resultPortrait} src={gta6Portrait(profile.id)} alt={profile.name} width={740} height={500} />
@@ -59,7 +66,7 @@ export function Gta6Result({ locale, profile, secondary, invite, reasons, onRest
             <nav className={styles.resultTopline} aria-label={zh ? (locale === "zh-TW" ? "結果頁導覽" : "结果导航") : "Result navigation"}>
               <Link prefetch={false} href={locale === "zh" ? "/" : `/${locale}`} className={styles.brand}>FERMATMIND</Link>
               <div className={styles.languages}>
-                {(["en", "zh", "zh-TW"] as const).filter(lang => lang !== locale).map(lang => <Link key={lang} prefetch={false} href={gta6ResultPath(lang, profile.id)} lang={lang}>{({ en: "English", zh: "简体中文", "zh-TW": "繁體中文" })[lang]}</Link>)}
+                {DISPLAY_LOCALES.filter(lang => lang !== locale).map(lang => <Link key={lang} prefetch={false} href={gta6ResultPath(lang, profile.id)} lang={lang}>{LANGUAGE_MENU_LABELS[lang]}</Link>)}
               </div>
             </nav>
             <p className={styles.resultKicker}>{onRestart ? (zh ? (locale === "zh-TW" ? "你配對到的角色" : "你的匹配角色") : "Your character match") : gta6Name[locale]}</p>
@@ -70,7 +77,7 @@ export function Gta6Result({ locale, profile, secondary, invite, reasons, onRest
         <div className={styles.resultActions}>
           {onRestart ? (
             <>
-              <button type="button" className={styles.primaryButton} onClick={copy}>{zh ? (locale === "zh-TW" ? "複製結果，揪朋友" : "复制结果，邀请好友") : "Copy result and invite a friend"} <span aria-hidden="true">↗</span></button>
+              <button type="button" className={styles.primaryButton} onClick={copy}>{copyText.action} <span aria-hidden="true">↗</span></button>
               <Link prefetch={false} href={resultPath} className={styles.secondaryButton}>{locale === "en" ? "Read your public character guide" : locale === "zh-TW" ? "閱讀你的公開角色指南" : "阅读你的公开角色指南"}</Link>
             </>
           ) : (
@@ -82,7 +89,7 @@ export function Gta6Result({ locale, profile, secondary, invite, reasons, onRest
           )}
         </div>
         {message && <p className={styles.notice} role="status">{message}</p>}
-        {fallback && <textarea className={styles.shareText} aria-label={zh ? (locale === "zh-TW" ? "分享文字與連結" : "分享文案与链接") : "Share message and link"} readOnly value={fallback} onFocus={(event) => event.currentTarget.select()} />}
+        {fallback && <textarea className={styles.shareText} aria-label={copyText.label} readOnly value={fallback} onFocus={(event) => event.currentTarget.select()} />}
         <div className={styles.report}>
           <div>
             <p className={styles.resultSummary}>{profile.summary[locale]}</p>

@@ -19,6 +19,7 @@ type Poster = {
   storyMode?: StoryHonorMode;
   monogram: string;
   url: string;
+  grid?: { label: string; selected: boolean }[];
 };
 
 async function loadArtwork(src: string | undefined) {
@@ -119,7 +120,25 @@ export async function renderArchetypePoster(data: Poster) {
     ctx.strokeRect(-radius + 17, -radius + 17, radius * 2 - 34, radius * 2 - 34);
     ctx.restore();
   }
-  if (data.metrics) {
+  if (data.grid) {
+    const gap = 10;
+    const cellWidth = (panel.width - 48 - gap * 2) / 3;
+    const cellHeight = 88;
+    const top = middleY - (cellHeight * 3 + gap * 2) / 2;
+    data.grid.forEach((cell, i) => {
+      const x = left + 24 + i % 3 * (cellWidth + gap);
+      const y = top + Math.floor(i / 3) * (cellHeight + gap);
+      ctx.fillStyle = cell.selected ? color.light : color.background;
+      ctx.strokeStyle = cell.selected ? color.light : color.line;
+      ctx.beginPath();
+      ctx.roundRect(x, y, cellWidth, cellHeight, 12);
+      ctx.fill();
+      ctx.stroke();
+      text(cell.label, x + cellWidth / 2, y + 51, 25, {
+        color: cell.selected ? color.background : color.ink, align: "center", max: cellWidth - 20,
+      });
+    });
+  } else if (data.metrics) {
     if (data.metrics.kind === "dimensions" && data.metrics.rows.length) {
       const step = 96;
       const geometricTie = tied && data.monogram === "||";

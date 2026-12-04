@@ -5,6 +5,11 @@ import type { ReactNode } from "react";
 import { EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
 import { AD_PLACEMENT_HEADER } from "./adPlacement";
 
+// Keep this list aligned with the site’s AdSense section exclusions.
+const manualAdSlugs = new Set(["seven-sins-virtues-test", "mental-age", "gta-6-character-quiz", "moral-alignment"]);
+const manualDisplaySlot = "6369574909";
+const adLabel: Record<string, string> = { en: "Advertisement", zh: "广告", "zh-TW": "廣告" };
+
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 type AdPageProps = {
   params: Promise<{ locale?: string; slug?: string; stage?: string[] }>;
@@ -40,7 +45,11 @@ export function createEntertainmentAdPage(options: {
     const page = take ? options.take : outcome ? options.result : stage.length === 0 ? options.intro : undefined;
     if (!page) notFound();
 
+    const usesManualAd = manualAdSlugs.has(slug);
     return {
+      keepExistingScript: !usesManualAd || mode === "preview",
+      slot: usesManualAd && !take && mode === "enabled" ? manualDisplaySlot : undefined,
+      label: adLabel[locale],
       nonce: request.get("x-nonce"),
       page,
       props: { params: Promise.resolve({ locale, slug, portrait: outcome, profile: outcome }), searchParams, take },
@@ -58,7 +67,8 @@ export function createEntertainmentAdPage(options: {
       return (
         <>
           {content}
-          {selected.nonce && <EntertainmentDisplayAd nonce={selected.nonce} />}
+          {selected.nonce && (selected.keepExistingScript || selected.slot) &&
+            <EntertainmentDisplayAd nonce={selected.nonce} slot={selected.slot} label={selected.label} />}
         </>
       );
     },
