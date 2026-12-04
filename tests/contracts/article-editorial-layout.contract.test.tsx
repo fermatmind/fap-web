@@ -1,9 +1,15 @@
 import { renderToStaticMarkup } from "react-dom/server";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { ArticleEditorialLayout } from "@/components/articles/ArticleEditorialLayout";
 import { editorialDeck, editorialReadingMinutes, editorialRelated, editorialScope } from "@/lib/content/articleEditorial";
 import { prepareArticleHtml } from "@/lib/cms/sanitizeCmsRichText";
-import type { CmsArticle } from "@/lib/cms/articles";
+import { getCmsArticles, type CmsArticle, type GetCmsArticlesResult } from "@/lib/cms/articles";
+import { loadArticleRelated } from "@/lib/content/articleRelated";
+
+vi.mock("@/lib/cms/articles", async (importOriginal) => ({
+  ...await importOriginal<typeof import("@/lib/cms/articles")>(),
+  getCmsArticles: vi.fn(),
+}));
 
 describe("shared article editorial layout", () => {
   it("counts visible Han characters and English words at different rates", () => {
@@ -68,6 +74,21 @@ describe("shared article editorial layout", () => {
       "same-topic", "same-test", "tag-inside",
     ]);
     expect(editorialRelated(article, items.slice(0, 3), "zh-TW").map(({ slug }) => slug)).toEqual(["tag-outside"]);
+  });
+
+  it("bounds Traditional Chinese related reads and keeps peers when one filter fails", async () => {
+    const article = { ...fixture, relatedTestSlug: "dere" };
+    const peer = { ...fixture, slug: "still-visible", relatedTestSlug: "dere" };
+    const getList = vi.mocked(getCmsArticles);
+    getList.mockImplementation(async ({ relatedTestSlug }) => {
+      if (!relatedTestSlug) throw new Error("category unavailable");
+      return { items: [peer], pagination: { lastPage: 100 } } as GetCmsArticlesResult;
+    });
+
+    await expect(loadArticleRelated(article, "zh-TW")).resolves.toEqual([peer]);
+    expect(getList).toHaveBeenCalledTimes(2);
+    expect(getList).toHaveBeenCalledWith({ locale: "zh-TW", page: 1, perPage: 20, allowLocalFallback: false, relatedTestSlug: "dere" });
+    expect(getList).toHaveBeenCalledWith({ locale: "zh-TW", page: 1, perPage: 20, allowLocalFallback: false, categorySlug: "careers" });
   });
 
   it("keeps at most three unique public peers and leaves spare slots empty", () => {

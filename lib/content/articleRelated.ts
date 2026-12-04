@@ -19,9 +19,31 @@ const listCandidates = cache(async (locale: DisplayLocale) => {
   return candidates;
 });
 
+const loadTraditionalCandidates = cache(async (categorySlug?: string, relatedTestSlug?: string) => {
+  const filters = [
+    ...(relatedTestSlug ? [{ relatedTestSlug }] : []),
+    ...(categorySlug ? [{ categorySlug }] : []),
+  ];
+  const results = await Promise.allSettled(
+    (filters.length ? filters : [{}]).map((filter) => getCmsArticles({
+      ...filter,
+      locale: "zh-TW",
+      page: 1,
+      perPage: 20,
+      allowLocalFallback: false,
+    })),
+  );
+  return results.flatMap((result) => result.status === "fulfilled" ? result.value.items : []);
+});
+
 export async function loadArticleRelated(article: CmsArticle, locale: DisplayLocale) {
   try {
-    return editorialRelated(article, await listCandidates(locale), locale);
+    // Traditional Chinese catalog reads are uncached. Bound the amount of
+    // public inventory a single request has to fetch and normalize.
+    const candidates = locale === "zh-TW"
+      ? await loadTraditionalCandidates(article.category?.slug, article.relatedTestSlug ?? undefined)
+      : await listCandidates(locale);
+    return editorialRelated(article, candidates, locale);
   } catch {
     return [];
   }
