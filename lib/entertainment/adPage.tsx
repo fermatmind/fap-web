@@ -5,6 +5,9 @@ import type { ReactNode } from "react";
 import { EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
 import { AD_PLACEMENT_HEADER } from "./adPlacement";
 
+// Keep this list aligned with the site’s AdSense section exclusions.
+const manualAdSlugs = new Set(["seven-sins-virtues-test", "mental-age", "gta-6-character-quiz", "moral-alignment"]);
+const manualDisplaySlot = "6369574909";
 const adLabel: Record<string, string> = { en: "Advertisement", zh: "广告", "zh-TW": "廣告" };
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
@@ -42,13 +45,10 @@ export function createEntertainmentAdPage(options: {
     const page = take ? options.take : outcome ? options.result : stage.length === 0 ? options.intro : undefined;
     if (!page) notFound();
 
-    const observationProtected = slug === "global-history-quiz" || (locale === "en" && slug === "tsundere-dere-type");
-    const slot = process.env.ADSENSE_ENTERTAINMENT_MANUAL_SLOT;
-    const fixedSlot = !observationProtected && !take && mode === "enabled" && slot && /^\d{10}$/.test(slot) ? slot : undefined;
-
+    const usesManualAd = manualAdSlugs.has(slug);
     return {
-      keepExistingScript: observationProtected || mode === "preview",
-      slot: fixedSlot,
+      keepExistingScript: !usesManualAd || mode === "preview",
+      slot: usesManualAd && !take && mode === "enabled" ? manualDisplaySlot : undefined,
       label: adLabel[locale],
       nonce: request.get("x-nonce"),
       page,

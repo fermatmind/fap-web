@@ -20,29 +20,25 @@ async function renderPage(route: { locale: string; slug: string; stage: string[]
 }
 
 afterEach(() => {
-  vi.unstubAllEnvs();
   mocks.mode = "enabled";
 });
 
 describe("entertainment manual AdSense slot", () => {
   it.each(["en", "zh", "zh-TW"])("reserves a stable below-content slot with no initial script in %s", async locale => {
-    vi.stubEnv("ADSENSE_ENTERTAINMENT_MANUAL_SLOT", "1234567890");
     const html = await request(locale, "gta-6-character-quiz");
     expect(html).toMatch(/Quiz entry<\/h1><div data-entertainment-ad-slot/);
     expect(html).toContain("width:300px;max-width:100%;height:250px");
     expect(html).not.toContain("adsbygoogle");
   });
 
-  it("omits ads for unconfigured and ordinary take pages", async () => {
-    vi.stubEnv("ADSENSE_ENTERTAINMENT_MANUAL_SLOT", "invalid");
-    expect(await request("zh", "mental-age")).not.toContain("data-entertainment-ad-slot");
-    vi.stubEnv("ADSENSE_ENTERTAINMENT_MANUAL_SLOT", "1234567890");
+  it("omits ads on ordinary take pages and keeps other inventories on their existing loader", async () => {
+    expect(await request("zh", "mental-age")).toContain("data-entertainment-ad-slot");
+    expect(await request("en", "chiikawa")).toContain("adsbygoogle");
     const take = await request("zh", "gta-6-character-quiz", ["take"]);
     expect(take).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
   });
 
   it("retains observation pages and consent preview", async () => {
-    vi.stubEnv("ADSENSE_ENTERTAINMENT_MANUAL_SLOT", "1234567890");
     expect(await request("en", "tsundere-dere-type")).toContain("adsbygoogle");
     expect(await request("zh-TW", "global-history-quiz")).toContain("adsbygoogle");
     mocks.mode = "preview";

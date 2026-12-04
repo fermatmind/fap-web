@@ -13,7 +13,7 @@
 
 ## AdSense 启用条件
 
-`ADSENSE_ENTERTAINMENT_MANUAL_SLOT` 为空时，新的受控路径不加载 AdSense。发布固定广告位前，在 AdSense 对目标页面关闭 Auto ads，并确认没有 anchor、vignette 或 ad intents。保留观察页的原账号配置。批准的 300×250 固定单元编号写入前端服务环境，再按现有发布链验证。配置未到位时，受控页面会暂时失去对应广告库存。 [Google 的页面排除说明](https://support.google.com/adsense/answer/9262311) · [Google 的区域与浮层说明](https://support.google.com/adsense/answer/12626543)
+固定单元 `6369574909` 用于七宗罪、心理年龄、GTA 6、道德阵营的三语入口与公开指南。AdSense 按 `/{en|zh|zh-TW}/tests/explore/{slug}` 配置 12 条「本栏目下的所有网页」排除规则，覆盖各自的作答和结果子页。站点级 Auto ads 及其他测试保留现有配置。按真实广告请求验证生效。 [Google 的页面排除说明](https://support.google.com/adsense/answer/9262311)
 
 ## 进生产前后
 
