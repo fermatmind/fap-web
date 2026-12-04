@@ -1,5 +1,6 @@
 "use client";
-import { questionnaireDisplayLocale, questionnaireSourceLocale, useQuestionnaireDisplayCopy } from "./TraditionalQuestionnaireCopy";
+import { questionnaireDisplayLocale, questionnaireSourceLocale } from "@/lib/questionnaires/displayLocale";
+import { useQuestionnaireDisplayCopy } from "./TraditionalQuestionnaireCopy";
 import Link from "next/link";
 import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
 import { trackEvent } from "@/lib/analytics";
