@@ -322,6 +322,7 @@ export function GlobalHistoryResultV2({ person, locale, result, traditionalCopy 
         <nav className={styles.references} aria-label={t("现代测评", "現代測驗", "Modern assessments")}>
           <Link href={`/${locale}/tests/mbti-personality-test-16-personality-types`} prefetch={false}>{t("16 型人格测评", "16 型人格測驗", "16-type personality quiz")}</Link>
           <Link href={`/${locale}/tests/big-five-personality-test-ocean-model`} prefetch={false}>{t("大五人格测评", "大五人格測驗", "Big Five assessment")}</Link>
+          <Link href={`/${locale}/tests/iq-test-intelligence-quotient-assessment`} prefetch={false}>{t("抽象与空间推理测评", "抽象與空間推理測驗", "Abstract and spatial reasoning test")}</Link>
         </nav>
       </section>
 
