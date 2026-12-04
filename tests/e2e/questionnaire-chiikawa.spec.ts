@@ -26,10 +26,15 @@ async function finish(page: Page, locale: "en" | "zh", mode: "single" | "tie") {
   expect(new Set(ids).size).toBe(ids.length);
   const matches = mode === "tie" ? quiz.profiles : [quiz.profiles.find(p => p.id === "chiikawa")!];
   await expect(runner.locator("[data-archetype-match]")).toHaveCount(matches.length);
+  await expect(runner.locator("[data-chiikawa-score-method]")).toHaveCount(1);
+  const jump = runner.locator('a[href="#chiikawa-choice-counts"]');
+  await jump.focus();
+  await jump.press("Enter");
+  await expect(runner.locator("#chiikawa-choice-counts")).toBeFocused();
   for (const profile of matches) {
     await expect(runner.locator(`[data-archetype-count="${profile.id}"]`)).toContainText(mode === "tie" ? "3 / 12" : "12 / 12");
     const match = runner.locator(`[data-archetype-match="${profile.id}"]`);
-    for (const section of profile.sections) {
+    for (const section of profile.sections.filter(section => section.id !== "scoring")) {
       await expect(match.locator(`#report-${profile.id}-${section.id} h4`)).toHaveText(section.title[locale]);
     }
     await expect(match.locator(`[data-portrait-art="${profile.id}"] img`)).toHaveAttribute("src", `/images/quiz-portraits/chiikawa/${profile.id}.webp`);

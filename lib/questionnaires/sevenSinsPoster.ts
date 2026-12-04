@@ -54,8 +54,9 @@ export async function renderSevenSinsPoster(rows: SevenSinsCardRow[], locale: Di
     else if (names.length > 1) text(copy.tied, x + 20, 238, 20, colors[track]);
   });
 
-  const origin = { x: 540, y: 532 };
-  const point = (index: number, score: number) => sevenSinsRadarPoint(index, 198 * score / 100, origin.x, origin.y);
+  const origin = { x: 540, y: locale === "zh" ? 532 : 516 };
+  const radius = locale === "zh" ? 198 : 184;
+  const point = (index: number, score: number) => sevenSinsRadarPoint(index, radius * score / 100, origin.x, origin.y);
   const polygon = (values: number[]) => {
     ctx.beginPath();
     values.forEach((value, index) => {
@@ -93,6 +94,11 @@ export async function renderSevenSinsPoster(rows: SevenSinsCardRow[], locale: Di
       ctx.arc(p.x, p.y, 6, 0, Math.PI * 2);
       ctx.fill();
     }
+  }
+
+  if (locale !== "zh") {
+    const scale = locale === "en" ? "Independent scores · 0–100 each" : "各項獨立計分 · 0–100 分";
+    text(scale, 540, 762, 37, ink, "center", 952);
   }
 
   tracks.forEach((track, side) => {

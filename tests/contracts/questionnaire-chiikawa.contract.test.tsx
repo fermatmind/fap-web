@@ -120,7 +120,18 @@ describe("T040 original six-character unofficial fan quiz", () => {
     expect(readQuestionnaireDraft(quiz, JSON.stringify(draft), 123457)).toEqual(draft.answers);
     expect(readQuestionnaireDraft(quiz, JSON.stringify(draft), 123456 + 86400000)).toBeNull();
     const dom = document.createElement("div"); dom.innerHTML = renderToStaticMarkup(<QuestionnaireArchetypeReport quiz={prepareQuestionnaireResultReadings(quiz)} result={tie} locale="en" />);
-    expect(dom.querySelectorAll("[data-archetype-match]")).toHaveLength(6); expect(dom.querySelectorAll("h4")).toHaveLength(66);
+    const matches = [...dom.querySelectorAll("[data-archetype-match]")];
+    const method = dom.querySelector("[data-chiikawa-score-method]");
+    expect(matches).toHaveLength(6);
+    expect(dom.querySelectorAll("[data-chiikawa-score-method]")).toHaveLength(1);
+    expect(matches.every(match => match.querySelectorAll("h4").length === 10)).toBe(true);
+    expect(matches.at(-1)!.compareDocumentPosition(method!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    const jump = dom.querySelector('a[href="#chiikawa-choice-counts"]')!;
+    const counts = dom.querySelector("#chiikawa-choice-counts")!;
+    expect(jump.compareDocumentPosition(matches[0]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(method!.compareDocumentPosition(counts) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(counts.getAttribute("tabindex")).toBe("-1");
+    expect(counts.querySelectorAll("[data-archetype-count]")).toHaveLength(6);
     const ids = Array.from(dom.querySelectorAll("[id]"), e => e.id); expect(new Set(ids).size).toBe(ids.length);
   });
 

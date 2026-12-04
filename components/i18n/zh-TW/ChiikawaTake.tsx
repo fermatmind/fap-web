@@ -60,6 +60,7 @@ export function ChiikawaTake() {
     record("start");
   }
   const matched = score.status === "complete" ? quiz.profiles.filter(profile => score.profileIds.includes(profile.id)) : [];
+  const method = quiz.profiles[0].sections.find(section => section.id === "scoring");
   const runner = score.status === "complete" ? archetypeRunnerUp(quiz, score) : undefined;
   if (score.status === "unavailable" || score.status === "invalid") return <p role="alert">{ui.unavailable["zh-TW"]}</p>;
   return <Container as="main" className="max-w-3xl space-y-6 py-10" data-stage={submitted ? "result" : "answer"}>
@@ -71,8 +72,13 @@ export function ChiikawaTake() {
         matches={matched.map(profile => ({ id: profile.id, name: profile.title["zh-TW"].split("：")[0] }))}
         runnerUp={quiz.profiles.find(profile => profile.id === runner?.id)?.title["zh-TW"].split("：")[0]} />
       <p className="leading-8">{ui.resultNote["zh-TW"]}</p>
-      <section aria-label={ui.counts["zh-TW"]}><h2 className="text-xl font-semibold">{ui.counts["zh-TW"]}</h2><dl className="mt-4 grid gap-4 sm:grid-cols-2">{quiz.directions.map(direction => <div key={direction.id} data-count={direction.id} className="rounded-xl border border-slate-200 p-4"><dt>{direction.title["zh-TW"]}</dt><dd>{score.counts[direction.id]} / {direction.comparisons}</dd></div>)}</dl></section>
-      {quiz.profiles.filter(profile => score.profileIds.includes(profile.id)).map(profile => <div key={profile.id} className="space-y-3"><ChiikawaReading profile={profile} /><Link className="inline-block min-h-11 py-2 underline" href={`${entry}/results/${profile.id}`} target="_blank" rel="noopener">{ui.guide["zh-TW"]}：{profile.title["zh-TW"]}（新分頁）</Link></div>)}
+      <a className="inline-block min-h-11 py-2 underline" href="#chiikawa-choice-counts">跳到本次選擇次數</a>
+      {matched.map(profile => <div key={profile.id} className="space-y-3"><ChiikawaReading profile={profile} /><Link className="inline-block min-h-11 py-2 underline" href={`${entry}/results/${profile.id}`} target="_blank" rel="noopener">{ui.guide["zh-TW"]}：{profile.title["zh-TW"]}（新分頁）</Link></div>)}
+      {method && <section data-chiikawa-score-method className="space-y-3">
+        <h2 className="text-xl font-semibold">{method.title["zh-TW"]}</h2>
+        {method.paragraphs.map((paragraph, index) => <p key={index} className="leading-8">{paragraph["zh-TW"]}</p>)}
+      </section>}
+      <section id="chiikawa-choice-counts" tabIndex={-1} className="scroll-mt-24" aria-label={ui.counts["zh-TW"]}><h2 className="text-xl font-semibold">{ui.counts["zh-TW"]}</h2><dl className="mt-4 grid gap-4 sm:grid-cols-2">{quiz.directions.map(direction => <div key={direction.id} data-count={direction.id} className="rounded-xl border border-slate-200 p-4"><dt>{direction.title["zh-TW"]}</dt><dd>{score.counts[direction.id]} / {direction.comparisons}</dd></div>)}</dl></section>
       <ResultCoreBridge locale="zh-TW" target="MBTI" />
     </> : <>
       <h1 ref={heading} tabIndex={-1} className="text-3xl font-bold">{quiz.title["zh-TW"]}</h1>
