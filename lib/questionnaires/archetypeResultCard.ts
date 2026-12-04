@@ -1,6 +1,6 @@
 import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 import { CANONICAL_SITE_URL } from "@/lib/site";
-import type { DisplayLocale } from "@/lib/i18n/locales";
+import { DISPLAY_LOCALES, type DisplayLocale } from "@/lib/i18n/locales";
 import type { ArchetypeResult } from "./basicScoring";
 import type { PatronusResult } from "./patronus";
 import { questionnairePath } from "./paths";
@@ -67,7 +67,8 @@ export const archetypeCardThemes = {
 } as const;
 
 export function archetypeCardVariant(slug: string, locale: DisplayLocale) {
-  return locale === "zh-TW" && slug === "chiikawa" ? undefined : wave3bArchetypeVariant(slug) ?? variants.get(slug as ArchetypeCardSlug);
+  if (!DISPLAY_LOCALES.includes(locale)) return undefined;
+  return wave3bArchetypeVariant(slug) ?? variants.get(slug as ArchetypeCardSlug);
 }
 
 const shortEnglish: Partial<Record<ArchetypeCardSlug, string>> = {

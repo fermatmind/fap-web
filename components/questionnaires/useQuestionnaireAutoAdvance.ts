@@ -2,10 +2,10 @@
 import { useEffect, type RefObject } from "react";
 
 /** Advance through the engine's own validated handler, after selection feedback. */
-export function useQuestionnaireAutoAdvance(region: RefObject<HTMLElement | null>) {
+export function useQuestionnaireAutoAdvance(region: RefObject<HTMLElement | null>, enabled = true) {
   useEffect(() => {
     const root = region.current;
-    if (!root) return;
+    if (!enabled || !root) return;
     let timer: ReturnType<typeof setTimeout> | undefined;
     let pending: string | null = null;
     let feedbackComplete = false;
@@ -58,5 +58,5 @@ export function useQuestionnaireAutoAdvance(region: RefObject<HTMLElement | null
       root.removeEventListener("click", click, true); root.removeEventListener("change", select, true);
       document.removeEventListener("visibilitychange", visibility); window.removeEventListener("pagehide", cancel);
     };
-  }, [region]);
+  }, [enabled, region]);
 }

@@ -32,12 +32,12 @@ const dom = (markup: string) => {
 };
 
 describe("shared archetype result card", () => {
-  it("covers precisely the 41 registered titles and 122 locale paths, with the distinct Chiikawa take excluded", () => {
+  it("covers precisely the 41 registered titles and 123 locale paths, including Traditional Chinese Chiikawa", () => {
     const catalog = JSON.parse(readFileSync("lib/questionnaires/catalog.json", "utf8")) as { slug: string }[];
     const slugs = catalog.map(c => c.slug).filter(slug => archetypeCardVariant(slug, "en") && !wave3bArchetypeVariant(slug));
     expect(slugs).toHaveLength(41);
-    expect(slugs.flatMap(slug => locales.filter(locale => archetypeCardVariant(slug, locale)))).toHaveLength(122);
-    expect(archetypeCardVariant("chiikawa", "zh-TW")).toBeUndefined();
+    expect(slugs.flatMap(slug => locales.filter(locale => archetypeCardVariant(slug, locale)))).toHaveLength(123);
+    expect(archetypeCardVariant("chiikawa", "zh-TW")).toEqual(archetypeCardVariant("chiikawa", "zh"));
     expect(slugs.filter(hasTraditionalArchetype)).toHaveLength(40);
     expect(archetypeCardVariant("philosopher-personality-test", "en")).toBeUndefined();
     expect(slugs.reduce<Record<string, number>>((counts, slug) => {

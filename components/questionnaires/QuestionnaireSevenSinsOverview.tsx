@@ -1,6 +1,6 @@
 import type { Ref } from "react";
 import Link from "next/link";
-import { sevenSinsCardPeaks, sevenSinsCardRows, sevenSinsRadarPoint, type SevenSinsTrack } from "@/lib/questionnaires/sevenSinsCard";
+import { sevenSinsAxisOrder, sevenSinsCardPeaks, sevenSinsCardRows, sevenSinsResultRadar, sevenSinsResultRadarAxes, sevenSinsResultRadarPoint, type SevenSinsCardRow, type SevenSinsTrack } from "@/lib/questionnaires/sevenSinsCard";
 import { sevenSinsShareCopy, sevenSinsTrackLabel } from "@/lib/questionnaires/sevenSinsShareCopy";
 import { sevenSinsDisplay } from "@/lib/i18n/zh-TW/sevenSinsUi";
 import type { DisplayLocale as Locale } from "@/lib/i18n/locales";
@@ -10,7 +10,6 @@ import styles from "./SevenSinsOverview.module.css";
 
 type Track = "sin" | "virtue";
 type Axis = { label: (typeof miniVirtuesDefinitions)[number][Track]; score: number; track: Track };
-const axisOrder = { sin: [2, 3, 5, 6, 1, 4, 0], virtue: [2, 4, 1, 6, 5, 3, 0] } as const;
 const tracks = ["sin", "virtue"] as const;
 const center = [180, 178] as const;
 const radius = 105;
@@ -69,7 +68,7 @@ function Radar({ axes, locale, sample = false, landing = false }: { axes: Axis[]
 }
 
 function resultAxes(result: MiniVirtuesDualResult, track: Track): Axis[] {
-  return axisOrder[track].map(index => ({
+  return sevenSinsAxisOrder[track].map(index => ({
     label: miniVirtuesDefinitions[index][track],
     score: result.miniVirtues[index][track],
     track,
@@ -103,6 +102,57 @@ const assessmentPaths = [
   "/tests/mbti-personality-test-16-personality-types",
 ];
 
+function pointList(points: ReturnType<typeof sevenSinsResultRadarPoint>[]) {
+  return points.map(({ x, y }) => `${x},${y}`).join(" ");
+}
+
+function SevenSinsResultRadar({ rows, locale }: { rows: SevenSinsCardRow[]; locale: Locale }) {
+  const showAxisScores = locale === "zh";
+  const copy = sevenSinsShareCopy[locale];
+  const { center: resultRadarCenter, radius: resultRadarRadius, labelRadius, ticks: radarTicks } = sevenSinsResultRadar;
+  const axes = tracks.flatMap(track => sevenSinsResultRadarAxes(rows, track, showAxisScores))
+    .map(axis => ({ ...axis, label: sevenSinsTrackLabel(axis.row, axis.track, locale) }));
+  const rings = [...axes.slice(0, 7), ...axes.slice(7).reverse()];
+  const descriptionId = "seven-sins-result-radar-values";
+
+  return <figure className={styles.honorRadar} data-seven-sins-radar data-radar-layout={showAxisScores ? "axis-scores" : "scale"}>
+    <svg viewBox={showAxisScores ? "0 -6 420 354" : "0 0 420 320"} role="img" aria-label={copy.legend.join(". ")} aria-describedby={descriptionId}>
+      {radarTicks.map(tick => {
+        const distance = resultRadarRadius * tick / 100;
+        return showAxisScores
+          ? <polygon key={tick} className={styles.resultRadarGrid} points={pointList(rings.map(({ track, index }) => sevenSinsResultRadarPoint(track, index, distance)))} />
+          : <circle key={tick} className={styles.resultRadarGrid} cx={resultRadarCenter.x} cy={resultRadarCenter.y} r={distance} />;
+      })}
+      {axes.map(({ track, index, row }) => {
+        const { x, y } = sevenSinsResultRadarPoint(track, index, resultRadarRadius);
+        return <line key={`${track}-${row.id}`} className={styles.resultRadarGrid} x1={resultRadarCenter.x} y1={resultRadarCenter.y} x2={x} y2={y} />;
+      })}
+      <line className={styles.resultRadarDivider} x1={resultRadarCenter.x} y1={resultRadarCenter.y - resultRadarRadius} x2={resultRadarCenter.x} y2={resultRadarCenter.y + resultRadarRadius} />
+      {tracks.map(track => {
+        const points = axes.filter(axis => axis.track === track)
+          .map(({ index, score }) => sevenSinsResultRadarPoint(track, index, resultRadarRadius * score / 100));
+        return <g key={track} className={track === "sin" ? styles.resultRadarSin : styles.resultRadarVirtue}>
+          <polygon className={styles.resultRadarArea} points={pointList([resultRadarCenter, ...points])} />
+          <polyline className={styles.resultRadarTrace} points={pointList(showAxisScores ? [resultRadarCenter, ...points, resultRadarCenter] : points)} />
+          {points.map(({ x, y }, index) => <circle key={index} className={styles.resultRadarDot} cx={x} cy={y} r="3" />)}
+        </g>;
+      })}
+      {!showAxisScores && [0, ...radarTicks].map(tick => <text key={tick} className={styles.resultRadarTick} x={resultRadarCenter.x} y={resultRadarCenter.y + resultRadarRadius * tick / 100} textAnchor="middle" dominantBaseline="central">{tick}</text>)}
+      {axes.map(({ track, index, row, label, score }) => {
+        const { x, y } = sevenSinsResultRadarPoint(track, index, labelRadius);
+        return <g key={`${track}-${row.id}`} className={track === "sin" ? styles.resultRadarSin : styles.resultRadarVirtue} data-result-radar-track={track} data-result-radar-axis={row.id} textAnchor="middle" dominantBaseline="central">
+          <text className={styles.resultRadarLabel} x={x} y={showAxisScores ? y - 4 : y}>{label}</text>
+          {showAxisScores && <text className={styles.resultRadarValue} x={x} y={y + 18}>{Math.round(score)}</text>}
+        </g>;
+      })}
+    </svg>
+    <figcaption><span>{copy.legend[0]}</span><span>{copy.legend[1]}</span></figcaption>
+    <p id={descriptionId} className="sr-only">
+      {tracks.map(track => `${copy[track]}: ${axes.filter(axis => axis.track === track).map(({ label, score }) => `${label} ${Math.round(score)}/100`).join(locale === "en" ? ", " : "，")}`).join(locale === "en" ? ". " : "。")}
+    </p>
+  </figure>;
+}
+
 export function QuestionnaireSevenSinsOverview({ result, locale, headingRef }: {
   result: MiniVirtuesDualResult;
   locale: Locale;
@@ -112,11 +162,6 @@ export function QuestionnaireSevenSinsOverview({ result, locale, headingRef }: {
   if (!rows) return null;
   const peaks = sevenSinsCardPeaks(rows);
   const copy = sevenSinsShareCopy[locale];
-  const coordinates = (index: number, score: number) => sevenSinsRadarPoint(index, 79 * score / 100, 160, 119);
-  const polygon = (values: number[]) => values.map((score, index) => {
-    const { x, y } = coordinates(index, score);
-    return `${x},${y}`;
-  }).join(" ");
   return <section className={styles.honor} lang={locale} data-seven-sins-board aria-label={copy.name}>
     <header className={styles.honorHeader}><h2 ref={headingRef} tabIndex={-1}>{copy.name}</h2><span>{copy.time}</span></header>
     <div className={styles.peakGrid}>
@@ -131,28 +176,7 @@ export function QuestionnaireSevenSinsOverview({ result, locale, headingRef }: {
         </div>;
       })}
     </div>
-    <figure className={styles.honorRadar} data-seven-sins-radar>
-      <svg viewBox="0 0 320 236" role="img" aria-label={copy.legend.join(". ")}>
-        {[25, 50, 75, 100].map(score => <polygon key={score} points={polygon(rows.map(() => score))} fill="none" stroke="#d5ae7038" />)}
-        {rows.map((row, index) => {
-          const outer = coordinates(index, 100);
-          const label = coordinates(index, 125);
-          return <g key={row.id}><line x1="160" y1="119" x2={outer.x} y2={outer.y} stroke="#d5ae7038" />
-            <text x={label.x} y={label.y} textAnchor="middle" dominantBaseline="central">{copy.pairs[index]}</text></g>;
-        })}
-        {tracks.map(track => {
-          const color = track === "sin" ? "#f77181" : "#f6cb79";
-          return <g key={track}>
-            <polygon points={polygon(rows.map(row => row.scores[track]))} fill={color} fillOpacity=".18" stroke={color} strokeWidth="2" strokeLinejoin="round" />
-            {rows.map((row, index) => {
-              const point = coordinates(index, row.scores[track]);
-              return <circle key={row.id} cx={point.x} cy={point.y} r="2.6" fill={color} />;
-            })}
-          </g>;
-        })}
-      </svg>
-      <figcaption><span>{copy.legend[0]}</span><span>{copy.legend[1]}</span></figcaption>
-    </figure>
+    <SevenSinsResultRadar rows={rows} locale={locale} />
     <p className={styles.honorLine} data-seven-sins-pattern={peaks.pattern}>{copy.patterns[peaks.pattern]}</p>
     <p className={styles.honorWatermark}>FermatMind.com</p>
   </section>;

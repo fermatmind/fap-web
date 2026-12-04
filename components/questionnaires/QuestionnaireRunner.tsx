@@ -11,7 +11,6 @@ import { hasTraditionalDirectional } from "@/lib/i18n/traditionalDirectionalPath
 import { hasTraditionalArchetype } from "@/lib/i18n/traditionalArchetypePaths";
 import { questionnaireDisplayLocale } from "@/lib/questionnaires/displayLocale";
 import { useQuestionnaireDisplayCopy } from "./TraditionalQuestionnaireCopy";
-import { QuestionnaireSevenSinsOverview, SevenSinsBigFiveCta, SevenSinsNextAssessments, SevenSinsScoreDetails } from "./QuestionnaireSevenSinsOverview";
 import { useQuestionnaireTake, QuestionnaireLegacyControl } from "./QuestionnaireTakeContext";
 import { QuestionnaireTakeOptions } from "./QuestionnaireTakeOptions";
 import { QuestionnaireChoiceInteraction } from "./QuestionnaireChoiceInteraction";
@@ -61,7 +60,7 @@ const directionPresentation = {
 const Wave3cResultCard = questionnaireModule<Parameters<typeof import("./Wave3cResultCard").Wave3cResultCard>[0]>(() => import("./Wave3cResultCard").then(module => ({ default: module.Wave3cResultCard })));
 const Wave2bHonorCard = questionnaireModule<Parameters<typeof import("./Wave2bHonorCard").Wave2bHonorCard>[0]>(() => import("./Wave2bHonorCard").then(module => ({ default: module.Wave2bHonorCard })));
 const EightQuizPersonalCard = questionnaireModule<Parameters<typeof import("./EightQuizPersonalCard").EightQuizPersonalCard>[0]>(() => import("./EightQuizPersonalCard").then(module => ({ default: module.EightQuizPersonalCard })));
-const SevenSinsPersonalCard = questionnaireModule<Omit<import("./SevenSinsPersonalCard").SevenSinsPersonalCardProps, "locale"> & { locale: Locale }>(() => import("./SevenSinsPersonalCard").then(module => ({ default: module.SevenSinsPersonalCard })));
+const QuestionnaireSevenSinsResult = questionnaireModule<import("./QuestionnaireSevenSinsResult").QuestionnaireSevenSinsResultProps>(() => import("./QuestionnaireSevenSinsResult").then(module => ({ default: module.QuestionnaireSevenSinsResult })));
 
 const QuestionnaireResultSections = questionnaireModule<import("./QuestionnaireReports").QuestionnaireReportProps>(() => import("./QuestionnaireReports").then(module => ({ default: module.QuestionnaireResultSections })));
 
@@ -73,12 +72,13 @@ function subscribe(listener: () => void) {
 }
 
 
-export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, locale, startOnEntry = false, resumeOnEntry = false, emitStartOnEntry = true, workRoleReadingProfiles, loveTypeReadingProfiles, mentalAgeReadingProfile, fds32ReadingProfiles, breakupReadingProfiles, parentingReadingProfiles, workReasoningReadingProfiles }: { onComplete?: (answers: QuestionnaireAnswers) => Promise<void>; scoreQuestionnaire: typeof GeneralScorer; quiz: Questionnaire; locale: Locale; startOnEntry?: boolean; resumeOnEntry?: boolean; emitStartOnEntry?: boolean; workRoleReadingProfiles?: Questionnaire["profiles"]; loveTypeReadingProfiles?: Questionnaire["profiles"]; mentalAgeReadingProfile?: Questionnaire["profiles"][number]; fds32ReadingProfiles?: Questionnaire["profiles"]; breakupReadingProfiles?: Questionnaire["profiles"]; parentingReadingProfiles?: Questionnaire["profiles"]; workReasoningReadingProfiles?: Questionnaire["profiles"] }) {
+export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, locale, startOnEntry = false, resumeOnEntry = false, emitStartOnEntry = true, localizedNotes, workRoleReadingProfiles, loveTypeReadingProfiles, mentalAgeReadingProfile, fds32ReadingProfiles, breakupReadingProfiles, parentingReadingProfiles, workReasoningReadingProfiles }: { onComplete?: (answers: QuestionnaireAnswers) => Promise<void>; scoreQuestionnaire: typeof GeneralScorer; quiz: Questionnaire; locale: Locale; startOnEntry?: boolean; resumeOnEntry?: boolean; emitStartOnEntry?: boolean; localizedNotes?: { answer: string; result: string }; workRoleReadingProfiles?: Questionnaire["profiles"]; loveTypeReadingProfiles?: Questionnaire["profiles"]; mentalAgeReadingProfile?: Questionnaire["profiles"][number]; fds32ReadingProfiles?: Questionnaire["profiles"]; breakupReadingProfiles?: Questionnaire["profiles"]; parentingReadingProfiles?: Questionnaire["profiles"]; workReasoningReadingProfiles?: Questionnaire["profiles"] }) {
   const { displayText, traditional } = useQuestionnaireDisplayCopy();
-  const traditionalArchetype = traditional && hasTraditionalArchetype(quiz.slug);
+  const traditionalArchetype = traditional && (hasTraditionalArchetype(quiz.slug) || quiz.slug === "chiikawa");
   const traditionalDirectional = traditional && hasTraditionalDirectional(quiz.slug);
   const displayLocale = traditionalDirectional || (traditional && (hasTraditionalRelationshipSix(quiz.slug) || hasTraditionalOfficeTool(quiz.slug) || hasTraditionalSelfEvaluation(quiz.slug) || hasTraditionalSensoryExecutive(quiz.slug) || hasTraditionalStressCoping(quiz.slug) || hasTraditionalValuesOrientations(quiz.slug) || hasTraditionalTraitsSocial(quiz.slug) || quiz.slug === "food-disgust")) ? "zh-TW" : locale;
   const archiveLocale = traditionalArchetype ? "zh-TW" : displayLocale;
+  const activityLocale = traditionalArchetype && quiz.slug === "chiikawa" ? "zh-TW" : locale;
   const archiveHint = getArchiveExperience(quiz.slug)?.startHint[archiveLocale];
   const traditionalEntryShare = traditional && ((!traditionalArchetype && !traditionalDirectional) || quiz.slug === "euphoria-character-quiz" || quiz.slug === "values-assessment");
   const standalone = useQuestionnaireTake();
@@ -141,7 +141,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
       ? displayText(option.label[locale])
       : option.label[locale];
   const answeredCount = quiz.questions.filter(q => selectedChoiceIds(q, answers[q.id], true) !== null).length;
-  const emit = (event: string) => { if (event === "start_test" || event === "complete_test") recordEntertainmentActivity(quiz.slug, quiz.version, locale, event === "start_test" ? "start" : "complete"); trackEvent(event, questionnaireTrackingPayload(quiz, locale)); };
+  const emit = (event: string) => { if (event === "start_test" || event === "complete_test") recordEntertainmentActivity(quiz.slug, quiz.version, activityLocale, event === "start_test" ? "start" : "complete"); trackEvent(event, questionnaireTrackingPayload(quiz, locale)); };
   const entryStartRecorded = useRef(false);
   useEffect(() => {
     if (ready && startOnEntry && !entryStartRecorded.current) {
@@ -157,11 +157,11 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
         }
       }
       if (emitStartOnEntry) {
-        recordEntertainmentActivity(quiz.slug, quiz.version, locale, "start");
+        recordEntertainmentActivity(quiz.slug, quiz.version, activityLocale, "start");
         trackEvent("start_test", questionnaireTrackingPayload(quiz, locale));
       }
     }
-  }, [ready, startOnEntry, resumeOnEntry, emitStartOnEntry, draft, quiz, locale, readQuestionnaireDraft, standalone, key]);
+  }, [ready, startOnEntry, resumeOnEntry, emitStartOnEntry, draft, quiz, locale, activityLocale, readQuestionnaireDraft, standalone, key]);
 
   useEffect(() => {
     if (ready && quiz.slug === "relationship-values" && !enteredLegacyPlay.current) {
@@ -180,10 +180,10 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
   useEffect(() => {
     if (stage === "result" && hasCompleteResult && !viewed.current) {
       viewed.current = true;
-      recordEntertainmentActivity(quiz.slug, quiz.version, locale, "result_view");
+      recordEntertainmentActivity(quiz.slug, quiz.version, activityLocale, "result_view");
       trackEvent("view_result", questionnaireTrackingPayload(quiz, locale));
     }
-  }, [stage, hasCompleteResult, quiz, locale]);
+  }, [stage, hasCompleteResult, quiz, locale, activityLocale]);
 
   function clear() {
     try { sessionStorage.removeItem(key); } catch { /* Saving is optional. */ }
@@ -258,7 +258,10 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
       : `Each context appeared 12 times. Your counts add up to 18. ${directional.leaders.length === 3 ? "All three were chosen 6 times, so there is no single leader." : directional.leaders.length === 2 ? "Two contexts share the highest count, so both are shown." : "The highest count is the context you chose most often in these questions."} These counts do not tell you an ideal age gap.`)
       : zh ? displayText("分母为该方向参加比较的次数。原始次数只比较本题组内的选择，不是人群排名或能力分数。") : "The denominator is the number of comparisons for that direction. Raw counts compare choices within this question set, not population ranks or ability scores."}</p>
   </ResultSection>;
-  return <section id="take-test" data-questionnaire-slug={quiz.slug} data-stage={stage} data-result-variant={stage === "result" && !miniVirtues ? questionnaireResultVariant(quiz.kind) : undefined} data-result-kind={stage === "result" && miniVirtues ? "mini-virtues" : undefined} className={`my-8 rounded-xl border border-violet-200 bg-white p-5 sm:p-8 ${stage === "result" && miniVirtues?.model === "dual" ? "!my-2 !p-2 sm:!p-5" : stage === "result" && !miniVirtues ? resultStyles.page : ""}`} aria-label={zh ? displayText("作答与完整结果") : "Questionnaire and full results"}>
+  if (stage === "result" && miniVirtues?.model === "dual") {
+    return <QuestionnaireSevenSinsResult quiz={quiz} result={miniVirtues} locale={locale} headingRef={heading} onRetake={() => start()} />;
+  }
+  return <section id="take-test" data-questionnaire-slug={quiz.slug} data-stage={stage} data-result-variant={stage === "result" && !miniVirtues ? questionnaireResultVariant(quiz.kind) : undefined} data-result-kind={stage === "result" && miniVirtues ? "mini-virtues" : undefined} className={`my-8 rounded-xl border border-violet-200 bg-white p-5 sm:p-8 ${stage === "result" && !miniVirtues ? resultStyles.page : ""}`} aria-label={zh ? displayText("作答与完整结果") : "Questionnaire and full results"}>
     {quiz.slug === "relationship-values" && <span id="play" className="block scroll-mt-24" aria-hidden="true" />}
     {stage === "welcome" && <QuestionnaireWelcome quiz={quiz} locale={locale} ready={ready} hasDraft={Boolean(draft)} onStart={start} />}
     {stage === "answer" && question && <>
@@ -277,17 +280,12 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
         <input type="radio" className="mt-1 size-5 shrink-0 accent-violet-700" name={question.id} value={option.id} checked={answers[question.id] === option.id} onChange={() => { if (submitted.current) return; const next = { ...answers, [question.id]: option.id }; setAnswers(next); setMessage(""); persist(next, saving); }} /><span className={`min-w-0 leading-7 [overflow-wrap:anywhere]${quiz.slug === "color-season" ? " flex-1" : ""}`}>{optionLabel(option)}{quiz.slug === "color-season" && option.paletteSwatches && <QuestionnairePaletteSwatches swatches={option.paletteSwatches} locale={locale} showLabels={false} />}</span>
       </label>)}</fieldset>}
       <div className={standalone ? sessionStyles.actions : "mt-6 flex flex-wrap gap-3"}><button className={button} disabled={position === 0} onClick={() => { setLoadedStimulusId(null); setPosition(position - 1); setMessage(""); }}>{zh ? displayText("上一题") : "Back"}</button><button data-questionnaire-next className={`${button} bg-violet-700 text-white`} disabled={requiresStimulus && loadedStimulusId !== question.id} onClick={advance}>{position === quiz.questions.length - 1 ? (onComplete ? (zh ? displayText("查看基础结果") : "See basic result") : (zh ? displayText("查看完整结果") : "See full result")) : (zh ? displayText("下一题") : "Next")}</button></div>
+      {localizedNotes && <p className="text-sm leading-7 text-slate-600">{localizedNotes.answer}</p>}
       <QuestionnaireLegacyControl><label className="mt-6 flex items-start gap-3 text-sm leading-7 text-slate-600"><input type="checkbox" className="mt-1 size-5 shrink-0" checked={saving} onChange={event => { setSaving(event.target.checked); if (event.target.checked) persist(answers, true); else clear(); }} /><span>{zh ? displayText("在本标签页临时保存进度，刷新或换语言后可主动恢复；24小时后失效，完成、清除或重测即删除。") : "Save progress in this tab so I can resume after a refresh or language change. It expires after 24 hours and clears on completion, exit-and-clear or retake."}</span></label></QuestionnaireLegacyControl>
       <QuestionnaireLegacyControl><button className="mt-3 min-h-11 text-sm underline" onClick={() => { clear(); setAnswers({}); setSaving(false); setStage("welcome"); setMessage(""); }}>{zh ? displayText("退出并清除本次进度") : "Exit and clear this attempt"}</button></QuestionnaireLegacyControl>
     </>}
     {stage === "result" && result.status === "complete" && <>
-      {miniVirtues?.model === "dual" ? <>
-        <QuestionnaireSevenSinsOverview result={miniVirtues} locale={locale} headingRef={heading} />
-        <SevenSinsPersonalCard result={miniVirtues} locale={locale} formCode={quiz.source.formCode} onRetake={() => start()} />
-        <SevenSinsBigFiveCta locale={locale} />
-        <SevenSinsScoreDetails result={miniVirtues} locale={locale} />
-      </> :
-      <h2 ref={heading} tabIndex={-1} className={honor ? "sr-only" : "text-3xl font-semibold leading-tight outline-none [overflow-wrap:anywhere] scroll-mt-24"}>{miniVirtues ? (zh ? "七宗罪与七美德测试结果" : "Seven Sins and Virtues: Your Results") : profile?.title[locale] ?? quiz.resultHeading?.[locale] ?? (zh ? displayText(`${quiz.title.zh}：完整结果`) : `${quiz.title.en}: your complete result`)}</h2>}
+      <h2 ref={heading} tabIndex={-1} className={honor ? "sr-only" : "text-3xl font-semibold leading-tight outline-none [overflow-wrap:anywhere] scroll-mt-24"}>{miniVirtues ? (zh ? "七宗罪与七美德测试结果" : "Seven Sins and Virtues: Your Results") : profile?.title[locale] ?? quiz.resultHeading?.[locale] ?? (zh ? displayText(`${quiz.title.zh}：完整结果`) : `${quiz.title.en}: your complete result`)}</h2>
       {wave3c && <Wave3cResultCard quiz={quiz} result={result} locale={locale} onRetake={() => start()}
         onShare={method => recordEntertainmentActivity(quiz.slug, quiz.version, locale, "share", "single", method)} />}
       {wave2b && <Wave2bHonorCard quiz={quiz} data={wave2b} locale={waveLocale} textLocale={locale} translate={displayText}
@@ -309,6 +307,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
       </details>}
       <Link prefetch={false} className="my-5 inline-block min-h-11 py-2 underline" href={questionnaireGuidePath(displayLocale, quiz.slug, profile.id)} target={preserveResultOnGuideOpen ? "_blank" : undefined} rel={preserveResultOnGuideOpen ? "noopener" : undefined}>{zh ? displayText("阅读这项结果的公开说明") : "Read the public explanation of this result"}{preserveResultOnGuideOpen && (zh ? displayText("（新标签页）") : " (new tab)")}</Link>
       </>}
+      {localizedNotes && <p className="mt-4 text-sm leading-6">{localizedNotes.result}</p>}
       <QuestionnaireResultSections {...reportProps} />
       {!honor && ["hogwarts-house-quiz", "hazbin-hotel-character-quiz", "hello-kitty", "love-type-16", "spirit-animal"].includes(quiz.slug) && <EightQuizPersonalCard quiz={quiz} result={result} locale={locale} />}
       {(quiz.slug === "cyberpunk-edgerunners" || quiz.slug === "chiikawa") && archetypes && <p className="mt-4 text-sm leading-6">
@@ -316,8 +315,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
           ? (zh ? displayText("分享会复制角色名和公开指南链接，不包含答卷或次数。") : "Sharing copies the character name and public guide link, without your answers or counts.")
           : (zh ? displayText("分享会复制全部并列角色的名称和测试入口，不包含答卷或次数。") : "Sharing copies all tied character names and the quiz link, without your answers or counts.")}
       </p>}
-      {miniVirtues?.model === "dual" && <SevenSinsNextAssessments locale={locale} />}
-      {!honor && miniVirtues?.model !== "dual" && <div data-mini-virtues-actions={miniVirtues ? "true" : undefined} className={miniVirtues ? "flex flex-wrap gap-3" : resultStyles.runnerActions}><button className={button} onClick={copy}>{traditionalEntryShare || quiz.slug === "hsp-sensitivity-quiz" || adexi14 || ptq15 || miniFriction || interactionPairs || extraversionUnscored || affection || attachment || distributedWork || workRole || skillsEvidence || quiz.slug === "work-traits-reflection" || quiz.slug === "work-activity-interests" || quiz.slug === "interpersonal-preferences" || quiz.slug === "everyday-control-style" || loveType16 || mentalAge || quiz.kind === "fds32" || quiz.slug === "energy-flow" || quiz.slug === "cognitive-functions-test" || quiz.slug === "cultural-dimensions" || quiz.slug === "food-choice" || quiz.slug === "values-assessment" || quiz.slug === "eq-dashboard" || miniVirtues || quiz.slug === "euphoria-character-quiz" ? (zh ? displayText("复制公开入口") : "Copy public entry") : preparationActions20 ? (zh ? "复制五份公开指南链接" : "Copy five public guide links") : (zh ? displayText("复制结果与链接") : "Copy result and link")}</button><button className={button} onClick={() => start()}>{zh ? displayText("重新测试") : "Retake test"}</button></div>}
+      {!honor && <div data-mini-virtues-actions={miniVirtues ? "true" : undefined} className={miniVirtues ? "flex flex-wrap gap-3" : resultStyles.runnerActions}><button className={button} onClick={copy}>{traditionalEntryShare || quiz.slug === "hsp-sensitivity-quiz" || adexi14 || ptq15 || miniFriction || interactionPairs || extraversionUnscored || affection || attachment || distributedWork || workRole || skillsEvidence || quiz.slug === "work-traits-reflection" || quiz.slug === "work-activity-interests" || quiz.slug === "interpersonal-preferences" || quiz.slug === "everyday-control-style" || loveType16 || mentalAge || quiz.kind === "fds32" || quiz.slug === "energy-flow" || quiz.slug === "cognitive-functions-test" || quiz.slug === "cultural-dimensions" || quiz.slug === "food-choice" || quiz.slug === "values-assessment" || quiz.slug === "eq-dashboard" || miniVirtues || quiz.slug === "euphoria-character-quiz" ? (zh ? displayText("复制公开入口") : "Copy public entry") : preparationActions20 ? (zh ? "复制五份公开指南链接" : "Copy five public guide links") : (zh ? displayText("复制结果与链接") : "Copy result and link")}</button><button className={button} onClick={() => start()}>{zh ? displayText("重新测试") : "Retake test"}</button></div>}
       {adultAgePreferences && <Link prefetch={false} className="mt-3 inline-flex min-h-11 items-center underline underline-offset-4" href={questionnairePath(displayLocale, quiz.slug)}>{zh ? displayText("返回测试介绍") : "Back to quiz introduction"}</Link>}
       {manualCopy && <textarea readOnly aria-label={zh ? displayText("手动复制结果") : "Result text for manual copying"} value={manualCopy} onFocus={e => e.target.select()} className="mt-4 min-h-40 w-full rounded border p-3" />}
     </>}

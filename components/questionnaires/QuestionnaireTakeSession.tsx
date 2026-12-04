@@ -14,9 +14,9 @@ import takeStyles from "@/components/quiz/AssessmentTake.module.css";
 import styles from "./QuestionnaireTake.module.css";
 
 /** Invoke each mounted engine's real start handler once, after hydration. */
-export function QuestionnaireTakeSession({ children, title, minutes, locale, landing, autoStart = true }: { children: ReactNode; title: string; minutes: number; locale: Locale; landing: string; autoStart?: boolean }) {
+export function QuestionnaireTakeSession({ children, title, minutes, locale, landing, autoStart = true, autoAdvance = true }: { children: ReactNode; title: string; minutes: number; locale: Locale; landing: string; autoStart?: boolean; autoAdvance?: boolean }) {
   const region = useRef<HTMLDivElement>(null), entered = useRef(false);
-  useQuestionnaireAutoAdvance(region);
+  useQuestionnaireAutoAdvance(region, autoAdvance);
   const [preparing, setPreparing] = useState(autoStart), [slow, setSlow] = useState(false);
   const { displayText } = useQuestionnaireDisplayCopy();
   const slug = last(landing.split("/")) ?? "";

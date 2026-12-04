@@ -29,9 +29,30 @@ export function sevenSinsCardPeaks(rows: readonly SevenSinsCardRow[]) {
   return { sin, virtue, tied, bothHigh, pattern };
 }
 
-export function sevenSinsRadarPoint(index: number, radius: number, x: number, y: number) {
-  const angle = index * 2 * Math.PI / miniVirtuesDefinitions.length - Math.PI / 2;
-  return { x: x + radius * Math.cos(angle), y: y + radius * Math.sin(angle) };
+export const sevenSinsAxisOrder = { sin: [2, 3, 5, 6, 1, 4, 0], virtue: [2, 4, 1, 6, 5, 3, 0] } as const;
+const pairedAxisOrder = [2, 4, 1, 6, 3, 5, 0] as const;
+
+export const sevenSinsResultRadar = {
+  center: { x: 210, y: 160 },
+  radius: 106,
+  labelRadius: 153,
+  ticks: [25, 50, 75, 100],
+} as const;
+
+export function sevenSinsResultRadarAxes(rows: readonly SevenSinsCardRow[], track: SevenSinsTrack, showAxisScores: boolean) {
+  const order = showAxisScores ? sevenSinsAxisOrder[track] : pairedAxisOrder;
+  return order.map((rowIndex, index) => ({ track, index, row: rows[rowIndex], score: rows[rowIndex].scores[track] }));
+}
+
+// Mirror the fourteen rays across the divider so each series occupies its own half.
+export function sevenSinsResultRadarPoint(track: SevenSinsTrack, index: number, distance: number) {
+  const angle = (index - 3) * Math.PI / 7;
+  const direction = track === "sin" ? -1 : 1;
+  const { center } = sevenSinsResultRadar;
+  return {
+    x: center.x + direction * Math.cos(angle) * distance,
+    y: center.y + Math.sin(angle) * distance,
+  };
 }
 
 export const sevenSinsPosterSize = { width: 1080, height: 1440 };

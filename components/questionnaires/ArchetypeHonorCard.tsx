@@ -1,5 +1,6 @@
 "use client";
 
+import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
@@ -57,6 +58,9 @@ export function ArchetypeHonorCard({ quiz, result, profiles, locale, copy: trans
   const single = profiles.length === 1;
   const runner = archive?.suppressRunner ? undefined : archetypeRunnerUp(quiz, result);
   const portrait = single ? archive?.portraitPath ?? existingResultPortrait(quiz.slug, first.id) : undefined;
+  const onShare = archive?.onShare ?? (quiz.slug === "chiikawa"
+    ? (method: ShareMethod) => recordEntertainmentActivity(quiz.slug, quiz.version, locale, "share", "single", method)
+    : undefined);
   return <ResultHonorCard slug={quiz.slug} locale={locale} theme={config.theme}
     shortTitle={archive?.shortTitle ?? archetypeCardShortTitle(quiz, locale, translate)}
     matches={profiles.map(profile => ({ id: profile.id, name: archetypeResultName(profile, locale, translate) }))}
@@ -68,7 +72,7 @@ export function ArchetypeHonorCard({ quiz, result, profiles, locale, copy: trans
     spaceAfterActions={Boolean(archive)} tieMark={archive ? "||" : undefined}
     shareEntryOnly={archive?.publicEntryOnly} entryOnlyPoster={archive?.publicEntryOnly}
     shareTitle={archive?.publicEntryOnly ? (locale === "en" ? quiz.title.en : translate(quiz.title.zh)) : undefined}
-    onRetake={onRetake} onShare={archive?.onShare} />;
+    onRetake={onRetake} onShare={onShare} />;
 }
 
 export function ResultHonorCard({ slug, locale, theme, shortTitle, matches, runnerUp, reading, portraitPath, emblem, artworkMark, age, credit, onRetake, onShare, spaceAfterActions, metrics, shareEntryOnly, entryOnlyPoster, shareTitle, storyMode, tieMark, qrUrl, posterGrid }: {

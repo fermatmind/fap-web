@@ -1,4 +1,4 @@
-import type { DisplayLocale } from "@/lib/i18n/locales";
+import { DISPLAY_LOCALES, type DisplayLocale } from "@/lib/i18n/locales";
 import type { DirectionalResult } from "./basicScoring";
 import type { Questionnaire } from "./types";
 
@@ -30,7 +30,8 @@ const resultVariants = {
 } as const satisfies Record<Wave2aSlug, unknown>;
 
 export function wave2aVariant(slug: string, locale: DisplayLocale) {
-  if (!Object.prototype.hasOwnProperty.call(resultVariants, slug) || (slug === "chiikawa" && locale !== "zh-TW")) return;
+  if (!DISPLAY_LOCALES.includes(locale)) return undefined;
+  if (!Object.prototype.hasOwnProperty.call(resultVariants, slug) || slug === "chiikawa") return;
   return resultVariants[slug as Wave2aSlug];
 }
 

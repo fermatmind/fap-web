@@ -44,7 +44,7 @@ function previewSections(profile: QuestionnaireProfile) {
 
 export function QuestionnaireArchetypeReport({ quiz, result, locale, answers, onRetake }: { quiz: Questionnaire; result: Extract<ArchetypeResult, { status: "complete" }>; locale: Locale; answers?: QuestionnaireAnswers; onRetake?: () => void }) {
   const { displayText, traditional } = useQuestionnaireDisplayCopy();
-  const localized = traditional && hasTraditionalArchetype(quiz.slug);
+  const localized = traditional && (hasTraditionalArchetype(quiz.slug) || quiz.slug === "chiikawa");
   const displayLocale = localized ? "zh-TW" : locale;
   const copy = localized ? displayText : (value: string) => value;
   const portraitCopy = traditionalPortraitCopy(localized ? displayText : undefined);
