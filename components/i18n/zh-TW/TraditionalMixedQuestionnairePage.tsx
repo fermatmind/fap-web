@@ -34,7 +34,7 @@ const requireMixedQuestionnaire = cache(async (slug: string) => {
 
 function NativeTake({ quiz, takeQuiz }: { quiz: Questionnaire; takeQuiz: Questionnaire }) {
   switch (quiz.kind) {
-    case "mental-age": return <MentalAgeClassicClient quiz={quiz} locale="zh" />;
+    case "mental-age": return <MentalAgeClassicClient quiz={quiz} sourceQuiz={takeQuiz} locale="zh" />;
     case "patronus20": return <PatronusClient quiz={quiz} locale="zh" />;
     case "bpi21": return <Bpi21Client quiz={quiz} locale="zh" />;
     case "rice100": return <RicePurityClient quiz={quiz} locale="zh" />;

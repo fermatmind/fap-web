@@ -7,6 +7,12 @@ import { wave2bShortTitle, type wave2bCardData } from "@/lib/questionnaires/wave
 import { wave2bVariant } from "@/lib/questionnaires/wave2bScope";
 import { ResultHonorCard } from "./ArchetypeHonorCard";
 
+const alignmentGrid = [
+  "lawful-good", "neutral-good", "chaotic-good",
+  "lawful-neutral", "true-neutral", "chaotic-neutral",
+  "lawful-evil", "neutral-evil", "chaotic-evil",
+];
+
 export function Wave2bHonorCard({ quiz, data, locale, textLocale, translate, onRetake, onShare, presentation }: {
   quiz: Questionnaire;
   data: NonNullable<ReturnType<typeof wave2bCardData>>;
@@ -27,7 +33,11 @@ export function Wave2bHonorCard({ quiz, data, locale, textLocale, translate, onR
     shareEntryOnly: variant!.entryOnly || data.readingId === "missing",
     entryOnlyPoster: variant!.entryOnlyPoster,
   };
+  const posterGrid = quiz.slug === "moral-alignment" ? alignmentGrid.flatMap(id => {
+    const profile = quiz.profiles.find(candidate => candidate.id === id);
+    return profile ? [{ label: localize(profile.title), selected: data.matches.some(match => match.id === id) }] : [];
+  }) : undefined;
   return <ResultHonorCard slug={quiz.slug} locale={locale} {...card}
-    matches={data.matches} metrics={data.metrics} spaceAfterActions onRetake={onRetake}
+    matches={data.matches} metrics={data.metrics} posterGrid={posterGrid?.length === 9 ? posterGrid : undefined} spaceAfterActions onRetake={onRetake}
     shareTitle={localize(quiz.title)} onShare={quiz.slug === "intimacy-values" ? undefined : onShare} />;
 }

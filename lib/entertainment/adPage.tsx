@@ -5,6 +5,8 @@ import type { ReactNode } from "react";
 import { EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
 import { AD_PLACEMENT_HEADER } from "./adPlacement";
 
+const adLabel: Record<string, string> = { en: "Advertisement", zh: "广告", "zh-TW": "廣告" };
+
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 type AdPageProps = {
   params: Promise<{ locale?: string; slug?: string; stage?: string[] }>;
@@ -40,7 +42,14 @@ export function createEntertainmentAdPage(options: {
     const page = take ? options.take : outcome ? options.result : stage.length === 0 ? options.intro : undefined;
     if (!page) notFound();
 
+    const observationProtected = slug === "global-history-quiz" || (locale === "en" && slug === "tsundere-dere-type");
+    const slot = process.env.ADSENSE_ENTERTAINMENT_MANUAL_SLOT;
+    const fixedSlot = !observationProtected && !take && mode === "enabled" && slot && /^\d{10}$/.test(slot) ? slot : undefined;
+
     return {
+      keepExistingScript: observationProtected || mode === "preview",
+      slot: fixedSlot,
+      label: adLabel[locale],
       nonce: request.get("x-nonce"),
       page,
       props: { params: Promise.resolve({ locale, slug, portrait: outcome, profile: outcome }), searchParams, take },
@@ -58,7 +67,8 @@ export function createEntertainmentAdPage(options: {
       return (
         <>
           {content}
-          {selected.nonce && <EntertainmentDisplayAd nonce={selected.nonce} />}
+          {selected.nonce && (selected.keepExistingScript || selected.slot) &&
+            <EntertainmentDisplayAd nonce={selected.nonce} slot={selected.slot} label={selected.label} />}
         </>
       );
     },

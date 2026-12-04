@@ -9,7 +9,7 @@ import { getArchiveExperience } from "@/lib/entertainment/archiveExperience";
 import { hasTraditionalOfficeTool, hasTraditionalRelationshipSix, hasTraditionalSelfEvaluation, hasTraditionalSensoryExecutive, hasTraditionalStressCoping, hasTraditionalTraitsSocial, hasTraditionalValuesOrientations } from "@/lib/i18n/traditionalLikertPaths";
 import { hasTraditionalDirectional } from "@/lib/i18n/traditionalDirectionalPaths";
 import { hasTraditionalArchetype } from "@/lib/i18n/traditionalArchetypePaths";
-import { useQuestionnaireDisplayCopy } from "./TraditionalQuestionnaireCopy";
+import { questionnaireDisplayLocale, useQuestionnaireDisplayCopy } from "./TraditionalQuestionnaireCopy";
 import { QuestionnaireSevenSinsOverview, SevenSinsBigFiveCta, SevenSinsNextAssessments, SevenSinsScoreDetails } from "./QuestionnaireSevenSinsOverview";
 import { useQuestionnaireTake, QuestionnaireLegacyControl } from "./QuestionnaireTakeContext";
 import { QuestionnaireTakeOptions } from "./QuestionnaireTakeOptions";
@@ -126,7 +126,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
   const mentalAge = result.status === "complete" && "mentalAge" in result ? result : undefined;
   const hasCompleteResult = result.status === "complete";
   const profile = directional ? quiz.profiles.find(p => p.id === directional.profileId) : undefined;
-  const waveLocale = traditional ? "zh-TW" : locale;
+  const waveLocale = questionnaireDisplayLocale(locale, traditional);
   const upgraded = wave2aVariant(quiz.slug, waveLocale) && (directional || archetypes || loveType16 || mentalAge);
   const wave2b = stage === "result" && result.status === "complete" && wave2bVariant(quiz.slug)
     ? wave2bCardData(quiz, result, waveLocale, text => displayText(text[locale])) : undefined;

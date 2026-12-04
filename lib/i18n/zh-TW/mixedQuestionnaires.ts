@@ -61,7 +61,7 @@ export async function loadTraditionalMixedQuestionnaire(slug: string) {
   const prefix = reader.prefix ?? "";
   return {
     quiz: { ...quiz, profiles },
-    takeQuiz: reader.kind === "sbti31" ? source : quiz,
+    takeQuiz: reader.kind === "sbti31" || reader.kind === "mental-age" ? source : quiz,
     summaries: {} as Record<string, Text>,
     sections: (fields[prefix + "Sections"] ?? []) as QuestionnaireSection[],
     faq: (fields[prefix + "Faq"] ?? []) as Questionnaire["faq"],

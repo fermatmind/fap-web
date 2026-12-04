@@ -71,7 +71,7 @@ export function ArchetypeHonorCard({ quiz, result, profiles, locale, copy: trans
     onRetake={onRetake} onShare={archive?.onShare} />;
 }
 
-export function ResultHonorCard({ slug, locale, theme, shortTitle, matches, runnerUp, reading, portraitPath, emblem, artworkMark, age, credit, onRetake, onShare, spaceAfterActions, metrics, shareEntryOnly, entryOnlyPoster, shareTitle, storyMode, tieMark }: {
+export function ResultHonorCard({ slug, locale, theme, shortTitle, matches, runnerUp, reading, portraitPath, emblem, artworkMark, age, credit, onRetake, onShare, spaceAfterActions, metrics, shareEntryOnly, entryOnlyPoster, shareTitle, storyMode, tieMark, qrUrl, posterGrid }: {
   slug: string;
   locale: DisplayLocale;
   theme: keyof typeof archetypeCardThemes;
@@ -91,6 +91,8 @@ export function ResultHonorCard({ slug, locale, theme, shortTitle, matches, runn
   shareTitle?: string;
   storyMode?: StoryHonorMode;
   tieMark?: string;
+  qrUrl?: string;
+  posterGrid?: { label: string; selected: boolean }[];
   entryOnlyPoster?: boolean;
   onRetake?: () => void;
 }) {
@@ -147,7 +149,8 @@ export function ResultHonorCard({ slug, locale, theme, shortTitle, matches, runn
           reading: entryOnlyPoster ? undefined : reading, credit,
           metrics: entryOnlyPoster ? { kind: "dimensions", label: metricCopy.invite, rows: [], tied: false } : metrics,
           age: age && { value: age.value, unit: age.unit, label: age.label },
-          artwork: entryOnlyPoster ? undefined : portrait ?? existingGraphic(art.current, color.light), monogram: entryOnlyPoster ? "◇" : monogram, url,
+          artwork: entryOnlyPoster ? undefined : portrait ?? existingGraphic(art.current, color.light), monogram: entryOnlyPoster ? "◇" : monogram, url: qrUrl ?? url,
+          grid: entryOnlyPoster ? undefined : posterGrid,
         });
         if (!active.current) return;
         blob.current = URL.createObjectURL(image);

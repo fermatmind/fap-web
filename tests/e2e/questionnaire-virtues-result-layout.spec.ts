@@ -140,7 +140,10 @@ for (const locale of ["zh", "en"] as const) for (const width of [390, 1440]) {
     await expect(personal.getByRole("status")).toHaveText(zh ? "这次操作未完成，请再试一次。" : "That didn’t work. Please try again.");
     expect(downloads).toBe(0);
     await page.evaluate(() => (window as Window & { restoreCanvas?: () => void }).restoreCanvas!());
-    const [download] = await Promise.all([page.waitForEvent("download"), save.click()]);
+    const [download] = await Promise.all([page.waitForEvent("download"), save.evaluate(button => {
+      (button as HTMLButtonElement).click();
+      (button as HTMLButtonElement).click();
+    })]);
     await download.saveAs(test.info().outputPath(`seven-sins-card-${locale}-${width}.png`));
     const bytes = await readFile((await download.path())!);
     expect(bytes.subarray(0, 8).toString("hex")).toBe("89504e470d0a1a0a");
