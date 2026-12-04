@@ -21,12 +21,13 @@ const html = (markup: string) => {
 };
 
 describe("wave 2A completed-result honor cards", () => {
-  it("binds the ten identities, 28 locale paths and one same-language assessment", () => {
+  it("binds the ten identities, 27 locale paths and one same-language assessment", () => {
     const slugs = Object.keys(wave2aTitles);
     expect(slugs).toHaveLength(10);
-    expect(slugs.flatMap(slug => locales.filter(locale => wave2aVariant(slug, locale)))).toHaveLength(28);
+    expect(slugs.flatMap(slug => locales.filter(locale => wave2aVariant(slug, locale)))).toHaveLength(27);
     expect(wave2aVariant("chiikawa", "zh")).toBeUndefined();
     expect(wave2aVariant("chiikawa", "en")).toBeUndefined();
+    expect(wave2aVariant("chiikawa", "zh-TW")).toBeUndefined();
     for (const slug of slugs) for (const locale of locales) {
       const variant = wave2aVariant(slug, locale);
       if (variant) {

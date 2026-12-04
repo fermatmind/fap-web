@@ -108,7 +108,19 @@ describe("seven sins and virtues dual-track result", () => {
     expect(dom.querySelector('[data-seven-sins-leader="virtue"]')?.textContent).toContain(locale === "zh" ? "谦卑" : "Humility");
     const chart = dom.querySelector("[data-seven-sins-radar]")!;
     expect(chart.closest("details")).toBeNull();
-    expect(chart.querySelectorAll("svg text")).toHaveLength(7);
+    expect(chart.getAttribute("data-radar-layout")).toBe(locale === "zh" ? "axis-scores" : "scale");
+    for (const track of ["sin", "virtue"] as const) {
+      const axisGroups = [...chart.querySelectorAll(`[data-result-radar-track="${track}"]`)];
+      expect(axisGroups).toHaveLength(7);
+      expect(new Set(axisGroups.map(axis => axis.getAttribute("data-result-radar-axis")))).toEqual(new Set(quiz.directions.map(direction => direction.id)));
+      for (const axis of axisGroups) {
+        const index = quiz.directions.findIndex(direction => direction.id === axis.getAttribute("data-result-radar-axis"));
+        const labels = [...axis.querySelectorAll("text")];
+        expect(labels).toHaveLength(locale === "zh" ? 2 : 1);
+        if (locale === "zh") expect(labels[1].textContent).toBe(String(Math.round((track === "sin" ? sins : virtues)[index])));
+      }
+    }
+    expect(chart.querySelector("svg")?.getAttribute("aria-describedby")).toBe(chart.querySelector("p")?.id);
     expect([...dom.querySelectorAll("[data-seven-sins-axis] strong")].map(node => node.textContent)).toEqual(sins.flatMap((score, index) => [score, virtues[index]]).map(value => String(Math.round(value))));
     expect(dom.querySelector("[data-mini-virtues-common]")?.hasAttribute("open")).toBe(false);
     const edition = quiz.profiles[0].sections.find(section => section.id === "edition")!;

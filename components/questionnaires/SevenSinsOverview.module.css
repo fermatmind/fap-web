@@ -251,12 +251,24 @@
 .peakGrid strong { font-size: 1.48rem; line-height: 1; font-variant-numeric: tabular-nums; }
 .peakShadow { color: #ffacb4; background: #72313c45; }
 .peakLight { color: #f8d89c; background: #76542145; }
-.honorRadar { inline-size: min(100%, 21rem); margin-inline: auto; }
+.honorRadar { inline-size: min(100%, 26rem); margin-inline: auto; }
 .honorRadar svg { display: block; width: 100%; height: auto; }
-.honorRadar svg text { fill: #f1ddbb; font-size: 10.5px; font-weight: 640; }
+.resultRadarGrid { fill: none; stroke: #dbb78345; }
+.resultRadarDivider { stroke: #dbb78375; }
+.resultRadarSin { color: #ff9ea9; }
+.resultRadarVirtue { color: #f6d28d; }
+.resultRadarArea { fill: currentColor; fill-opacity: .15; }
+.resultRadarTrace { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.honorRadar[data-radar-layout="scale"] .resultRadarSin .resultRadarTrace { stroke-dasharray: 5 4; }
+.resultRadarDot { fill: currentColor; stroke: #211a21; stroke-width: 1; }
+.resultRadarLabel, .resultRadarValue { fill: currentColor; font-size: 15px; font-weight: 720; }
+.resultRadarValue { font-variant-numeric: tabular-nums; }
+.resultRadarTick { fill: #f2debd; stroke: #211a21; stroke-width: 3; paint-order: stroke; font-size: 13px; font-weight: 650; }
 .honorRadar figcaption { display: flex; justify-content: center; flex-wrap: wrap; gap: .3rem 1rem; font-size: .68rem; line-height: 1.15; }
 .honorRadar figcaption span:first-child { color: #ffacb4; }
 .honorRadar figcaption span:last-child { color: #f8d89c; }
+.honorRadar figcaption span::before { content: ""; display: inline-block; inline-size: 1em; border-block-start: 2px solid currentColor; margin-inline-end: .35em; vertical-align: .22em; }
+.honorRadar[data-radar-layout="scale"] figcaption span:first-child::before { border-block-start-style: dashed; }
 .honorLine { text-align: center; font-size: .84rem; line-height: 1.4; margin: 0; }
 .honorWatermark { text-align: end; opacity: .45; font-size: .65rem; line-height: 1; margin: 0; }
 .scoreDetails, .assessmentBridge { margin: 1.5rem auto; max-inline-size: 34rem; }
@@ -281,7 +293,6 @@
 @media screen and (max-width: 480px) {
   .honor:is(:lang(en), :lang(zh-TW)) { gap: .35rem; padding: .6rem; }
   .honor:is(:lang(en), :lang(zh-TW)) .honorHeader h2 { margin-block: 0; }
-  .honor:is(:lang(en), :lang(zh-TW)) .honorRadar { inline-size: min(100%, 15rem); }
   .shareTools:is(:lang(en), :lang(zh-TW)) { margin-block: .45rem .8rem; }
   .shareTools:is(:lang(en), :lang(zh-TW)) .shareGrid { gap: .3rem; }
   .shareTools:is(:lang(en), :lang(zh-TW)) .shareGrid button { padding: .23rem .4rem; line-height: 1.2; }

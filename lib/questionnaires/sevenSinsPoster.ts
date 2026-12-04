@@ -1,5 +1,5 @@
 import type { DisplayLocale } from "@/lib/i18n/locales";
-import { sevenSinsCardPeaks, sevenSinsRadarPoint, sevenSinsPosterSize, type SevenSinsCardRow } from "./sevenSinsCard";
+import { sevenSinsCardPeaks, sevenSinsPosterSize, sevenSinsResultRadar, sevenSinsResultRadarAxes, sevenSinsResultRadarPoint, type SevenSinsCardRow } from "./sevenSinsCard";
 import { sevenSinsShareCopy, sevenSinsTrackLabel } from "./sevenSinsShareCopy";
 
 const tracks = ["sin", "virtue"] as const;
@@ -13,16 +13,17 @@ export async function renderSevenSinsPoster(rows: SevenSinsCardRow[], locale: Di
   const canvas = document.createElement("canvas");
   canvas.width = sevenSinsPosterSize.width;
   canvas.height = sevenSinsPosterSize.height;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) throw new Error("Canvas unavailable");
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("Canvas unavailable");
+  const ctx = context;
 
   const copy = sevenSinsShareCopy[locale];
   const peaks = sevenSinsCardPeaks(rows);
   function text(value: string, x: number, y: number, size: number, color = ink, align: CanvasTextAlign = "left", maxWidth?: number) {
-    ctx!.fillStyle = color;
-    ctx!.font = `650 ${size}px system-ui, sans-serif`;
-    ctx!.textAlign = align;
-    ctx!.fillText(value, x, y, maxWidth);
+    ctx.fillStyle = color;
+    ctx.font = `650 ${size}px system-ui, sans-serif`;
+    ctx.textAlign = align;
+    ctx.fillText(value, x, y, maxWidth);
   }
   const bg = ctx.createLinearGradient(0, 0, 1080, 1250);
   bg.addColorStop(0, "#31212c");
@@ -54,61 +55,96 @@ export async function renderSevenSinsPoster(rows: SevenSinsCardRow[], locale: Di
     else if (names.length > 1) text(copy.tied, x + 20, 238, 20, colors[track]);
   });
 
-  const origin = { x: 540, y: locale === "zh" ? 532 : 516 };
-  const radius = locale === "zh" ? 198 : 184;
-  const point = (index: number, score: number) => sevenSinsRadarPoint(index, radius * score / 100, origin.x, origin.y);
-  const polygon = (values: number[]) => {
-    ctx.beginPath();
-    values.forEach((value, index) => {
-      const p = point(index, value);
-      if (index === 0) ctx.moveTo(p.x, p.y);
-      else ctx.lineTo(p.x, p.y);
-    });
-    ctx.closePath();
+  const showAxisScores = locale === "zh";
+  const { center, radius, labelRadius, ticks } = sevenSinsResultRadar;
+  const axesByTrack = {
+    sin: sevenSinsResultRadarAxes(rows, "sin", showAxisScores),
+    virtue: sevenSinsResultRadarAxes(rows, "virtue", showAxisScores),
   };
-  ctx.strokeStyle = "#d5ae7055";
-  for (const score of [25, 50, 75, 100]) {
-    polygon(rows.map(() => score));
-    ctx.stroke();
-  }
-  rows.forEach((_, index) => {
-    const outer = point(index, 100);
-    const label = point(index, 118);
+  const axes = [...axesByTrack.sin, ...axesByTrack.virtue];
+  const ringAxes = [...axesByTrack.sin, ...[...axesByTrack.virtue].reverse()];
+  function trace(points: ReturnType<typeof sevenSinsResultRadarPoint>[]) {
     ctx.beginPath();
-    ctx.moveTo(origin.x, origin.y);
-    ctx.lineTo(outer.x, outer.y);
-    ctx.stroke();
-    text(copy.pairs[index], label.x, label.y + 7, 21, ink, "center");
-  });
-  for (const track of tracks) {
-    polygon(rows.map(row => row.scores[track]));
-    ctx.fillStyle = `${colors[track]}30`;
-    ctx.strokeStyle = colors[track];
-    ctx.lineWidth = 5;
-    ctx.fill();
-    ctx.stroke();
-    for (const [index, row] of rows.entries()) {
-      const p = point(index, row.scores[track]);
-      ctx.beginPath();
-      ctx.fillStyle = colors[track];
-      ctx.arc(p.x, p.y, 6, 0, Math.PI * 2);
-      ctx.fill();
+    for (const [index, point] of points.entries()) {
+      if (index === 0) ctx.moveTo(point.x, point.y);
+      else ctx.lineTo(point.x, point.y);
     }
   }
 
-  if (locale !== "zh") {
-    const scale = locale === "en" ? "Independent scores · 0–100 each" : "各項獨立計分 · 0–100 分";
-    text(scale, 540, 762, 37, ink, "center", 952);
+  ctx.save();
+  const radarScale = 1.42;
+  ctx.translate(canvas.width / 2 - center.x * radarScale, 283);
+  ctx.scale(radarScale, radarScale);
+  ctx.textBaseline = "middle";
+  ctx.lineWidth = 1;
+  ctx.strokeStyle = "#dbb78345";
+  for (const tick of ticks) {
+    const distance = radius * tick / 100;
+    if (showAxisScores) {
+      trace(ringAxes.map(({ track, index }) => sevenSinsResultRadarPoint(track, index, distance)));
+      ctx.closePath();
+    } else {
+      ctx.beginPath();
+      ctx.arc(center.x, center.y, distance, 0, Math.PI * 2);
+    }
+    ctx.stroke();
   }
+  for (const { track, index } of axes) {
+    trace([center, sevenSinsResultRadarPoint(track, index, radius)]);
+    ctx.stroke();
+  }
+  ctx.strokeStyle = "#dbb78375";
+  trace([{ x: center.x, y: center.y - radius }, { x: center.x, y: center.y + radius }]);
+  ctx.stroke();
+
+  for (const track of tracks) {
+    const points = axesByTrack[track].map(({ index, score }) => sevenSinsResultRadarPoint(track, index, radius * score / 100));
+    trace([center, ...points]);
+    ctx.closePath();
+    ctx.fillStyle = `${colors[track]}26`;
+    ctx.fill();
+
+    trace(showAxisScores ? [center, ...points, center] : points);
+    ctx.strokeStyle = colors[track];
+    ctx.lineWidth = 2.6;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.setLineDash(!showAxisScores && track === "sin" ? [5, 4] : []);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = colors[track];
+    ctx.strokeStyle = "#211a21";
+    ctx.lineWidth = 1;
+    for (const { x, y } of points) {
+      ctx.beginPath();
+      ctx.arc(x, y, 3, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+    }
+  }
+  if (!showAxisScores) {
+    for (const tick of [0, ...ticks]) {
+      const y = center.y + radius * tick / 100;
+      ctx.font = "650 13px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.lineWidth = 3;
+      ctx.strokeText(String(tick), center.x, y);
+      text(String(tick), center.x, y, 13, ink, "center");
+    }
+  }
+  for (const { track, index, row, score } of axes) {
+    const { x, y } = sevenSinsResultRadarPoint(track, index, labelRadius);
+    text(sevenSinsTrackLabel(row, track, locale), x, showAxisScores ? y - 4 : y, 16, colors[track], "center");
+    if (showAxisScores) text(String(Math.round(score)), x, y + 18, 16, colors[track], "center");
+  }
+  ctx.restore();
 
   tracks.forEach((track, side) => {
     const x = 64 + side * 488;
     text(copy.legend[side], x, 795, 24, colors[track]);
     rows.forEach((row, index) => {
       const y = 842 + index * 46;
-      const label = sevenSinsTrackLabel(row, track, locale);
-      const leading = track === "sin" ? row.leadingSin : row.leadingVirtue;
-      text(leading ? `• ${label}` : label, x, y, 29);
+      text(sevenSinsTrackLabel(row, track, locale), x, y, 29);
       text(String(Math.round(row.scores[track])), x + 438, y, 29, colors[track], "right");
     });
   });

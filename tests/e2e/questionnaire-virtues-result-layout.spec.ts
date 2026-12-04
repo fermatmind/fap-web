@@ -196,8 +196,13 @@ for (const width of [320, 1440]) {
     await expect(page.locator('[data-stage="result"]')).toBeVisible();
     await expect(page.locator("[data-seven-sins-axis] strong")).toHaveText(Array(14).fill("50"));
     await expect(page.locator("[data-seven-sins-leader]")).toContainText(["並列", "並列"]);
-    await expect(page.locator("#seven-sins-readings > section")).toHaveCount(7);
-    const guide = page.getByRole("link", { name: "開啟完整公開指南（新分頁）", exact: true }).first();
+    const result = page.locator('#take-test[data-result-kind="mini-virtues"]');
+    await expect(result).toHaveCSS("background-color", "rgb(33, 23, 21)");
+    await expect(result.locator("[data-seven-sins-board] h2")).toBeFocused();
+    await expect(result.locator("[data-mini-virtues-part]")).toHaveCount(7);
+    const firstReading = result.locator("[data-mini-virtues-part]").first();
+    await firstReading.locator("summary").first().click();
+    const guide = firstReading.getByRole("link", { name: "開啟完整公開指南（新分頁）", exact: true });
     const popupPromise = page.waitForEvent("popup"); await guide.click(); const popup = await popupPromise;
     await expect(popup.getByRole("heading", { level: 1 })).toBeVisible(); await popup.close();
     await expect(page.locator('[data-stage="result"]')).toBeVisible();

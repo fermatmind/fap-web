@@ -119,3 +119,41 @@ test("@release Chiikawa fan choices all12public full guides, bilingual images an
   }
   for (const path of ["/en/tests/explore/chiikawa/results/unknown", "/zh/tests/explore/chiikawa/results/CHIIKAWA_01", "/en/tests/play/chiikawa"]) expect((await request.get(path)).status()).toBe(404);
 });
+
+test("@release Chiikawa zh-TW: shared result, Taiwanese copy and manual navigation", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.addInitScript(() => {
+    localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "denied" }));
+    Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw new Error("synthetic clipboard denial"); } } });
+  });
+  const entry = "/zh-TW/tests/explore/chiikawa";
+  await page.goto(`${entry}/take`);
+  const runner = page.locator("#take-test");
+  const first = runner.getByRole("radio").first();
+  await first.check();
+  await expect(runner).toContainText("第 1 題");
+  await runner.locator("[data-questionnaire-next]").click();
+  await runner.getByRole("button", { name: "上一題", exact: true }).click();
+  await expect(first).toBeChecked();
+  for (const question of quiz.questions) {
+    const option = question.options.find(item => item.directionId === "chiikawa") ?? question.options[0];
+    await runner.locator(`input[name="${question.id}"][value="${option.id}"]`).check();
+    await runner.locator("[data-questionnaire-next]").click();
+  }
+  const result = page.locator('#take-test[data-stage="result"]');
+  await expect(result.locator("[data-archetype-honor-card]")).toHaveAttribute("aria-label", "吉伊卡哇");
+  await expect(result.locator("[data-archetype-count]")).toHaveCount(6);
+  await expect(result.locator("[data-chiikawa-score-method]")).toHaveCount(1);
+  await expect(result.locator("#report-chiikawa-worked-example")).toContainText(/[裡參與]/u);
+  await expect(result.locator(`a[href="${entry}/results/chiikawa"]`).first()).toHaveAttribute("target", "_blank");
+  await expect(result.locator('a[href="/zh-TW/tests/mbti-personality-test-16-personality-types"]')).toBeVisible();
+  const [download] = await Promise.all([page.waitForEvent("download"), result.getByRole("button", { name: "儲存高畫質圖卡", exact: true }).click()]);
+  expect(download.suggestedFilename()).toMatch(/\.png$/);
+  await result.getByRole("button", { name: "一鍵分享給朋友", exact: true }).click();
+  const shared = await result.locator("[data-archetype-honor-group] textarea").inputValue();
+  expect(shared).toContain(`https://fermatmind.com${entry}`);
+  expect(shared).not.toMatch(/CHIIKAWA_[0-9]{2}|[?&]score/);
+  await result.getByRole("button", { name: "再測一次", exact: true }).click();
+  await expect(runner).toHaveAttribute("data-stage", "answer");
+  await expect(runner.locator("input:checked")).toHaveCount(0);
+});

@@ -2,6 +2,7 @@ import source from "@/lib/questionnaires/data/chiikawa.json";
 import additions from "@/lib/questionnaires/result-content/chiikawa.json";
 import ui from "./ui.source.json";
 import generated from "./chiikawa.generated.json";
+import { projectStoryCopy } from "./storyReaderCopy";
 import type { Text } from "@/lib/questionnaires/types";
 
 type Traditional<T> = T extends Text ? T & { "zh-TW": string } : T extends object ? { [K in keyof T]: Traditional<T[K]> } : T;
@@ -19,3 +20,10 @@ const quiz = materialize({ ...source, kind: "archetype" as const, source: { ...s
 const extra = materialize(additions, "lib/questionnaires/result-content/chiikawa.json");
 export const traditionalQuiz = { ...quiz, profiles: quiz.profiles.map(profile => ({ ...profile, sections: [...profile.sections, ...extra[profile.id as keyof typeof extra]] })) };
 export const traditionalUi = materialize(ui, "lib/i18n/zh-TW/ui.source.json");
+
+const units: Record<string, { text: string }> = generated.units;
+const takeQuiz = projectStoryCopy({ ...source, kind: "archetype" as const, source: { ...source.source, psychometricValidationCompleted: false as const } }, "lib/questionnaires/data/chiikawa.json", units);
+const takeReadings = projectStoryCopy(additions, "lib/questionnaires/result-content/chiikawa.json", units);
+export const traditionalChiikawaTakeQuiz = { ...takeQuiz, profiles: takeQuiz.profiles.map(profile => ({
+  ...profile, sections: [...profile.sections, ...takeReadings[profile.id as keyof typeof takeReadings]],
+})) };
