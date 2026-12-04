@@ -1,3 +1,5 @@
+import { isPublicHistoryPersonPath } from "@/lib/entertainment/global-history/ai-referrer";
+
 const REDACTED_TRACKING_VALUE = "redacted";
 const PRIVATE_ANALYTICS_ROUTE_MARKER_PREFIX = "private_route:";
 
@@ -131,7 +133,7 @@ function routeSegments(pathname: string): string[] {
     .split("/")
     .map((segment) => safeDecodeURIComponent(segment).trim().toLowerCase())
     .filter(Boolean);
-  if (segments[0] === "zh" || segments[0] === "en") return segments.slice(1);
+  if (segments[0] === "zh" || segments[0] === "zh-tw" || segments[0] === "en") return segments.slice(1);
   return segments;
 }
 
@@ -232,7 +234,10 @@ export function sanitizeTrackingUrl(value: unknown, options: SanitizeTrackingUrl
     const isAbsolute = /^[a-z][a-z\d+\-.]*:\/\//i.test(normalized);
     const parsed = new URL(normalized, "https://tracking.local");
     const search = redactSearchParams(parsed.searchParams, options).toString();
-    const pathname = redactPathname(parsed.pathname || "/");
+    const isRelative = normalized.startsWith("/") && !normalized.startsWith("//");
+    const isPublicHistoryPerson = (isRelative || parsed.hostname === "fermatmind.com")
+      && isPublicHistoryPersonPath(parsed.pathname);
+    const pathname = isPublicHistoryPerson ? parsed.pathname : redactPathname(parsed.pathname || "/");
     const sanitizedPath = search ? `${pathname}?${search}` : pathname;
 
     if (isAbsolute) {

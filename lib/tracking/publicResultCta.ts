@@ -1,3 +1,4 @@
+import { captureHistoryReferral, historyDestinationPath, historySourcePath, historyStartAttribution, rememberHistoryCta } from "@/lib/entertainment/global-history/ai-referrer";
 import { hasAnalyticsConsent } from "@/lib/consent/store";
 import { entertainmentActivityDefinitions } from "@/lib/entertainment/activityDefinitions";
 import type { DisplayLocale } from "@/lib/i18n/locales";
@@ -65,4 +66,39 @@ export function trackSevenSinsBigFiveView(locale: DisplayLocale): boolean {
   } catch {
     return false;
   }
+}
+
+
+export function trackHistoryResultCta(locale: DisplayLocale, source: string, destination: string): void {
+  if (typeof window === "undefined" || !hasAnalyticsConsent()
+    || !shouldAllowBrowserAnalyticsRuntime({ analyticsEnabled: ANALYTICS_ENABLED }).allowed) return;
+  if (!historySourcePath(source) || !historyDestinationPath(destination)
+    || !destination.startsWith(`/${locale}/`) || source !== window.location.pathname) return;
+
+  const referral = captureHistoryReferral(document.referrer, window.location.origin);
+  rememberHistoryCta(source, destination, referral);
+  void trackClientEvent({
+    eventName: TRACKING_EVENTS.ARTICLE_TO_TEST_CLICK,
+    anonymousId: "",
+    path: source,
+    referrerPolicy: "no-referrer",
+    payload: { source_path: source, destination_path: destination, referral_source: referral },
+  });
+}
+
+
+/** Career94 has its own questionnaire runtime and no shared start-attempt event. */
+export function trackHistoryCoreStart(): void {
+  if (typeof window === "undefined" || !hasAnalyticsConsent()
+    || !shouldAllowBrowserAnalyticsRuntime({ analyticsEnabled: ANALYTICS_ENABLED }).allowed) return;
+  const path = window.location.pathname;
+  if (!/^\/(zh|en)\/career\/assessment\/take$/.test(path)) return;
+  const attribution = historyStartAttribution(path);
+  if (!attribution) return;
+  void trackClientEvent({
+    eventName: TRACKING_EVENTS.START_TEST,
+    anonymousId: "",
+    path,
+    payload: attribution,
+  });
 }

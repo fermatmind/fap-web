@@ -1,3 +1,5 @@
+import { historySampleSize, historyTypeCount } from "@/lib/entertainment/global-history/dataset-sample";
+import { GlobalHistoryNextTests } from "./GlobalHistoryNextTests";
 import { historyStandardNarrative, historyStandards } from "@/lib/entertainment/global-history/standard-profiles";
 import { historyFlagships } from "@/lib/entertainment/global-history/flagship-profiles";
 import { historyProfileExpansions } from "@/lib/entertainment/global-history/profile-evidence";
@@ -77,6 +79,13 @@ export function GlobalHistoryResultV2({ person, locale, result, traditionalCopy 
     { ...geo.decision, axes: evidenceAxes },
     ...(flagship?.evidence ?? expansion?.evidence ?? []),
   ] : [];
+  const count = historyTypeCount(personality.inferred_mbti);
+  const share = `${count} / ${historySampleSize} (${(count / historySampleSize * 100).toFixed(1)}%)`;
+  const sampleShare = t(
+    `${historySampleSize} 位编辑名册内占比 · ${share}`,
+    `${historySampleSize} 位編輯名冊內占比 · ${share}`,
+    `Share of the ${historySampleSize}-figure editorial roster · ${share}`,
+  );
   const selectedAxes = historyAxes.flatMap((axis, index) => evidenceAxes.includes(axis.en) ? [axes[index]] : []);
   const evidenceAxisText = selectedAxes.join(locale === "en" ? " / " : "、");
   const peers = historyResultPeers(person);
@@ -165,7 +174,7 @@ export function GlobalHistoryResultV2({ person, locale, result, traditionalCopy 
     }} />
     <Container className={styles.inner}>
       <GlobalHistoryReveal id={person.id} locale={locale} axisNames={axes} profile={person.vector} canonical={canonical}
-        poster={{ name, title: `${personality.inferred_mbti} · ${personality.title[locale] || title}`, description: hook, traits: shareTraits }}
+        poster={{ name, title: `${personality.inferred_mbti} · ${personality.title[locale] || title}`, description: hook, traits: shareTraits, fact: evidence[0]?.fact[locale] ?? person.bio[lang], sampleShare }}
         identity={<div className={styles.identity}>
           <h1 id="history-person-name">{name}</h1>
           <p className={styles.identityMeta}>{result.era[locale]} · {person.field[lang]}{lifeSpan}</p>
@@ -313,9 +322,10 @@ export function GlobalHistoryResultV2({ person, locale, result, traditionalCopy 
         <nav className={styles.references} aria-label={t("现代测评", "現代測驗", "Modern assessments")}>
           <Link href={`/${locale}/tests/mbti-personality-test-16-personality-types`} prefetch={false}>{t("16 型人格测评", "16 型人格測驗", "16-type personality quiz")}</Link>
           <Link href={`/${locale}/tests/big-five-personality-test-ocean-model`} prefetch={false}>{t("大五人格测评", "大五人格測驗", "Big Five assessment")}</Link>
-          <Link href={`/${locale}/tests/iq-test-intelligence-quotient-assessment`} prefetch={false}>{t("抽象与空间推理测评", "抽象與空間推理測驗", "Abstract and spatial reasoning test")}</Link>
         </nav>
       </section>
+
+      <GlobalHistoryNextTests locale={locale} sourcePath={path} className={styles.section} />
 
       <section className={styles.section} id="faq" aria-labelledby="history-faq-heading">
         <h2 id="history-faq-heading">{t("人物核查问答", "人物查證問答", "Questions about this figure")}</h2>

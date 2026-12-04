@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, globalHistoryFilename, globalHistoryPath, globalHistoryPortraitPath } from "@/lib/entertainment/global-history/config";
+import { GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, HISTORY_DATASET_DOI, globalHistoryFilename, globalHistoryPath, globalHistoryPortraitPath } from "@/lib/entertainment/global-history/config";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
 import styles from "./GlobalHistoryResultV2.module.css";
@@ -12,6 +12,8 @@ export type HistoryPosterContent = {
   title: string;
   description: string;
   traits?: readonly string[];
+  fact?: string;
+  sampleShare?: string;
 };
 
 function loadPortrait(id: string) {
@@ -145,16 +147,20 @@ async function renderPoster(id: string, url: string, content: HistoryPosterConte
       lines(trait, x + width / 2, 800, width - 20, 2, 24, 650, paper);
     }
   }
-  lines(content.description, 450, 906, 720, 3, 33, 550, paper, serif);
+  lines(content.fact ?? content.description, 450, 902, 756, 4, 28, 550, paper, serif);
+  if (content.sampleShare) lines(content.sampleShare, 450, 980, 760, 1, 25, 750, gold);
 
-  const qr = await QRCode.toCanvas(new URL(globalHistoryPath(locale), url).href, {
+  const qr = await QRCode.toCanvas(content.sampleShare ? url : new URL(globalHistoryPath(locale), url).href, {
     width: 136, margin: 4, errorCorrectionLevel: "M", color: { dark: "#111c15", light: "#fff3d6" },
   });
   context.fillStyle = "#d7b982";
   context.fillRect(33, 1009, 834, 158);
   context.drawImage(qr, 55, 1020);
-  lines(copy.scan, 222, 1070, 604, 2, 34, 800, "#261e15", sans, "left");
-  lines("FermatMind.com", 222, 1134, 604, 1, 28, 750, "#362819", sans, "left");
+  const scan = content.sampleShare
+    ? { zh: "扫码查看人物档案", "zh-TW": "掃碼查看人物檔案", en: "Scan for the figure’s profile" }[locale]
+    : copy.scan;
+  lines(scan, 222, 1070, 604, 2, 34, 800, "#261e15", sans, "left");
+  lines(content.sampleShare ? `DOI: ${HISTORY_DATASET_DOI}` : "FermatMind.com", 222, 1134, 604, 1, 28, 750, "#362819", sans, "left");
   return new Promise<Blob>((resolve, reject) => {
     canvas.toBlob((blob) => blob ? resolve(blob) : reject(new Error("PNG export failed")), "image/png");
   });

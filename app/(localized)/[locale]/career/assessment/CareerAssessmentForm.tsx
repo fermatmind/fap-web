@@ -1,5 +1,6 @@
 "use client";
 
+import { trackHistoryCoreStart } from "@/lib/tracking/publicResultCta";
 import { abortAfter, randomUuid } from "@/lib/browser/compat";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -158,6 +159,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
 
   function selectAnswer(answer: Answer) {
     if (submitInFlight.current) return;
+    trackHistoryCoreStart();
     submissionIds.current = {};
     const nextAnswers = { ...answers, [item.id]: answer };
     const nextIndex = last ? index : index + 1;

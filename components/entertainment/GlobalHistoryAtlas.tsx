@@ -4,12 +4,14 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { SITE_URL } from "@/lib/site";
 import { historyAtlasCopy, type AtlasQuery, type HistoryAtlas } from "@/lib/entertainment/global-history/atlas";
-import { globalHistoryAtlasPath, globalHistoryPath, globalHistoryResultPath, historyAtlasDownloads } from "@/lib/entertainment/global-history/config";
+import { globalHistoryAtlasPath, globalHistoryPath, globalHistoryResultPath, historyAtlasDownloads, HISTORY_DATASET_DOI, HISTORY_DATASET_IDENTIFIER, HISTORY_DATASET_LICENSE, HISTORY_DATASET_VERSION } from "@/lib/entertainment/global-history/config";
 import { historyPeople } from "@/lib/entertainment/global-history/people";
 import { coxStudy, coxTranscriptionCredit, getHistoryResult, resultCopy } from "@/lib/entertainment/global-history/result-v2";
 import { displayHistoryPerson } from "@/lib/entertainment/global-history/traditional-roster";
 import { GlobalHistoryCitation } from "./GlobalHistoryAtlasCitation";
 import { historyReferenceCitation } from "@/lib/entertainment/global-history/reference";
+import { historyEuropeCount, historySampleSize } from "@/lib/entertainment/global-history/dataset-sample";
+import { GlobalHistoryNextTests } from "./GlobalHistoryNextTests";
 import styles from "./GlobalHistoryAtlas.module.css";
 
 const coxDatasetDescriptions = {
@@ -59,12 +61,15 @@ export function GlobalHistoryAtlas({ locale, atlas, query }: { locale: DisplayLo
   );
   const types = [...new Set(roster.map(row => row.type))].sort();
   const canonical = SITE_URL + path;
-  const title = copy.title[locale];
   const downloads = [
     { label: "CSV", path: historyAtlasDownloads[atlas] + ".csv", encodingFormat: "text/csv" },
     { label: "JSON", path: historyAtlasDownloads[atlas] + ".json", encodingFormat: "application/json" },
   ];
-  const citations = historyReferenceCitation(title, canonical, "Data set");
+  const citations = historyReferenceCitation(
+    "Historical Figures: Personality Atlas and Cox 1926 (Version 1.0.0)",
+    HISTORY_DATASET_IDENTIFIER, "Dataset",
+  );
+  const europeShare = (historyEuropeCount / historySampleSize * 100).toFixed(1);
   const countByType = new Map(types.map(type => [type, roster.filter(row => row.type === type).length]));
   const n = roster.filter(row => row.type[1] === "N").length;
   const nShare = (n / roster.length * 100).toFixed(1);
@@ -89,14 +94,19 @@ export function GlobalHistoryAtlas({ locale, atlas, query }: { locale: DisplayLo
   return <Container as="main" className={styles.atlas}>
     {!Object.values(query).some(Boolean) && <JsonLd id="history-atlas-data" data={{
       "@context": "https://schema.org",
-      "@graph": showCox ? [itemList, {
-        "@type": "Dataset", "@id": canonical + "#dataset", name: copy.title[locale], description: coxDatasetDescriptions[locale],
+      "@graph": [itemList, {
+        "@type": "Dataset", "@id": canonical + "#dataset", name: copy.title[locale], description: showCox ? coxDatasetDescriptions[locale] : t(
+          "费马传记人格图鉴汇集 488 位历史人物，提供人物标识、时代、地区、领域和编辑归类的传记人格类型，附 CSV 与 JSON，供查阅、筛选及联结 Cox 数据。",
+          "費馬傳記人格圖鑑彙整 488 位歷史人物，提供人物識別碼、時代、地區、領域與編輯歸類的傳記人格類型，附 CSV 與 JSON，供查閱、篩選及連結 Cox 資料。",
+          "FermatMind’s editorial atlas covers 488 historical figures with identifiers, eras, regions, fields, and biographical personality types. CSV and JSON exports can be joined with Cox’s archive by person_id.",
+        ),
         url: canonical, inLanguage: locale === "zh" ? "zh-CN" : locale,
         creator: { "@type": "Organization", name: "FermatMind", url: SITE_URL },
-        isBasedOn: [coxStudy, coxTranscriptionCredit.url],
+        ...(showCox ? { isBasedOn: [coxStudy, coxTranscriptionCredit.url] } : {}),
         distribution: downloads.map(item => ({ "@type": "DataDownload", contentUrl: SITE_URL + item.path, encodingFormat: item.encodingFormat })),
-        license: coxTranscriptionCredit.license,
-      }] : [itemList],
+        identifier: HISTORY_DATASET_IDENTIFIER,
+        license: HISTORY_DATASET_LICENSE,
+      }],
     }} />}
     <nav className={styles.links} aria-label={t("全球卷导航", "全球篇導覽", "World Edition navigation")}>
       <Link href={globalHistoryPath(locale)}>{t("12 题历史人物测试", "12 題歷史人物測驗", "12-question historical figure quiz")}</Link>
@@ -126,19 +136,40 @@ export function GlobalHistoryAtlas({ locale, atlas, query }: { locale: DisplayLo
           <a href={coxStudy}>{t("Cox 原书折页 12A／12B", "Cox 原書摺頁 12A／12B", "Cox’s original fold-outs 12A and 12B")}</a>
           <span>{t("转录来源", "轉錄來源", "Transcription credit")} · <a href={coxTranscriptionCredit.url}>{coxTranscriptionCredit.creator}</a> · <a href={coxTranscriptionCredit.license}>CC BY 4.0</a></span>
         </p>
-      </> : <p>{t(
+      </> : <><p>{t(
         `全库 ${roster.length} 人中，直觉型 N 有 ${n} 人（${nShare}%），ESFJ 有 ${esfj} 人、ESFP 有 ${esfp} 人。这些比例反映费马所选人物及编辑归类，无法推断历史或现代人口的类型分布。`,
         `全庫 ${roster.length} 人中，直覺型 N 有 ${n} 人（${nShare}%），ESFJ 有 ${esfj} 人、ESFP 有 ${esfp} 人。這些比例反映費馬選取的人物與編輯歸類，無法推論歷史或現代人口的類型分布。`,
         `Of ${roster.length} figures, ${n} (${nShare}%) are read as N. ESFJ and ESFP have ${esfj} and ${esfp} respectively. The counts reflect FermatMind’s selection and editorial readings. They cannot estimate historical or present-day population distributions.`,
-      )}</p>}
+      )}</p><p data-history-europe-share>{t(
+        `欧洲 ${historyEuropeCount}/${historySampleSize}（${europeShare}%），按导出文件的地区字段 region_en 统计。`,
+        `歐洲 ${historyEuropeCount}/${historySampleSize}（${europeShare}%），依匯出檔的地區欄位 region_en 統計。`,
+        `Europe accounts for ${historyEuropeCount}/${historySampleSize} (${europeShare}%), using the export’s region_en field.`,
+      )}</p></>}
       <p className={styles.links}>{downloads.map(item => <a key={item.label} href={item.path} download={item.path.split("/").at(-1)}>{t("下载", "下載", "Download")} {item.label}</a>)}</p>
     </section>
     <GlobalHistoryCitation citations={citations} labels={{
-      heading: t("引用本图鉴", "引用本圖鑑", "Cite this atlas"),
+      heading: t("数据集版本与引用", "資料集版本與引用", "Dataset version and citation"),
       copy: t("复制", "複製", "Copy"),
       copied: t("已复制", "已複製", "Copied"),
       manual: t("请复制已选中的引用文字。", "請複製已選取的引用文字。", "Copy the selected citation text."),
-    }} />
+    }}>
+      <p>{HISTORY_DATASET_VERSION} · <a href={HISTORY_DATASET_IDENTIFIER}>DOI: {HISTORY_DATASET_DOI}</a></p>
+      <p><a href={HISTORY_DATASET_LICENSE}>CC BY 4.0</a> {t(
+        "仅许可费马自有贡献。复用 Cox 数据时请保留原著与转录署名、上游许可和权利声明。",
+        "僅授權費馬自有貢獻。重複使用 Cox 資料時請保留原著與轉錄署名、上游授權及權利聲明。",
+        "covers FermatMind’s own contributions only. When reusing the Cox data, retain both credits and the upstream license and rights notices.",
+      )} <a href={coxStudy}>Catharine Morris Cox (1926)</a> · <a href={coxTranscriptionCredit.url}>{coxTranscriptionCredit.creator}</a></p>
+      <p>{showCox ? t(
+        "字段字典：person_id 用于连接两表；table / sheet_row 定位原表，ai / aii 为两阶段原估值，childhood_corrected / youth_corrected 为相应修正值。",
+        "欄位字典：person_id 用於連結兩表；table / sheet_row 定位原表，ai / aii 為兩階段原估值，childhood_corrected / youth_corrected 為對應修正值。",
+        "Field dictionary: person_id joins both tables; table / sheet_row locate the original row; ai / aii are the original estimates and childhood_corrected / youth_corrected are their corrected counterparts.",
+      ) : t(
+        "字段字典：person_id 用于连接两表；biographical_mbti 为编辑归类。name、era、region、field 的语种后缀对应三种页面语言。",
+        "欄位字典：person_id 用於連結兩表；biographical_mbti 為編輯歸類。name、era、region、field 的語言後綴對應三種頁面語言。",
+        "Field dictionary: person_id joins both tables and biographical_mbti records the editorial type. The suffixes on name, era, region and field identify the three languages.",
+      )}</p>
+    </GlobalHistoryCitation>
+    <GlobalHistoryNextTests locale={locale} sourcePath={path} />
     {!showCox && <section aria-labelledby="atlas-types">
       <h2 id="atlas-types">{t("按传记类型浏览", "依傳記類型瀏覽", "Browse by biographical type")}</h2>
       <ul className={styles.links}>{types.map(type => <li key={type}>

@@ -29,3 +29,22 @@
 .scroll th[scope="colgroup"] { border-inline-start: 1px solid color-mix(in srgb, currentColor 25%, transparent); }
 .atlas h1 { margin-block: 1rem 0.45rem; font-size: clamp(1.55rem, 3.2vw, 2.4rem); font-weight: 800; line-height: 1.15; }
 .scroll table[data-history-atlas="cox-1926"] tbody td:first-of-type { white-space: nowrap; }
+
+.nextTests {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .6rem;
+  list-style: none;
+  padding: 0;
+  margin: .85rem 0 0;
+}
+
+.nextTests a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .55rem .75rem;
+  border: 1px solid currentColor;
+  border-radius: .5rem;
+  text-underline-offset: .2em;
+}

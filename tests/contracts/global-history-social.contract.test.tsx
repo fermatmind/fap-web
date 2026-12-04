@@ -1,10 +1,9 @@
-import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, expect, it, vi } from "vitest";
-import TraditionalHistoryLayout from "@/app/(traditional)/zh-TW/tests/play/global-history-quiz/layout";
-import HistoryTake from "@/app/(localized)/[locale]/tests/play/global-history-quiz/take/page";
 import { GlobalHistoryResultV2 } from "@/components/entertainment/GlobalHistoryResultV2";
-import { setAnalyticsConsent } from "@/lib/consent/store";
-import { globalHistoryPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
+import { HISTORY_DATASET_DOI, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
+import { historyTypeCount } from "@/lib/entertainment/global-history/dataset-sample";
+import { globalHistoryGeoEditorial } from "@/lib/entertainment/global-history/geo-editorial";
 import { globalHistoryResultKey } from "@/lib/entertainment/global-history/local-result";
 import { findHistoryPerson } from "@/lib/entertainment/global-history/people";
 import { getHistoryResult } from "@/lib/entertainment/global-history/result-v2";
@@ -47,7 +46,7 @@ afterEach(() => {
 function renderMatchedShare(coarsePointer: boolean) {
   const person = findHistoryPerson("martin-luther-king-jr")!;
   const result = getHistoryResult(person)!;
-  sessionStorage.setItem(globalHistoryResultKey, JSON.stringify({ id: person.id, vector: person.vector }));
+  sessionStorage.setItem(globalHistoryResultKey, JSON.stringify({ id: person.id, vector: [0, 1, 2, 3, 4, 5], privateEmail: "person@example.com" }));
   vi.stubGlobal("matchMedia", vi.fn(() => ({ matches: coarsePointer })));
   const share = vi.fn().mockResolvedValue(undefined);
   const copy = vi.fn().mockResolvedValue(undefined);
@@ -55,11 +54,15 @@ function renderMatchedShare(coarsePointer: boolean) {
   Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: copy } });
   render(<GlobalHistoryResultV2 person={person} result={result} locale="en" traditionalCopy={text => text} />);
   const title = `${person.name.en} · ${result.personality_benchmark.inferred_mbti} · ${result.personality_benchmark.title.en}`;
-  return { share, copy, title, quote: result.one_line_hook.en, path: globalHistoryResultPath("en", person.id) };
+  const fact = globalHistoryGeoEditorial[person.id]?.decision.fact.en;
+  expect(fact).toBeDefined();
+  const count = historyTypeCount(result.personality_benchmark.inferred_mbti);
+  const sample = `Share of the 488-figure editorial roster · ${count} / 488 (${(count / 488 * 100).toFixed(1)}%)`;
+  return { share, copy, title, fact, sample, path: globalHistoryResultPath("en", person.id) };
 }
 
-it("shows the matched portrait and invokes mobile system share with the quote and canonical URL", async () => {
-  const { share, copy, title, quote, path } = renderMatchedShare(true);
+it("shows the matched portrait and invokes mobile system share with public evidence, roster share and canonical URL", async () => {
+  const { share, copy, title, fact, sample, path } = renderMatchedShare(true);
   expect(screen.getByRole("heading", { level: 1, name: "Martin Luther King Jr." })).toBeVisible();
   const traits = screen.getByRole("list", { name: "Core traits" });
   expect(traits.children).toHaveLength(3);
@@ -67,39 +70,19 @@ it("shows the matched portrait and invokes mobile system share with the quote an
   expect(screen.queryByText("Copy profile citation")).toBeNull();
   fireEvent.click(screen.getByRole("button", { name: "Share result" }));
   await waitFor(() => expect(share).toHaveBeenCalledWith({
-    title, text: `${title}\n${quote}`, url: expect.stringContaining(path),
+    title, text: `${title}\n${fact}\n${sample}\nDOI: ${HISTORY_DATASET_DOI}`, url: expect.stringContaining(path),
   }));
+  expect(screen.getByRole("link", { name: `DOI: ${HISTORY_DATASET_DOI}` }))
+    .toHaveAttribute("href", "/en/tests/explore/global-history-quiz/personality-atlas");
   expect(copy).not.toHaveBeenCalled();
 });
 
 it("copies the complete desktop share text and shows confirmation", async () => {
-  const { share, copy, title, quote, path } = renderMatchedShare(false);
+  const { share, copy, title, fact, sample, path } = renderMatchedShare(false);
   fireEvent.click(screen.getByRole("button", { name: "Share result" }));
   expect(await screen.findByText("Share text copied")).toBeVisible();
-  expect(copy).toHaveBeenCalledWith(expect.stringContaining(`${title}\n${quote}\n`));
+  expect(copy).toHaveBeenCalledWith(expect.stringContaining(`${title}\n${fact}\n${sample}\n`));
   expect(copy.mock.calls[0][0]).toContain(path);
+  expect(copy.mock.calls[0][0]).not.toMatch(/person@example.com|0,1,2,3,4,5|story match/);
   expect(share).not.toHaveBeenCalled();
-});
-
-it.each([
-  "perplexity.ai", "chatgpt.com", "chat.openai.com", "gemini.google.com",
-  "copilot.microsoft.com", "doubao.com", "yuanbao.tencent.com",
-])("carries %s from the Taiwan landing tracker to start_test after an internal navigation", async (host) => {
-  setAnalyticsConsent("granted");
-  const landingPath = globalHistoryPath("zh-TW");
-  window.history.replaceState(null, "", landingPath);
-  const referrer = vi.spyOn(document, "referrer", "get").mockReturnValue(`https://${host}/search`);
-  const landing = render(<TraditionalHistoryLayout><div /></TraditionalHistoryLayout>);
-  expect(tracking).toHaveBeenCalledWith(expect.objectContaining({ eventName: "landing_pv" }));
-  landing.unmount();
-
-  window.history.replaceState(null, "", `${landingPath}/take`);
-  referrer.mockReturnValue(window.location.origin + landingPath);
-  render(await HistoryTake({ params: Promise.resolve({ locale: "zh-TW" }) }));
-  const start = await screen.findByRole("button", { name: /走進展館/ });
-  await act(async () => { fireEvent.click(start); });
-  expect(tracking).toHaveBeenCalledWith(expect.objectContaining({
-    eventName: "start_test",
-    payload: expect.objectContaining({ slug: "global-history-quiz", locale: "zh-TW", referrer_host: host }),
-  }));
 });

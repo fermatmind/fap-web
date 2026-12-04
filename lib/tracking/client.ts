@@ -1,11 +1,12 @@
 "use client";
 
+import { captureHistoryReferral, historyQuizTakeSource, historySeoConversionPayload, historySourcePath, historyStartAttribution } from "@/lib/entertainment/global-history/ai-referrer";
 import { randomUuid } from "@/lib/browser/compat";
 import { isMbtiCanonicalLandingPath } from "@/lib/mbti/entryTracking";
 
 import { hasAnalyticsConsent } from "@/lib/consent/store";
 import { buildApiUrl } from "@/lib/api-base";
-import { buildSearchIntelligenceTrackingPayload } from "@/lib/tracking/attribution";
+import { buildSearchIntelligenceTrackingPayload, deriveSearchIntelligenceSourceEngine } from "@/lib/tracking/attribution";
 import {
   filterTrackingPayload,
   isCanonicalSeoFunnelEvent,
@@ -369,6 +370,49 @@ function enrichPayloadForSearchIntelligence(
   };
 }
 
+async function sendHistoryConversion(eventName: TrackingEventName, path: string, payload: Record<string, unknown>) {
+  const inferredEngine = deriveSearchIntelligenceSourceEngine({
+    referrer: payload.referral_source === "other_external" ? browserReferrer() : undefined,
+    current_path: window.location.href,
+  });
+  const sourceEngine = inferredEngine === "direct" && payload.referral_source !== "direct" ? "unknown" : inferredEngine;
+  try {
+    await fetch("/api/track", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ eventName, path, payload: { ...payload, source_engine: sourceEngine }, timestamp: new Date().toISOString() }),
+      keepalive: true,
+      referrerPolicy: "no-referrer",
+    });
+  } catch {
+    // Never block a visit, CTA, or assessment start on analytics.
+  }
+}
+
+function resolveHistoryConversion(eventName: string, normalized: TrackingEventName, path: string, payload?: Record<string, unknown>) {
+  if (typeof window === "undefined") return undefined;
+  const browserPath = window.location.pathname;
+  if (path !== browserPath) return undefined;
+  if (normalized === "landing_pv" && historySourcePath(path)) {
+    const referral = captureHistoryReferral(document.referrer, window.location.origin);
+    return historySeoConversionPayload(normalized, path, { source_path: path, referral_source: referral });
+  }
+  const quizSource = historyQuizTakeSource(path);
+  if (quizSource && (normalized === "start_test" || normalized === "complete_test")) {
+    return historySeoConversionPayload(normalized, path, {
+      source_path: quizSource,
+      referral_source: captureHistoryReferral(document.referrer, window.location.origin),
+    });
+  }
+  if (eventName === TRACKING_EVENTS.START_ATTEMPT) {
+    const attribution = historyStartAttribution(path);
+    return attribution && historySeoConversionPayload(normalized, path, attribution);
+  }
+  return (normalized === "article_to_test_click" || normalized === "start_test") && payload
+    ? historySeoConversionPayload(normalized, path, payload)
+    : undefined;
+}
+
 export async function trackClientEvent({
   eventName,
   payload,
@@ -391,6 +435,12 @@ export async function trackClientEvent({
   const safePath = normalizedEventName === "continue_exploration" || isSeoConversionFunnelEvent(normalizedEventName)
     ? sanitizedPath.split("?")[0] ?? ""
     : sanitizedPath;
+  const history = resolveHistoryConversion(eventName, normalizedEventName, safePath, payload);
+  if (history) {
+    dispatchBrowserAnalyticsEvent(normalizedEventName, filterTrackingPayload(normalizedEventName, history), history);
+    await sendHistoryConversion(normalizedEventName, safePath, history);
+    return;
+  }
   const rawPayload = enrichStandardConversionPayload(
     normalizedEventName,
     enrichPayloadForSearchIntelligence(payload ?? {}, safePath)
@@ -459,6 +509,12 @@ export async function trackNetworkObservableFunnelEvent({
   if (shouldSuppressAnalyticsForUrl(path)) return;
   const sanitizedPath = sanitizeAnalyticsTrackingUrl(path) ?? "";
   const safePath = sanitizedPath.split("?")[0] ?? "";
+  const history = resolveHistoryConversion(eventName, normalizedEventName, safePath);
+  if (history) {
+    dispatchBrowserAnalyticsEvent(normalizedEventName, filterTrackingPayload(normalizedEventName, history), history);
+    await sendHistoryConversion(normalizedEventName, safePath, history);
+    return;
+  }
   const rawPayload = enrichStandardConversionPayload(
     normalizedEventName,
     enrichPayloadForSearchIntelligence(payload ?? {}, safePath)

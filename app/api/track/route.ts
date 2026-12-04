@@ -1,3 +1,4 @@
+import { historySeoConversionPayload } from "@/lib/entertainment/global-history/ai-referrer";
 import { isMbtiCanonicalLandingPath } from "@/lib/mbti/entryTracking";
 import { NextResponse, type NextRequest } from "next/server";
 import { createHmac } from "node:crypto";
@@ -11,7 +12,7 @@ import {
   normalizeTrackingEventName,
   type TrackingEventName,
 } from "@/lib/tracking/events";
-import { buildPublicTrackingServerLabels } from "@/lib/tracking/attribution";
+import { buildPublicTrackingServerLabels, SEARCH_INTELLIGENCE_SOURCE_ENGINE_VALUES } from "@/lib/tracking/attribution";
 import { sanitizeAnalyticsTrackingUrl, shouldSuppressAnalyticsForUrl } from "@/lib/tracking/privacy";
 import { resolveApiOrigin } from "@/lib/api-base";
 
@@ -43,8 +44,9 @@ function safeText(input: unknown, fallback = ""): string {
   return input.slice(0, 256);
 }
 
-function localeFromPath(path: string): "en" | "zh" {
-  return path.startsWith("/zh") ? "zh" : "en";
+function localeFromPath(path: string): "en" | "zh" | "zh-TW" {
+  const locale = path.split("/")[1];
+  return locale === "zh" || locale === "zh-TW" ? locale : "en";
 }
 
 function uniqueTargets(targets: Array<string | undefined>): string[] {
@@ -206,6 +208,9 @@ const SEO_ATTRIBUTION_INGEST_FIELDS = [
   "endpoint_class",
   "retry_bucket",
   "source_engine",
+  "referral_source",
+  "source_path",
+  "destination_path",
   "consent_state",
   "is_internal",
   "is_qa",
@@ -227,12 +232,15 @@ export function toSeoAttributionIngestEnvelope(event: {
     return { requestId: event.requestId, eventName: event.eventName, anonymousId: "",
       payload: Object.fromEntries(fields.filter(key => event.payload[key] !== undefined).map(key => [key, event.payload[key]])) };
   }
+  const history = historySeoConversionPayload(event.eventName, event.path, event.payload);
+  const fields = history ? SEO_ATTRIBUTION_INGEST_FIELDS
+    : SEO_ATTRIBUTION_INGEST_FIELDS.filter(key => !["referral_source", "source_path", "destination_path"].includes(key));
   return {
     eventName: event.eventName,
     anonymousId: event.anonymousId,
     path: event.path.split("?")[0] ?? "",
     timestamp: event.timestamp,
-    payload: Object.fromEntries(SEO_ATTRIBUTION_INGEST_FIELDS
+    payload: Object.fromEntries(fields
       .filter((key) => event.payload[key] !== undefined)
       .map((key) => [key, event.payload[key]])),
   };
@@ -256,10 +264,15 @@ export async function POST(request: NextRequest) {
   const normalizedEventName = normalizeTrackingEventName(eventName as TrackingEventName);
 
   const payloadSource = (body as { payload?: unknown }).payload;
-  const payload =
-    payloadSource && typeof payloadSource === "object" && !Array.isArray(payloadSource)
-      ? filterTrackingPayload(normalizedEventName, payloadSource as Record<string, unknown>)
-      : {};
+  const rawPayload = payloadSource && typeof payloadSource === "object" && !Array.isArray(payloadSource)
+    ? payloadSource as Record<string, unknown>
+    : {};
+  const pathForHistory = safeText((body as { path?: unknown }).path);
+  const history = historySeoConversionPayload(normalizedEventName, pathForHistory, rawPayload);
+  if (!history && Object.hasOwn(rawPayload, "referral_source")) {
+    return NextResponse.json({ ok: false, error: "invalid_history_attribution" }, { status: 400 });
+  }
+  const payload: Record<string, string | number | boolean | null | undefined> = history ?? filterTrackingPayload(normalizedEventName, rawPayload);
 
   const isFunActivity = ["fun_start", "fun_complete", "fun_result_view", "fun_share"].includes(normalizedEventName);
   if (isFunActivity) {
@@ -280,7 +293,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ok: false, error: "invalid_request_id" }, { status: 400 });
   }
   const requestId = typeof suppliedRequestId === "string" ? suppliedRequestId : crypto.randomUUID();
-  const anonymousId = safeText((body as { anonymousId?: unknown }).anonymousId);
+  const anonymousId = history ? "" : safeText((body as { anonymousId?: unknown }).anonymousId);
   const rawPath = safeText((body as { path?: unknown }).path);
   if (shouldSuppressAnalyticsForUrl(rawPath)) {
     return NextResponse.json({ ok: true, requestId, forwarded: 0, suppressed: true });
@@ -293,6 +306,7 @@ export async function POST(request: NextRequest) {
     || (payload.form_code !== "mbti_93" && payload.form_code !== "mbti_144"))) {
     return NextResponse.json({ ok: false, error: "invalid_mbti_landing_click" }, { status: 400 });
   }
+  const historyEngine = SEARCH_INTELLIGENCE_SOURCE_ENGINE_VALUES.find(value => value === rawPayload.source_engine);
   const timestamp = safeText((body as { timestamp?: unknown }).timestamp, new Date().toISOString());
   const locale = localeFromPath(path);
   const payloadWithLocale = {
@@ -300,11 +314,11 @@ export async function POST(request: NextRequest) {
     locale: payload.locale ?? locale,
     landing_path: payload.landing_path ?? path,
   };
-  const payloadReferrer = payload.referrer;
+  const payloadReferrer = "referrer" in payload ? payload.referrer : undefined;
   const trustedLabels = buildPublicTrackingServerLabels({
     payload: payloadWithLocale,
     path,
-    referrer: typeof payloadReferrer === "string" ? payloadReferrer : request.headers.get("referer"),
+    referrer: history ? null : typeof payloadReferrer === "string" ? payloadReferrer : request.headers.get("referer"),
     userAgent: request.headers.get("user-agent"),
     environment: process.env.VERCEL_ENV ?? process.env.NODE_ENV,
   });
@@ -318,6 +332,7 @@ export async function POST(request: NextRequest) {
     payload: {
       ...payloadWithLocale,
       ...trustedLabels,
+      ...(history ? { source_engine: historyEngine ?? (history.referral_source === "direct" ? "direct" : "unknown") } : {}),
       ...(isFunActivity ? { consent_state: payload.consent_state } : {}),
     },
   };
@@ -332,11 +347,11 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ok: false, requestId, error: "invalid_ingest_target" }, { status: 502 });
   }
   const isPublicResultCta = normalizedEventName === "article_to_test_click" && isPublicResultCtaAction(payload.target_action);
-  const identityHeaders = isFunActivity || isPublicResultCta ? {} : buildAccessStatsIdentityHeaders(request, timestamp, token);
+  const identityHeaders = history || isFunActivity || isPublicResultCta ? {} : buildAccessStatsIdentityHeaders(request, timestamp, token);
   const seoAttributionTarget = (isSeoConversionFunnelEvent(normalizedEventName) || isFunActivity || isMbtiLandingClick)
     ? (nativeOrigin ? `${nativeOrigin}/api/v0.5/seo/attribution/events` : undefined)
     : undefined;
-  if (isPublicResultCta && !seoAttributionTarget) {
+  if ((history || isPublicResultCta) && !seoAttributionTarget) {
     return NextResponse.json({ ok: false, requestId, error: "invalid_ingest_target" }, { status: 502 });
   }
   const nativeCareerAttributionTarget = nativeOrigin ? `${nativeOrigin}/api/v0.5/career/attribution/events` : undefined;
@@ -344,7 +359,7 @@ export async function POST(request: NextRequest) {
     || process.env.ANALYTICS_ENDPOINT?.trim()
     || nativeCareerAttributionTarget;
   const targets = uniqueTargets(
-    (isFunActivity || isMbtiLandingClick || isPublicResultCta) ? [seoAttributionTarget] : isCareerAttributionEvent(normalizedEventName)
+    (history || isFunActivity || isMbtiLandingClick || isPublicResultCta) ? [seoAttributionTarget] : isCareerAttributionEvent(normalizedEventName)
       ? [seoAttributionTarget, careerAttributionTarget]
       : [
           seoAttributionTarget,
