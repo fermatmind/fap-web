@@ -681,9 +681,13 @@ function TestFeatureCard({ locale, item, priority, index }: { locale: DisplayLoc
   const accessibleTitle = getCoreTestAccessibleTitle(locale, item);
   const intro = getCoreTestIntroCopy(locale, item, title);
   const key = getCoreTestKey(item);
-  const bigFiveForm = locale === "zh-TW" && isBig5Slug(key) ? resolveBig5FormMeta(undefined) : null;
+  const bigFiveForm = isBig5Slug(key) ? resolveBig5FormMeta(undefined) : null;
   const metaItems = bigFiveForm
-    ? [`${bigFiveForm.questionCount} 題`, `約 ${bigFiveForm.estimatedMinutes} 分鐘`]
+    ? {
+      en: [`${bigFiveForm.questionCount} questions`, `About ${bigFiveForm.estimatedMinutes} min`],
+      zh: [`${bigFiveForm.questionCount} 题`, `约 ${bigFiveForm.estimatedMinutes} 分钟`],
+      "zh-TW": [`${bigFiveForm.questionCount} 題`, `約 ${bigFiveForm.estimatedMinutes} 分鐘`],
+    }[locale]
     : getCoreMetaItems(item);
   const stars = key === "eq-test-emotional-intelligence-assessment" ? 3
     : key === "big-five-personality-test-ocean-model" || key === "enneagram-personality-test-nine-types" ? 4 : 5;

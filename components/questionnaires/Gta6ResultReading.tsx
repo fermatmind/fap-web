@@ -45,6 +45,24 @@ export function Gta6ResultReading({ locale, profile, publicGuide }: { locale: Di
   if (!content) return null;
   const { career, reading, index } = content;
   const comparisons = [reading.partner, ...reading.contrasts];
+  const prioritizeTeamUp = publicGuide && profile.id === "lucia-caminos";
+  const comparisonSection = (
+    <section aria-labelledby="gta6-comparisons">
+      <h2 id="gta6-comparisons">{["One team-up and two ways to compare", "一组拍档与两种角色对照", "一組拍檔、兩種做法對照"][index]}</h2>
+      {prioritizeTeamUp && <p>{[
+        "In the FermatMind party scenario, half the venue closes. If you and your partner have to reroute people from the entrance to the stage, who walks the new route first, and who tells the teams at the entrance and stage what changed?",
+        "费马派对的场地突然只剩一半。如果你和搭档要重新安排从入口到舞台的路线，谁先试走，谁负责通知入口和舞台的工作人员？",
+        "費馬派對的場地突然只剩半邊。如果你和拍檔要重排從入口到舞台的動線，誰先試走，誰負責通知入口和舞台的工作人員？",
+      ][index]}</p>}
+      <div className={styles.readingGrid}>{comparisons.map(([id, note], position) => (
+        <div key={id}>
+          <p className={styles.relationLabel}>{position === 0 ? ["Team-up example", "组队示例", "組隊範例"][index] : ["Decision contrast", "决策对照", "做法對照"][index]}</p>
+          <h3><Link prefetch={false} href={gta6ResultPath(locale, id)}>{gta6Profile(id)?.name}</Link></h3>
+          <p>{note[index]}</p>
+        </div>
+      ))}</div>
+    </section>
+  );
   return (
     <div className={styles.extendedReading}>
       <section aria-labelledby="gta6-scene-reading">
@@ -57,6 +75,7 @@ export function Gta6ResultReading({ locale, profile, publicGuide }: { locale: Di
           <div><h3>{["Where it can get in the way", "这种做法的代价", "這樣做要留意什麼"][index]}</h3><ul>{reading.limits.map(limit => <li key={limit[0]}>{limit[index]}</li>)}</ul></div>
         </div>
       </section>
+      {prioritizeTeamUp && comparisonSection}
       <section aria-labelledby="gta6-workplace-reading">
         <h2 id="gta6-workplace-reading">{["Workplace activities to try", "从角色分工延伸到工作活动", "從角色分工想想你願意試的工作"][index]}</h2>
         <p>{reading.workplace[index]}</p>
@@ -77,16 +96,7 @@ export function Gta6ResultReading({ locale, profile, publicGuide }: { locale: Di
         ))}</div>
         <p><Link prefetch={false} href={`/${locale}/career/compare`}>{["Open the career comparison tool", "打开两职业对比工具", "開啟兩種職業的比較工具"][index]} →</Link></p>
       </section>
-      <section aria-labelledby="gta6-comparisons">
-        <h2 id="gta6-comparisons">{["One team-up and two ways to compare", "一组拍档与两种角色对照", "一組拍檔、兩種做法對照"][index]}</h2>
-        <div className={styles.readingGrid}>{comparisons.map(([id, note], position) => (
-          <div key={id}>
-            <p className={styles.relationLabel}>{position === 0 ? ["Team-up example", "组队示例", "組隊範例"][index] : ["Decision contrast", "决策对照", "做法對照"][index]}</p>
-            <h3><Link prefetch={false} href={gta6ResultPath(locale, id)}>{gta6Profile(id)?.name}</Link></h3>
-            <p>{note[index]}</p>
-          </div>
-        ))}</div>
-      </section>
+      {!prioritizeTeamUp && comparisonSection}
       {publicGuide && <section aria-labelledby="gta6-reading-faq">
         <h2 id="gta6-reading-faq">{["Character guide FAQ", "角色指南常见问题", "角色指南常見問題"][index]}</h2>
         {gta6ReadingFaq(locale, profile.name, profile.id).map(item => <details key={item.question}><summary>{item.question}</summary><p>{item.answer}</p></details>)}

@@ -27,7 +27,7 @@ import { SpaceMarineChapterReveal } from "./SpaceMarineChapterReveal";
 import { FantasyArchetypeReport } from "./FantasyArchetypeReport";
 import { hasFantasyArtwork } from "./FantasyRoster";
 
-const comparisonFirst = new Set(["moon-phase", "bleach", "cyberpunk-edgerunners", "chiikawa", "south-park", "space-marine-chapter", "dexter", "dungeons-dragons-class", "blue-lock", "naruto-character", "gilmore-girls", "philosopher-personality-test"]);
+const comparisonFirst = new Set(["moon-phase", "bleach", "cyberpunk-edgerunners", "south-park", "space-marine-chapter", "dexter", "dungeons-dragons-class", "blue-lock", "naruto-character", "gilmore-girls", "philosopher-personality-test"]);
 const chartAfterLead = new Set(["anime-character-archetype-test", "spirit-animal", "tsundere-dere-type"]);
 const chartAfterReading = new Set(["aura-color", "which-tarot-card-are-you"]);
 
@@ -55,8 +55,9 @@ export function QuestionnaireArchetypeReport({ quiz, result, locale, answers, on
   const edgerunners = quiz.slug === "cyberpunk-edgerunners";
   const chiikawa = quiz.slug === "chiikawa";
   const guideInNewTab = ["hogwarts-house-quiz", "hazbin-hotel-character-quiz", "hello-kitty", "spirit-animal", "flower", "what-dog-breed-am-i", "mythical-creature", "superpower-test", "jungian-archetype", "temperament", "leadership-style", "travel-personality-test", "aesthetic-core-test", "tsundere-dere-type", "greek-god", "which-tarot-card-are-you", "what-element-am-i", "past-life", "bojack-horseman-character-quiz", "disney-princess", "naruto-character", "death-note", "star-wars-character", "dungeons-dragons-class", "socionics", "inner-child-personality-test", "inkblot-personality-quiz", "aura-color", "philosopher-personality-test", "space-marine-chapter", "bleach", "moon-phase", "cyberpunk-edgerunners", "chiikawa"].includes(quiz.slug);
+  const chiikawaMethod = chiikawa ? quiz.profiles[0].sections.find(section => section.id === "scoring") : undefined;
   const Portrait = chiikawa ? ChiikawaPortrait : EdgerunnersPortrait;
-  const placement = (edgerunners || chiikawa) && result.profileIds.length === 1 ? "between" :
+  const placement = chiikawa ? "after" : edgerunners && result.profileIds.length === 1 ? "between" :
     comparisonFirst.has(quiz.slug) ? "before" : chartAfterLead.has(quiz.slug) ? "between" : chartAfterReading.has(quiz.slug) ? "after" : undefined;
   const matched = result.profileIds.map(id => quiz.profiles.find(p => p.id === id)!);
   const archiveHonor = wave3bArchetypeVariant(quiz.slug);
@@ -64,7 +65,7 @@ export function QuestionnaireArchetypeReport({ quiz, result, locale, answers, on
   const HonorCard = archiveHonor ? Wave3bArchetypeHonorCard : ArchetypeHonorCard;
   const showRadar = edgerunners || chiikawa || placement === "before" || quiz.slug === "anime-character-archetype-test";
   const chart = <QuestionnaireArchetypeChoiceChart quiz={quiz} result={result} locale={locale} copy={copy} showRadar={showRadar} placement={placement} />;
-  const counts = placement === "before" || placement === "between" ? chart :
+  const counts = chiikawa || placement === "before" || placement === "between" ? chart :
     <details className="border-t border-slate-200 pt-4" data-archetype-counts-details>
       <summary className="min-h-11 cursor-pointer py-2 font-semibold">{placement
         ? (zh ? copy("查看全部选择次数") : "View all choice counts")
@@ -91,13 +92,22 @@ export function QuestionnaireArchetypeReport({ quiz, result, locale, answers, on
       </a>)}
     </nav>}
     {quiz.slug === "moon-phase" && <MoonPhaseComparison locale={locale} selected={result.profileIds} traditionalCopy={localized ? displayText : undefined} result />}
+    {chiikawa && <a className="inline-block min-h-11 py-2 underline" href="#chiikawa-choice-counts">
+      {zh ? copy("跳到本次选择次数") : "Jump to your choice counts"}
+    </a>}
     {(placement === "before" || quiz.slug === "aura-color") && counts}
     {matched.map((profile, index) => {
       const id = profile.id;
       const titleId = `animal-title-${id}`;
+      // Chiikawa editions use one common counting method for all six profiles.
+      const readingProfile = chiikawaMethod ? {
+        ...profile,
+        scoreReading: profile.summary,
+        sections: profile.sections.filter(section => section.id !== "scoring"),
+      } : profile;
       const body = (
         <div className={styles.profileBody}>
-          <QuestionnaireResultReading quizSlug={quiz.slug} profile={profile} locale={locale} traditional={localized} headingLevel={4} idPrefix={`report-${id}`} mode="result" showHeadline={false} showSummary={false} previewSectionIds={previewSections(profile)} />
+          <QuestionnaireResultReading quizSlug={quiz.slug} profile={readingProfile} locale={locale} traditional={localized} headingLevel={4} idPrefix={`report-${id}`} mode={chiikawaMethod ? "guide" : "result"} showHeadline={false} showSummary={false} navigation={chiikawaMethod ? false : undefined} previewSectionIds={previewSections(profile)} />
           <Link prefetch={false} className="mt-5 inline-block min-h-11 py-2 underline" href={questionnaireGuidePath(displayLocale, quiz.slug, id)} target={guideInNewTab ? "_blank" : undefined} rel={guideInNewTab ? "noopener" : undefined}>{honor ? `${archetypeResultCopy[displayLocale].guide} →` : zh ? copy("单独阅读这项结果的完整指南") : "Read this result’s full guide separately"}{guideInNewTab && (zh ? copy("（新标签页）") : " (new tab)")}</Link>
           {quiz.slug === "philosopher-personality-test" && <a className="ml-5 inline-block min-h-11 py-2 underline" href={`/og/fun/${quiz.slug}?locale=${locale}&portrait=${id}&v=${quiz.version}-reading`} target="_blank" rel="noopener">
             {zh ? copy("预览这份公开阅读指南的分享图（新标签页）") : "Preview this public reading guide’s share card (new tab)"}
@@ -125,7 +135,12 @@ export function QuestionnaireArchetypeReport({ quiz, result, locale, answers, on
 
       </section>;
     })}
-    {(!placement || placement === "after") && quiz.slug !== "aura-color" && counts}
+    {chiikawaMethod && <section data-chiikawa-score-method className="space-y-3">
+      <h3 className="text-xl font-semibold">{chiikawaMethod.title[locale]}</h3>
+      {chiikawaMethod.paragraphs.map((paragraph, index) => <p key={index} className="leading-8">{paragraph[locale]}</p>)}
+    </section>}
+    {chiikawa ? <section id="chiikawa-choice-counts" tabIndex={-1} className="scroll-mt-24" aria-label={zh ? copy("本次选择次数") : "Choice counts for this attempt"}>{counts}</section>
+      : (!placement || placement === "after") && quiz.slug !== "aura-color" && counts}
     {!archiveHonor && getArchiveExperience(quiz.slug) && <ArchiveQuestionnaireNextStep slug={quiz.slug} locale={displayLocale} />}
   </div>;
 }
