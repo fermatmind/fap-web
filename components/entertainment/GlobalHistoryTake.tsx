@@ -10,7 +10,6 @@ import { GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, globalHistoryResultPath } 
 import { rememberGlobalHistoryResult } from "@/lib/entertainment/global-history/local-result";
 import { historyScenes } from "@/lib/entertainment/global-history/questions";
 import type { Locale } from "@/lib/i18n/locales";
-import { readGlobalHistoryAiReferrer } from "@/lib/entertainment/global-history/ai-referrer";
 import styles from "./ChanganQuiz.module.css";
 
 const subscribe = () => () => {};
@@ -39,10 +38,8 @@ export function GlobalHistoryTake({ locale }: { locale: Locale }) {
 
   function startQuiz() {
     recordEntertainmentActivity(GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, activityLocale, "start");
-    const referrer = readGlobalHistoryAiReferrer(document.referrer, window.location.origin);
     trackEvent("start_test", {
       ...funnelIdentity,
-      ...(referrer ? { referrer_host: referrer } : {}),
     });
     setStarted(true);
   }

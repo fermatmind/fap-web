@@ -1,7 +1,6 @@
+import { historySourcePath, historyQuizTakeSource } from "@/lib/entertainment/global-history/ai-referrer";
 import { readBrowserStorage, writeBrowserStorage } from "@/lib/browser/storage";
 import { entertainmentReaderPath } from "@/lib/entertainment/playRoutes.mjs";
-import { captureGlobalHistoryAiReferrer } from "@/lib/entertainment/global-history/ai-referrer";
-import { GLOBAL_HISTORY_SLUG } from "@/lib/entertainment/global-history/config";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { trackClientEvent, trackNetworkObservableFunnelEvent } from "@/lib/tracking/client";
 import { getLocaleFromPathname } from "@/lib/i18n/locales";
@@ -232,14 +231,10 @@ export function trackLandingPageView(properties: AnalyticsProperties = {}): void
     page_type: "entertainment",
   } : properties;
 
-  if (family === "tests" && quizSlug === GLOBAL_HISTORY_SLUG) {
-    captureGlobalHistoryAiReferrer(document.referrer, window.location.origin);
-  }
-
   captureAttributionFromLocation({
     pathname: window.location.pathname,
     search: window.location.search,
-    referrer: document.referrer,
+    referrer: historySourcePath(window.location.pathname) || historyQuizTakeSource(window.location.pathname) ? undefined : document.referrer,
   });
 
   const dedupeKey = `${LANDING_PV_STORAGE_PREFIX}${currentPath}`;

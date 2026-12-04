@@ -3,6 +3,10 @@ import type { Copy } from "../types";
 
 export const GLOBAL_HISTORY_SLUG = "global-history-quiz";
 export const GLOBAL_HISTORY_VERSION = "1.0.0";
+export const HISTORY_DATASET_VERSION = "v1.0.0";
+export const HISTORY_DATASET_DOI = "10.5281/zenodo.24574554";
+export const HISTORY_DATASET_IDENTIFIER = `https://doi.org/${HISTORY_DATASET_DOI}`;
+export const HISTORY_DATASET_LICENSE = "https://creativecommons.org/licenses/by/4.0/";
 export const GLOBAL_HISTORY_UPDATED = "2026-11-06";
 export const GLOBAL_HISTORY_PORTRAITS_UPDATED = "2026-11-22";
 export const GLOBAL_HISTORY_MINUTES = 4;

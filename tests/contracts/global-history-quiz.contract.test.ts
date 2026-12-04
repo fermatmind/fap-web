@@ -1,6 +1,4 @@
 import { historyDecisionAxes, historyEraAndRegion, historyReferenceCitation } from "@/lib/entertainment/global-history/reference";
-import { globalHistoryAiReferrerHost } from "@/lib/entertainment/global-history/ai-referrer";
-import { filterTrackingPayload } from "@/lib/tracking/events";
 import { existsSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import { GLOBAL_HISTORY_ATLAS_SLUGS, GLOBAL_HISTORY_QUESTION_COUNT, globalHistoryAtlasPath, globalHistoryPath, globalHistoryPortraitPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
@@ -27,17 +25,6 @@ describe("World Edition history quiz", () => {
     expect(historyEraAndRegion("Europe · Renaissance", "Europe")).toBe("Europe · Renaissance");
     expect(historyEraAndRegion("歐洲 · 近代", "北美")).toBe("歐洲 · 近代 · 北美");
   });
-  it("keeps only recognized AI referral hosts in start events", () => {
-    expect(globalHistoryAiReferrerHost("https://www.perplexity.ai/search/example")).toBe("perplexity.ai");
-    expect(globalHistoryAiReferrerHost("https://chatgpt.com/?q=example")).toBe("chatgpt.com");
-    expect(globalHistoryAiReferrerHost("https://www.doubao.com/")).toBe("doubao.com");
-    expect(globalHistoryAiReferrerHost("https://yuanbao.tencent.com/")).toBe("yuanbao.tencent.com");
-    expect(globalHistoryAiReferrerHost("https://chatgpt.com.example.org/")).toBeUndefined();
-    expect(globalHistoryAiReferrerHost("https://chatgpt.com@other.example/")).toBeUndefined();
-    expect(globalHistoryAiReferrerHost("file://chatgpt.com/private")).toBeUndefined();
-    expect(filterTrackingPayload("start_test", { referrer_host: "chatgpt.com" })).toMatchObject({ referrer_host: "chatgpt.com" });
-  });
-
   it("can match every released figure through real options and provides a portrait for each", () => {
     expect(historyScenes).toHaveLength(GLOBAL_HISTORY_QUESTION_COUNT);
     expect(historyPeople).toHaveLength(488);

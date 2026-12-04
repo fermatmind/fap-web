@@ -4,7 +4,7 @@ import { last } from "@/lib/browser/compat";
 import Link from "next/link";
 import { useState, useSyncExternalStore, type ReactNode } from "react";
 import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
-import { GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, globalHistoryPath } from "@/lib/entertainment/global-history/config";
+import { GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, HISTORY_DATASET_DOI, globalHistoryAtlasPath, globalHistoryPath } from "@/lib/entertainment/global-history/config";
 import { GlobalHistoryPosterExport, type HistoryPosterContent } from "./GlobalHistoryPosterExport";
 import { useGlobalHistoryVector } from "./GlobalHistoryReport";
 import type { DisplayLocale } from "@/lib/i18n/locales";
@@ -32,14 +32,15 @@ export function GlobalHistoryReveal({ id, locale, axisNames, profile, canonical,
   const distance = differences ? Math.sqrt(differences.reduce((sum, row) => sum + row.gap ** 2, 0)) : 0;
   const similarity = Math.round(100 * (1 - distance / (6 * Math.sqrt(profile.length))));
   const shareTitle = `${poster.name} · ${poster.title}`;
-  const shareText = vector ? [shareTitle, poster.description, canonical].join("\n") : canonical;
+  const story = [shareTitle, poster.fact, poster.sampleShare, `DOI: ${HISTORY_DATASET_DOI}`].filter(Boolean).join("\n");
+  const shareText = vector ? `${story}\n${canonical}` : canonical;
   const take = `${globalHistoryPath(locale)}/take`;
 
   async function share() {
     setSharing("idle");
     const analyticsLocale = locale === "en" ? "en" : "zh";
     if (vector && typeof navigator.share === "function" && window.matchMedia("(pointer: coarse)").matches) {
-      const data = { title: shareTitle, text: `${shareTitle}\n${poster.description}`, url: canonical };
+      const data = { title: shareTitle, text: story, url: canonical };
       try {
         if (!navigator.canShare || navigator.canShare(data)) {
           await navigator.share(data);
@@ -65,12 +66,13 @@ export function GlobalHistoryReveal({ id, locale, axisNames, profile, canonical,
       <p className={styles.honorLabel}>{labels.match}</p>
       <h1 className={styles.honorName} id="history-person-name">{poster.name}</h1>
       <p className={styles.honorType}>{poster.title}</p>
-      <p className={styles.honorQuote}>{poster.description}</p>
+      <p className={styles.honorQuote}>{poster.fact}</p>
       <p className={styles.honorTraitsLabel}>{labels.traits}</p>
       <ul className={styles.honorTraits} aria-label={labels.traits}>
         {poster.traits?.map(trait => <li key={trait}>{trait}</li>)}
       </ul>
-      <p className={styles.honorBrand}>FermatMind.com</p>
+      <p className={styles.rosterShare}>{poster.sampleShare}</p>
+      <Link className={styles.datasetBadge} href={globalHistoryAtlasPath(locale, "personality-atlas")} prefetch={false}>DOI: {HISTORY_DATASET_DOI}</Link>
     </div> : <>{identity}{portrait}</>}
     <div className={styles.heroControls}>
       {!vector && <Link className={styles.publicCta} href={take} prefetch={false} data-history-state="public"><span>{labels.start}<wbr /><span className={styles.questionCount}>{labels.questionCount}</span></span><span aria-hidden="true">↗</span></Link>}
